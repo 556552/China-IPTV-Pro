@@ -3,7 +3,8 @@ import concurrent.futures as cf
 import datetime, hashlib, json, os, pathlib, re, selectors, subprocess, sys, tempfile, time
 ROOT = pathlib.Path("dist")
 SECONDS = 60
-WORKERS = 8
+WORKERS = 4
+SHARDS = 12
 
 def records(path):
     data = path.read_text(encoding="utf-8-sig").splitlines()
@@ -122,16 +123,41 @@ def publish(name, records_, results, global_only=False):
     path.write_text("\n".join(lines)+"\n",encoding="utf-8")
     return {"status":"updated","lines":len(seen)}
 
+def run_shard(index):
+    path = ROOT/"China-All.m3u"
+    rows = records(path)
+    if not 0 <= index < SHARDS:
+        raise ValueError("Invalid shard index")
+    selected = list(range(index, len(rows), SHARDS))
+    results = {}
+    with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = {pool.submit(decode, rows[i]):i for i in selected}
+        for f in cf.as_completed(futures):
+            results[str(futures[f])] = f.result()
+            if len(results)%5 == 0 or len(results)==len(selected):
+                print(f"Shard {index}: audited {len(results)}/{len(selected)}",flush=True)
+    assert len(results)==len(selected)
+    output=pathlib.Path("shard-results")
+    output.mkdir(exist_ok=True)
+    (output/f"shard-{index}.json").write_text(json.dumps({"shard":index,"input_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"total":len(rows),"results":results}),encoding="utf-8")
+
 def main():
     path = ROOT/"China-All.m3u"
     rows = records(path)
-    results = []
-    with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        for i, result in enumerate(pool.map(decode, rows), 1):
-            results.append(result)
-            if i%25==0 or i==len(rows):
-                print(f"Audited {i}/{len(rows)}",flush=True)
-    assert len(rows)==len(results)
+    fingerprint=hashlib.sha256(path.read_bytes()).hexdigest()
+    merged={}
+    for index in range(SHARDS):
+        part=json.loads((pathlib.Path("shard-results")/f"shard-{index}.json").read_text(encoding="utf-8"))
+        if part["shard"]!=index or part["total"]!=len(rows) or part["input_sha256"]!=fingerprint:
+            raise ValueError("Shard input mismatch")
+        expected=set(range(index,len(rows),SHARDS))
+        if set(map(int,part["results"]))!=expected or any(i in merged for i in expected):
+            raise ValueError("Missing, duplicated or unexpected audit results")
+        merged.update({int(i):v for i,v in part["results"].items()})
+    if set(merged)!=set(range(len(rows))):
+        raise ValueError("Incomplete audit; refusing to publish")
+    results=[merged[i] for i in range(len(rows))]
+    print(f"Audited {len(results)}/{len(rows)} (all shards verified)",flush=True)
     details=[]
     for i, ((meta,url),result) in enumerate(zip(rows,results),1):
         details.append({"line":i,"name":meta[0].rsplit(",",1)[-1],
@@ -159,4 +185,5 @@ def self_test():
     print("Local audio/video decoder self-test passed")
 if __name__=="__main__":
     if "--self-test" in sys.argv: self_test()
+    elif len(sys.argv)==3 and sys.argv[1]=="--shard": run_shard(int(sys.argv[2]))
     else: main()

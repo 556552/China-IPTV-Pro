@@ -10,28 +10,80 @@ on:
   schedule:
     - cron: '17 */6 * * *'
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: iptv-update
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
-  update:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - name: Validate playlist generator
+      - run: command -v ffmpeg >/dev/null && command -v ffprobe >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Validate generators
         run: |
-          python -m py_compile build.py
+          python -m py_compile build.py audit.py
           python build.py --self-test
-          python -m py_compile audit.py
           python audit.py --self-test
-      - run: python build.py
-      - name: Full audio and video playback audit
+      - run: python -u build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prepared-playlists
+          path: dist/
+          if-no-files-found: error
+          retention-days: 1
+  audit:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - uses: actions/download-artifact@v4
+        with:
+          name: prepared-playlists
+          path: dist
+      - name: Decode every assigned stream for 60 seconds
+        run: python -u audit.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audit-shard-${{ matrix.shard }}
+          path: shard-results/
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: [prepare, audit]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: prepared-playlists
+          path: dist
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audit-shard-*
+          merge-multiple: true
+          path: shard-results
+      - name: Verify every line was tested and merge results
         run: python -u audit.py
       - name: Publish playlists
         run: |
@@ -44,6 +96,6 @@ jobs:
           fi
           git add dist
           if ! git diff --cached --quiet; then
-            git commit -m 'Update IPTV playlists'
+            git commit -m 'Update IPTV playlists and full decode audit'
             git push
           fi
