@@ -1,10 +1,12 @@
 """Strict per-line live decoding audit. No claim of TV/device playback."""
 import concurrent.futures as cf
-import datetime, hashlib, json, os, pathlib, re, selectors, subprocess, sys, tempfile, time
+import datetime, hashlib, json, math, os, pathlib, re, selectors, subprocess, sys, tempfile, time
 ROOT = pathlib.Path("dist")
 SECONDS = 60
 LONG_SECONDS = 300
-LONG_GAP = 5
+MAX_GAP = 5
+SILENCE_DB = -60
+POLICY_VERSION = 2
 WORKERS = 4
 SHARDS = 12
 
@@ -30,6 +32,22 @@ def records(path):
         raise ValueError("Incomplete or empty playlist")
     return result
 
+def track_complete(path, seconds):
+    # Inspect timestamps before the muxer can pad video or hide a missing track.
+    previous = None
+    with path.open(encoding="utf-8") as stamps:
+        for line in stamps:
+            if not line.startswith("frame:"):
+                continue
+            stamp = float(line.split("pts_time:", 1)[1])
+            if not math.isfinite(stamp) or stamp - (previous or 0) > MAX_GAP:
+                return False
+            if previous is not None and stamp < previous:
+                return False
+            previous = stamp
+    return previous is not None and previous >= seconds - 0.5
+
+
 def decode(record, seconds=SECONDS, realtime=True):
     meta, url = record
     cmd = ["ffmpeg", "-hide_banner", "-nostdin", "-loglevel", "info", "-nostats",
@@ -43,17 +61,24 @@ def decode(record, seconds=SECONDS, realtime=True):
                 cmd += ["-referer", line.split("=", 1)[1]]
     if realtime:
         cmd += ["-readrate", "1"]
+    if not re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*://", url):
+        url = os.path.abspath(url)
+    video_filter = (f"trim=duration={seconds},freezedetect=n=-60dB:d={MAX_GAP},"
+                    "metadata=add:key=audit:value=1,metadata=print:key=audit:file=video.pts")
+    audio_filter = (f"atrim=duration={seconds},silencedetect=n={SILENCE_DB}dB:d={MAX_GAP},"
+                    "ametadata=add:key=audit:value=1,ametadata=print:key=audit:file=audio.pts")
     cmd += ["-threads", "1", "-i", url, "-map", "0:v:0", "-map", "0:a:0",
+            "-vf", video_filter, "-af", audio_filter,
             "-t", str(seconds), "-threads", "1", "-c:v", "wrapped_avframe",
             "-c:a", "pcm_s16le", "-f", "null", "-"]
     start = time.monotonic()
     last, media, frames, max_gap = start, 0, 0, 0.0
     first_progress = None
-    gap_limit = LONG_GAP if seconds >= LONG_SECONDS else 15
     reason, rc = "decoder_error", -1
+    audio = False
     try:
-        with tempfile.TemporaryFile() as errors:
-            with subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=errors) as p:
+        with tempfile.TemporaryDirectory() as work, tempfile.TemporaryFile() as errors:
+            with subprocess.Popen(cmd, cwd=work, stdout=subprocess.PIPE, stderr=errors) as p:
                 try:
                     with selectors.DefaultSelector() as sel:
                         sel.register(p.stdout, selectors.EVENT_READ)
@@ -62,9 +87,10 @@ def decode(record, seconds=SECONDS, realtime=True):
                             now = time.monotonic()
                             if now - start > seconds + 55:
                                 reason = "overall_timeout"; break
-                            if now - last > (gap_limit if media > 0 else 35):
+                            if now - last > MAX_GAP:
+                                if media > 0: max_gap = max(max_gap, now - last)
                                 reason = "progress_stalled" if media > 0 else "startup_timeout"; break
-                            events = sel.select(timeout=1)
+                            events = sel.select(timeout=min(1, MAX_GAP - (now - last)))
                             if not events:
                                 if p.poll() is not None: break
                                 continue
@@ -92,15 +118,34 @@ def decode(record, seconds=SECONDS, realtime=True):
                         rc = p.wait()
                 finally:
                     if p.poll() is None: p.kill(); p.wait()
-            errors.seek(0, os.SEEK_END)
-            size = errors.tell()
-            errors.seek(max(0, size - 65536))
-            log = errors.read().decode("utf-8", "replace")
-        audio = any(float(x) > 0 for x in re.findall(r"audio:\s*([0-9.]+)\s*(?:KiB|kB|B)", log, flags=re.I))
-        if rc == 0 and media >= (seconds - 0.5) * 1000000 and frames >= seconds * 5 and audio and max_gap <= gap_limit and (not realtime or time.monotonic()-start >= seconds-2):
-            reason = "passed"
-        elif rc == 0:
-            reason = "insufficient_decoded_media"
+            errors.seek(0)
+            silent = frozen = False
+            for line in errors:
+                match = re.search(rb"audio:\s*([0-9.]+)\s*(?:KiB|kB|B)", line, flags=re.I)
+                if match and float(match[1]) > 0:
+                    audio = True
+                if b"silencedetect" in line and b"silence_start:" in line:
+                    silent = True
+                if b"freezedetect" in line and b"freeze_start:" in line:
+                    frozen = True
+            if rc == 0 and reason == "decoder_error":
+                if first_progress is None or first_progress > MAX_GAP:
+                    reason = "startup_timeout"
+                elif max_gap > MAX_GAP:
+                    reason = "progress_stalled"
+                elif silent:
+                    reason = "sustained_silence"
+                elif frozen:
+                    reason = "frozen_video"
+                elif not track_complete(pathlib.Path(work)/"audio.pts", seconds):
+                    reason = "audio_discontinuity"
+                elif not track_complete(pathlib.Path(work)/"video.pts", seconds):
+                    reason = "video_discontinuity"
+                elif (media >= (seconds - 0.5) * 1000000 and frames >= seconds * 5
+                      and audio and (not realtime or time.monotonic()-start >= seconds-2)):
+                    reason = "passed"
+                else:
+                    reason = "insufficient_decoded_media"
     except (OSError, ValueError, subprocess.SubprocessError):
         audio = False
         reason = "test_error"
@@ -131,11 +176,10 @@ def publish(name, records_, results, global_only=False, label="60秒解码通过
         if label not in title: title += " ["+label+"]"
         lines.extend([title,*meta[1:],url])
     path=ROOT/name
-    if len(lines)==1:
-        old=sum(x.startswith("#EXTINF:") for x in path.read_text(encoding="utf-8").splitlines()) if path.exists() else 0
-        return {"status":"retained_previous" if old else "not_created","lines":old}
+    if not seen and not path.exists():
+        return {"status":"not_created","lines":0}
     path.write_text("\n".join(lines)+"\n",encoding="utf-8")
-    return {"status":"updated","lines":len(seen)}
+    return {"status":"updated" if seen else "empty","lines":len(seen)}
 
 def run_shard(index):
     path = ROOT/"China-All.m3u"
@@ -180,7 +224,9 @@ def main():
     summary={"checked_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
              "input_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
              "total":len(rows),"passed":passed,"not_passed":len(rows)-passed,
-             "seconds_target":SECONDS,"outputs":{},"lines":details,
+             "policy_version":POLICY_VERSION,"seconds_target":SECONDS,"max_progress_gap_seconds":MAX_GAP,
+             "max_startup_seconds":MAX_GAP,"silence_threshold_db":SILENCE_DB,
+             "silence_freeze_seconds":MAX_GAP,"outputs":{},"lines":details,
              "scope":"Cloud runner real-time-paced decoding, video and audio output, progress timeout. Not a guarantee of uninterrupted playback, correct content or home TV compatibility."}
     summary["outputs"]["China-Verified.m3u"]=publish("China-Verified.m3u",rows,results)
     summary["outputs"]["China-Verified-Global.m3u"]=publish("China-Verified-Global.m3u",rows,results,True)
@@ -194,15 +240,18 @@ def main():
     long_results=[x["long_test"] for x in results]
     ids=[hashlib.sha256(url.encode()).hexdigest() for _,url in rows]
     long_pass={h for h,x in zip(ids,long_results) if x["result"]=="passed"}
-    history["runs"].append({"run_id":run_id,"checked_at_utc":now.isoformat(),"passed_300s":sorted(long_pass),"candidates":len(rows)})
+    history["runs"].append({"run_id":run_id,"checked_at_utc":now.isoformat(),"policy_version":POLICY_VERSION,"passed_300s":sorted(long_pass),"candidates":len(rows)})
     (ROOT/"stability-history.json").write_text(json.dumps(history,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
     recent=history["runs"][-3:]
-    premium=set.intersection(*(set(r["passed_300s"]) for r in recent)) if len(recent)==3 else set()
-    ranked=sorted(range(len(rows)),key=lambda i:(-sum(ids[i] in r["passed_300s"] for r in history["runs"]),long_results[i].get("max_progress_gap_seconds",999),long_results[i].get("first_progress_seconds") or 999))
+    current_policy_runs = [r for r in history["runs"] if r.get("policy_version")==POLICY_VERSION]
+    premium = set()
+    if len(recent)==3 and all(r.get("policy_version")==POLICY_VERSION for r in recent):
+        premium = set.intersection(*(set(r["passed_300s"]) for r in recent))
+    ranked=sorted(range(len(rows)),key=lambda i:(-sum(ids[i] in r["passed_300s"] for r in current_policy_runs),long_results[i].get("max_progress_gap_seconds",999),long_results[i].get("first_progress_seconds") or 999))
     ranked_rows=[rows[i] for i in ranked]
     ranked_long=[long_results[i] for i in ranked]
     premium_results=[long_results[i] if ids[i] in premium else {"result":"not_qualified"} for i in ranked]
-    summary["long_test"]={"seconds_target":LONG_SECONDS,"max_progress_gap_seconds":LONG_GAP,"eligible":passed,"tested":sum(x["result"]!="not_eligible" for x in long_results),"passed":sum(x["result"]=="passed" for x in long_results),"distinct_history_runs":len(history["runs"]),"three_consecutive_pass_urls":len(premium)}
+    summary["long_test"]={"seconds_target":LONG_SECONDS,"max_progress_gap_seconds":MAX_GAP,"eligible":passed,"tested":sum(x["result"]!="not_eligible" for x in long_results),"passed":sum(x["result"]=="passed" for x in long_results),"distinct_history_runs":len(current_policy_runs),"three_consecutive_pass_urls":len(premium)}
     summary["outputs"]["China-300s.m3u"]=publish("China-300s.m3u",ranked_rows,ranked_long,label="300秒解码通过")
     summary["outputs"]["China-Premium.m3u"]=publish("China-Premium.m3u",ranked_rows,premium_results,label="连续3轮300秒通过")
     (ROOT/"playback-audit.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
@@ -211,13 +260,31 @@ def main():
 def self_test():
     with tempfile.TemporaryDirectory() as d:
         p = pathlib.Path(d)/"clip.mkv"
-        subprocess.run(["ffmpeg","-v","error","-y","-f","lavfi","-i","testsrc2=size=160x120:rate=15",
-                        "-f","lavfi","-i","sine=frequency=440","-t","3","-c:v","mpeg4","-c:a","pcm_s16le",str(p)],check=True)
-        ok=decode((["#EXTINF:-1,Test"],str(p)),seconds=3,realtime=False)
-        assert ok["result"]=="passed",ok
+        motion = "testsrc2=size=160x120:rate=15"
+        tone = "sine=frequency=440"
+        for video, sound, expected in (
+            (motion, tone, "passed"),
+            (motion, "anullsrc=r=44100:cl=mono", "sustained_silence"),
+            ("color=blue:size=160x120:rate=15", tone, "frozen_video"),
+            (motion, tone + ":duration=2", "audio_discontinuity"),
+            (motion + ":duration=2", tone, "video_discontinuity"),
+        ):
+            subprocess.run(["ffmpeg","-v","error","-y","-f","lavfi","-i",video,
+                            "-f","lavfi","-i",sound,"-t","8","-c:v","mpeg4",
+                            "-c:a","pcm_s16le",str(p)],check=True)
+            result=decode((["#EXTINF:-1,Test"],str(p)),seconds=8,realtime=False)
+            assert result["result"]==expected,(expected,result)
         bad=decode((["#EXTINF:-1,Missing"],str(p)+".missing"),seconds=3,realtime=False)
         assert bad["result"]!="passed",bad
-    print("Local audio/video decoder self-test passed")
+
+        playlist=pathlib.Path(d)/"China-Premium.m3u"
+        assert publish(playlist, [], [])=={"status":"not_created","lines":0}
+        assert not playlist.exists()
+        rows=[(["#EXTINF:-1,Test"],"https://example.invalid/live")]
+        assert publish(playlist, rows, [{"result":"passed"}])["lines"]==1
+        assert publish(playlist, rows, [{"result":"not_qualified"}])=={"status":"empty","lines":0}
+        assert playlist.read_text()=="#EXTM3U\n"
+    print("Decoder, media continuity and empty playlist checks passed")
 if __name__=="__main__":
     if "--self-test" in sys.argv: self_test()
     elif len(sys.argv)==3 and sys.argv[1]=="--shard": run_shard(int(sys.argv[2]))
