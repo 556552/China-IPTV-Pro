@@ -3,8 +3,6 @@
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 #EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-name="CCTV-1 综合" tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="01 央视",CCTV-1 综合 [720线·探测通过 · 线路2]
 http://74.91.26.218:82/live/cctv1hd.m3u8
-#EXTINF:-1 tvg-id="CCTV1.cn@HD" tvg-name="CCTV-1 综合" tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="01 央视",CCTV-1 综合 [720线·探测通过 · 线路3]
-http://69.30.245.50/live/cctv1.m3u8
 #EXTINF:-1 tvg-id="CCTV2.cn@SD" tvg-name="CCTV-2 财经" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="01 央视",CCTV-2 财经 [720线·探测通过 · 线路1]
 http://74.91.26.218:82/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-name="CCTV-3 综艺" tvg-logo="https://i.imgur.com/iFlkIuw.png" group-title="01 央视",CCTV-3 综艺 [720线·探测通过 · 线路1]
@@ -17,8 +15,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-name="CCTV-6 电影" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="01 央视",CCTV-6 电影 [720线·探测通过 · 线路1]
 http://69.30.245.50/live/cctv6.m3u8
-#EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-name="CCTV-6 电影" tvg-logo="" group-title="01 央视",CCTV-6 电影 [720线·探测通过 · 线路2]
-http://198.204.240.250:82/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV7.cn@SD" tvg-name="CCTV-7 国防军事" tvg-logo="https://i.imgur.com/CKcPMQC.png" group-title="01 央视",CCTV-7 国防军事 [720线·探测通过 · 线路1]
 http://74.91.26.218:82/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-id="CCTV8.cn@SD" tvg-name="CCTV-8 电视剧" tvg-logo="https://i.imgur.com/GyHaZ8X.png" group-title="01 央视",CCTV-8 电视剧 [720线·探测通过 · 线路1]
@@ -42,7 +38,7 @@ http://74.91.26.218:82/live/cctv13hd.m3u8
 http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV15.cn@SD" tvg-name="CCTV-15 音乐" tvg-logo="https://i.imgur.com/CCV0eRG.png" group-title="01 央视",CCTV-15 音乐 [1080线·探测通过 · 线路1]
 http://74.91.26.218:82/live/cctv15hd.m3u8
-#EXTINF:-1 tvg-id="CCTV17.cn@HD" tvg-name="CCTV-17 农业农村" tvg-logo="https://i.imgur.com/jSQURxS.png" group-title="01 央视",CCTV-17 农业农村 [720线·探测通过 · 线路1]
+#EXTINF:-1 tvg-id="CCTV17.cn@HD" tvg-name="CCTV-17 农业农村" tvg-logo="https://i.imgur.com/jSQURxS.png" group-title="01 央视",CCTV-17 农业农村 [1080线·探测通过 · 线路1]
 http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-name="CCTV-Billiards" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="01 央视",CCTV-Billiards [1080线·探测通过 · 线路1]
 http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
@@ -56,7 +52,7 @@ http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-name="CCTV-Storm Football" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="01 央视",CCTV-Storm Football [1080线·探测通过 · 线路1]
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVStormMusic.cn@HD" tvg-name="CCTV-Storm Music" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="01 央视",CCTV-Storm Music [1080线·探测通过 · 线路1]
+#EXTINF:-1 tvg-id="CCTVStormMusic.cn@HD" tvg-name="CCTV-Storm Music" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="01 央视",CCTV-Storm Music [720线·探测通过 · 线路1]
 http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVStormTheater.cn@HD" tvg-name="CCTV-Storm Theater" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="01 央视",CCTV-Storm Theater [1080线·探测通过 · 线路1]
 http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
@@ -129,9 +125,9 @@ https://stream2.jlntv.cn/naxw/sd/live.m3u8
 https://stream2.jlntv.cn/jilin1/sd/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四平新闻综合" tvg-logo="" group-title="05 新闻",四平新闻综合 [576线·探测通过 · 区域限制 · 线路1]
 https://stream2.jlntv.cn/sptv/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="延边新闻综合" tvg-logo="" group-title="05 新闻",延边新闻综合 [540线·探测通过 · 区域限制 · 线路1]
+#EXTINF:-1 tvg-id="" tvg-name="延边新闻综合" tvg-logo="" group-title="05 新闻",延边新闻综合 [576线·探测通过 · 区域限制 · 线路1]
 https://stream2.jlntv.cn/jlyb/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="松原新闻综合" tvg-logo="" group-title="05 新闻",松原新闻综合 [720线·探测通过 · 区域限制 · 线路1]
+#EXTINF:-1 tvg-id="" tvg-name="松原新闻综合" tvg-logo="" group-title="05 新闻",松原新闻综合 [576线·探测通过 · 区域限制 · 线路1]
 https://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江津新闻综合" tvg-logo="" group-title="05 新闻",江津新闻综合 [1080线·探测通过 · 线路1]
 http://222.179.155.21:1935/ch1.m3u8
@@ -141,7 +137,7 @@ https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 https://stream2.jlntv.cn/baishan1/sd/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="福州广播电视台新闻综合频道 (FZTV-1)" tvg-logo="" group-title="05 新闻",福州广播电视台新闻综合频道 (FZTV-1) [1080线·探测通过 · 线路1]
 http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="辽源新闻综合" tvg-logo="" group-title="05 新闻",辽源新闻综合 [720线·探测通过 · 区域限制 · 线路1]
+#EXTINF:-1 tvg-id="" tvg-name="辽源新闻综合" tvg-logo="" group-title="05 新闻",辽源新闻综合 [576线·探测通过 · 区域限制 · 线路1]
 https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="通化新闻" tvg-logo="" group-title="05 新闻",通化新闻 [720线·探测通过 · 区域限制 · 线路1]
 https://stream2.jlntv.cn/tonghua1/sd/live.m3u8
@@ -159,6 +155,8 @@ https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" tvg-name="CND Film Middle School Channel" tvg-logo="" group-title="06 地方及其他",CND Film Middle School Channel [1080线·探测通过 · 线路1]
 http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
+#EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" tvg-name="Chaozhou Public Channel" tvg-logo="https://i.imgur.com/8YIrgB7.png" group-title="06 地方及其他",Chaozhou Public Channel [1080线·探测通过 · 线路1]
+http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-name="Fujian Children's Channel" tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="06 地方及其他",Fujian Children's Channel [1080线·探测通过 · 线路1]
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn@SD" tvg-name="Guangxi Variety & Travel Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/gxzypd.jpg" group-title="06 地方及其他",Guangxi Variety & Travel Channel [576线·探测通过 · 线路1]
