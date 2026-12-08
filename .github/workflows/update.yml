@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'build.py'
+      - 'audit.py'
       - '.github/workflows/update.yml'
   workflow_dispatch:
   schedule:
@@ -16,7 +17,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,7 +28,11 @@ jobs:
         run: |
           python -m py_compile build.py
           python build.py --self-test
+          python -m py_compile audit.py
+          python audit.py --self-test
       - run: python build.py
+      - name: Full audio and video playback audit
+        run: python -u audit.py
       - name: Publish playlists
         run: |
           git config user.name 'github-actions[bot]'
