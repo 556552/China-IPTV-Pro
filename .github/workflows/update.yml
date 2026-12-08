@@ -39,7 +39,7 @@ jobs:
   audit:
     needs: prepare
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       max-parallel: 12
@@ -55,7 +55,7 @@ jobs:
         with:
           name: prepared-playlists
           path: dist
-      - name: Decode every assigned stream for 60 seconds
+      - name: Decode every stream for 60 seconds and recheck passing streams for 300 seconds
         run: python -u audit.py --shard ${{ matrix.shard }}
       - uses: actions/upload-artifact@v4
         with:

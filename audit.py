@@ -3,6 +3,8 @@ import concurrent.futures as cf
 import datetime, hashlib, json, os, pathlib, re, selectors, subprocess, sys, tempfile, time
 ROOT = pathlib.Path("dist")
 SECONDS = 60
+LONG_SECONDS = 300
+LONG_GAP = 5
 WORKERS = 4
 SHARDS = 12
 
@@ -46,6 +48,8 @@ def decode(record, seconds=SECONDS, realtime=True):
             "-c:a", "pcm_s16le", "-f", "null", "-"]
     start = time.monotonic()
     last, media, frames, max_gap = start, 0, 0, 0.0
+    first_progress = None
+    gap_limit = LONG_GAP if seconds >= LONG_SECONDS else 15
     reason, rc = "decoder_error", -1
     try:
         with tempfile.TemporaryFile() as errors:
@@ -58,7 +62,7 @@ def decode(record, seconds=SECONDS, realtime=True):
                             now = time.monotonic()
                             if now - start > seconds + 55:
                                 reason = "overall_timeout"; break
-                            if now - last > (15 if media > 0 else 35):
+                            if now - last > (gap_limit if media > 0 else 35):
                                 reason = "progress_stalled" if media > 0 else "startup_timeout"; break
                             events = sel.select(timeout=1)
                             if not events:
@@ -76,6 +80,7 @@ def decode(record, seconds=SECONDS, realtime=True):
                                     try: t = int(value)
                                     except ValueError: continue
                                     if t > media:
+                                        if first_progress is None: first_progress = time.monotonic() - start
                                         if media > 0: max_gap = max(max_gap, time.monotonic() - last)
                                         media, last = t, time.monotonic()
                         if p.poll() is None:
@@ -92,7 +97,7 @@ def decode(record, seconds=SECONDS, realtime=True):
             errors.seek(max(0, size - 65536))
             log = errors.read().decode("utf-8", "replace")
         audio = any(float(x) > 0 for x in re.findall(r"audio:\s*([0-9.]+)\s*(?:KiB|kB|B)", log, flags=re.I))
-        if rc == 0 and media >= (seconds - 0.5) * 1000000 and frames >= seconds * 5 and audio and max_gap <= 15:
+        if rc == 0 and media >= (seconds - 0.5) * 1000000 and frames >= seconds * 5 and audio and max_gap <= gap_limit and (not realtime or time.monotonic()-start >= seconds-2):
             reason = "passed"
         elif rc == 0:
             reason = "insufficient_decoded_media"
@@ -101,20 +106,29 @@ def decode(record, seconds=SECONDS, realtime=True):
         reason = "test_error"
     return {"result":reason,"decoded_seconds":round(media/1000000,2),
             "video_frames":frames,"audio_output":audio,"elapsed_seconds":round(time.monotonic()-start,2),
-            "max_progress_gap_seconds":round(max_gap,2)}
+            "max_progress_gap_seconds":round(max_gap,2),
+            "first_progress_seconds":round(first_progress,2) if first_progress is not None else None}
 
-def publish(name, records_, results, global_only=False):
+def staged_decode(record):
+    result=decode(record)
+    result["long_test"]=decode(record,seconds=LONG_SECONDS) if result["result"]=="passed" else {"result":"not_eligible"}
+    return result
+
+def publish(name, records_, results, global_only=False, label="60秒解码通过"):
     lines = ["#EXTM3U"]; seen = set()
     for (meta, url), result in zip(records_, results):
         if result["result"] != "passed": continue
         if global_only and "区域限制" in meta[0]: continue
         if "非全天" in meta[0]: continue
-        key = (re.search(r'tvg-id="([^"]*)"',meta[0]).group(1).split("@")[0] if 'tvg-id="' in meta[0] else "",url)
+        match=re.search(r'tvg-id="([^"]*)"',meta[0])
+        channel_id=match.group(1).split("@")[0] if match else ""
+        match_name=re.search(r'tvg-name="([^"]*)"',meta[0])
+        key=(channel_id or (match_name.group(1) if match_name else meta[0].rsplit(",",1)[-1]),url)
         if key in seen: continue
         seen.add(key)
         title = re.sub(r" · 线路(\d+)\]", r" · 线路\1]", meta[0])
-        title = title.replace("本轮未通过", "60秒解码通过").replace("线·探测通过","线·60秒解码通过")
-        if "60秒解码通过" not in title: title += " [60秒解码通过]"
+        title = title.replace("本轮未通过",label).replace("线·探测通过","线·"+label)
+        if label not in title: title += " ["+label+"]"
         lines.extend([title,*meta[1:],url])
     path=ROOT/name
     if len(lines)==1:
@@ -131,7 +145,7 @@ def run_shard(index):
     selected = list(range(index, len(rows), SHARDS))
     results = {}
     with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        futures = {pool.submit(decode, rows[i]):i for i in selected}
+        futures = {pool.submit(staged_decode, rows[i]):i for i in selected}
         for f in cf.as_completed(futures):
             results[str(futures[f])] = f.result()
             if len(results)%5 == 0 or len(results)==len(selected):
@@ -170,6 +184,27 @@ def main():
              "scope":"Cloud runner real-time-paced decoding, video and audio output, progress timeout. Not a guarantee of uninterrupted playback, correct content or home TV compatibility."}
     summary["outputs"]["China-Verified.m3u"]=publish("China-Verified.m3u",rows,results)
     summary["outputs"]["China-Verified-Global.m3u"]=publish("China-Verified-Global.m3u",rows,results,True)
+    now=datetime.datetime.now(datetime.timezone.utc)
+    run_id=os.environ.get("GITHUB_RUN_ID") or now.isoformat()
+    history_path=ROOT/"stability-history.json"
+    history=json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {"runs":[]}
+    cutoff=now-datetime.timedelta(days=7)
+    history["runs"]=[r for r in history["runs"] if datetime.datetime.fromisoformat(r["checked_at_utc"])>=cutoff and r["run_id"]!=run_id]
+    history["runs"].sort(key=lambda r:r["checked_at_utc"])
+    long_results=[x["long_test"] for x in results]
+    ids=[hashlib.sha256(url.encode()).hexdigest() for _,url in rows]
+    long_pass={h for h,x in zip(ids,long_results) if x["result"]=="passed"}
+    history["runs"].append({"run_id":run_id,"checked_at_utc":now.isoformat(),"passed_300s":sorted(long_pass),"candidates":len(rows)})
+    (ROOT/"stability-history.json").write_text(json.dumps(history,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
+    recent=history["runs"][-3:]
+    premium=set.intersection(*(set(r["passed_300s"]) for r in recent)) if len(recent)==3 else set()
+    ranked=sorted(range(len(rows)),key=lambda i:(-sum(ids[i] in r["passed_300s"] for r in history["runs"]),long_results[i].get("max_progress_gap_seconds",999),long_results[i].get("first_progress_seconds") or 999))
+    ranked_rows=[rows[i] for i in ranked]
+    ranked_long=[long_results[i] for i in ranked]
+    premium_results=[long_results[i] if ids[i] in premium else {"result":"not_qualified"} for i in ranked]
+    summary["long_test"]={"seconds_target":LONG_SECONDS,"max_progress_gap_seconds":LONG_GAP,"eligible":passed,"tested":sum(x["result"]!="not_eligible" for x in long_results),"passed":sum(x["result"]=="passed" for x in long_results),"distinct_history_runs":len(history["runs"]),"three_consecutive_pass_urls":len(premium)}
+    summary["outputs"]["China-300s.m3u"]=publish("China-300s.m3u",ranked_rows,ranked_long,label="300秒解码通过")
+    summary["outputs"]["China-Premium.m3u"]=publish("China-Premium.m3u",ranked_rows,premium_results,label="连续3轮300秒通过")
     (ROOT/"playback-audit.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print({k:v for k,v in summary.items() if k!="lines"},flush=True)
 
