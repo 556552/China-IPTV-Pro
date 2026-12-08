@@ -1,6 +1,7 @@
 name: Update IPTV playlists
 on:
   push:
+    branches: [main]
     paths:
       - 'build.py'
       - '.github/workflows/update.yml'
@@ -22,11 +23,20 @@ jobs:
         with:
           python-version: '3.12'
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Validate playlist generator
+        run: |
+          python -m py_compile build.py
+          python build.py --self-test
       - run: python build.py
       - name: Publish playlists
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo 'Newer commit detected; skipping obsolete output'
+            exit 0
+          fi
           git add dist
           if ! git diff --cached --quiet; then
             git commit -m 'Update IPTV playlists'
