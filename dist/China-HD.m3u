@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-name="CCTV-1 综合" tvg-logo="" group-title="01 央视",CCTV-1 综合 [1080线·探测通过 · 线路1]
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
-#EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-name="CCTV-1 综合" tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="01 央视",CCTV-1 综合 [720线·探测通过 · 线路2]
+#EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-name="CCTV-1 综合" tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="01 央视",CCTV-1 综合 [1080线·探测通过 · 线路2]
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV2.cn@SD" tvg-name="CCTV-2 财经" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="01 央视",CCTV-2 财经 [720线·探测通过 · 线路1]
 http://74.91.26.218:82/live/cctv2hd.m3u8
@@ -30,10 +30,10 @@ http://74.91.26.218:82/live/cctv10hd.m3u8
 http://74.91.26.218:82/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-id="CCTV12.cn@SD" tvg-name="CCTV-12 社会与法" tvg-logo="https://i.imgur.com/3yTuiOM.png" group-title="01 央视",CCTV-12 社会与法 [720线·探测通过 · 线路1]
 http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="CCTV13.cn@HD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01 央视",CCTV-13 新闻 [1080线·探测通过 · 线路1]
-http://go.bkpcp.top/mg/cctv13
-#EXTINF:-1 tvg-id="CCTV13.cn@SD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01 央视",CCTV-13 新闻 [720线·探测通过 · 线路2]
+#EXTINF:-1 tvg-id="CCTV13.cn@SD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01 央视",CCTV-13 新闻 [1080线·探测通过 · 线路1]
 http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-id="CCTV13.cn@HD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01 央视",CCTV-13 新闻 [1080线·探测通过 · 线路2]
+http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="CCTV14.cn@HD" tvg-name="CCTV-14 少儿" tvg-logo="https://i.imgur.com/c5SXW7i.png" group-title="01 央视",CCTV-14 少儿 [1080线·探测通过 · 线路1]
 http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV15.cn@SD" tvg-name="CCTV-15 音乐" tvg-logo="https://i.imgur.com/CCV0eRG.png" group-title="01 央视",CCTV-15 音乐 [1080线·探测通过 · 线路1]
@@ -133,8 +133,6 @@ http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
 #EXTINF:-1 tvg-id="BreadTV.cn@SD" tvg-name="Bread TV" tvg-logo="https://bread-tv.com/uploads/allimg/241202/9_1836542371.png" group-title="06 地方及其他",Bread TV [1080线·探测通过 · 线路1]
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
-#EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" tvg-name="CND Film Middle School Channel" tvg-logo="" group-title="06 地方及其他",CND Film Middle School Channel [1080线·探测通过 · 线路1]
-http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 #EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-name="Fujian Children's Channel" tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="06 地方及其他",Fujian Children's Channel [1080线·探测通过 · 线路1]
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-name="Hunan Economy Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="06 地方及其他",Hunan Economy Channel [1080线·探测通过 · 线路1]
@@ -171,8 +169,6 @@ https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 tvg-id="XizangTVTibetan.cn@SD" tvg-name="Xizang TV Tibetan" tvg-logo="" group-title="06 地方及其他",Xizang TV Tibetan [1080线·探测通过 · 非全天 · 线路2]
 http://php.jdshipin.com:8880/xztv.php?id=zy
-#EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn@SD" tvg-name="Yanbian Cinese Comprehensive Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg" group-title="06 地方及其他",Yanbian Cinese Comprehensive Channel [1080线·探测通过 · 非全天 · 线路1]
-https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-name="Yichang Sanxia General Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg" group-title="06 地方及其他",Yichang Sanxia General Channel [1080线·探测通过 · 线路1]
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-name="Yichang Sanxia Travel & Life Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" group-title="06 地方及其他",Yichang Sanxia Travel & Life Channel [1080线·探测通过 · 线路1]
