@@ -199,6 +199,37 @@ def run_shard(index):
     output.mkdir(exist_ok=True)
     (output/f"shard-{index}.json").write_text(json.dumps({"shard":index,"input_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"total":len(rows),"results":results}),encoding="utf-8")
 
+
+def export_tv_playlists(source, source_count):
+    """Write TV import files from the exact five-minute playlist just published."""
+    rows = records(source) if source_count else []
+    if len(rows) != source_count:
+        raise ValueError("Verified playlist count changed before TV export")
+    m3u = ["#EXTM3U"]
+    txt = ["全部频道,#genre#"]
+    occurrences = {}
+    for (info, *options), url in rows:
+        match = re.search(r'(?:^|\s)tvg-name="([^"]+)"', info)
+        name = match[1] if match else info.rsplit(",", 1)[-1]
+        name = name.strip().replace(",", "，")
+        occurrences[name] = occurrences.get(name, 0) + 1
+        if occurrences[name] > 1:
+            name = f"{name}（线路{occurrences[name]}）"
+        m3u.extend([f'#EXTINF:-1 group-title="全部频道",{name}', *options, url])
+        # The two-column TV format cannot carry per-stream player options.
+        if not options:
+            txt.append(f"{name},{url}")
+
+    outputs = {}
+    for extension, lines, count in (("m3u", m3u, len(rows)), ("txt", txt, len(txt)-1)):
+        path = source.with_name(f"{source.stem}-TV.{extension}")
+        status = "not_created"
+        if count or path.exists():
+            path.write_bytes(("\r\n".join(lines) + "\r\n").encode("utf-8"))
+            status = "updated" if count else "empty"
+        outputs[path.name] = {"status": status, "lines": count}
+    return outputs
+
 def main():
     path = ROOT/"China-All.m3u"
     rows = records(path)
@@ -253,6 +284,7 @@ def main():
     premium_results=[long_results[i] if ids[i] in premium else {"result":"not_qualified"} for i in ranked]
     summary["long_test"]={"seconds_target":LONG_SECONDS,"max_progress_gap_seconds":MAX_GAP,"eligible":passed,"tested":sum(x["result"]!="not_eligible" for x in long_results),"passed":sum(x["result"]=="passed" for x in long_results),"distinct_history_runs":len(current_policy_runs),"three_consecutive_pass_urls":len(premium)}
     summary["outputs"]["China-300s.m3u"]=publish("China-300s.m3u",ranked_rows,ranked_long,label="300秒解码通过")
+    summary["outputs"].update(export_tv_playlists(ROOT/"China-300s.m3u", summary["outputs"]["China-300s.m3u"]["lines"]))
     summary["outputs"]["China-Premium.m3u"]=publish("China-Premium.m3u",ranked_rows,premium_results,label="连续3轮300秒通过")
     (ROOT/"playback-audit.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print({k:v for k,v in summary.items() if k!="lines"},flush=True)
@@ -284,6 +316,23 @@ def self_test():
         assert publish(playlist, rows, [{"result":"passed"}])["lines"]==1
         assert publish(playlist, rows, [{"result":"not_qualified"}])=={"status":"empty","lines":0}
         assert playlist.read_text()=="#EXTM3U\n"
+
+        source = pathlib.Path(d)/"China-300s.m3u"
+        source.write_text('#EXTM3U\n#EXTINF:-1 tvg-name="台,一",台一\nhttps://example.invalid/1\n'
+                          '#EXTINF:-1 tvg-name="台,一",台一\n#EXTVLCOPT:http-referrer=https://example.invalid/\n'
+                          'https://example.invalid/2\n', encoding="utf-8")
+        outputs = export_tv_playlists(source, 2)
+        tv_m3u = source.with_name("China-300s-TV.m3u")
+        tv_txt = source.with_name("China-300s-TV.txt")
+        assert outputs[tv_txt.name]["lines"] == 1
+        assert tv_txt.read_text(encoding="utf-8").splitlines() == ["全部频道,#genre#", "台，一,https://example.invalid/1"]
+        parsed = records(tv_m3u)
+        assert len(parsed) == 2 and parsed[1][0][0].endswith("台，一（线路2）")
+        assert parsed[1][0][1] == "#EXTVLCOPT:http-referrer=https://example.invalid/"
+        source.write_text("#EXTM3U\n", encoding="utf-8")
+        assert all(o["lines"] == 0 for o in export_tv_playlists(source, 0).values())
+        assert tv_m3u.read_bytes() == b"#EXTM3U\r\n"
+        assert tv_txt.read_text(encoding="utf-8").splitlines() == ["全部频道,#genre#"]
     print("Decoder, media continuity and empty playlist checks passed")
 if __name__=="__main__":
     if "--self-test" in sys.argv: self_test()
