@@ -1,12 +1,17 @@
 """Strict per-line live decoding audit. No claim of TV/device playback."""
 import concurrent.futures as cf
 import datetime, hashlib, json, math, os, pathlib, re, selectors, subprocess, sys, tempfile, time
+from urllib.parse import urlsplit
+
 ROOT = pathlib.Path("dist")
 SECONDS = 60
 LONG_SECONDS = 300
 MAX_GAP = 5
+MAX_STARTUP = 18
 SILENCE_DB = -60
-POLICY_VERSION = 2
+POLICY_VERSION = 3
+# Version 2 used the same playback gates with a stricter startup deadline.
+COMPATIBLE_HISTORY_POLICIES = {2, POLICY_VERSION}
 WORKERS = 4
 SHARDS = 12
 
@@ -48,6 +53,16 @@ def track_complete(path, seconds):
     return previous is not None and previous >= seconds - 0.5
 
 
+def tv_media_compatible(info):
+    """Match the first mapped video and audio streams in FFmpeg input metadata."""
+    source = info.split(b"Input #0, ", 1)[-1].split(b"Output #0, ", 1)[0]
+    video = re.search(rb"(?m)^\s*Stream #0:\d+[^\n]*?: Video: (\w+)([^\n]*)", source)
+    audio = re.search(rb"(?m)^\s*Stream #0:\d+[^\n]*?: Audio: (\w+)", source)
+    size = re.search(rb"\b(\d+)x(\d+)\b", video[2]) if video else None
+    return bool(video and audio and video[1] == b"h264" and audio[1] == b"aac"
+                and size and int(size[1]) <= 1920 and int(size[2]) <= 1080)
+
+
 def decode(record, seconds=SECONDS, realtime=True):
     meta, url = record
     cmd = ["ffmpeg", "-hide_banner", "-nostdin", "-loglevel", "info", "-nostats",
@@ -75,7 +90,7 @@ def decode(record, seconds=SECONDS, realtime=True):
     last, media, frames, max_gap = start, 0, 0, 0.0
     first_progress = None
     reason, rc = "decoder_error", -1
-    audio = False
+    audio = compatible = False
     try:
         with tempfile.TemporaryDirectory() as work, tempfile.TemporaryFile() as errors:
             with subprocess.Popen(cmd, cwd=work, stdout=subprocess.PIPE, stderr=errors) as p:
@@ -87,10 +102,11 @@ def decode(record, seconds=SECONDS, realtime=True):
                             now = time.monotonic()
                             if now - start > seconds + 55:
                                 reason = "overall_timeout"; break
-                            if now - last > MAX_GAP:
+                            timeout = MAX_GAP if first_progress is not None else MAX_STARTUP
+                            if now - last >= timeout:
                                 if media > 0: max_gap = max(max_gap, now - last)
                                 reason = "progress_stalled" if media > 0 else "startup_timeout"; break
-                            events = sel.select(timeout=min(1, MAX_GAP - (now - last)))
+                            events = sel.select(timeout=min(1, timeout - (now - last)))
                             if not events:
                                 if p.poll() is not None: break
                                 continue
@@ -119,6 +135,8 @@ def decode(record, seconds=SECONDS, realtime=True):
                 finally:
                     if p.poll() is None: p.kill(); p.wait()
             errors.seek(0)
+            compatible = tv_media_compatible(errors.read(65536))
+            errors.seek(0)
             silent = frozen = False
             for line in errors:
                 match = re.search(rb"audio:\s*([0-9.]+)\s*(?:KiB|kB|B)", line, flags=re.I)
@@ -129,7 +147,7 @@ def decode(record, seconds=SECONDS, realtime=True):
                 if b"freezedetect" in line and b"freeze_start:" in line:
                     frozen = True
             if rc == 0 and reason == "decoder_error":
-                if first_progress is None or first_progress > MAX_GAP:
+                if first_progress is None or first_progress > MAX_STARTUP:
                     reason = "startup_timeout"
                 elif max_gap > MAX_GAP:
                     reason = "progress_stalled"
@@ -150,7 +168,7 @@ def decode(record, seconds=SECONDS, realtime=True):
         audio = False
         reason = "test_error"
     return {"result":reason,"decoded_seconds":round(media/1000000,2),
-            "video_frames":frames,"audio_output":audio,"elapsed_seconds":round(time.monotonic()-start,2),
+            "video_frames":frames,"audio_output":audio,"tv_media_compatible":compatible,"elapsed_seconds":round(time.monotonic()-start,2),
             "max_progress_gap_seconds":round(max_gap,2),
             "first_progress_seconds":round(first_progress,2) if first_progress is not None else None}
 
@@ -159,7 +177,7 @@ def staged_decode(record):
     result["long_test"]=decode(record,seconds=LONG_SECONDS) if result["result"]=="passed" else {"result":"not_eligible"}
     return result
 
-def publish(name, records_, results, global_only=False, label="60秒解码通过"):
+def publish(name, records_, results, global_only=False, label="60秒解码通过", always_create=False):
     lines = ["#EXTM3U"]; seen = set()
     for (meta, url), result in zip(records_, results):
         if result["result"] != "passed": continue
@@ -176,7 +194,7 @@ def publish(name, records_, results, global_only=False, label="60秒解码通过
         if label not in title: title += " ["+label+"]"
         lines.extend([title,*meta[1:],url])
     path=ROOT/name
-    if not seen and not path.exists():
+    if not seen and not always_create and not path.exists():
         return {"status":"not_created","lines":0}
     path.write_text("\n".join(lines)+"\n",encoding="utf-8")
     return {"status":"updated" if seen else "empty","lines":len(seen)}
@@ -200,35 +218,57 @@ def run_shard(index):
     (output/f"shard-{index}.json").write_text(json.dumps({"shard":index,"input_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"total":len(rows),"results":results}),encoding="utf-8")
 
 
-def export_tv_playlists(source, source_count):
-    """Write TV import files from the exact five-minute playlist just published."""
-    rows = records(source) if source_count else []
-    if len(rows) != source_count:
-        raise ValueError("Verified playlist count changed before TV export")
-    m3u = ["#EXTM3U"]
-    txt = ["全部频道,#genre#"]
-    occurrences = {}
-    for (info, *options), url in rows:
-        match = re.search(r'(?:^|\s)tvg-name="([^"]+)"', info)
-        name = match[1] if match else info.rsplit(",", 1)[-1]
-        name = name.strip().replace(",", "，")
-        occurrences[name] = occurrences.get(name, 0) + 1
-        if occurrences[name] > 1:
-            name = f"{name}（线路{occurrences[name]}）"
-        m3u.extend([f'#EXTINF:-1 group-title="全部频道",{name}', *options, url])
-        # The two-column TV format cannot carry per-stream player options.
-        if not options:
-            txt.append(f"{name},{url}")
+def tv_url_compatible(record):
+    meta, url = record
+    try:
+        parsed = urlsplit(url)
+    except ValueError:
+        return False
+    return (parsed.scheme == "https" and bool(parsed.hostname)
+            and not parsed.username and not parsed.password
+            and parsed.path.lower().endswith(".m3u8") and len(meta) == 1
+            and "非全天" not in meta[0])
 
-    outputs = {}
-    for extension, lines, count in (("m3u", m3u, len(rows)), ("txt", txt, len(txt)-1)):
-        path = source.with_name(f"{source.stem}-TV.{extension}")
-        status = "not_created"
-        if count or path.exists():
+
+def export_tv_playlists(root, rows, short_results, long_results):
+    """Stable TV imports, kept separate from the strict five-minute tier."""
+    if len(rows) != len(short_results) or len(rows) != len(long_results):
+        raise ValueError("TV results do not match input rows")
+    preferred, fallback = [], []
+    for record, short, long in zip(rows, short_results, long_results):
+        if not tv_url_compatible(record):
+            continue
+        if long["result"] == "passed":
+            if long.get("tv_media_compatible"):
+                preferred.append(record)
+        elif short["result"] == "passed" and short.get("tv_media_compatible"):
+            fallback.append(record)
+
+    def write_pair(stem, playable):
+        m3u, txt = ["#EXTM3U"], ["全部频道,#genre#"]
+        seen, names = set(), {}
+        for (info,), url in playable:
+            match = re.search(r'(?:^|\s)tvg-name="([^"]+)"', info)
+            name = (match[1] if match else info.rsplit(",", 1)[-1]).strip().replace(",", "，") or "频道"
+            if (name, url) in seen:
+                continue
+            seen.add((name, url))
+            names[name] = names.get(name, 0) + 1
+            label = name if names[name] == 1 else f"{name}（线路{names[name]}）"
+            m3u.extend([f"#EXTINF:-1,{label}", url])
+            if "," not in url:
+                txt.append(f"{label},{url}")
+        outputs = {}
+        for ext, lines, count in (("m3u", m3u, len(seen)), ("txt", txt, len(txt)-1)):
+            path = root / f"{stem}.{ext}"
             path.write_bytes(("\r\n".join(lines) + "\r\n").encode("utf-8"))
-            status = "updated" if count else "empty"
-        outputs[path.name] = {"status": status, "lines": count}
+            outputs[path.name] = {"status": "updated" if count else "empty", "lines": count}
+        return outputs
+
+    outputs = write_pair("China-TV", preferred + fallback)
+    outputs.update(write_pair("China-300s-TV", preferred))
     return outputs
+
 
 def main():
     path = ROOT/"China-All.m3u"
@@ -256,7 +296,7 @@ def main():
              "input_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
              "total":len(rows),"passed":passed,"not_passed":len(rows)-passed,
              "policy_version":POLICY_VERSION,"seconds_target":SECONDS,"max_progress_gap_seconds":MAX_GAP,
-             "max_startup_seconds":MAX_GAP,"silence_threshold_db":SILENCE_DB,
+             "max_startup_seconds":MAX_STARTUP,"silence_threshold_db":SILENCE_DB,
              "silence_freeze_seconds":MAX_GAP,"outputs":{},"lines":details,
              "scope":"Cloud runner real-time-paced decoding, video and audio output, progress timeout. Not a guarantee of uninterrupted playback, correct content or home TV compatibility."}
     summary["outputs"]["China-Verified.m3u"]=publish("China-Verified.m3u",rows,results)
@@ -274,9 +314,9 @@ def main():
     history["runs"].append({"run_id":run_id,"checked_at_utc":now.isoformat(),"policy_version":POLICY_VERSION,"passed_300s":sorted(long_pass),"candidates":len(rows)})
     (ROOT/"stability-history.json").write_text(json.dumps(history,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
     recent=history["runs"][-3:]
-    current_policy_runs = [r for r in history["runs"] if r.get("policy_version")==POLICY_VERSION]
+    current_policy_runs = [r for r in history["runs"] if r.get("policy_version") in COMPATIBLE_HISTORY_POLICIES]
     premium = set()
-    if len(recent)==3 and all(r.get("policy_version")==POLICY_VERSION for r in recent):
+    if len(recent)==3 and all(r.get("policy_version") in COMPATIBLE_HISTORY_POLICIES for r in recent):
         premium = set.intersection(*(set(r["passed_300s"]) for r in recent))
     ranked=sorted(range(len(rows)),key=lambda i:(-sum(ids[i] in r["passed_300s"] for r in current_policy_runs),long_results[i].get("max_progress_gap_seconds",999),long_results[i].get("first_progress_seconds") or 999))
     ranked_rows=[rows[i] for i in ranked]
@@ -284,8 +324,8 @@ def main():
     premium_results=[long_results[i] if ids[i] in premium else {"result":"not_qualified"} for i in ranked]
     summary["long_test"]={"seconds_target":LONG_SECONDS,"max_progress_gap_seconds":MAX_GAP,"eligible":passed,"tested":sum(x["result"]!="not_eligible" for x in long_results),"passed":sum(x["result"]=="passed" for x in long_results),"distinct_history_runs":len(current_policy_runs),"three_consecutive_pass_urls":len(premium)}
     summary["outputs"]["China-300s.m3u"]=publish("China-300s.m3u",ranked_rows,ranked_long,label="300秒解码通过")
-    summary["outputs"].update(export_tv_playlists(ROOT/"China-300s.m3u", summary["outputs"]["China-300s.m3u"]["lines"]))
-    summary["outputs"]["China-Premium.m3u"]=publish("China-Premium.m3u",ranked_rows,premium_results,label="连续3轮300秒通过")
+    summary["outputs"].update(export_tv_playlists(ROOT, ranked_rows, [results[i] for i in ranked], ranked_long))
+    summary["outputs"]["China-Premium.m3u"]=publish("China-Premium.m3u",ranked_rows,premium_results,label="连续3轮300秒通过",always_create=True)
     (ROOT/"playback-audit.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print({k:v for k,v in summary.items() if k!="lines"},flush=True)
 
@@ -317,22 +357,49 @@ def self_test():
         assert publish(playlist, rows, [{"result":"not_qualified"}])=={"status":"empty","lines":0}
         assert playlist.read_text()=="#EXTM3U\n"
 
-        source = pathlib.Path(d)/"China-300s.m3u"
-        source.write_text('#EXTM3U\n#EXTINF:-1 tvg-name="台,一",台一\nhttps://example.invalid/1\n'
-                          '#EXTINF:-1 tvg-name="台,一",台一\n#EXTVLCOPT:http-referrer=https://example.invalid/\n'
-                          'https://example.invalid/2\n', encoding="utf-8")
-        outputs = export_tv_playlists(source, 2)
-        tv_m3u = source.with_name("China-300s-TV.m3u")
-        tv_txt = source.with_name("China-300s-TV.txt")
-        assert outputs[tv_txt.name]["lines"] == 1
-        assert tv_txt.read_text(encoding="utf-8").splitlines() == ["全部频道,#genre#", "台，一,https://example.invalid/1"]
-        parsed = records(tv_m3u)
-        assert len(parsed) == 2 and parsed[1][0][0].endswith("台，一（线路2）")
-        assert parsed[1][0][1] == "#EXTVLCOPT:http-referrer=https://example.invalid/"
-        source.write_text("#EXTM3U\n", encoding="utf-8")
-        assert all(o["lines"] == 0 for o in export_tv_playlists(source, 0).values())
-        assert tv_m3u.read_bytes() == b"#EXTM3U\r\n"
-        assert tv_txt.read_text(encoding="utf-8").splitlines() == ["全部频道,#genre#"]
+        root = pathlib.Path(d)
+        healthy = {"result": "passed", "tv_media_compatible": True}
+        other_codec = {"result": "passed", "tv_media_compatible": False}
+        nope = {"result": "not_eligible"}
+        supported = '#EXTINF:-1 tvg-name="台,一",台一'
+        test_rows = [
+            ([supported], "https://example.invalid/a.m3u8"),
+            ([supported], "https://example.invalid/b.M3U8?token=1"),
+            ([supported], "https://example.invalid/a.m3u8"),
+            ([supported, "#EXTVLCOPT:http-referrer=https://example.invalid/"], "https://example.invalid/options.m3u8"),
+            ([supported], "rtmp://example.invalid/a.m3u8"),
+            ([supported], "http://example.invalid/a.m3u8"),
+            ([supported], "https://example.invalid/s.flv"),
+            ([supported], "https://example.invalid/codec.m3u8"),
+            ([supported], "https://example.invalid/with-comma.m3u8?a=1,2"),
+            ([supported + " 非全天"], "https://example.invalid/region.m3u8"),
+            ([supported], "https://example.invalid/stale.m3u8"),
+        ]
+        outputs = export_tv_playlists(root, test_rows, [healthy]*7+[other_codec, healthy, healthy, nope],
+                                      [healthy]+[nope]*10)
+        assert outputs["China-TV.m3u"]["lines"] == 3
+        assert outputs["China-TV.txt"]["lines"] == 2
+        assert outputs["China-300s-TV.m3u"]["lines"] == 1
+        assert (root/"China-TV.txt").read_text().splitlines() == [
+            "全部频道,#genre#", "台，一,https://example.invalid/a.m3u8",
+            "台，一（线路2）,https://example.invalid/b.M3U8?token=1"]
+        assert len(records(root/"China-TV.m3u")) == 3
+        assert b"\r\n" in (root/"China-TV.m3u").read_bytes()
+        assert all(o["lines"] == 0 for o in export_tv_playlists(root, [], [], []).values())
+        assert (root/"China-300s-TV.m3u").read_bytes() == b"#EXTM3U\r\n"
+        assert (root/"China-300s-TV.txt").read_text().splitlines() == ["全部频道,#genre#"]
+        assert publish(root/"never-published.m3u", [], [], always_create=True) == {"status":"empty","lines":0}
+
+        compatible = b"""Input #0, hls, from 'test':
+  Stream #0:0: Video: h264 (High), yuv420p, 1920x1080, 25 fps
+  Stream #0:1(eng): Audio: aac (LC), 48000 Hz
+Output #0, null, to 'pipe:':
+  Stream #0:0: Video: wrapped_avframe, yuv420p, 1920x1080, 25 fps
+"""
+        assert tv_media_compatible(compatible)
+        assert not tv_media_compatible(compatible.replace(b"h264", b"hevc"))
+        assert not tv_media_compatible(compatible.replace(b"1920x1080", b"3840x2160"))
+        assert not tv_media_compatible(compatible.replace(b"aac", b"ac3"))
     print("Decoder, media continuity and empty playlist checks passed")
 if __name__=="__main__":
     if "--self-test" in sys.argv: self_test()
