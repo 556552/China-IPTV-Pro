@@ -90,7 +90,7 @@ def decode(record, seconds=SECONDS, realtime=True):
     last, media, frames, max_gap = start, 0, 0, 0.0
     first_progress = None
     reason, rc = "decoder_error", -1
-    audio = compatible = False
+    audio = compatible = hls_input = False
     try:
         with tempfile.TemporaryDirectory() as work, tempfile.TemporaryFile() as errors:
             with subprocess.Popen(cmd, cwd=work, stdout=subprocess.PIPE, stderr=errors) as p:
@@ -135,7 +135,9 @@ def decode(record, seconds=SECONDS, realtime=True):
                 finally:
                     if p.poll() is None: p.kill(); p.wait()
             errors.seek(0)
-            compatible = tv_media_compatible(errors.read(65536))
+            input_log = errors.read(65536)
+            compatible = tv_media_compatible(input_log)
+            hls_input = bool(re.search(rb'(?m)^Input #0, (?:hls|applehttp),', input_log))
             errors.seek(0)
             silent = frozen = False
             for line in errors:
@@ -168,7 +170,7 @@ def decode(record, seconds=SECONDS, realtime=True):
         audio = False
         reason = "test_error"
     return {"result":reason,"decoded_seconds":round(media/1000000,2),
-            "video_frames":frames,"audio_output":audio,"tv_media_compatible":compatible,"elapsed_seconds":round(time.monotonic()-start,2),
+            "video_frames":frames,"audio_output":audio,"tv_media_compatible":compatible,"hls_input":hls_input,"elapsed_seconds":round(time.monotonic()-start,2),
             "max_progress_gap_seconds":round(max_gap,2),
             "first_progress_seconds":round(first_progress,2) if first_progress is not None else None}
 
@@ -190,7 +192,7 @@ def publish(name, records_, results, global_only=False, label="60秒解码通过
         if key in seen: continue
         seen.add(key)
         title = re.sub(r" · 线路(\d+)\]", r" · 线路\1]", meta[0])
-        title = title.replace("本轮未通过",label).replace("线·探测通过","线·"+label)
+        title = title.replace("本轮未通过",label).replace("待解码",label).replace("线·探测通过","线·"+label)
         if label not in title: title += " ["+label+"]"
         lines.extend([title,*meta[1:],url])
     path=ROOT/name
@@ -218,7 +220,7 @@ def run_shard(index):
     (output/f"shard-{index}.json").write_text(json.dumps({"shard":index,"input_sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"total":len(rows),"results":results}),encoding="utf-8")
 
 
-def tv_url_compatible(record):
+def tv_url_compatible(record, observed_hls=False):
     meta, url = record
     try:
         parsed = urlsplit(url)
@@ -226,7 +228,8 @@ def tv_url_compatible(record):
         return False
     return (parsed.scheme == "https" and bool(parsed.hostname)
             and not parsed.username and not parsed.password
-            and parsed.path.lower().endswith(".m3u8") and len(meta) == 1
+            and (observed_hls or parsed.path.lower().endswith(".m3u8")) and len(meta) == 1
+            and ";" not in url and not any(c.isspace() for c in url)
             and "非全天" not in meta[0])
 
 
@@ -236,7 +239,8 @@ def export_tv_playlists(root, rows, short_results, long_results):
         raise ValueError("TV results do not match input rows")
     preferred, fallback = [], []
     for record, short, long in zip(rows, short_results, long_results):
-        if not tv_url_compatible(record):
+        tested = long if long["result"] == "passed" else short
+        if not tv_url_compatible(record, tested.get("hls_input", False)):
             continue
         if long["result"] == "passed":
             if long.get("tv_media_compatible"):
@@ -246,23 +250,29 @@ def export_tv_playlists(root, rows, short_results, long_results):
 
     def write_pair(stem, playable):
         m3u, txt = ["#EXTM3U"], ["全部频道,#genre#"]
-        seen, names = set(), {}
+        seen, stations = set(), {}
         for (info,), url in playable:
             match = re.search(r'(?:^|\s)tvg-name="([^"]+)"', info)
-            name = (match[1] if match else info.rsplit(",", 1)[-1]).strip().replace(",", "，") or "频道"
-            if (name, url) in seen:
+            name = re.sub(r"[,，]+", " ", match[1] if match else info.rsplit(",",1)[-1]).strip()
+            key = re.sub(r"[\s_-]+|超高清|高清|标清", "", name).casefold()
+            if not key or url in seen:
                 continue
-            seen.add((name, url))
-            names[name] = names.get(name, 0) + 1
-            label = name if names[name] == 1 else f"{name}（线路{names[name]}）"
-            m3u.extend([f"#EXTINF:-1,{label}", url])
+            if key not in stations:
+                if stem == "China-300s-TV" and len(stations) >= 100:
+                    continue
+                stations[key] = name
+            seen.add(url)
+            # Identical display names let HTV merge the tested backup URLs.
+            label = stations[key]
+            m3u.extend([f'#EXTINF:-1 group-title="全部频道",{label}', url])
             if "," not in url:
                 txt.append(f"{label},{url}")
         outputs = {}
         for ext, lines, count in (("m3u", m3u, len(seen)), ("txt", txt, len(txt)-1)):
             path = root / f"{stem}.{ext}"
-            path.write_bytes(("\r\n".join(lines) + "\r\n").encode("utf-8"))
-            outputs[path.name] = {"status": "updated" if count else "empty", "lines": count}
+            path.write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
+            channels = len(stations) if ext == "m3u" else len({line.split(",",1)[0] for line in txt[1:]})
+            outputs[path.name] = {"status": "updated" if count else "empty", "lines": count, "channels": channels}
         return outputs
 
     outputs = write_pair("China-TV", preferred + fallback)
@@ -381,12 +391,14 @@ def self_test():
         assert outputs["China-TV.txt"]["lines"] == 2
         assert outputs["China-300s-TV.m3u"]["lines"] == 1
         assert (root/"China-TV.txt").read_text().splitlines() == [
-            "全部频道,#genre#", "台，一,https://example.invalid/a.m3u8",
-            "台，一（线路2）,https://example.invalid/b.M3U8?token=1"]
+            "全部频道,#genre#", "台 一,https://example.invalid/a.m3u8",
+            "台 一,https://example.invalid/b.M3U8?token=1"]
         assert len(records(root/"China-TV.m3u")) == 3
-        assert b"\r\n" in (root/"China-TV.m3u").read_bytes()
+        assert b"\r" not in (root/"China-TV.m3u").read_bytes()
+        assert outputs["China-TV.m3u"]["channels"] == 1
+        assert tv_url_compatible(([supported], "https://example.invalid/live"), observed_hls=True)
         assert all(o["lines"] == 0 for o in export_tv_playlists(root, [], [], []).values())
-        assert (root/"China-300s-TV.m3u").read_bytes() == b"#EXTM3U\r\n"
+        assert (root/"China-300s-TV.m3u").read_bytes() == b"#EXTM3U\n"
         assert (root/"China-300s-TV.txt").read_text().splitlines() == ["全部频道,#genre#"]
         assert publish(root/"never-published.m3u", [], [], always_create=True) == {"status":"empty","lines":0}
 

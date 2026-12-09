@@ -1,15 +1,15 @@
 #EXTM3U
-#EXTINF:-1,Hakka TV
+#EXTINF:-1 group-title="全部频道",Hakka TV
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1,广东卫视
+#EXTINF:-1 group-title="全部频道",广东卫视
 https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
-#EXTINF:-1,Supreme Master TV
+#EXTINF:-1 group-title="全部频道",Supreme Master TV
 https://lbs-us1.suprememastertv.com/720p.m3u8
-#EXTINF:-1,CCTV-4 中文国际美洲
+#EXTINF:-1 group-title="全部频道",CCTV-4 中文国际美洲
 https://cdnbarinas.tvzamora.com/cctv/index.m3u8
-#EXTINF:-1,中国国际电视台
+#EXTINF:-1 group-title="全部频道",中国国际电视台
 https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1,白山新闻综合
+#EXTINF:-1 group-title="全部频道",白山新闻综合
 https://stream2.jlntv.cn/baishan1/sd/live.m3u8
-#EXTINF:-1,四平新闻综合
+#EXTINF:-1 group-title="全部频道",四平新闻综合
 https://stream2.jlntv.cn/sptv/sd/live.m3u8
