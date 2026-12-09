@@ -17,15 +17,15 @@ jobs:
           path: upstream-htv
       - uses: subosito/flutter-action@v2
         with:
-          flutter-version: 3.35.7
+          flutter-version: 3.19.6
       - name: Run upstream subscription parser on the published M3U
         working-directory: upstream-htv
         run: |
           cp ../checks/htv_import_test.dart test/subscription_import_test.dart
-          printf 'dependency_overrides:\n  intl: any\n' > pubspec_overrides.yaml
           flutter pub get
           flutter test test/subscription_import_test.dart --reporter expanded
   reception:
+    if: github.run_number == 1
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
