@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CCTVPlus1.cn@SD" tvg-name="CCTV+ 1" tvg-logo="https://i.imgur.com/U8d4Is6.png" group-title="01 央视",CCTV+ 1 [360线·探测通过 · 非全天 · 线路1]
+#EXTINF:-1 tvg-id="CCTVPlus1.cn@SD" tvg-name="CCTV+ 1" tvg-logo="https://i.imgur.com/U8d4Is6.png" group-title="01 央视",CCTV+ 1 [600线·探测通过 · 非全天 · 线路1]
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTVPlus2.cn@SD" tvg-name="CCTV+ 2" tvg-logo="https://i.imgur.com/qSg862A.png" group-title="01 央视",CCTV+ 2 [600线·探测通过 · 非全天 · 线路1]
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
@@ -162,10 +162,10 @@ http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
 http://204.12.221.218:8181/3m1080p/cctv12.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-12 社会与法" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="01 央视",CCTV-12 社会与法 [待解码 · 线路4]
 http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="CCTV13.cn@HD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01 央视",CCTV-13 新闻 [1080线·探测通过 · 线路1]
-http://go.bkpcp.top/mg/cctv13
-#EXTINF:-1 tvg-id="CCTV13.cn@SD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01 央视",CCTV-13 新闻 [720线·探测通过 · 线路2]
+#EXTINF:-1 tvg-id="CCTV13.cn@SD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01 央视",CCTV-13 新闻 [1080线·探测通过 · 线路1]
 http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-id="CCTV13.cn@HD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01 央视",CCTV-13 新闻 [1080线·探测通过 · 线路2]
+http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-13 新闻" tvg-logo="https://tb.zbds.top/logo/CCTV13.png" group-title="01 央视",CCTV-13 新闻 [待解码 · 线路1]
 https://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-13 新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="01 央视",CCTV-13 新闻 [待解码 · 线路2]
@@ -178,7 +178,7 @@ http://120.76.248.139/live/bfgd/4200000067.m3u8
 http://bztv.tvbus.cc:8081/cdnlive/cctv13.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-13 新闻" tvg-logo="https://tb.zbds.top/logo/CCTV13.png" group-title="01 央视",CCTV-13 新闻 [待解码 · 线路6]
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-#EXTINF:-1 tvg-id="CCTV14.cn@HD" tvg-name="CCTV-14 少儿" tvg-logo="https://i.imgur.com/c5SXW7i.png" group-title="01 央视",CCTV-14 少儿 [720线·探测通过 · 线路1]
+#EXTINF:-1 tvg-id="CCTV14.cn@HD" tvg-name="CCTV-14 少儿" tvg-logo="https://i.imgur.com/c5SXW7i.png" group-title="01 央视",CCTV-14 少儿 [1080线·探测通过 · 线路1]
 http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="01 央视",CCTV-14 少儿 [待解码 · 线路1]
 http://198.204.228.26/live/cctv14hd.m3u8
@@ -240,7 +240,7 @@ http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVWomensFashion.cn@SD" tvg-name="女性时尚" tvg-logo="" group-title="01 央视",女性时尚 [本轮未通过 · 线路2]
 http://223.110.245.169/PLTV/4/224/3221227026/index.m3u8
-#EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-name="CCTV-World Geography SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="01 央视",CCTV-World Geography SD [1080线·探测通过 · 线路1]
+#EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-name="CCTV-World Geography SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="01 央视",CCTV-World Geography SD [720线·探测通过 · 线路1]
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="CETV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-1.png" group-title="01 央视",CETV-1 [待解码 · 线路1]
 http://198.204.228.26/live/cetv1hd.m3u8
@@ -373,10 +373,10 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
 http://107.150.60.122/live/nmgws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="农林卫视" tvg-logo="" group-title="02 卫视",农林卫视 [待解码 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/82eeb196
-#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" tvg-name="北京卫视" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="02 卫视",北京卫视 [720线·探测通过 · 线路1]
-http://go.bkpcp.top/mg/bjws
-#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@SD" tvg-name="北京卫视" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="02 卫视",北京卫视 [本轮未通过 · 非全天 · 线路2]
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@SD" tvg-name="北京卫视" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="02 卫视",北京卫视 [本轮未通过 · 非全天 · 线路1]
 http://ivi.bupt.edu.cn/hls/btv1.m3u8
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" tvg-name="北京卫视" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="02 卫视",北京卫视 [本轮未通过 · 线路2]
+http://go.bkpcp.top/mg/bjws
 #EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@SD" tvg-name="北京卫视" tvg-logo="" group-title="02 卫视",北京卫视 [本轮未通过 · 区域限制 · 线路3]
 http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卫视.png" group-title="02 卫视",北京卫视 [待解码 · 线路1]
@@ -2245,9 +2245,9 @@ http://php.jdshipin.com:8880/xztv.php?id=zy
 http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221225947/index.m3u8
 #EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn@SD" tvg-name="Yanbian Cinese Comprehensive Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg" group-title="06 地方及其他",Yanbian Cinese Comprehensive Channel [1080线·探测通过 · 非全天 · 线路1]
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
-#EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-name="Yichang Sanxia General Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg" group-title="06 地方及其他",Yichang Sanxia General Channel [1080线·探测通过 · 线路1]
+#EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-name="Yichang Sanxia General Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg" group-title="06 地方及其他",Yichang Sanxia General Channel [本轮未通过 · 线路1]
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-name="Yichang Sanxia Travel & Life Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" group-title="06 地方及其他",Yichang Sanxia Travel & Life Channel [1080线·探测通过 · 线路1]
+#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-name="Yichang Sanxia Travel & Life Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" group-title="06 地方及其他",Yichang Sanxia Travel & Life Channel [本轮未通过 · 线路1]
 https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-id="YouManCartoonChannel.cn@SD" tvg-name="You Man Cartoon Channel" tvg-logo="https://i.imgur.com/GZInf2W.png" group-title="06 地方及其他",You Man Cartoon Channel [本轮未通过 · 线路1]
 http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8
@@ -3733,7 +3733,7 @@ http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
 https://ct-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江公共" tvg-logo="" group-title="06 地方及其他",浙江公共 [本轮未通过 · 非全天 · 线路2]
 https://qiniup-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
-#EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD" tvg-name="浙江国际" tvg-logo="https://i.imgur.com/XOL1Hph.png" group-title="06 地方及其他",浙江国际 [本轮未通过 · 线路1]
+#EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD" tvg-name="浙江国际" tvg-logo="https://i.imgur.com/XOL1Hph.png" group-title="06 地方及其他",浙江国际 [1080线·探测通过 · 线路1]
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="浙江国际" tvg-logo="" group-title="06 地方及其他",浙江国际 [1080线·探测通过 · 线路1]
 https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
@@ -4369,12 +4369,12 @@ https://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
 http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="通化梅河口综合" tvg-logo="" group-title="06 地方及其他",通化梅河口综合 [待解码 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a72b9571
-#EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-name="通化电视台" tvg-logo="" group-title="06 地方及其他",通化电视台 [576线·探测通过 · 线路1]
-http://139.211.217.79:9004/hls/75/index.m3u8
-#EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-name="通化电视台" tvg-logo="" group-title="06 地方及其他",通化电视台 [本轮未通过 · 线路2]
+#EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-name="通化电视台" tvg-logo="" group-title="06 地方及其他",通化电视台 [本轮未通过 · 线路1]
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
-#EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-name="通化电视台" tvg-logo="https://www.tvchinese.net/uploads/tv/thtv1.jpg" group-title="06 地方及其他",通化电视台 [本轮未通过 · 线路3]
+#EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-name="通化电视台" tvg-logo="https://www.tvchinese.net/uploads/tv/thtv1.jpg" group-title="06 地方及其他",通化电视台 [本轮未通过 · 线路2]
 http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-name="通化电视台" tvg-logo="" group-title="06 地方及其他",通化电视台 [本轮未通过 · 线路3]
+http://139.211.217.79:9004/hls/75/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="通州融媒" tvg-logo="" group-title="06 地方及其他",通州融媒 [待解码 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5971d0ff
 #EXTINF:-1 tvg-id="" tvg-name="通海电视台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/通海电视台.png" group-title="06 地方及其他",通海电视台 [待解码 · 线路1]
@@ -4507,7 +4507,7 @@ https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/43061ed5
 https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
 #EXTINF:-1 tvg-id="" tvg-name="长岛TV" tvg-logo="" group-title="06 地方及其他",长岛TV [待解码 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ec15b779
-#EXTINF:-1 tvg-id="" tvg-name="长春综合" tvg-logo="" group-title="06 地方及其他",长春综合 [720线·探测通过 · 区域限制 · 线路1]
+#EXTINF:-1 tvg-id="" tvg-name="长春综合" tvg-logo="" group-title="06 地方及其他",长春综合 [576线·探测通过 · 区域限制 · 线路1]
 https://stream2.jlntv.cn/jlcc/sd/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="长沙地铁移动" tvg-logo="" group-title="06 地方及其他",长沙地铁移动 [本轮未通过 · 区域限制 · 线路1]
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_356.m3u8
@@ -4753,7 +4753,7 @@ https://petclub-samsungaus.amagi.tv/playlist.m3u8
 http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
 #EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk@SD" tvg-name="Phoenix InfoNews Channel" tvg-logo="https://i.imgur.com/mt4h3VO.png" group-title="08 香港",Phoenix InfoNews Channel [本轮未通过 · 线路1]
 http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
-#EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-name="RTHK TV 31" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="08 香港",RTHK TV 31 [本轮未通过 · 区域限制 · 线路1]
+#EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-name="RTHK TV 31" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="08 香港",RTHK TV 31 [1080线·探测通过 · 区域限制 · 线路1]
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="RTHKTV32.hk@SD" tvg-name="RTHK TV 32" tvg-logo="https://i.imgur.com/MXLuUoU.png" group-title="08 香港",RTHK TV 32 [本轮未通过 · 区域限制 · 线路1]
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8

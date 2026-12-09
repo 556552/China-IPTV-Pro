@@ -3,957 +3,949 @@
 http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn@SD" tvg-name="Hunan Entertainment Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg" group-title="06 地方及其他",Hunan Entertainment Channel [720线·300秒解码通过 · 线路1]
 http://192.151.150.154/live/hnyl.m3u8
-#EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-name="CCTV-6 电影" tvg-logo="" group-title="01 央视",CCTV-6 电影 [720线·300秒解码通过 · 线路2]
-http://198.204.240.250:82/live/cctv6.m3u8
+#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-name="TVBS-Asia" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="10 台湾",TVBS-Asia [1080线·300秒解码通过 · 线路1]
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-name="广东卫视" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="02 卫视",广东卫视 [720线·300秒解码通过 · 线路1]
 https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
-#EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-name="Supreme Master TV" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="10 台湾",Supreme Master TV [720线·300秒解码通过 · 线路1]
-https://lbs-us1.suprememastertv.com/720p.m3u8
 #EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-name="Hakka TV" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="10 台湾",Hakka TV [720线·300秒解码通过 · 线路1]
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 tvg-id="ZhejiangEducationTechnologyChannel.cn@SD" tvg-name="Zhejiang Education Technology Channel" tvg-logo="https://i.imgur.com/MAa36aQ.png" group-title="06 地方及其他",Zhejiang Education Technology Channel [1080线·300秒解码通过 · 线路1]
-rtmp://splay-qukan.cztv.com/live/1792059848292249?auth_key=1886667907-3d9b01248b784f0dad521e451a627376-0-810b24f67775043e86a4337d9660392c
+#EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-name="Supreme Master TV" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="10 台湾",Supreme Master TV [720线·300秒解码通过 · 线路1]
+https://lbs-us1.suprememastertv.com/720p.m3u8
 #EXTINF:-1 tvg-id="ZhejiangEconomicChannel.cn@SD" tvg-name="Zhejiang Economic Channel" tvg-logo="https://i.imgur.com/pq9Aeeb.png" group-title="06 地方及其他",Zhejiang Economic Channel [1080线·300秒解码通过 · 线路1]
 rtmp://splay-qukan.cztv.com/live/1792060094123056?auth_key=1886668326-379148691825438db322fe5c1545be6b-0-ae4e25174445c06889d2da4cf99c48af
-#EXTINF:-1 tvg-id="ZhejiangMinshengLeisure.cn@SD" tvg-name="Zhejiang Minsheng Leisure" tvg-logo="https://i.imgur.com/RVGrS4U.png" group-title="06 地方及其他",Zhejiang Minsheng Leisure [1080线·300秒解码通过 · 线路1]
-rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790
-#EXTINF:-1 tvg-id="QianjiangChannel.cn@SD" tvg-name="Qianjiang Channel" tvg-logo="https://i.imgur.com/QWfoGbM.png" group-title="06 地方及其他",Qianjiang Channel [1080线·300秒解码通过 · 线路1]
-rtmp://splay-qukan.cztv.com/live/1792059352668052?auth_key=1886667371-a351173879224e5fbbb4412bf9f96eff-0-de13c2186941a507a27a3438213d2169
+#EXTINF:-1 tvg-id="ZhejiangEducationTechnologyChannel.cn@SD" tvg-name="Zhejiang Education Technology Channel" tvg-logo="https://i.imgur.com/MAa36aQ.png" group-title="06 地方及其他",Zhejiang Education Technology Channel [1080线·300秒解码通过 · 线路1]
+rtmp://splay-qukan.cztv.com/live/1792059848292249?auth_key=1886667907-3d9b01248b784f0dad521e451a627376-0-810b24f67775043e86a4337d9660392c
 #EXTINF:-1 tvg-id="CCTV4America.cn@SD" tvg-name="CCTV-4 中文国际美洲" tvg-logo="" group-title="01 央视",CCTV-4 中文国际美洲 [480线·300秒解码通过 · 线路1]
 https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="ZhejiangChildrensChannel.cn@SD" tvg-name="Zhejiang Children's Channel" tvg-logo="https://i.imgur.com/MbJUmZS.png" group-title="06 地方及其他",Zhejiang Children's Channel [1080线·300秒解码通过 · 线路1]
 rtmp://splay-qukan.cztv.com/live/1792055184232041?auth_key=1886663369-8067bfcb3c684fe98dc7e8ab4b018582-0-3adb461e15e39f56e7a75b9b7f80377d
-#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-name="TVBS-Asia" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="10 台湾",TVBS-Asia [1080线·300秒解码通过 · 线路1]
-http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="" group-title="01 央视",CGTN Spanish [480线·300秒解码通过 · 线路2]
-http://45.186.106.147:8880/play/a06f/index.m3u8
-#EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-name="CCTV-3 综艺" tvg-logo="https://i.imgur.com/iFlkIuw.png" group-title="01 央视",CCTV-3 综艺 [720线·300秒解码通过 · 线路1]
-http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn@SD" tvg-name="Guangxi Variety & Travel Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/gxzypd.jpg" group-title="06 地方及其他",Guangxi Variety & Travel Channel [576线·300秒解码通过 · 线路1]
-http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
-#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-name="Dongguan Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg" group-title="05 新闻",Dongguan Comprehensive News Channel [720线·300秒解码通过 · 线路2]
-http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
+#EXTINF:-1 tvg-id="QianjiangChannel.cn@SD" tvg-name="Qianjiang Channel" tvg-logo="https://i.imgur.com/QWfoGbM.png" group-title="06 地方及其他",Qianjiang Channel [1080线·300秒解码通过 · 线路1]
+rtmp://splay-qukan.cztv.com/live/1792059352668052?auth_key=1886667371-a351173879224e5fbbb4412bf9f96eff-0-de13c2186941a507a27a3438213d2169
+#EXTINF:-1 tvg-id="ZhejiangMinshengLeisure.cn@SD" tvg-name="Zhejiang Minsheng Leisure" tvg-logo="https://i.imgur.com/RVGrS4U.png" group-title="06 地方及其他",Zhejiang Minsheng Leisure [1080线·300秒解码通过 · 线路1]
+rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790
+#EXTINF:-1 tvg-id="CCTV8K.cn@HD" tvg-name="CCTV-8K" tvg-logo="https://i.imgur.com/fxVPMJF.png" group-title="01 央视",CCTV-8K [1080线·300秒解码通过 · 线路1]
+http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="" group-title="01 央视",CGTN Spanish [480线·300秒解码通过 · 线路1]
 https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
-#EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-name="CCTV-Billiards" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="01 央视",CCTV-Billiards [1080线·300秒解码通过 · 线路1]
-http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVStormTheater.cn@HD" tvg-name="CCTV-Storm Theater" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="01 央视",CCTV-Storm Theater [1080线·300秒解码通过 · 线路1]
-http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV13.cn@SD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01 央视",CCTV-13 新闻 [720线·300秒解码通过 · 线路2]
-http://74.91.26.218:82/live/cctv13hd.m3u8
-#EXTINF:-1 tvg-id="XinjiangTV2.cn@SD" tvg-name="Xinjiang TV 2" tvg-logo="" group-title="06 地方及其他",Xinjiang TV 2 [576线·300秒解码通过 · 线路1]
-https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
-#EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" tvg-name="NTD TV Asia-Pacific" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="10 台湾",NTD TV Asia-Pacific [480线·300秒解码通过 · 线路1]
-https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-name="Dongguan Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg" group-title="05 新闻",Dongguan Comprehensive News Channel [720线·300秒解码通过 · 线路2]
+http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
+#EXTINF:-1 tvg-id="CCTV11.cn@SD" tvg-name="CCTV-11 戏曲" tvg-logo="https://i.imgur.com/CjOWx7L.png" group-title="01 央视",CCTV-11 戏曲 [720线·300秒解码通过 · 线路1]
+http://74.91.26.218:82/live/cctv11hd.m3u8
+#EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN China" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="06 地方及其他",ABN China [360线·300秒解码通过 · 线路1]
+https://mediaserver.abnvideos.com/streams/abnchina.m3u8
+#EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-name="Kangba TV" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg" group-title="06 地方及其他",Kangba TV [1080线·300秒解码通过 · 线路1]
+http://110.185.237.164:8888/hls/30/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="通化新闻" tvg-logo="" group-title="05 新闻",通化新闻 [720线·300秒解码通过 · 区域限制 · 线路1]
 https://stream2.jlntv.cn/tonghua1/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" group-title="03 体育",天津体育 [300秒解码通过 · 线路1]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-12 社会与法" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="01 央视",CCTV-12 社会与法 [300秒解码通过 · 线路1]
-http://107.150.60.122/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-16 奥林匹克" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-16.png" group-title="01 央视",CCTV-16 奥林匹克 [300秒解码通过 · 线路2]
-http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="广东体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东体育.png" group-title="03 体育",广东体育 [300秒解码通过 · 线路1]
-http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="闯关东" tvg-logo="https://www.xn--rgv465a.top/tvlogo/闯关东.png" group-title="06 地方及其他",闯关东 [300秒解码通过 · 线路1]
-http://173.208.234.146/live/lbchuangguandong.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png" group-title="02 卫视",甘肃卫视 [300秒解码通过 · 线路2]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
-#EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="02 卫视",河南卫视 [300秒解码通过 · 线路5]
-http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="青海卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/青海卫视.png" group-title="02 卫视",青海卫视 [300秒解码通过 · 线路2]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
-#EXTINF:-1 tvg-id="CCTVNostalgiaTheater.cn@HD" tvg-name="CCTV-Nostalgia Theater" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="01 央视",CCTV-Nostalgia Theater [1080线·300秒解码通过 · 线路1]
-http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-name="CCTV-Storm Football" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="01 央视",CCTV-Storm Football [1080线·300秒解码通过 · 线路1]
-http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="02 卫视",江西卫视 [300秒解码通过 · 线路5]
-http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="水浒传" tvg-logo="https://www.xn--rgv465a.top/tvlogo/水浒传.png" group-title="06 地方及其他",水浒传 [300秒解码通过 · 线路1]
-http://173.208.234.146/live/vlshz.m3u8
-#EXTINF:-1 tvg-id="CCTV2.cn@SD" tvg-name="CCTV-2 财经" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="01 央视",CCTV-2 财经 [720线·300秒解码通过 · 线路1]
-http://74.91.26.218:82/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-2 财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="01 央视",CCTV-2 财经 [300秒解码通过 · 线路3]
-http://198.204.228.26/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="01 央视",CCTV-14 少儿 [300秒解码通过 · 线路1]
-http://198.204.228.26/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="西游记" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西游记.png" group-title="06 地方及其他",西游记 [300秒解码通过 · 线路1]
 http://173.208.234.146/live/vlxyj.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="01 央视",CCTV-1 综合 [300秒解码通过 · 线路3]
-http://204.12.221.218:8181/3m1080p/cctv1.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-6 电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="01 央视",CCTV-6 电影 [300秒解码通过 · 线路2]
-http://198.204.228.26/live/cctv6hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="央视台球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/央视台球.png" group-title="06 地方及其他",央视台球 [300秒解码通过 · 线路2]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="01 央视",CCTV-14 少儿 [300秒解码通过 · 线路3]
-http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="06 地方及其他",广西国际 [300秒解码通过 · 线路4]
-http://198.204.228.26/live/gxgj.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-15 音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="01 央视",CCTV-15 音乐 [300秒解码通过 · 线路2]
-http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="02 卫视",贵州卫视 [300秒解码通过 · 线路6]
-http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-10 科教" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="01 央视",CCTV-10 科教 [300秒解码通过 · 线路1]
-http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="01 央视",CCTV-1 综合 [300秒解码通过 · 线路2]
-http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-13 新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="01 央视",CCTV-13 新闻 [300秒解码通过 · 线路2]
-http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="CGTN法语" tvg-logo="https://tb.zbds.top/logo/CGTN法语.png" group-title="01 央视",CGTN法语 [300秒解码通过 · 线路1]
-https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
-#EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-name="中国教育电视台三套" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="01 央视",中国教育电视台三套 [576线·300秒解码通过 · 线路1]
-http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="02 卫视",深圳卫视 [300秒解码通过 · 线路5]
-http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVWeaponTechnology.cn@HD" tvg-name="CCTV-Weapon & Technology" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="01 央视",CCTV-Weapon & Technology [1080线·300秒解码通过 · 线路1]
-http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="06 地方及其他",广西国际 [300秒解码通过 · 线路5]
-http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="01 央视",CCTV-14 少儿 [300秒解码通过 · 线路4]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
-#EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="06 地方及其他",广西国际 [300秒解码通过 · 线路7]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj
-#EXTINF:-1 tvg-id="" tvg-name="广东新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东新闻.png" group-title="05 新闻",广东新闻 [300秒解码通过 · 线路1]
-http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="亳州农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/亳州农村.png" group-title="06 地方及其他",亳州农村 [300秒解码通过 · 线路5]
-http://zbbf2.ahbztv.com/live/418.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="02 卫视",新疆卫视 [300秒解码通过 · 线路11]
-http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-15 音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="01 央视",CCTV-15 音乐 [300秒解码通过 · 线路3]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
-#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="02 卫视",东方卫视 [300秒解码通过 · 线路4]
-http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/安徽卫视.png" group-title="02 卫视",安徽卫视 [300秒解码通过 · 线路2]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd
-#EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北卫视.png" group-title="02 卫视",河北卫视 [300秒解码通过 · 线路1]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
-#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="02 卫视",深圳卫视 [300秒解码通过 · 线路3]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-6 电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="01 央视",CCTV-6 电影 [300秒解码通过 · 线路3]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
-#EXTINF:-1 tvg-id="" tvg-name="电影贺岁" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_贺岁.png" group-title="04 影视",电影贺岁 [300秒解码通过 · 线路2]
-http://live.metshop.top/huya/11601971?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-15 音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="01 央视",CCTV-15 音乐 [300秒解码通过 · 线路4]
-http://198.204.228.26/live/cctv15hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="02 卫视",广西卫视 [300秒解码通过 · 线路1]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
-#EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="02 卫视",河南卫视 [300秒解码通过 · 线路2]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-2 财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="01 央视",CCTV-2 财经 [300秒解码通过 · 线路4]
-http://192.151.150.154/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="02 卫视",大湾区卫视 [300秒解码通过 · 线路2]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-3 综艺" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="01 央视",CCTV-3 综艺 [300秒解码通过 · 线路4]
-http://69.30.245.50/live/cctv3.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="02 卫视",厦门卫视 [300秒解码通过 · 线路7]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws
-#EXTINF:-1 tvg-id="" tvg-name="CHC动作电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC动作电影.png" group-title="04 影视",CHC动作电影 [300秒解码通过 · 线路3]
-http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="黑龙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/黑龙江卫视.png" group-title="02 卫视",黑龙江卫视 [300秒解码通过 · 线路6]
-http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="第一剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/第一剧场.png" group-title="06 地方及其他",第一剧场 [300秒解码通过 · 线路4]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
-#EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="02 卫视",四川卫视 [300秒解码通过 · 线路4]
-http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="02 卫视",山东卫视 [300秒解码通过 · 线路5]
-http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="CGTN西语" tvg-logo="https://tb.zbds.top/logo/CGTN西语.png" group-title="01 央视",CGTN西语 [300秒解码通过 · 线路1]
-https://0472.org/hls/cgtnx.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CGTN Documentary" tvg-logo="" group-title="06 地方及其他",CGTN Documentary [300秒解码通过 · 线路4]
-https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="02 卫视",西藏卫视 [300秒解码通过 · 线路6]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
-#EXTINF:-1 tvg-id="" tvg-name="绵阳梓潼综合" tvg-logo="" group-title="06 地方及其他",绵阳梓潼综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/50f94aa6
-#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="02 卫视",山东卫视 [300秒解码通过 · 线路1]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd
-#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="02 卫视",天津卫视 [300秒解码通过 · 线路1]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
-#EXTINF:-1 tvg-id="" tvg-name="电影嫣然影厅" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_嫣然影厅.png" group-title="04 影视",电影嫣然影厅 [300秒解码通过 · 线路2]
-http://live.metshop.top/huya/11601977?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="广安武胜综合" tvg-logo="" group-title="06 地方及其他",广安武胜综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/69d091a4
-#EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="02 卫视",东南卫视 [300秒解码通过 · 线路2]
-http://107.150.60.122/live/dnwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="贺岁电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="04 影视",贺岁电影 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/11601986
-#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="02 卫视",湖南卫视 [300秒解码通过 · 线路1]
-https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="06 地方及其他",凤凰资讯 [300秒解码通过 · 线路1]
-http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
-#EXTINF:-1 tvg-id="" tvg-name="电影动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_动作电影.png" group-title="04 影视",电影动作电影 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/11602077?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="河南公共" tvg-logo="" group-title="06 地方及其他",河南公共 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fb7641f2
-#EXTINF:-1 tvg-id="" tvg-name="电影战争片" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_战争片.png" group-title="04 影视",电影战争片 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/21059574?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="CGTN阿语" tvg-logo="https://tb.zbds.top/logo/CGTN阿语.png" group-title="01 央视",CGTN阿语 [300秒解码通过 · 线路1]
-https://0472.org/hls/cgtna.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="内蒙古卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="02 卫视",内蒙古卫视 [300秒解码通过 · 线路8]
-http://107.150.60.122/live/nmgws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="02 卫视",广东卫视 [300秒解码通过 · 线路1]
-https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
-#EXTINF:-1 tvg-id="" tvg-name="电影嫣然影厅" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_嫣然影厅.png" group-title="04 影视",电影嫣然影厅 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/11601977?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="02 卫视",东南卫视 [300秒解码通过 · 线路4]
-http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="CGTN English" tvg-logo="" group-title="06 地方及其他",CGTN English [300秒解码通过 · 线路1]
-https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="成龙电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="04 影视",成龙电影 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/11342386
-#EXTINF:-1 tvg-id="" tvg-name="东方购物" tvg-logo="" group-title="06 地方及其他",东方购物 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/0b3dc029
-#EXTINF:-1 tvg-id="" tvg-name="战争电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="04 影视",战争电影 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/21059574
-#EXTINF:-1 tvg-id="" tvg-name="亳州农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/亳州农村.png" group-title="06 地方及其他",亳州农村 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/62217157
-#EXTINF:-1 tvg-id="" tvg-name="怪兽电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="04 影视",怪兽电影 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/21059577
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-4 America" tvg-logo="" group-title="06 地方及其他",CCTV-4 America [300秒解码通过 · 线路1]
-https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="封神榜" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="06 地方及其他",封神榜 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/29465849
-#EXTINF:-1 tvg-id="" tvg-name="甄子丹电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="04 影视",甄子丹电影 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/11352935
-#EXTINF:-1 tvg-id="" tvg-name="河南法治" tvg-logo="" group-title="06 地方及其他",河南法治 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/adb31bcf
-#EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="02 卫视",江苏卫视 [300秒解码通过 · 线路2]
-http://107.150.60.122/live/jswshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="02 卫视",江西卫视 [300秒解码通过 · 线路3]
-http://107.150.60.122/live/jxwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="茌平综合" tvg-logo="" group-title="06 地方及其他",茌平综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1fca52c5
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻综合" tvg-logo="https://tb.zbds.top/logo/哈尔滨新闻综合.png" group-title="05 新闻",哈尔滨新闻综合 [300秒解码通过 · 线路4]
-http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
+#EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="02 卫视",大湾区卫视 [300秒解码通过 · 线路1]
+http://198.204.228.26/live/nfws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="02 卫视",西藏卫视 [300秒解码通过 · 线路5]
 http://107.150.60.122/live/xzws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="01 央视",CCTV-14 少儿 [300秒解码通过 · 线路3]
+http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png" group-title="02 卫视",甘肃卫视 [300秒解码通过 · 线路2]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-4 America" tvg-logo="" group-title="06 地方及其他",CCTV-4 America [300秒解码通过 · 线路1]
+https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+#EXTINF:-1 tvg-id="CCTV2.cn@SD" tvg-name="CCTV-2 财经" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="01 央视",CCTV-2 财经 [720线·300秒解码通过 · 线路1]
+http://74.91.26.218:82/live/cctv2hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="水浒传" tvg-logo="https://www.xn--rgv465a.top/tvlogo/水浒传.png" group-title="06 地方及其他",水浒传 [300秒解码通过 · 线路1]
+http://173.208.234.146/live/vlshz.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="02 卫视",东南卫视 [300秒解码通过 · 线路2]
+http://107.150.60.122/live/dnwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" group-title="03 体育",天津体育 [300秒解码通过 · 线路1]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
+#EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="06 地方及其他",广西国际 [300秒解码通过 · 线路4]
+http://198.204.228.26/live/gxgj.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-3 综艺" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="01 央视",CCTV-3 综艺 [300秒解码通过 · 线路4]
+http://69.30.245.50/live/cctv3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="02 卫视",江西卫视 [300秒解码通过 · 线路5]
+http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-6 电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="01 央视",CCTV-6 电影 [300秒解码通过 · 线路3]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-16 奥林匹克" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-16.png" group-title="01 央视",CCTV-16 奥林匹克 [300秒解码通过 · 线路2]
+http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-name="CCTV-Storm Football" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="01 央视",CCTV-Storm Football [1080线·300秒解码通过 · 线路1]
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="02 卫视",广西卫视 [300秒解码通过 · 线路1]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
+#EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="02 卫视",西藏卫视 [300秒解码通过 · 线路6]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
+#EXTINF:-1 tvg-id="" tvg-name="CGTN Documentary" tvg-logo="" group-title="06 地方及其他",CGTN Documentary [300秒解码通过 · 线路4]
+https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="第一剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/第一剧场.png" group-title="06 地方及其他",第一剧场 [300秒解码通过 · 线路4]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
+#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="02 卫视",广东卫视 [300秒解码通过 · 线路1]
+https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
+#EXTINF:-1 tvg-id="CCTV4Asia.cn@SD" tvg-name="CCTV-4 中文国际亚洲" tvg-logo="" group-title="01 央视",CCTV-4 中文国际亚洲 [720线·300秒解码通过 · 线路1]
+http://74.91.26.218:82/live/cctv4hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="都市剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/都市剧场.png" group-title="06 地方及其他",都市剧场 [300秒解码通过 · 线路2]
+http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-5 体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="01 央视",CCTV-5 体育 [300秒解码通过 · 线路1]
+http://107.150.60.122/live/cctv5hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="祁门综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/祁门综合.png" group-title="06 地方及其他",祁门综合 [300秒解码通过 · 线路4]
+http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
+#EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三沙卫视.png" group-title="02 卫视",三沙卫视 [300秒解码通过 · 线路1]
+http://107.150.60.122/live/ssws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="象山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" group-title="06 地方及其他",象山综合 [300秒解码通过 · 线路4]
+http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 tvg-id="" tvg-name="CGTN English" tvg-logo="" group-title="06 地方及其他",CGTN English [300秒解码通过 · 线路1]
+https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="广安武胜综合" tvg-logo="" group-title="06 地方及其他",广安武胜综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/69d091a4
+#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="02 卫视",深圳卫视 [300秒解码通过 · 线路5]
+http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="02 卫视",大湾区卫视 [300秒解码通过 · 线路2]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
+#EXTINF:-1 tvg-id="" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="06 地方及其他",TVBS亚洲 [300秒解码通过 · 线路2]
+http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="02 卫视",天津卫视 [300秒解码通过 · 线路1]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="01 央视",CCTV-14 少儿 [300秒解码通过 · 线路4]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
+#EXTINF:-1 tvg-id="" tvg-name="成都简阳新闻综合" tvg-logo="" group-title="05 新闻",成都简阳新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/00036fbb
+#EXTINF:-1 tvg-id="" tvg-name="德阳广汉综合" tvg-logo="" group-title="06 地方及其他",德阳广汉综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9a8ebe0c
+#EXTINF:-1 tvg-id="" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="06 地方及其他",凤凰资讯 [300秒解码通过 · 线路1]
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+#EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="02 卫视",四川卫视 [300秒解码通过 · 线路4]
+http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="河南民生" tvg-logo="" group-title="06 地方及其他",河南民生 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/90bf5b6a
+#EXTINF:-1 tvg-id="" tvg-name="东方购物" tvg-logo="" group-title="06 地方及其他",东方购物 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/0b3dc029
+#EXTINF:-1 tvg-id="" tvg-name="许昌新闻综合" tvg-logo="" group-title="05 新闻",许昌新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8bc0b76f
 #EXTINF:-1 tvg-id="" tvg-name="费县生活" tvg-logo="" group-title="06 地方及其他",费县生活 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/97cc2bbd
-#EXTINF:-1 tvg-id="" tvg-name="CGTN Documentary" tvg-logo="" group-title="06 地方及其他",CGTN Documentary [300秒解码通过 · 线路2]
-https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="祁门综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/祁门综合.png" group-title="06 地方及其他",祁门综合 [300秒解码通过 · 线路1]
+https://zbbf2.ahbztv.com/live/416.m3u8?zanhd
+#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="02 卫视",湖南卫视 [300秒解码通过 · 线路1]
+https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="国学频道" tvg-logo="" group-title="06 地方及其他",国学频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7c5f45ca
+#EXTINF:-1 tvg-id="" tvg-name="河南公共" tvg-logo="" group-title="06 地方及其他",河南公共 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fb7641f2
+#EXTINF:-1 tvg-id="" tvg-name="黄岛综合" tvg-logo="" group-title="06 地方及其他",黄岛综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/10178434
 #EXTINF:-1 tvg-id="" tvg-name="CGTN French" tvg-logo="" group-title="06 地方及其他",CGTN French [300秒解码通过 · 线路1]
 https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-4 中文国际" tvg-logo="https://i.imgur.com/kx8metk.png" group-title="01 央视",CCTV-4 中文国际 [300秒解码通过 · 线路1]
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CGTN Russian" tvg-logo="" group-title="06 地方及其他",CGTN Russian [300秒解码通过 · 线路2]
-https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CGTN Spanish" tvg-logo="" group-title="06 地方及其他",CGTN Spanish [300秒解码通过 · 线路1]
-https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-2 财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="01 央视",CCTV-2 财经 [300秒解码通过 · 线路1]
-http://204.12.221.218:8181/3m1080p/cctv2.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="02 卫视",贵州卫视 [300秒解码通过 · 线路5]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
-#EXTINF:-1 tvg-id="" tvg-name="成都简阳新闻综合" tvg-logo="" group-title="05 新闻",成都简阳新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/00036fbb
-#EXTINF:-1 tvg-id="" tvg-name="创世纪" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="06 地方及其他",创世纪 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/29465852
-#EXTINF:-1 tvg-id="" tvg-name="CHC家庭影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC家庭影院.png" group-title="06 地方及其他",CHC家庭影院 [300秒解码通过 · 线路3]
-http://107.150.60.122/live/chcjt.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云南卫视.png" group-title="02 卫视",云南卫视 [300秒解码通过 · 线路2]
-http://192.151.150.154/live/ynwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="大唐双龙传" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="06 地方及其他",大唐双龙传 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/29465850
-#EXTINF:-1 tvg-id="" tvg-name="津南一套" tvg-logo="https://livecdn.zbds.org/logo/津南一套.png" group-title="06 地方及其他",津南一套 [300秒解码通过 · 线路1]
-https://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
-#EXTINF:-1 tvg-id="" tvg-name="中华小当家" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/中华小当家.png" group-title="06 地方及其他",中华小当家 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/11342413
-#EXTINF:-1 tvg-id="" tvg-name="都市剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/都市剧场.png" group-title="06 地方及其他",都市剧场 [300秒解码通过 · 线路2]
-http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卫视.png" group-title="02 卫视",北京卫视 [300秒解码通过 · 线路3]
-http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="https://tb.zbds.top/logo/哈尔滨生活.png" group-title="06 地方及其他",哈尔滨生活 [300秒解码通过 · 线路5]
-http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
-#EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="02 卫视",大湾区卫视 [300秒解码通过 · 线路1]
-http://198.204.228.26/live/nfws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="02 卫视",贵州卫视 [300秒解码通过 · 线路4]
-http://204.12.221.218:8181/3m1080p/gzws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="寻秦记" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="06 地方及其他",寻秦记 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/30080146
-#EXTINF:-1 tvg-id="" tvg-name="高唐综艺" tvg-logo="" group-title="06 地方及其他",高唐综艺 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7a67beca
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-5 体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="01 央视",CCTV-5 体育 [300秒解码通过 · 线路1]
-http://107.150.60.122/live/cctv5hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="肥城生活" tvg-logo="" group-title="06 地方及其他",肥城生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e10ba898
-#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="02 卫视",深圳卫视 [300秒解码通过 · 线路1]
-http://107.150.60.122/live/szwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-9 纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="01 央视",CCTV-9 纪录 [300秒解码通过 · 线路2]
-http://107.150.60.122/live/cctv9hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="浙江**生活" tvg-logo="" group-title="06 地方及其他",浙江**生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/0ee9c41e
-#EXTINF:-1 tvg-id="" tvg-name="潍坊科教文旅" tvg-logo="" group-title="06 地方及其他",潍坊科教文旅 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e2f27940
 #EXTINF:-1 tvg-id="" tvg-name="CGTN Russian" tvg-logo="" group-title="06 地方及其他",CGTN Russian [300秒解码通过 · 线路1]
 https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="电影喜剧专场" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_喜剧专场.png" group-title="04 影视",电影喜剧专场 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/11602044?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="南京新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京新闻综合.png" group-title="05 新闻",南京新闻综合 [300秒解码通过 · 线路3]
-http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="青川综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/青川综合.png" group-title="06 地方及其他",青川综合 [300秒解码通过 · 线路3]
-http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="定陶新闻" tvg-logo="" group-title="05 新闻",定陶新闻 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8306201c
-#EXTINF:-1 tvg-id="" tvg-name="阳谷综合" tvg-logo="" group-title="06 地方及其他",阳谷综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/84cb825d
-#EXTINF:-1 tvg-id="" tvg-name="莒县2套" tvg-logo="" group-title="06 地方及其他",莒县2套 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4b8ed3ee
-#EXTINF:-1 tvg-id="" tvg-name="邹平民生" tvg-logo="" group-title="06 地方及其他",邹平民生 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ae409fbb
-#EXTINF:-1 tvg-id="" tvg-name="商丘新闻综合" tvg-logo="" group-title="05 新闻",商丘新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4d7e8639
-#EXTINF:-1 tvg-id="" tvg-name="驻马店新闻综合" tvg-logo="" group-title="05 新闻",驻马店新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fc0a534e
-#EXTINF:-1 tvg-id="" tvg-name="利津文化生活" tvg-logo="" group-title="06 地方及其他",利津文化生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c7c644dc
-#EXTINF:-1 tvg-id="" tvg-name="安丘综合" tvg-logo="" group-title="06 地方及其他",安丘综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3d5cd1d9
-#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="02 卫视",辽宁卫视 [300秒解码通过 · 线路1]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd
-#EXTINF:-1 tvg-id="" tvg-name="龙口生活" tvg-logo="" group-title="06 地方及其他",龙口生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b6670b2f
-#EXTINF:-1 tvg-id="" tvg-name="乐至综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/乐至综合.png" group-title="06 地方及其他",乐至综合 [300秒解码通过 · 线路2]
-http://175.155.106.72:89/live1/live1.m3u8?zsicd
-#EXTINF:-1 tvg-id="" tvg-name="安阳新闻综合" tvg-logo="" group-title="05 新闻",安阳新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/bdbd9da1
-#EXTINF:-1 tvg-id="" tvg-name="牡丹区新闻综合" tvg-logo="" group-title="05 新闻",牡丹区新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/490a4e65
-#EXTINF:-1 tvg-id="" tvg-name="牟平综合" tvg-logo="" group-title="06 地方及其他",牟平综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a7a3f765
-#EXTINF:-1 tvg-id="" tvg-name="胶州综合" tvg-logo="" group-title="06 地方及其他",胶州综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fd33ea5f
-#EXTINF:-1 tvg-id="" tvg-name="金堂电视台" tvg-logo="" group-title="06 地方及其他",金堂电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b01ae558
-#EXTINF:-1 tvg-id="" tvg-name="东明新闻综合" tvg-logo="" group-title="05 新闻",东明新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2f8138b0
-#EXTINF:-1 tvg-id="" tvg-name="兰陵公共" tvg-logo="" group-title="06 地方及其他",兰陵公共 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/67ceae61
+#EXTINF:-1 tvg-id="" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="06 地方及其他",TVBS亚洲 [300秒解码通过 · 线路1]
+http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="河东综合" tvg-logo="" group-title="06 地方及其他",河东综合 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/dfe0b8ce
-#EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="" group-title="06 地方及其他",CGTN [300秒解码通过 · 线路2]
-https://english-livebkali.cgtn.com/live/encgtn.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="寿光蔬菜" tvg-logo="" group-title="06 地方及其他",寿光蔬菜 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7ee4fb7a
-#EXTINF:-1 tvg-id="" tvg-name="曹县综合" tvg-logo="" group-title="06 地方及其他",曹县综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cac556da
-#EXTINF:-1 tvg-id="" tvg-name="潍坊高新区" tvg-logo="" group-title="06 地方及其他",潍坊高新区 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d7675104
-#EXTINF:-1 tvg-id="" tvg-name="罗庄综合" tvg-logo="" group-title="06 地方及其他",罗庄综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9e5665d6
-#EXTINF:-1 tvg-id="" tvg-name="商河影视" tvg-logo="" group-title="04 影视",商河影视 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ca481a33
-#EXTINF:-1 tvg-id="" tvg-name="兰陵综合" tvg-logo="" group-title="06 地方及其他",兰陵综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d1b09f87
-#EXTINF:-1 tvg-id="" tvg-name="夏津公共" tvg-logo="" group-title="06 地方及其他",夏津公共 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/16b748d1
-#EXTINF:-1 tvg-id="" tvg-name="莱西生活" tvg-logo="" group-title="06 地方及其他",莱西生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/69941c2d
-#EXTINF:-1 tvg-id="" tvg-name="邛崃电视台" tvg-logo="" group-title="06 地方及其他",邛崃电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/02fd5c4c
-#EXTINF:-1 tvg-id="" tvg-name="河南民生" tvg-logo="" group-title="06 地方及其他",河南民生 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/90bf5b6a
-#EXTINF:-1 tvg-id="" tvg-name="高密党建农科" tvg-logo="" group-title="06 地方及其他",高密党建农科 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c7cf975a
-#EXTINF:-1 tvg-id="" tvg-name="桓台综合" tvg-logo="" group-title="06 地方及其他",桓台综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/390d3cd1
-#EXTINF:-1 tvg-id="" tvg-name="东平综合" tvg-logo="" group-title="06 地方及其他",东平综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/28b48894
-#EXTINF:-1 tvg-id="" tvg-name="青州综合" tvg-logo="" group-title="06 地方及其他",青州综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4b810e8f
-#EXTINF:-1 tvg-id="" tvg-name="青白江电视台" tvg-logo="" group-title="06 地方及其他",青白江电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2d65dc82
-#EXTINF:-1 tvg-id="" tvg-name="德州新闻综合" tvg-logo="" group-title="05 新闻",德州新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5782b7e8
-#EXTINF:-1 tvg-id="" tvg-name="高青影视" tvg-logo="" group-title="04 影视",高青影视 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/10943b81
-#EXTINF:-1 tvg-id="" tvg-name="简阳新闻综合" tvg-logo="" group-title="05 新闻",简阳新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/dffb6870
-#EXTINF:-1 tvg-id="" tvg-name="双流综合" tvg-logo="" group-title="06 地方及其他",双流综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8f856796
-#EXTINF:-1 tvg-id="" tvg-name="猫和老鼠" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/猫和老鼠.png" group-title="06 地方及其他",猫和老鼠 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/11352879
-#EXTINF:-1 tvg-id="" tvg-name="成武综艺" tvg-logo="" group-title="06 地方及其他",成武综艺 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3f09966a
-#EXTINF:-1 tvg-id="" tvg-name="济铁电视台" tvg-logo="" group-title="06 地方及其他",济铁电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/86411f3f
-#EXTINF:-1 tvg-id="" tvg-name="五莲综合" tvg-logo="" group-title="06 地方及其他",五莲综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2fbe2f7c
-#EXTINF:-1 tvg-id="" tvg-name="峄城综合" tvg-logo="" group-title="06 地方及其他",峄城综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1d54289a
-#EXTINF:-1 tvg-id="" tvg-name="临淄新闻综合" tvg-logo="" group-title="05 新闻",临淄新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/158c90e8
-#EXTINF:-1 tvg-id="" tvg-name="潍坊新闻综合" tvg-logo="" group-title="05 新闻",潍坊新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a70e7a4d
-#EXTINF:-1 tvg-id="" tvg-name="AMC音乐" tvg-logo="https://tb.zbds.top/logo/AMC音乐.png" group-title="06 地方及其他",AMC音乐 [300秒解码通过 · 线路1]
-https://AMChls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="庆云综合" tvg-logo="" group-title="06 地方及其他",庆云综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6c472957
-#EXTINF:-1 tvg-id="" tvg-name="东营新闻综合" tvg-logo="" group-title="05 新闻",东营新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e444cd8d
-#EXTINF:-1 tvg-id="" tvg-name="阳谷影视" tvg-logo="" group-title="04 影视",阳谷影视 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/98c95798
-#EXTINF:-1 tvg-id="" tvg-name="奎文电视台" tvg-logo="" group-title="06 地方及其他",奎文电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/80437656
-#EXTINF:-1 tvg-id="" tvg-name="濮阳新闻综合" tvg-logo="" group-title="05 新闻",濮阳新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cdb709cc
-#EXTINF:-1 tvg-id="" tvg-name="鹿鼎记" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="06 地方及其他",鹿鼎记 [300秒解码通过 · 线路1]
-https://live.metshop.top/huya/23650774
-#EXTINF:-1 tvg-id="" tvg-name="国学频道" tvg-logo="" group-title="06 地方及其他",国学频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7c5f45ca
-#EXTINF:-1 tvg-id="" tvg-name="济阳综合" tvg-logo="" group-title="06 地方及其他",济阳综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cd809994
-#EXTINF:-1 tvg-id="" tvg-name="谈判专家" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="06 地方及其他",谈判专家 [300秒解码通过 · 线路1]
-https://live.metshop.top/yy/1382735560
-#EXTINF:-1 tvg-id="" tvg-name="东方卫视4K" tvg-logo="https://tb.zbds.top/logo/东方卫视4K.png" group-title="02 卫视",东方卫视4K [300秒解码通过 · 线路1]
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="河南新闻" tvg-logo="" group-title="05 新闻",河南新闻 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/deeb7064
-#EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="中国国际电视台" tvg-logo="" group-title="01 央视",中国国际电视台 [1080线·300秒解码通过 · 线路2]
-https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三沙卫视.png" group-title="02 卫视",三沙卫视 [300秒解码通过 · 线路1]
-http://107.150.60.122/live/ssws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨影视" tvg-logo="" group-title="04 影视",哈尔滨影视 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5271fc9c
-#EXTINF:-1 tvg-id="" tvg-name="平阴综合" tvg-logo="" group-title="06 地方及其他",平阴综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f856f03e
-#EXTINF:-1 tvg-id="" tvg-name="新泰乡村" tvg-logo="" group-title="06 地方及其他",新泰乡村 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6dc5a046
-#EXTINF:-1 tvg-id="" tvg-name="昌邑综合" tvg-logo="" group-title="06 地方及其他",昌邑综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2911703e
-#EXTINF:-1 tvg-id="" tvg-name="郯城2套" tvg-logo="" group-title="06 地方及其他",郯城2套 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/83f6b8ef
-#EXTINF:-1 tvg-id="" tvg-name="人间卫视" tvg-logo="https://live.zbds.top/logo/人间卫视.png" group-title="02 卫视",人间卫视 [300秒解码通过 · 线路1]
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="临朐新闻综合" tvg-logo="" group-title="05 新闻",临朐新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/009a83d2
-#EXTINF:-1 tvg-id="" tvg-name="梁山综合" tvg-logo="" group-title="06 地方及其他",梁山综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d1099d55
-#EXTINF:-1 tvg-id="" tvg-name="曲阜新闻综合" tvg-logo="" group-title="05 新闻",曲阜新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5e57c6aa
-#EXTINF:-1 tvg-id="" tvg-name="ۺ" tvg-logo="" group-title="06 地方及其他",ۺ [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4b5ba64e
-#EXTINF:-1 tvg-id="" tvg-name="漯河新闻综合" tvg-logo="" group-title="05 新闻",漯河新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/67479529
-#EXTINF:-1 tvg-id="" tvg-name="乐至综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/乐至综合.png" group-title="06 地方及其他",乐至综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f92ba95c
-#EXTINF:-1 tvg-id="" tvg-name="沂水生活" tvg-logo="" group-title="06 地方及其他",沂水生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a932ba29
-#EXTINF:-1 tvg-id="" tvg-name="祁门综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/祁门综合.png" group-title="06 地方及其他",祁门综合 [300秒解码通过 · 线路4]
-http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
-#EXTINF:-1 tvg-id="" tvg-name="云霄综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云霄综合.png" group-title="06 地方及其他",云霄综合 [300秒解码通过 · 线路6]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/347ce7eb
-#EXTINF:-1 tvg-id="" tvg-name="茌平生活" tvg-logo="" group-title="06 地方及其他",茌平生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1b11fefc
-#EXTINF:-1 tvg-id="" tvg-name="阳信新闻综合" tvg-logo="" group-title="05 新闻",阳信新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8c9b6c5e
-#EXTINF:-1 tvg-id="" tvg-name="惠民影视" tvg-logo="" group-title="04 影视",惠民影视 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2e2c0a7b
-#EXTINF:-1 tvg-id="" tvg-name="焦作新闻综合" tvg-logo="" group-title="05 新闻",焦作新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cb1dabc2
-#EXTINF:-1 tvg-id="" tvg-name="许昌新闻综合" tvg-logo="" group-title="05 新闻",许昌新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8bc0b76f
-#EXTINF:-1 tvg-id="" tvg-name="禹城综合" tvg-logo="" group-title="06 地方及其他",禹城综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d8f413cc
-#EXTINF:-1 tvg-id="" tvg-name="威海新闻综合" tvg-logo="" group-title="05 新闻",威海新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e4f6cd71
-#EXTINF:-1 tvg-id="" tvg-name="河南都市" tvg-logo="" group-title="06 地方及其他",河南都市 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1cc55a7a
-#EXTINF:-1 tvg-id="" tvg-name="平度生活服务" tvg-logo="" group-title="06 地方及其他",平度生活服务 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d7e76f0d
-#EXTINF:-1 tvg-id="" tvg-name="东平民生" tvg-logo="" group-title="06 地方及其他",东平民生 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1709f89b
-#EXTINF:-1 tvg-id="" tvg-name="黄岛综合" tvg-logo="" group-title="06 地方及其他",黄岛综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/10178434
-#EXTINF:-1 tvg-id="" tvg-name="武城综艺影视" tvg-logo="" group-title="04 影视",武城综艺影视 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5ee3b246
-#EXTINF:-1 tvg-id="" tvg-name="潍城TV" tvg-logo="" group-title="06 地方及其他",潍城TV [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e7ee5c99
-#EXTINF:-1 tvg-id="" tvg-name="滨城TV" tvg-logo="" group-title="06 地方及其他",滨城TV [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/97d2c05e
-#EXTINF:-1 tvg-id="" tvg-name="无棣综艺" tvg-logo="" group-title="06 地方及其他",无棣综艺 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c209bca8
-#EXTINF:-1 tvg-id="" tvg-name="遵义新闻综合" tvg-logo="" group-title="05 新闻",遵义新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/40300e7a
-#EXTINF:-1 tvg-id="" tvg-name="东阿综艺" tvg-logo="" group-title="06 地方及其他",东阿综艺 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/424498b6
-#EXTINF:-1 tvg-id="" tvg-name="都江堰电视台" tvg-logo="" group-title="06 地方及其他",都江堰电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9c12ce43
-#EXTINF:-1 tvg-id="" tvg-name="沂源综合" tvg-logo="" group-title="06 地方及其他",沂源综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/92681770
+#EXTINF:-1 tvg-id="" tvg-name="CGTN Arabic" tvg-logo="" group-title="06 地方及其他",CGTN Arabic [300秒解码通过 · 线路1]
+https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="眉山丹棱综合" tvg-logo="" group-title="06 地方及其他",眉山丹棱综合 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a2bcb31f
-#EXTINF:-1 tvg-id="" tvg-name="定陶综艺" tvg-logo="" group-title="06 地方及其他",定陶综艺 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3eb7a751
-#EXTINF:-1 tvg-id="" tvg-name="郯城综合" tvg-logo="" group-title="06 地方及其他",郯城综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c3a08afd
-#EXTINF:-1 tvg-id="" tvg-name="沂源生活" tvg-logo="" group-title="06 地方及其他",沂源生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5629eac3
-#EXTINF:-1 tvg-id="" tvg-name="郑州新闻综合" tvg-logo="" group-title="05 新闻",郑州新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3f188ba3
-#EXTINF:-1 tvg-id="" tvg-name="罗庄影视" tvg-logo="" group-title="04 影视",罗庄影视 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/86558316
-#EXTINF:-1 tvg-id="" tvg-name="青川新闻综合" tvg-logo="" group-title="05 新闻",青川新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7fc08c46
-#EXTINF:-1 tvg-id="" tvg-name="东营区新闻综合" tvg-logo="" group-title="05 新闻",东营区新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8d1b2e6f
-#EXTINF:-1 tvg-id="" tvg-name="遂宁蓬溪新闻综合" tvg-logo="" group-title="05 新闻",遂宁蓬溪新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/0552fe2a
-#EXTINF:-1 tvg-id="" tvg-name="福山综合" tvg-logo="" group-title="06 地方及其他",福山综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fa24e496
-#EXTINF:-1 tvg-id="" tvg-name="莱西综合" tvg-logo="" group-title="06 地方及其他",莱西综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/835897c9
-#EXTINF:-1 tvg-id="" tvg-name="阿坝新闻综合" tvg-logo="" group-title="05 新闻",阿坝新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1efe7a9e
-#EXTINF:-1 tvg-id="" tvg-name="商河综合" tvg-logo="" group-title="06 地方及其他",商河综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7995e722
-#EXTINF:-1 tvg-id="" tvg-name="南阳新闻综合" tvg-logo="" group-title="05 新闻",南阳新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/33f02b8c
-#EXTINF:-1 tvg-id="TVBRICSChinese.cn@SD" tvg-name="TV BRICS Chinese" tvg-logo="https://i.imgur.com/896132Z.png" group-title="06 地方及其他",TV BRICS Chinese [1080线·300秒解码通过 · 线路1]
-https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="潍坊生活" tvg-logo="" group-title="06 地方及其他",潍坊生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6bda5237
-#EXTINF:-1 tvg-id="" tvg-name="nbtv" tvg-logo="" group-title="06 地方及其他",nbtv [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d54c02c5
-#EXTINF:-1 tvg-id="" tvg-name="松潘新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/松潘新闻综合.png" group-title="05 新闻",松潘新闻综合 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a5d3bac0
-#EXTINF:-1 tvg-id="" tvg-name="阿坝藏语综合" tvg-logo="" group-title="06 地方及其他",阿坝藏语综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/57d2b35d
-#EXTINF:-1 tvg-id="" tvg-name="河北农民" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北农民.png" group-title="06 地方及其他",河北农民 [300秒解码通过 · 线路1]
-https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
-#EXTINF:-1 tvg-id="" tvg-name="内江资中综合" tvg-logo="" group-title="06 地方及其他",内江资中综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1b650567
-#EXTINF:-1 tvg-id="" tvg-name="金乡综合" tvg-logo="" group-title="06 地方及其他",金乡综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6bb81830
-#EXTINF:-1 tvg-id="" tvg-name="济源新闻综合" tvg-logo="" group-title="05 新闻",济源新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d68dfa19
-#EXTINF:-1 tvg-id="" tvg-name="公共新闻频道" tvg-logo="" group-title="05 新闻",公共新闻频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ee89a7ca
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨影视" tvg-logo="" group-title="04 影视",哈尔滨影视 [300秒解码通过 · 线路4]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6cbaeb44
-#EXTINF:-1 tvg-id="" tvg-name="乐陵城市生活" tvg-logo="" group-title="06 地方及其他",乐陵城市生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/56abf236
-#EXTINF:-1 tvg-id="" tvg-name="黄岛生活" tvg-logo="" group-title="06 地方及其他",黄岛生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5ca343b5
-#EXTINF:-1 tvg-id="" tvg-name="福建新闻" tvg-logo="" group-title="05 新闻",福建新闻 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9cb9dbc6
-#EXTINF:-1 tvg-id="" tvg-name="鹤壁新闻综合" tvg-logo="" group-title="05 新闻",鹤壁新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/599d5c58
-#EXTINF:-1 tvg-id="" tvg-name="成都影视频道" tvg-logo="" group-title="04 影视",成都影视频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ec0d1a51
-#EXTINF:-1 tvg-id="" tvg-name="莱阳民生综艺" tvg-logo="" group-title="06 地方及其他",莱阳民生综艺 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c973ef2b
-#EXTINF:-1 tvg-id="" tvg-name="潍坊影视综艺" tvg-logo="" group-title="04 影视",潍坊影视综艺 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/87c27aab
-#EXTINF:-1 tvg-id="" tvg-name="平顶山新闻综合" tvg-logo="" group-title="05 新闻",平顶山新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b3aba046
-#EXTINF:-1 tvg-id="" tvg-name="平原综合" tvg-logo="" group-title="06 地方及其他",平原综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/14b1ee11
-#EXTINF:-1 tvg-id="" tvg-name="邹平综合" tvg-logo="" group-title="06 地方及其他",邹平综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4f95351a
-#EXTINF:-1 tvg-id="" tvg-name="无棣综合" tvg-logo="" group-title="06 地方及其他",无棣综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f71f1918
-#EXTINF:-1 tvg-id="" tvg-name="平邑综合" tvg-logo="" group-title="06 地方及其他",平邑综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ee227de5
-#EXTINF:-1 tvg-id="" tvg-name="招远综合" tvg-logo="" group-title="06 地方及其他",招远综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/41f84f5b
-#EXTINF:-1 tvg-id="" tvg-name="祁门综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/祁门综合.png" group-title="06 地方及其他",祁门综合 [300秒解码通过 · 线路1]
-https://zbbf2.ahbztv.com/live/416.m3u8?zanhd
-#EXTINF:-1 tvg-id="" tvg-name="乐陵新闻综合" tvg-logo="" group-title="05 新闻",乐陵新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ddc58851
-#EXTINF:-1 tvg-id="" tvg-name="博山新闻" tvg-logo="" group-title="05 新闻",博山新闻 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/597216b6
-#EXTINF:-1 tvg-id="" tvg-name="惠民综合" tvg-logo="" group-title="06 地方及其他",惠民综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/70a2629b
-#EXTINF:-1 tvg-id="" tvg-name="新乡新闻综合" tvg-logo="" group-title="05 新闻",新乡新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/41289d07
-#EXTINF:-1 tvg-id="" tvg-name="沂南综合" tvg-logo="" group-title="06 地方及其他",沂南综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6fba8d30
-#EXTINF:-1 tvg-id="" tvg-name="泰州新闻综合" tvg-logo="" group-title="05 新闻",泰州新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e1280d86
-#EXTINF:-1 tvg-id="" tvg-name="嘉祥生活" tvg-logo="" group-title="06 地方及其他",嘉祥生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9170d905
-#EXTINF:-1 tvg-id="" tvg-name="乳山综合" tvg-logo="" group-title="06 地方及其他",乳山综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/71b2ef2b
-#EXTINF:-1 tvg-id="" tvg-name="昌黎综合" tvg-logo="https://tb.zbds.top/logo/昌黎综合.png" group-title="06 地方及其他",昌黎综合 [300秒解码通过 · 线路1]
-https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-id="ShuozhouNewsComprehensiveChannel.cn@SD" tvg-name="Shuozhou News Comprehensive Channel" tvg-logo="https://i.imgur.com/phBafNp.png" group-title="05 新闻",Shuozhou News Comprehensive Channel [1080线·300秒解码通过 · 线路1]
-rtmp://124.167.237.85:9935/live/xwzh2_sb
-#EXTINF:-1 tvg-id="" tvg-name="江苏教育" tvg-logo="" group-title="06 地方及其他",江苏教育 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/04f298de
-#EXTINF:-1 tvg-id="" tvg-name="禹城综艺" tvg-logo="" group-title="06 地方及其他",禹城综艺 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4892c898
-#EXTINF:-1 tvg-id="" tvg-name="广饶综合" tvg-logo="" group-title="06 地方及其他",广饶综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/0c224529
-#EXTINF:-1 tvg-id="" tvg-name="陕西新闻资讯频道" tvg-logo="" group-title="05 新闻",陕西新闻资讯频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8b5b5261
-#EXTINF:-1 tvg-id="" tvg-name="成都蓉城先锋" tvg-logo="" group-title="06 地方及其他",成都蓉城先锋 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/74cf19c5
-#EXTINF:-1 tvg-id="" tvg-name="荣成综合" tvg-logo="" group-title="06 地方及其他",荣成综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1724b9b1
-#EXTINF:-1 tvg-id="" tvg-name="鱼台生活" tvg-logo="" group-title="06 地方及其他",鱼台生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/aae3c194
-#EXTINF:-1 tvg-id="" tvg-name="莘县综合" tvg-logo="" group-title="06 地方及其他",莘县综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/27ecdf6b
-#EXTINF:-1 tvg-id="" tvg-name="珲春新闻" tvg-logo="https://tb.zbds.top/logo/珲春新闻.png" group-title="05 新闻",珲春新闻 [300秒解码通过 · 线路2]
-http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-id="" tvg-name="陕西秦腔频道" tvg-logo="" group-title="06 地方及其他",陕西秦腔频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7a4a2982
-#EXTINF:-1 tvg-id="" tvg-name="吉林影视频道" tvg-logo="" group-title="04 影视",吉林影视频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/df85bf51
-#EXTINF:-1 tvg-id="" tvg-name="薛城新闻综合" tvg-logo="" group-title="05 新闻",薛城新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c7900fc5
-#EXTINF:-1 tvg-id="" tvg-name="武侯电视台" tvg-logo="" group-title="06 地方及其他",武侯电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7d2e764d
-#EXTINF:-1 tvg-id="" tvg-name="莱州综合" tvg-logo="" group-title="06 地方及其他",莱州综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/accf90d4
-#EXTINF:-1 tvg-id="" tvg-name="东昌综合" tvg-logo="" group-title="06 地方及其他",东昌综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3714368a
-#EXTINF:-1 tvg-id="" tvg-name="海南广播电视总台少儿频道" tvg-logo="" group-title="06 地方及其他",海南广播电视总台少儿频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/24592f5a
-#EXTINF:-1 tvg-id="" tvg-name="高青综合" tvg-logo="" group-title="06 地方及其他",高青综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/771a308b
-#EXTINF:-1 tvg-id="" tvg-name="张店1" tvg-logo="" group-title="06 地方及其他",张店1 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/719ebd9b
-#EXTINF:-1 tvg-id="" tvg-name="任城新闻综合" tvg-logo="" group-title="05 新闻",任城新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/69e8d785
-#EXTINF:-1 tvg-id="" tvg-name="博山图文" tvg-logo="" group-title="06 地方及其他",博山图文 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/547c38de
-#EXTINF:-1 tvg-id="" tvg-name="CGTN Documentary" tvg-logo="" group-title="06 地方及其他",CGTN Documentary [300秒解码通过 · 线路1]
-https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="滦平新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/滦平新闻.png" group-title="05 新闻",滦平新闻 [300秒解码通过 · 线路1]
-https://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="优漫卡通频道" tvg-logo="" group-title="06 地方及其他",优漫卡通频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e03e1c99
-#EXTINF:-1 tvg-id="" tvg-name="安庆经济生活" tvg-logo="" group-title="06 地方及其他",安庆经济生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b2b41b69
-#EXTINF:-1 tvg-id="" tvg-name="兖州生活" tvg-logo="" group-title="06 地方及其他",兖州生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9df14b5b
-#EXTINF:-1 tvg-id="" tvg-name="陕西银龄频道" tvg-logo="" group-title="06 地方及其他",陕西银龄频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6f4e780b
-#EXTINF:-1 tvg-id="" tvg-name="平泉综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/平泉综合.png" group-title="06 地方及其他",平泉综合 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ef3cf830
-#EXTINF:-1 tvg-id="" tvg-name="河北农民" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北农民.png" group-title="06 地方及其他",河北农民 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/59e2ab81
-#EXTINF:-1 tvg-id="" tvg-name="宜兴新闻综合" tvg-logo="" group-title="05 新闻",宜兴新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/30028213
-#EXTINF:-1 tvg-id="" tvg-name="三门峡新闻综合" tvg-logo="" group-title="05 新闻",三门峡新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/48d4810e
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="https://tb.zbds.top/logo/哈尔滨生活.png" group-title="06 地方及其他",哈尔滨生活 [300秒解码通过 · 线路5]
+http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
 #EXTINF:-1 tvg-id="" tvg-name="沂水综合" tvg-logo="" group-title="06 地方及其他",沂水综合 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/06733966
-#EXTINF:-1 tvg-id="" tvg-name="成武综合" tvg-logo="" group-title="06 地方及其他",成武综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7ccc5dba
-#EXTINF:-1 tvg-id="" tvg-name="临沭综合" tvg-logo="" group-title="06 地方及其他",临沭综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/15f32044
-#EXTINF:-1 tvg-id="" tvg-name="南京新闻综合频道" tvg-logo="" group-title="05 新闻",南京新闻综合频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/976ff10d
-#EXTINF:-1 tvg-id="" tvg-name="海南广播电视总台自贸频道" tvg-logo="" group-title="06 地方及其他",海南广播电视总台自贸频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9eb656a3
-#EXTINF:-1 tvg-id="" tvg-name="成都经济频道" tvg-logo="" group-title="06 地方及其他",成都经济频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e72598b5
-#EXTINF:-1 tvg-id="" tvg-name="邢台综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/邢台综合.png" group-title="06 地方及其他",邢台综合 [300秒解码通过 · 线路3]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7d6ea4e0
-#EXTINF:-1 tvg-id="" tvg-name="津南一套" tvg-logo="https://livecdn.zbds.org/logo/津南一套.png" group-title="06 地方及其他",津南一套 [300秒解码通过 · 线路2]
-http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
-#EXTINF:-1 tvg-id="" tvg-name="岱岳TV" tvg-logo="" group-title="06 地方及其他",岱岳TV [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/51c2ea1f
-#EXTINF:-1 tvg-id="" tvg-name="江苏综艺频道" tvg-logo="" group-title="06 地方及其他",江苏综艺频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a39511f2
-#EXTINF:-1 tvg-id="" tvg-name="崇州电视1套" tvg-logo="" group-title="06 地方及其他",崇州电视1套 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e770019e
-#EXTINF:-1 tvg-id="" tvg-name="蒲江电视台" tvg-logo="" group-title="06 地方及其他",蒲江电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a969421c
-#EXTINF:-1 tvg-id="" tvg-name="周村生活" tvg-logo="" group-title="06 地方及其他",周村生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d131b900
-#EXTINF:-1 tvg-id="" tvg-name="龙口综合" tvg-logo="" group-title="06 地方及其他",龙口综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2fee3d30
-#EXTINF:-1 tvg-id="" tvg-name="江苏影视频道" tvg-logo="" group-title="04 影视",江苏影视频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cb40d823
-#EXTINF:-1 tvg-id="" tvg-name="滕州综合" tvg-logo="" group-title="06 地方及其他",滕州综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cc89fd75
-#EXTINF:-1 tvg-id="" tvg-name="陕西都市青春频道" tvg-logo="" group-title="06 地方及其他",陕西都市青春频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/92f0d838
-#EXTINF:-1 tvg-id="" tvg-name="威海环翠综合" tvg-logo="" group-title="06 地方及其他",威海环翠综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/61731fdc
-#EXTINF:-1 tvg-id="" tvg-name="长清新闻" tvg-logo="" group-title="05 新闻",长清新闻 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/787e407b
-#EXTINF:-1 tvg-id="" tvg-name="利津综合" tvg-logo="" group-title="06 地方及其他",利津综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2c899197
-#EXTINF:-1 tvg-id="" tvg-name="宁阳2套" tvg-logo="" group-title="06 地方及其他",宁阳2套 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/81167d95
-#EXTINF:-1 tvg-id="" tvg-name="吉林乡村频道" tvg-logo="" group-title="06 地方及其他",吉林乡村频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/934c0e89
-#EXTINF:-1 tvg-id="" tvg-name="灌篮高手" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/灌篮高手.png" group-title="06 地方及其他",灌篮高手 [300秒解码通过 · 线路1]
-https://live.metshop.top/yy/1382735626
-#EXTINF:-1 tvg-id="" tvg-name="邯郸新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/邯郸新闻.png" group-title="05 新闻",邯郸新闻 [300秒解码通过 · 线路1]
-https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="齐河综合" tvg-logo="" group-title="06 地方及其他",齐河综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c6a45253
-#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-name="Harbin Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="05 新闻",Harbin Comprehensive News Channel [480线·300秒解码通过 · 线路1]
-https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
-#EXTINF:-1 tvg-id="" tvg-name="南京教科频道" tvg-logo="" group-title="06 地方及其他",南京教科频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/620516f0
-#EXTINF:-1 tvg-id="" tvg-name="德阳广汉综合" tvg-logo="" group-title="06 地方及其他",德阳广汉综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9a8ebe0c
-#EXTINF:-1 tvg-id="" tvg-name="海南广播电视总台文旅频道" tvg-logo="" group-title="06 地方及其他",海南广播电视总台文旅频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6bbc1080
-#EXTINF:-1 tvg-id="" tvg-name="文登TV2" tvg-logo="" group-title="06 地方及其他",文登TV2 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c17b5eb2
-#EXTINF:-1 tvg-id="" tvg-name="连云港新闻综合" tvg-logo="" group-title="05 新闻",连云港新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ea2e8c28
-#EXTINF:-1 tvg-id="" tvg-name="蓬莱综合" tvg-logo="" group-title="06 地方及其他",蓬莱综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/0e6071e2
-#EXTINF:-1 tvg-id="BeautifulLifeTV.tw@SD" tvg-name="Beautiful Life TV" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="10 台湾",Beautiful Life TV [720线·300秒解码通过 · 线路1]
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN 纪录频道" tvg-logo="" group-title="01 央视",CGTN 纪录频道 [1080线·300秒解码通过 · 线路2]
-https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="南宫电视一套" tvg-logo="" group-title="06 地方及其他",南宫电视一套 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7a76ab47
-#EXTINF:-1 tvg-id="" tvg-name="淮安新闻综合" tvg-logo="" group-title="05 新闻",淮安新闻综合 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f350fa08
-#EXTINF:-1 tvg-id="" tvg-name="滨州新闻综合" tvg-logo="" group-title="05 新闻",滨州新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7e15abb6
-#EXTINF:-1 tvg-id="" tvg-name="吉林生活频道" tvg-logo="" group-title="06 地方及其他",吉林生活频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cafd5b51
-#EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-name="CCTV-4 中文国际欧洲" tvg-logo="" group-title="01 央视",CCTV-4 中文国际欧洲 [720线·300秒解码通过 · 线路1]
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="泗水文化生活" tvg-logo="" group-title="06 地方及其他",泗水文化生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b0ae921d
 #EXTINF:-1 tvg-id="" tvg-name="宁津综合" tvg-logo="" group-title="06 地方及其他",宁津综合 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/acaf33a7
-#EXTINF:-1 tvg-id="" tvg-name="莱阳综合" tvg-logo="" group-title="06 地方及其他",莱阳综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a88aa54b
-#EXTINF:-1 tvg-id="" tvg-name="定陶综合频道" tvg-logo="" group-title="06 地方及其他",定陶综合频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8c9d8c23
-#EXTINF:-1 tvg-id="" tvg-name="徐州新闻综合" tvg-logo="" group-title="05 新闻",徐州新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a8390e03
-#EXTINF:-1 tvg-id="" tvg-name="寿光综合" tvg-logo="" group-title="06 地方及其他",寿光综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5b2e56e1
-#EXTINF:-1 tvg-id="" tvg-name="郓城新闻" tvg-logo="" group-title="05 新闻",郓城新闻 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c0f44064
-#EXTINF:-1 tvg-id="" tvg-name="滨州民生" tvg-logo="" group-title="06 地方及其他",滨州民生 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7ec9b2d3
+#EXTINF:-1 tvg-id="" tvg-name="平阴综合" tvg-logo="" group-title="06 地方及其他",平阴综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f856f03e
+#EXTINF:-1 tvg-id="" tvg-name="莱西生活" tvg-logo="" group-title="06 地方及其他",莱西生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/69941c2d
+#EXTINF:-1 tvg-id="" tvg-name="平原综合" tvg-logo="" group-title="06 地方及其他",平原综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/14b1ee11
+#EXTINF:-1 tvg-id="" tvg-name="莱州综合" tvg-logo="" group-title="06 地方及其他",莱州综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/accf90d4
+#EXTINF:-1 tvg-id="" tvg-name="平度生活服务" tvg-logo="" group-title="06 地方及其他",平度生活服务 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d7e76f0d
+#EXTINF:-1 tvg-id="" tvg-name="汶上综合" tvg-logo="" group-title="06 地方及其他",汶上综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9f84408d
+#EXTINF:-1 tvg-id="" tvg-name="东昌综合" tvg-logo="" group-title="06 地方及其他",东昌综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3714368a
+#EXTINF:-1 tvg-id="" tvg-name="泗水文化生活" tvg-logo="" group-title="06 地方及其他",泗水文化生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b0ae921d
+#EXTINF:-1 tvg-id="" tvg-name="鱼台生活" tvg-logo="" group-title="06 地方及其他",鱼台生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/aae3c194
+#EXTINF:-1 tvg-id="" tvg-name="博山新闻" tvg-logo="" group-title="05 新闻",博山新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/597216b6
+#EXTINF:-1 tvg-id="" tvg-name="龙口综合" tvg-logo="" group-title="06 地方及其他",龙口综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2fee3d30
+#EXTINF:-1 tvg-id="" tvg-name="无棣综艺" tvg-logo="" group-title="06 地方及其他",无棣综艺 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c209bca8
+#EXTINF:-1 tvg-id="" tvg-name="禹城综合" tvg-logo="" group-title="06 地方及其他",禹城综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d8f413cc
+#EXTINF:-1 tvg-id="" tvg-name="东营区新闻综合" tvg-logo="" group-title="05 新闻",东营区新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8d1b2e6f
+#EXTINF:-1 tvg-id="" tvg-name="商河综合" tvg-logo="" group-title="06 地方及其他",商河综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7995e722
+#EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="" group-title="06 地方及其他",CGTN [300秒解码通过 · 线路1]
+https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="乐至综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/乐至综合.png" group-title="06 地方及其他",乐至综合 [300秒解码通过 · 线路2]
+http://175.155.106.72:89/live1/live1.m3u8?zsicd
+#EXTINF:-1 tvg-id="" tvg-name="沂南综合" tvg-logo="" group-title="06 地方及其他",沂南综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6fba8d30
+#EXTINF:-1 tvg-id="" tvg-name="成武综合" tvg-logo="" group-title="06 地方及其他",成武综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7ccc5dba
+#EXTINF:-1 tvg-id="" tvg-name="安阳新闻综合" tvg-logo="" group-title="05 新闻",安阳新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/bdbd9da1
+#EXTINF:-1 tvg-id="" tvg-name="武城综合" tvg-logo="" group-title="06 地方及其他",武城综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e19bd5ac
+#EXTINF:-1 tvg-id="" tvg-name="庆云综合" tvg-logo="" group-title="06 地方及其他",庆云综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6c472957
+#EXTINF:-1 tvg-id="" tvg-name="阳谷影视" tvg-logo="" group-title="04 影视",阳谷影视 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/98c95798
+#EXTINF:-1 tvg-id="" tvg-name="高密党建农科" tvg-logo="" group-title="06 地方及其他",高密党建农科 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c7cf975a
+#EXTINF:-1 tvg-id="" tvg-name="青川新闻综合" tvg-logo="" group-title="05 新闻",青川新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7fc08c46
+#EXTINF:-1 tvg-id="" tvg-name="河南都市" tvg-logo="" group-title="06 地方及其他",河南都市 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1cc55a7a
+#EXTINF:-1 tvg-id="" tvg-name="荣成综合" tvg-logo="" group-title="06 地方及其他",荣成综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1724b9b1
+#EXTINF:-1 tvg-id="" tvg-name="阳谷综合" tvg-logo="" group-title="06 地方及其他",阳谷综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/84cb825d
+#EXTINF:-1 tvg-id="" tvg-name="AMC音乐" tvg-logo="https://tb.zbds.top/logo/AMC音乐.png" group-title="06 地方及其他",AMC音乐 [300秒解码通过 · 线路1]
+https://AMChls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="周村新闻" tvg-logo="" group-title="05 新闻",周村新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2c1d82a4
+#EXTINF:-1 tvg-id="" tvg-name="成都蓉城先锋" tvg-logo="" group-title="06 地方及其他",成都蓉城先锋 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/74cf19c5
+#EXTINF:-1 tvg-id="" tvg-name="成都经济频道" tvg-logo="" group-title="06 地方及其他",成都经济频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e72598b5
+#EXTINF:-1 tvg-id="" tvg-name="阳信新闻综合" tvg-logo="" group-title="05 新闻",阳信新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8c9b6c5e
+#EXTINF:-1 tvg-id="" tvg-name="潍城TV" tvg-logo="" group-title="06 地方及其他",潍城TV [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e7ee5c99
+#EXTINF:-1 tvg-id="" tvg-name="张店1" tvg-logo="" group-title="06 地方及其他",张店1 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/719ebd9b
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨影视" tvg-logo="https://tb.zbds.top/logo/哈尔滨影视.png" group-title="04 影视",哈尔滨影视 [300秒解码通过 · 线路5]
+http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻综合" tvg-logo="https://tb.zbds.top/logo/哈尔滨新闻综合.png" group-title="05 新闻",哈尔滨新闻综合 [300秒解码通过 · 线路4]
+http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
+#EXTINF:-1 tvg-id="" tvg-name="五莲文化旅游" tvg-logo="" group-title="06 地方及其他",五莲文化旅游 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/03c80e21
+#EXTINF:-1 tvg-id="" tvg-name="博山图文" tvg-logo="" group-title="06 地方及其他",博山图文 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/547c38de
+#EXTINF:-1 tvg-id="" tvg-name="亳州农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/亳州农村.png" group-title="06 地方及其他",亳州农村 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/62217157
+#EXTINF:-1 tvg-id="" tvg-name="济铁电视台" tvg-logo="" group-title="06 地方及其他",济铁电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/86411f3f
+#EXTINF:-1 tvg-id="" tvg-name="茌平综合" tvg-logo="" group-title="06 地方及其他",茌平综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1fca52c5
+#EXTINF:-1 tvg-id="" tvg-name="濮阳新闻综合" tvg-logo="" group-title="05 新闻",濮阳新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cdb709cc
+#EXTINF:-1 tvg-id="" tvg-name="长清新闻" tvg-logo="" group-title="05 新闻",长清新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/787e407b
+#EXTINF:-1 tvg-id="" tvg-name="成武综艺" tvg-logo="" group-title="06 地方及其他",成武综艺 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3f09966a
+#EXTINF:-1 tvg-id="" tvg-name="金乡综合" tvg-logo="" group-title="06 地方及其他",金乡综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6bb81830
+#EXTINF:-1 tvg-id="" tvg-name="东明新闻综合" tvg-logo="" group-title="05 新闻",东明新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2f8138b0
+#EXTINF:-1 tvg-id="" tvg-name="威海新闻综合" tvg-logo="" group-title="05 新闻",威海新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e4f6cd71
+#EXTINF:-1 tvg-id="" tvg-name="鹤壁新闻综合" tvg-logo="" group-title="05 新闻",鹤壁新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/599d5c58
+#EXTINF:-1 tvg-id="" tvg-name="潍坊生活" tvg-logo="" group-title="06 地方及其他",潍坊生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6bda5237
+#EXTINF:-1 tvg-id="" tvg-name="嘉祥生活" tvg-logo="" group-title="06 地方及其他",嘉祥生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9170d905
+#EXTINF:-1 tvg-id="" tvg-name="东平民生" tvg-logo="" group-title="06 地方及其他",东平民生 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1709f89b
+#EXTINF:-1 tvg-id="" tvg-name="平邑综合" tvg-logo="" group-title="06 地方及其他",平邑综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ee227de5
+#EXTINF:-1 tvg-id="" tvg-name="三门峡新闻综合" tvg-logo="" group-title="05 新闻",三门峡新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/48d4810e
 #EXTINF:-1 tvg-id="" tvg-name="泗水新闻综合" tvg-logo="" group-title="05 新闻",泗水新闻综合 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/be95f190
+#EXTINF:-1 tvg-id="" tvg-name="文登TV2" tvg-logo="" group-title="06 地方及其他",文登TV2 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c17b5eb2
+#EXTINF:-1 tvg-id="" tvg-name="乐陵城市生活" tvg-logo="" group-title="06 地方及其他",乐陵城市生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/56abf236
+#EXTINF:-1 tvg-id="" tvg-name="定陶新闻" tvg-logo="" group-title="05 新闻",定陶新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8306201c
+#EXTINF:-1 tvg-id="" tvg-name="济源新闻综合" tvg-logo="" group-title="05 新闻",济源新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d68dfa19
+#EXTINF:-1 tvg-id="" tvg-name="简阳新闻综合" tvg-logo="" group-title="05 新闻",简阳新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/dffb6870
+#EXTINF:-1 tvg-id="" tvg-name="乳山生活" tvg-logo="" group-title="06 地方及其他",乳山生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4b0c87d1
+#EXTINF:-1 tvg-id="" tvg-name="莱西综合" tvg-logo="" group-title="06 地方及其他",莱西综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/835897c9
+#EXTINF:-1 tvg-id="" tvg-name="ۺ" tvg-logo="" group-title="06 地方及其他",ۺ [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4b5ba64e
+#EXTINF:-1 tvg-id="" tvg-name="蓬莱综合" tvg-logo="" group-title="06 地方及其他",蓬莱综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/0e6071e2
+#EXTINF:-1 tvg-id="" tvg-name="邹平综合" tvg-logo="" group-title="06 地方及其他",邹平综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4f95351a
+#EXTINF:-1 tvg-id="" tvg-name="兰陵公共" tvg-logo="" group-title="06 地方及其他",兰陵公共 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/67ceae61
+#EXTINF:-1 tvg-id="" tvg-name="德州新闻综合" tvg-logo="" group-title="05 新闻",德州新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5782b7e8
+#EXTINF:-1 tvg-id="" tvg-name="曹县综合" tvg-logo="" group-title="06 地方及其他",曹县综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cac556da
+#EXTINF:-1 tvg-id="" tvg-name="河南新闻" tvg-logo="" group-title="05 新闻",河南新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/deeb7064
+#EXTINF:-1 tvg-id="" tvg-name="威海环翠综合" tvg-logo="" group-title="06 地方及其他",威海环翠综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/61731fdc
+#EXTINF:-1 tvg-id="" tvg-name="莘县综合" tvg-logo="" group-title="06 地方及其他",莘县综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/27ecdf6b
+#EXTINF:-1 tvg-id="" tvg-name="招远综合" tvg-logo="" group-title="06 地方及其他",招远综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/41f84f5b
+#EXTINF:-1 tvg-id="" tvg-name="奎文电视台" tvg-logo="" group-title="06 地方及其他",奎文电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/80437656
+#EXTINF:-1 tvg-id="" tvg-name="郓城新闻" tvg-logo="" group-title="05 新闻",郓城新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c0f44064
+#EXTINF:-1 tvg-id="" tvg-name="潍坊高新区" tvg-logo="" group-title="06 地方及其他",潍坊高新区 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d7675104
+#EXTINF:-1 tvg-id="" tvg-name="云霄综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云霄综合.png" group-title="06 地方及其他",云霄综合 [300秒解码通过 · 线路6]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/347ce7eb
+#EXTINF:-1 tvg-id="" tvg-name="兰陵综合" tvg-logo="" group-title="06 地方及其他",兰陵综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d1b09f87
+#EXTINF:-1 tvg-id="" tvg-name="临朐新闻综合" tvg-logo="" group-title="05 新闻",临朐新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/009a83d2
+#EXTINF:-1 tvg-id="" tvg-name="福山综合" tvg-logo="" group-title="06 地方及其他",福山综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fa24e496
+#EXTINF:-1 tvg-id="" tvg-name="东营新闻综合" tvg-logo="" group-title="05 新闻",东营新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e444cd8d
+#EXTINF:-1 tvg-id="" tvg-name="乳山综合" tvg-logo="" group-title="06 地方及其他",乳山综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/71b2ef2b
+#EXTINF:-1 tvg-id="" tvg-name="郯城2套" tvg-logo="" group-title="06 地方及其他",郯城2套 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/83f6b8ef
+#EXTINF:-1 tvg-id="" tvg-name="无棣综合" tvg-logo="" group-title="06 地方及其他",无棣综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f71f1918
+#EXTINF:-1 tvg-id="" tvg-name="东平综合" tvg-logo="" group-title="06 地方及其他",东平综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/28b48894
+#EXTINF:-1 tvg-id="SipingTV.cn@SD" tvg-name="Siping TV" tvg-logo="https://www.tvchinese.net/uploads/tv/sptv1.jpg" group-title="06 地方及其他",Siping TV [576线·300秒解码通过 · 线路1]
+http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
+#EXTINF:-1 tvg-id="" tvg-name="公共新闻频道" tvg-logo="" group-title="05 新闻",公共新闻频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ee89a7ca
+#EXTINF:-1 tvg-id="" tvg-name="阿坝新闻综合" tvg-logo="" group-title="05 新闻",阿坝新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1efe7a9e
+#EXTINF:-1 tvg-id="" tvg-name="阿坝藏语综合" tvg-logo="" group-title="06 地方及其他",阿坝藏语综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/57d2b35d
+#EXTINF:-1 tvg-id="" tvg-name="郑州新闻综合" tvg-logo="" group-title="05 新闻",郑州新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3f188ba3
+#EXTINF:-1 tvg-id="" tvg-name="潍坊科教文旅" tvg-logo="" group-title="06 地方及其他",潍坊科教文旅 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e2f27940
+#EXTINF:-1 tvg-id="" tvg-name="昌黎综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/昌黎综合.png" group-title="06 地方及其他",昌黎综合 [300秒解码通过 · 线路3]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4a304702
+#EXTINF:-1 tvg-id="" tvg-name="沂源综合" tvg-logo="" group-title="06 地方及其他",沂源综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/92681770
+#EXTINF:-1 tvg-id="" tvg-name="CGTN Documentary" tvg-logo="" group-title="06 地方及其他",CGTN Documentary [300秒解码通过 · 线路1]
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="锦江电视" tvg-logo="" group-title="06 地方及其他",锦江电视 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/52ff1970
+#EXTINF:-1 tvg-id="" tvg-name="焦作新闻综合" tvg-logo="" group-title="05 新闻",焦作新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cb1dabc2
+#EXTINF:-1 tvg-id="" tvg-name="江苏城市频道" tvg-logo="" group-title="06 地方及其他",江苏城市频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f97e3517
+#EXTINF:-1 tvg-id="" tvg-name="灌篮高手" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/灌篮高手.png" group-title="06 地方及其他",灌篮高手 [300秒解码通过 · 线路1]
+https://live.metshop.top/yy/1382735626
+#EXTINF:-1 tvg-id="" tvg-name="五莲综合" tvg-logo="" group-title="06 地方及其他",五莲综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2fbe2f7c
+#EXTINF:-1 tvg-id="" tvg-name="鄂尔多斯影像" tvg-logo="" group-title="06 地方及其他",鄂尔多斯影像 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2f3f3acf
+#EXTINF:-1 tvg-id="" tvg-name="南京新闻综合频道" tvg-logo="" group-title="05 新闻",南京新闻综合频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/976ff10d
+#EXTINF:-1 tvg-id="" tvg-name="海南广播电视总台文旅频道" tvg-logo="" group-title="06 地方及其他",海南广播电视总台文旅频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6bbc1080
+#EXTINF:-1 tvg-id="" tvg-name="郯城综合" tvg-logo="" group-title="06 地方及其他",郯城综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c3a08afd
+#EXTINF:-1 tvg-id="" tvg-name="罗庄综合" tvg-logo="" group-title="06 地方及其他",罗庄综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9e5665d6
+#EXTINF:-1 tvg-id="" tvg-name="宁阳综合" tvg-logo="" group-title="06 地方及其他",宁阳综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/dc569591
+#EXTINF:-1 tvg-id="" tvg-name="人间卫视" tvg-logo="https://live.zbds.top/logo/人间卫视.png" group-title="02 卫视",人间卫视 [300秒解码通过 · 线路1]
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="内江资中综合" tvg-logo="" group-title="06 地方及其他",内江资中综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1b650567
+#EXTINF:-1 tvg-id="" tvg-name="禹城综艺" tvg-logo="" group-title="06 地方及其他",禹城综艺 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4892c898
+#EXTINF:-1 tvg-id="" tvg-name="谈判专家" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="06 地方及其他",谈判专家 [300秒解码通过 · 线路1]
+https://live.metshop.top/yy/1382735560
+#EXTINF:-1 tvg-id="" tvg-name="龙口生活" tvg-logo="" group-title="06 地方及其他",龙口生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b6670b2f
+#EXTINF:-1 tvg-id="" tvg-name="桓台综合" tvg-logo="" group-title="06 地方及其他",桓台综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/390d3cd1
+#EXTINF:-1 tvg-id="" tvg-name="驻马店新闻综合" tvg-logo="" group-title="05 新闻",驻马店新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fc0a534e
+#EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="" group-title="06 地方及其他",CGTN [300秒解码通过 · 线路2]
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="新乡新闻综合" tvg-logo="" group-title="05 新闻",新乡新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/41289d07
+#EXTINF:-1 tvg-id="" tvg-name="沂水生活" tvg-logo="" group-title="06 地方及其他",沂水生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a932ba29
+#EXTINF:-1 tvg-id="" tvg-name="昌黎综合" tvg-logo="https://tb.zbds.top/logo/昌黎综合.png" group-title="06 地方及其他",昌黎综合 [300秒解码通过 · 线路1]
+https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="晋城新闻" tvg-logo="" group-title="05 新闻",晋城新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9ebd6e97
+#EXTINF:-1 tvg-id="" tvg-name="宁阳2套" tvg-logo="" group-title="06 地方及其他",宁阳2套 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/81167d95
+#EXTINF:-1 tvg-id="" tvg-name="长岛TV" tvg-logo="" group-title="06 地方及其他",长岛TV [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ec15b779
+#EXTINF:-1 tvg-id="" tvg-name="陕西银龄频道" tvg-logo="" group-title="06 地方及其他",陕西银龄频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6f4e780b
+#EXTINF:-1 tvg-id="" tvg-name="兖州生活" tvg-logo="" group-title="06 地方及其他",兖州生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9df14b5b
+#EXTINF:-1 tvg-id="" tvg-name="莱阳综合" tvg-logo="" group-title="06 地方及其他",莱阳综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a88aa54b
+#EXTINF:-1 tvg-id="" tvg-name="绵阳梓潼综合" tvg-logo="" group-title="06 地方及其他",绵阳梓潼综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/50f94aa6
+#EXTINF:-1 tvg-id="TVBRICSChinese.cn@SD" tvg-name="TV BRICS Chinese" tvg-logo="https://i.imgur.com/896132Z.png" group-title="06 地方及其他",TV BRICS Chinese [1080线·300秒解码通过 · 线路1]
+https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="吉林生活频道" tvg-logo="" group-title="06 地方及其他",吉林生活频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cafd5b51
+#EXTINF:-1 tvg-id="" tvg-name="凉山甘洛综合" tvg-logo="" group-title="06 地方及其他",凉山甘洛综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7d247cb3
+#EXTINF:-1 tvg-id="" tvg-name="恩施文旅" tvg-logo="" group-title="06 地方及其他",恩施文旅 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/230f9a4f
+#EXTINF:-1 tvg-id="" tvg-name="南阳新闻综合" tvg-logo="" group-title="05 新闻",南阳新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/33f02b8c
+#EXTINF:-1 tvg-id="" tvg-name="滨城TV" tvg-logo="" group-title="06 地方及其他",滨城TV [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/97d2c05e
+#EXTINF:-1 tvg-id="" tvg-name="利津文化生活" tvg-logo="" group-title="06 地方及其他",利津文化生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c7c644dc
+#EXTINF:-1 tvg-id="ShuozhouNewsComprehensiveChannel.cn@SD" tvg-name="Shuozhou News Comprehensive Channel" tvg-logo="https://i.imgur.com/phBafNp.png" group-title="05 新闻",Shuozhou News Comprehensive Channel [1080线·300秒解码通过 · 线路1]
+rtmp://124.167.237.85:9935/live/xwzh2_sb
+#EXTINF:-1 tvg-id="" tvg-name="滕州综合" tvg-logo="" group-title="06 地方及其他",滕州综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cc89fd75
+#EXTINF:-1 tvg-id="" tvg-name="遂宁蓬溪新闻综合" tvg-logo="" group-title="05 新闻",遂宁蓬溪新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/0552fe2a
+#EXTINF:-1 tvg-id="" tvg-name="曲阜新闻综合" tvg-logo="" group-title="05 新闻",曲阜新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5e57c6aa
+#EXTINF:-1 tvg-id="" tvg-name="吉林都市频道" tvg-logo="" group-title="06 地方及其他",吉林都市频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1bfd3562
+#EXTINF:-1 tvg-id="" tvg-name="海南广播电视总台新闻频道" tvg-logo="" group-title="05 新闻",海南广播电视总台新闻频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b8246da4
+#EXTINF:-1 tvg-id="" tvg-name="寿光蔬菜" tvg-logo="" group-title="06 地方及其他",寿光蔬菜 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7ee4fb7a
+#EXTINF:-1 tvg-id="" tvg-name="东阿综合" tvg-logo="" group-title="06 地方及其他",东阿综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/da1b7f23
+#EXTINF:-1 tvg-id="" tvg-name="南京教科频道" tvg-logo="" group-title="06 地方及其他",南京教科频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/620516f0
+#EXTINF:-1 tvg-id="" tvg-name="邹平民生" tvg-logo="" group-title="06 地方及其他",邹平民生 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ae409fbb
+#EXTINF:-1 tvg-id="BeautifulLifeTV.tw@SD" tvg-name="Beautiful Life TV" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="10 台湾",Beautiful Life TV [720线·300秒解码通过 · 线路1]
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="优漫卡通频道" tvg-logo="" group-title="06 地方及其他",优漫卡通频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e03e1c99
+#EXTINF:-1 tvg-id="" tvg-name="蒲江电视台" tvg-logo="" group-title="06 地方及其他",蒲江电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a969421c
+#EXTINF:-1 tvg-id="" tvg-name="滨州新闻综合" tvg-logo="" group-title="05 新闻",滨州新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7e15abb6
+#EXTINF:-1 tvg-id="" tvg-name="江苏教育" tvg-logo="" group-title="06 地方及其他",江苏教育 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/04f298de
+#EXTINF:-1 tvg-id="" tvg-name="邯郸科技教育" tvg-logo="" group-title="06 地方及其他",邯郸科技教育 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5523c9a0
+#EXTINF:-1 tvg-id="" tvg-name="周村生活" tvg-logo="" group-title="06 地方及其他",周村生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d131b900
+#EXTINF:-1 tvg-id="" tvg-name="陕西都市青春频道" tvg-logo="" group-title="06 地方及其他",陕西都市青春频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/92f0d838
+#EXTINF:-1 tvg-id="" tvg-name="潍坊新闻综合" tvg-logo="" group-title="05 新闻",潍坊新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a70e7a4d
+#EXTINF:-1 tvg-id="" tvg-name="金川新闻综合" tvg-logo="https://live.fanmingming.cn/tv/金川新闻综合.png" group-title="05 新闻",金川新闻综合 [300秒解码通过 · 线路4]
+http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd
+#EXTINF:-1 tvg-id="" tvg-name="陕西秦腔频道" tvg-logo="" group-title="06 地方及其他",陕西秦腔频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7a4a2982
+#EXTINF:-1 tvg-id="" tvg-name="滨州民生" tvg-logo="" group-title="06 地方及其他",滨州民生 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7ec9b2d3
+#EXTINF:-1 tvg-id="" tvg-name="淮安新闻综合" tvg-logo="" group-title="05 新闻",淮安新闻综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f350fa08
+#EXTINF:-1 tvg-id="" tvg-name="海南广播电视总台少儿频道" tvg-logo="" group-title="06 地方及其他",海南广播电视总台少儿频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/24592f5a
+#EXTINF:-1 tvg-id="" tvg-name="济阳综合" tvg-logo="" group-title="06 地方及其他",济阳综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cd809994
+#EXTINF:-1 tvg-id="" tvg-name="高青影视" tvg-logo="" group-title="04 影视",高青影视 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/10943b81
+#EXTINF:-1 tvg-id="" tvg-name="黄岛生活" tvg-logo="" group-title="06 地方及其他",黄岛生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5ca343b5
+#EXTINF:-1 tvg-id="" tvg-name="连云港新闻综合" tvg-logo="" group-title="05 新闻",连云港新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ea2e8c28
+#EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-name="CCTV-4 中文国际欧洲" tvg-logo="" group-title="01 央视",CCTV-4 中文国际欧洲 [720线·300秒解码通过 · 线路1]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="兰山综合" tvg-logo="" group-title="06 地方及其他",兰山综合 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d05fb2b1
+#EXTINF:-1 tvg-id="" tvg-name="青白江电视台" tvg-logo="" group-title="06 地方及其他",青白江电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2d65dc82
+#EXTINF:-1 tvg-id="" tvg-name="牟平综合" tvg-logo="" group-title="06 地方及其他",牟平综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a7a3f765
+#EXTINF:-1 tvg-id="" tvg-name="津南一套" tvg-logo="https://livecdn.zbds.org/logo/津南一套.png" group-title="06 地方及其他",津南一套 [300秒解码通过 · 线路2]
+http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
+#EXTINF:-1 tvg-id="" tvg-name="兴隆综合" tvg-logo="" group-title="06 地方及其他",兴隆综合 [1080线·300秒解码通过 · 线路1]
+https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="宜兴新闻综合" tvg-logo="" group-title="05 新闻",宜兴新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/30028213
+#EXTINF:-1 tvg-id="" tvg-name="东阿综艺" tvg-logo="" group-title="06 地方及其他",东阿综艺 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/424498b6
+#EXTINF:-1 tvg-id="" tvg-name="枣庄市中综合" tvg-logo="" group-title="06 地方及其他",枣庄市中综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/651ca69f
+#EXTINF:-1 tvg-id="" tvg-name="新泰乡村" tvg-logo="" group-title="06 地方及其他",新泰乡村 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6dc5a046
+#EXTINF:-1 tvg-id="" tvg-name="高唐综合" tvg-logo="" group-title="06 地方及其他",高唐综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/252dffaa
+#EXTINF:-1 tvg-id="" tvg-name="兴隆综合" tvg-logo="" group-title="06 地方及其他",兴隆综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1af3162e
+#EXTINF:-1 tvg-id="" tvg-name="陕西新闻资讯频道" tvg-logo="" group-title="05 新闻",陕西新闻资讯频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8b5b5261
+#EXTINF:-1 tvg-id="" tvg-name="津南一套" tvg-logo="https://livecdn.zbds.org/logo/津南一套.png" group-title="06 地方及其他",津南一套 [300秒解码通过 · 线路1]
+https://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
+#EXTINF:-1 tvg-id="" tvg-name="费县综合" tvg-logo="" group-title="06 地方及其他",费县综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d60f30d2
+#EXTINF:-1 tvg-id="" tvg-name="江苏综艺频道" tvg-logo="" group-title="06 地方及其他",江苏综艺频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a39511f2
+#EXTINF:-1 tvg-id="" tvg-name="薛城新闻综合" tvg-logo="" group-title="05 新闻",薛城新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c7900fc5
+#EXTINF:-1 tvg-id="" tvg-name="莒县2套" tvg-logo="" group-title="06 地方及其他",莒县2套 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4b8ed3ee
+#EXTINF:-1 tvg-id="" tvg-name="寿光综合" tvg-logo="" group-title="06 地方及其他",寿光综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5b2e56e1
+#EXTINF:-1 tvg-id="" tvg-name="齐河综合" tvg-logo="" group-title="06 地方及其他",齐河综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c6a45253
+#EXTINF:-1 tvg-id="NeiMonggolTV.cn@SD" tvg-name="内蒙古卫视" tvg-logo="https://i.imgur.com/WeugJBE.png" group-title="02 卫视",内蒙古卫视 [720线·300秒解码通过 · 线路2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="彭州电视台" tvg-logo="" group-title="06 地方及其他",彭州电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f8c63619
+#EXTINF:-1 tvg-id="" tvg-name="大邑电视台" tvg-logo="" group-title="06 地方及其他",大邑电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/97f3d989
+#EXTINF:-1 tvg-id="" tvg-name="双流综合" tvg-logo="" group-title="06 地方及其他",双流综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8f856796
 #EXTINF:-1 tvg-id="CCTV10.cn@SD" tvg-name="CCTV-10 科教" tvg-logo="" group-title="01 央视",CCTV-10 科教 [720线·300秒解码通过 · 线路1]
 #EXTVLCOPT:http-user-agent=#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="青羊电视台" tvg-logo="" group-title="06 地方及其他",青羊电视台 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6188262b
-#EXTINF:-1 tvg-id="" tvg-name="大邑电视台" tvg-logo="" group-title="06 地方及其他",大邑电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/97f3d989
-#EXTINF:-1 tvg-id="" tvg-name="新都电视台" tvg-logo="" group-title="06 地方及其他",新都电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/02ed0898
+#EXTINF:-1 tvg-id="" tvg-name="徐州新闻综合" tvg-logo="" group-title="05 新闻",徐州新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a8390e03
 #EXTINF:-1 tvg-id="" tvg-name="高新电视台" tvg-logo="" group-title="06 地方及其他",高新电视台 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f7374355
-#EXTINF:-1 tvg-id="" tvg-name="吉林都市频道" tvg-logo="" group-title="06 地方及其他",吉林都市频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1bfd3562
-#EXTINF:-1 tvg-id="" tvg-name="枣庄市中综合" tvg-logo="" group-title="06 地方及其他",枣庄市中综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/651ca69f
-#EXTINF:-1 tvg-id="" tvg-name="新津电视台" tvg-logo="" group-title="06 地方及其他",新津电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ec17d090
-#EXTINF:-1 tvg-id="" tvg-name="锦江电视" tvg-logo="" group-title="06 地方及其他",锦江电视 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/52ff1970
-#EXTINF:-1 tvg-id="NeiMonggolTV.cn@SD" tvg-name="内蒙古卫视" tvg-logo="https://i.imgur.com/WeugJBE.png" group-title="02 卫视",内蒙古卫视 [720线·300秒解码通过 · 线路2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
-#EXTINF:-1 tvg-id="AngelTV.in@Chinese" tvg-name="Angel TV Chinese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="06 地方及其他",Angel TV Chinese [720线·300秒解码通过 · 线路1]
-https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="费县综合" tvg-logo="" group-title="06 地方及其他",费县综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d60f30d2
-#EXTINF:-1 tvg-id="" tvg-name="高唐综合" tvg-logo="" group-title="06 地方及其他",高唐综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/252dffaa
-#EXTINF:-1 tvg-id="" tvg-name="盐城新闻综合" tvg-logo="" group-title="05 新闻",盐城新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/90b61e4d
-#EXTINF:-1 tvg-id="" tvg-name="五莲文化旅游" tvg-logo="" group-title="06 地方及其他",五莲文化旅游 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/03c80e21
 #EXTINF:-1 tvg-id="" tvg-name="郫都新闻综合" tvg-logo="" group-title="05 新闻",郫都新闻综合 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6a809541
-#EXTINF:-1 tvg-id="" tvg-name="东阿综合" tvg-logo="" group-title="06 地方及其他",东阿综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/da1b7f23
-#EXTINF:-1 tvg-id="" tvg-name="彭州电视台" tvg-logo="" group-title="06 地方及其他",彭州电视台 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f8c63619
-#EXTINF:-1 tvg-id="" tvg-name="武城综合" tvg-logo="" group-title="06 地方及其他",武城综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e19bd5ac
-#EXTINF:-1 tvg-id="" tvg-name="乳山生活" tvg-logo="" group-title="06 地方及其他",乳山生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4b0c87d1
-#EXTINF:-1 tvg-id="" tvg-name="宁阳综合" tvg-logo="" group-title="06 地方及其他",宁阳综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/dc569591
-#EXTINF:-1 tvg-id="" tvg-name="凉山甘洛综合" tvg-logo="" group-title="06 地方及其他",凉山甘洛综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7d247cb3
-#EXTINF:-1 tvg-id="" tvg-name="象山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" group-title="06 地方及其他",象山综合 [300秒解码通过 · 线路4]
-http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
-#EXTINF:-1 tvg-id="" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="06 地方及其他",东森超视 [300秒解码通过 · 线路1]
-http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="象山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" group-title="06 地方及其他",象山综合 [300秒解码通过 · 线路3]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/42869c0a
-#EXTINF:-1 tvg-id="" tvg-name="象山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" group-title="06 地方及其他",象山综合 [300秒解码通过 · 线路1]
-https://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
-#EXTINF:-1 tvg-id="" tvg-name="南京新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京新闻综合.png" group-title="05 新闻",南京新闻综合 [300秒解码通过 · 线路1]
-https://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="南京新闻综合" tvg-logo="" group-title="05 新闻",南京新闻综合 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f9735e62
-#EXTINF:-1 tvg-id="" tvg-name="韩国EBS少儿" tvg-logo="https://tb.zbds.top/logo/韩国EBS少儿.png" group-title="06 地方及其他",韩国EBS少儿 [300秒解码通过 · 线路2]
-http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="兖州新闻" tvg-logo="" group-title="05 新闻",兖州新闻 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/08a23f3b
-#EXTINF:-1 tvg-id="" tvg-name="青川综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/青川综合.png" group-title="06 地方及其他",青川综合 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5ca6d643
-#EXTINF:-1 tvg-id="" tvg-name="湖州公共民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖州公共民生.png" group-title="06 地方及其他",湖州公共民生 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b39fb01d
-#EXTINF:-1 tvg-id="" tvg-name="金川新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/金川新闻综合.png" group-title="05 新闻",金川新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6cf1905a
-#EXTINF:-1 tvg-id="" tvg-name="广安公共频道" tvg-logo="" group-title="06 地方及其他",广安公共频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/93f5367e
-#EXTINF:-1 tvg-id="" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="06 地方及其他",TVBS亚洲 [300秒解码通过 · 线路2]
-http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="崇州电视1套" tvg-logo="" group-title="06 地方及其他",崇州电视1套 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e770019e
+#EXTINF:-1 tvg-id="" tvg-name="定陶综艺" tvg-logo="" group-title="06 地方及其他",定陶综艺 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3eb7a751
+#EXTINF:-1 tvg-id="" tvg-name="金堂电视台" tvg-logo="" group-title="06 地方及其他",金堂电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b01ae558
+#EXTINF:-1 tvg-id="" tvg-name="武侯电视台" tvg-logo="" group-title="06 地方及其他",武侯电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7d2e764d
+#EXTINF:-1 tvg-id="" tvg-name="新都电视台" tvg-logo="" group-title="06 地方及其他",新都电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/02ed0898
+#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="02 卫视",深圳卫视 [300秒解码通过 · 线路1]
+http://107.150.60.122/live/szwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="南京教科" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京教科.png" group-title="06 地方及其他",南京教科 [300秒解码通过 · 线路2]
 https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="06 地方及其他",TVBS亚洲 [300秒解码通过 · 线路1]
-http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CGTN Arabic" tvg-logo="" group-title="06 地方及其他",CGTN Arabic [300秒解码通过 · 线路1]
-https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="" group-title="06 地方及其他",哈尔滨生活 [300秒解码通过 · 线路4]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6fa627a5
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨影视" tvg-logo="https://tb.zbds.top/logo/哈尔滨影视.png" group-title="04 影视",哈尔滨影视 [300秒解码通过 · 线路5]
-http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
-#EXTINF:-1 tvg-id="" tvg-name="金川综合频道" tvg-logo="" group-title="06 地方及其他",金川综合频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a454938b
-#EXTINF:-1 tvg-id="" tvg-name="晋城新闻" tvg-logo="" group-title="05 新闻",晋城新闻 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9ebd6e97
-#EXTINF:-1 tvg-id="" tvg-name="CGTN" tvg-logo="" group-title="06 地方及其他",CGTN [300秒解码通过 · 线路1]
-https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="金川新闻综合" tvg-logo="https://live.fanmingming.cn/tv/金川新闻综合.png" group-title="05 新闻",金川新闻综合 [300秒解码通过 · 线路4]
-http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻综合" tvg-logo="" group-title="05 新闻",哈尔滨新闻综合 [300秒解码通过 · 线路3]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a1a9d469
-#EXTINF:-1 tvg-id="" tvg-name="旺苍新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/旺苍新闻综合.png" group-title="05 新闻",旺苍新闻综合 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5ad7ed7e
-#EXTINF:-1 tvg-id="" tvg-name="永吉综合频道" tvg-logo="" group-title="06 地方及其他",永吉综合频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/85bc0873
-#EXTINF:-1 tvg-id="" tvg-name="中国国际教育1" tvg-logo="" group-title="06 地方及其他",中国国际教育1 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/89dfab31
-#EXTINF:-1 tvg-id="" tvg-name="松潘新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/松潘新闻综合.png" group-title="05 新闻",松潘新闻综合 [300秒解码通过 · 线路3]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8b9841d3
-#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn@SD" tvg-name="Lanzhou Culture & Tourism Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" group-title="06 地方及其他",Lanzhou Culture & Tourism Channel [1080线·300秒解码通过 · 线路1]
-https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="德惠综合" tvg-logo="https://livecdn.zbds.org/logo/德惠综合.png" group-title="06 地方及其他",德惠综合 [300秒解码通过 · 线路3]
-http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="" group-title="06 地方及其他",哈尔滨生活 [300秒解码通过 · 线路3]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/037df267
-#EXTINF:-1 tvg-id="" tvg-name="汶上综合" tvg-logo="" group-title="06 地方及其他",汶上综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9f84408d
-#EXTINF:-1 tvg-id="" tvg-name="邯郸科技教育" tvg-logo="" group-title="06 地方及其他",邯郸科技教育 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5523c9a0
-#EXTINF:-1 tvg-id="" tvg-name="柳河综合" tvg-logo="" group-title="06 地方及其他",柳河综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f16e849e
-#EXTINF:-1 tvg-id="VoATVChina.cn@SD" tvg-name="VoA TV China" tvg-logo="https://i.imgur.com/XCTZkoq.png" group-title="06 地方及其他",VoA TV China [1080线·300秒解码通过 · 线路1]
-https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="辉南新闻综合" tvg-logo="https://livecdn.zbds.org/logo/辉南新闻综合.png" group-title="05 新闻",辉南新闻综合 [300秒解码通过 · 线路3]
-http://stream5.jlntv.cn/hn/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="临沭生活" tvg-logo="" group-title="06 地方及其他",临沭生活 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/0f6df420
-#EXTINF:-1 tvg-id="" tvg-name="靖宇" tvg-logo="https://tb.zbds.top/logo/靖宇.png" group-title="06 地方及其他",靖宇 [300秒解码通过 · 线路2]
-http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-id="" tvg-name="云霄综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云霄综合.png" group-title="06 地方及其他",云霄综合 [300秒解码通过 · 线路5]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/44969c68
-#EXTINF:-1 tvg-id="" tvg-name="白山公共" tvg-logo="https://tb.zbds.top/logo/白山公共.png" group-title="06 地方及其他",白山公共 [300秒解码通过 · 线路2]
-http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
-#EXTINF:-1 tvg-id="" tvg-name="昌黎综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/昌黎综合.png" group-title="06 地方及其他",昌黎综合 [300秒解码通过 · 线路3]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4a304702
-#EXTINF:-1 tvg-id="" tvg-name="长岛TV" tvg-logo="" group-title="06 地方及其他",长岛TV [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ec15b779
-#EXTINF:-1 tvg-id="" tvg-name="齐齐哈尔经济法治" tvg-logo="" group-title="06 地方及其他",齐齐哈尔经济法治 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1b7a628f
-#EXTINF:-1 tvg-id="" tvg-name="江苏城市频道" tvg-logo="" group-title="06 地方及其他",江苏城市频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f97e3517
-#EXTINF:-1 tvg-id="" tvg-name="中国国际教育4" tvg-logo="" group-title="06 地方及其他",中国国际教育4 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e6bc3202
-#EXTINF:-1 tvg-id="" tvg-name="鄂尔多斯影像" tvg-logo="" group-title="06 地方及其他",鄂尔多斯影像 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2f3f3acf
-#EXTINF:-1 tvg-id="" tvg-name="兴隆综合" tvg-logo="" group-title="06 地方及其他",兴隆综合 [1080线·300秒解码通过 · 线路1]
-https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="桦甸综合" tvg-logo="" group-title="06 地方及其他",桦甸综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/df8ac237
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="https://tb.zbds.top/logo/哈尔滨生活.png" group-title="06 地方及其他",哈尔滨生活 [300秒解码通过 · 线路1]
-https://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
-#EXTINF:-1 tvg-id="" tvg-name="清宛综合频道" tvg-logo="" group-title="06 地方及其他",清宛综合频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/15506f8b
-#EXTINF:-1 tvg-id="" tvg-name="云霄综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云霄综合.png" group-title="06 地方及其他",云霄综合 [300秒解码通过 · 线路1]
-https://live.zzyxxw.com:2443/live/xwzh.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="兴隆综合" tvg-logo="" group-title="06 地方及其他",兴隆综合 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1af3162e
-#EXTINF:-1 tvg-id="" tvg-name="黔西南综合" tvg-logo="" group-title="06 地方及其他",黔西南综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/87048a29
-#EXTINF:-1 tvg-id="" tvg-name="海南少儿" tvg-logo="" group-title="06 地方及其他",海南少儿 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8d569466
-#EXTINF:-1 tvg-id="" tvg-name="恩施文旅" tvg-logo="" group-title="06 地方及其他",恩施文旅 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/230f9a4f
-#EXTINF:-1 tvg-id="" tvg-name="德惠综合" tvg-logo="" group-title="06 地方及其他",德惠综合 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2095b4af
-#EXTINF:-1 tvg-id="" tvg-name="名山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/名山综合.png" group-title="06 地方及其他",名山综合 [300秒解码通过 · 线路3]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/807f0628
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻综合" tvg-logo="" group-title="05 新闻",哈尔滨新闻综合 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/bf2261af
-#EXTINF:-1 tvg-id="" tvg-name="齐齐哈尔新闻综合" tvg-logo="" group-title="05 新闻",齐齐哈尔新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d4e55b65
-#EXTINF:-1 tvg-id="" tvg-name="柳河" tvg-logo="https://tb.zbds.top/logo/柳河.png" group-title="06 地方及其他",柳河 [300秒解码通过 · 线路2]
-http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-id="" tvg-name="海南广播电视总台新闻频道" tvg-logo="" group-title="05 新闻",海南广播电视总台新闻频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b8246da4
-#EXTINF:-1 tvg-id="" tvg-name="云霄综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云霄综合.png" group-title="06 地方及其他",云霄综合 [300秒解码通过 · 线路4]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fc1fb7a6
-#EXTINF:-1 tvg-id="" tvg-name="山西黄河" tvg-logo="" group-title="06 地方及其他",山西黄河 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/84d23d82
-#EXTINF:-1 tvg-id="" tvg-name="海南新闻" tvg-logo="" group-title="05 新闻",海南新闻 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fb5cdda3
-#EXTINF:-1 tvg-id="" tvg-name="名山综合" tvg-logo="" group-title="06 地方及其他",名山综合 [300秒解码通过 · 线路2]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f10227d0
-#EXTINF:-1 tvg-id="" tvg-name="山西影视" tvg-logo="" group-title="04 影视",山西影视 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/03f38e40
-#EXTINF:-1 tvg-id="" tvg-name="南通新闻综合" tvg-logo="" group-title="05 新闻",南通新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b10759e5
-#EXTINF:-1 tvg-id="" tvg-name="邢台综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/邢台综合.png" group-title="06 地方及其他",邢台综合 [300秒解码通过 · 线路1]
-https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="双阳综合" tvg-logo="" group-title="06 地方及其他",双阳综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d5e91b81
-#EXTINF:-1 tvg-id="" tvg-name="大同电视(3)" tvg-logo="" group-title="06 地方及其他",大同电视(3) [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/68162062
-#EXTINF:-1 tvg-id="" tvg-name="松潘新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/松潘新闻综合.png" group-title="05 新闻",松潘新闻综合 [300秒解码通过 · 线路4]
-http://live.spccmc.com:90/live/spxwzh.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="金川乡村" tvg-logo="https://tb.zbds.top/logo/金川乡村.png" group-title="06 地方及其他",金川乡村 [300秒解码通过 · 线路1]
-http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
-#EXTINF:-1 tvg-id="" tvg-name="广安新闻综合" tvg-logo="" group-title="05 新闻",广安新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6c09b51e
-#EXTINF:-1 tvg-id="" tvg-name="松潘新闻综合" tvg-logo="" group-title="05 新闻",松潘新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/32548675
-#EXTINF:-1 tvg-id="" tvg-name="舟山普陀新闻综合" tvg-logo="" group-title="05 新闻",舟山普陀新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/713a1cc8
-#EXTINF:-1 tvg-id="" tvg-name="磐石" tvg-logo="https://tb.zbds.top/logo/磐石.png" group-title="06 地方及其他",磐石 [300秒解码通过 · 线路2]
-http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-id="" tvg-name="温州苍南新闻综合" tvg-logo="" group-title="05 新闻",温州苍南新闻综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3a300840
-#EXTINF:-1 tvg-id="" tvg-name="东丰" tvg-logo="https://tb.zbds.top/logo/东丰.png" group-title="06 地方及其他",东丰 [300秒解码通过 · 线路2]
-http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-id="" tvg-name="辉南新闻" tvg-logo="https://tb.zbds.top/logo/辉南新闻.png" group-title="05 新闻",辉南新闻 [300秒解码通过 · 线路2]
-http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-id="" tvg-name="海南经济" tvg-logo="" group-title="06 地方及其他",海南经济 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5e83919a
-#EXTINF:-1 tvg-id="" tvg-name="营山综合" tvg-logo="" group-title="06 地方及其他",营山综合 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3e0e0167
-#EXTINF:-1 tvg-id="" tvg-name="井研综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/井研综合.png" group-title="06 地方及其他",井研综合 [300秒解码通过 · 线路4]
-http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="天全新闻频道" tvg-logo="" group-title="05 新闻",天全新闻频道 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f6e49bf9
-#EXTINF:-1 tvg-id="" tvg-name="周村新闻" tvg-logo="" group-title="05 新闻",周村新闻 [300秒解码通过 · 线路1]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2c1d82a4
-#EXTINF:-1 tvg-id="" tvg-name="井研综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/井研综合.png" group-title="06 地方及其他",井研综合 [300秒解码通过 · 线路3]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/535c3196
-#EXTINF:-1 tvg-id="" tvg-name="浙江新闻" tvg-logo="" group-title="05 新闻",浙江新闻 [300秒解码通过 · 线路4]
-https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9582c9c7
-#EXTINF:-1 tvg-id="" tvg-name="桦甸" tvg-logo="https://tb.zbds.top/logo/桦甸.png" group-title="06 地方及其他",桦甸 [300秒解码通过 · 线路2]
-http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-id="" tvg-name="象山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" group-title="06 地方及其他",象山综合 [300秒解码通过 · 线路1]
+https://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 tvg-id="" tvg-name="象山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" group-title="06 地方及其他",象山综合 [300秒解码通过 · 线路3]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/42869c0a
+#EXTINF:-1 tvg-id="" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="06 地方及其他",东森超视 [300秒解码通过 · 线路1]
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN Spanish" tvg-logo="" group-title="06 地方及其他",CGTN Spanish [300秒解码通过 · 线路1]
+https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广安公共" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广安公共.png" group-title="06 地方及其他",广安公共 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/aaa6aaaa
+#EXTINF:-1 tvg-id="" tvg-name="金川乡村" tvg-logo="https://tb.zbds.top/logo/金川乡村.png" group-title="06 地方及其他",金川乡村 [300秒解码通过 · 线路1]
+http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
+#EXTINF:-1 tvg-id="" tvg-name="韩国EBS少儿" tvg-logo="https://tb.zbds.top/logo/韩国EBS少儿.png" group-title="06 地方及其他",韩国EBS少儿 [300秒解码通过 · 线路2]
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="金川新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/金川新闻综合.png" group-title="05 新闻",金川新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6cf1905a
+#EXTINF:-1 tvg-id="" tvg-name="CGTN Documentary" tvg-logo="" group-title="06 地方及其他",CGTN Documentary [300秒解码通过 · 线路2]
+https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="中国国际电视台" tvg-logo="" group-title="01 央视",中国国际电视台 [1080线·300秒解码通过 · 线路2]
+https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="珲春新闻" tvg-logo="https://tb.zbds.top/logo/珲春新闻.png" group-title="05 新闻",珲春新闻 [300秒解码通过 · 线路2]
+http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-id="" tvg-name="广安公共频道" tvg-logo="" group-title="06 地方及其他",广安公共频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/93f5367e
+#EXTINF:-1 tvg-id="" tvg-name="乐至综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/乐至综合.png" group-title="06 地方及其他",乐至综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f92ba95c
+#EXTINF:-1 tvg-id="" tvg-name="金川综合频道" tvg-logo="" group-title="06 地方及其他",金川综合频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a454938b
+#EXTINF:-1 tvg-id="" tvg-name="云霄综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云霄综合.png" group-title="06 地方及其他",云霄综合 [300秒解码通过 · 线路5]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/44969c68
+#EXTINF:-1 tvg-id="" tvg-name="桦甸" tvg-logo="https://tb.zbds.top/logo/桦甸.png" group-title="06 地方及其他",桦甸 [300秒解码通过 · 线路2]
+http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-id="" tvg-name="德惠综合" tvg-logo="" group-title="06 地方及其他",德惠综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2095b4af
+#EXTINF:-1 tvg-id="" tvg-name="温州苍南新闻综合" tvg-logo="" group-title="05 新闻",温州苍南新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3a300840
+#EXTINF:-1 tvg-id="" tvg-name="白山公共" tvg-logo="https://tb.zbds.top/logo/白山公共.png" group-title="06 地方及其他",白山公共 [300秒解码通过 · 线路2]
+http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
+#EXTINF:-1 tvg-id="" tvg-name="桦甸综合" tvg-logo="" group-title="06 地方及其他",桦甸综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/df8ac237
+#EXTINF:-1 tvg-id="" tvg-name="河北农民" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北农民.png" group-title="06 地方及其他",河北农民 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/59e2ab81
+#EXTINF:-1 tvg-id="" tvg-name="柳河综合" tvg-logo="" group-title="06 地方及其他",柳河综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f16e849e
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN 纪录频道" tvg-logo="" group-title="01 央视",CGTN 纪录频道 [1080线·300秒解码通过 · 线路2]
+https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="河北农民" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北农民.png" group-title="06 地方及其他",河北农民 [300秒解码通过 · 线路1]
+https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
+#EXTINF:-1 tvg-id="" tvg-name="云霄综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云霄综合.png" group-title="06 地方及其他",云霄综合 [300秒解码通过 · 线路1]
+https://live.zzyxxw.com:2443/live/xwzh.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="海南经济" tvg-logo="" group-title="06 地方及其他",海南经济 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5e83919a
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻综合" tvg-logo="" group-title="05 新闻",哈尔滨新闻综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/bf2261af
+#EXTINF:-1 tvg-id="VoATVChina.cn@SD" tvg-name="VoA TV China" tvg-logo="https://i.imgur.com/XCTZkoq.png" group-title="06 地方及其他",VoA TV China [1080线·300秒解码通过 · 线路1]
+https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="" group-title="06 地方及其他",哈尔滨生活 [300秒解码通过 · 线路3]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/037df267
+#EXTINF:-1 tvg-id="" tvg-name="井研综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/井研综合.png" group-title="06 地方及其他",井研综合 [300秒解码通过 · 线路3]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/535c3196
+#EXTINF:-1 tvg-id="" tvg-name="山西黄河" tvg-logo="" group-title="06 地方及其他",山西黄河 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/84d23d82
+#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-name="Harbin Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="05 新闻",Harbin Comprehensive News Channel [480线·300秒解码通过 · 线路1]
+https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+#EXTINF:-1 tvg-id="" tvg-name="海南少儿" tvg-logo="" group-title="06 地方及其他",海南少儿 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8d569466
+#EXTINF:-1 tvg-id="" tvg-name="海南新闻" tvg-logo="" group-title="05 新闻",海南新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fb5cdda3
+#EXTINF:-1 tvg-id="" tvg-name="四平新闻综合" tvg-logo="" group-title="05 新闻",四平新闻综合 [576线·300秒解码通过 · 区域限制 · 线路1]
+https://stream2.jlntv.cn/sptv/sd/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="吉林乡村频道" tvg-logo="" group-title="06 地方及其他",吉林乡村频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/934c0e89
+#EXTINF:-1 tvg-id="" tvg-name="营山综合" tvg-logo="" group-title="06 地方及其他",营山综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3e0e0167
 #EXTINF:-1 tvg-id="" tvg-name="山西社会与法治" tvg-logo="" group-title="06 地方及其他",山西社会与法治 [300秒解码通过 · 线路1]
 https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c65452c9
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="" group-title="06 地方及其他",哈尔滨生活 [300秒解码通过 · 线路4]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6fa627a5
+#EXTINF:-1 tvg-id="" tvg-name="旺苍新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/旺苍新闻综合.png" group-title="05 新闻",旺苍新闻综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5ad7ed7e
+#EXTINF:-1 tvg-id="" tvg-name="临沭综合" tvg-logo="" group-title="06 地方及其他",临沭综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/15f32044
+#EXTINF:-1 tvg-id="" tvg-name="盐城新闻综合" tvg-logo="" group-title="05 新闻",盐城新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/90b61e4d
+#EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-name="Baicheng TV" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="06 地方及其他",Baicheng TV [576线·300秒解码通过 · 区域限制 · 线路1]
+https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="辉南新闻综合" tvg-logo="https://livecdn.zbds.org/logo/辉南新闻综合.png" group-title="05 新闻",辉南新闻综合 [300秒解码通过 · 线路3]
+http://stream5.jlntv.cn/hn/sd/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="辉南新闻" tvg-logo="https://tb.zbds.top/logo/辉南新闻.png" group-title="05 新闻",辉南新闻 [300秒解码通过 · 线路2]
+http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-id="" tvg-name="井研综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/井研综合.png" group-title="06 地方及其他",井研综合 [300秒解码通过 · 线路4]
+http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn@SD" tvg-name="Lanzhou Culture & Tourism Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" group-title="06 地方及其他",Lanzhou Culture & Tourism Channel [1080线·300秒解码通过 · 线路1]
+https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="舟山普陀新闻综合" tvg-logo="" group-title="05 新闻",舟山普陀新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/713a1cc8
+#EXTINF:-1 tvg-id="" tvg-name="泰州新闻综合" tvg-logo="" group-title="05 新闻",泰州新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e1280d86
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-8 电视剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="01 央视",CCTV-8 电视剧 [300秒解码通过 · 线路2]
+http://69.30.245.50/live/cctv8.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-4 中文国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="01 央视",CCTV-4 中文国际 [300秒解码通过 · 线路3]
+http://107.150.60.122/live/cctv4hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="02 卫视",河南卫视 [300秒解码通过 · 线路1]
+http://107.150.60.122/live/hawshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="02 卫视",新疆卫视 [300秒解码通过 · 线路8]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws
+#EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="02 卫视",江苏卫视 [300秒解码通过 · 线路1]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
+#EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="02 卫视",厦门卫视 [300秒解码通过 · 线路4]
+http://192.151.150.154/live/xmws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png" group-title="02 卫视",宁夏卫视 [300秒解码通过 · 线路5]
+http://198.204.228.26/live/nxws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN French" tvg-logo="" group-title="06 地方及其他",CGTN French [300秒解码通过 · 线路3]
+https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="01 央视",CCTV-1 综合 [300秒解码通过 · 线路4]
+http://198.204.228.26/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-9 纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="01 央视",CCTV-9 纪录 [300秒解码通过 · 线路4]
+http://192.151.150.154/live/cctv9hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-6 电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="01 央视",CCTV-6 电影 [300秒解码通过 · 线路1]
+http://74.91.26.218:82/live/cctv6hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="02 卫视",辽宁卫视 [300秒解码通过 · 线路2]
+http://107.150.60.122/live/lnwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-12 社会与法" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="01 央视",CCTV-12 社会与法 [300秒解码通过 · 线路2]
+http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-11 戏曲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="01 央视",CCTV-11 戏曲 [300秒解码通过 · 线路1]
+http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="" tvg-name="广西新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西新闻.png" group-title="05 新闻",广西新闻 [300秒解码通过 · 线路4]
+http://38.75.136.137:98/gslb/dsdqpub/gxxw.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-8 电视剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="01 央视",CCTV-8 电视剧 [300秒解码通过 · 线路3]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="02 卫视",天津卫视 [300秒解码通过 · 线路3]
+http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="电视指南" tvg-logo="https://www.xn--rgv465a.top/tvlogo/电视指南.png" group-title="06 地方及其他",电视指南 [300秒解码通过 · 线路1]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dszn
+#EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="06 地方及其他",广西国际 [300秒解码通过 · 线路8]
+http://107.150.60.122/live/gxgj.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="02 卫视",湖南卫视 [300秒解码通过 · 线路3]
+http://107.150.60.122/live/hnwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="02 卫视",大湾区卫视 [300秒解码通过 · 线路3]
+http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="广东民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东民生.png" group-title="06 地方及其他",广东民生 [300秒解码通过 · 线路3]
+http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="02 卫视",新疆卫视 [300秒解码通过 · 线路9]
+http://107.150.60.122/live/xjws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-17 农业农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-17.png" group-title="01 央视",CCTV-17 农业农村 [300秒解码通过 · 线路3]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
+#EXTINF:-1 tvg-id="" tvg-name="CETV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-1.png" group-title="01 央视",CETV-1 [300秒解码通过 · 线路2]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd
+#EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="06 地方及其他",广西国际 [300秒解码通过 · 线路6]
+http://192.151.150.154/live/gxgj.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="02 卫视",山东卫视 [300秒解码通过 · 线路2]
+http://107.150.60.122/live/sdwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="兵器科技" tvg-logo="https://www.xn--rgv465a.top/tvlogo/兵器科技.png" group-title="06 地方及其他",兵器科技 [300秒解码通过 · 线路4]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs
+#EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云南卫视.png" group-title="02 卫视",云南卫视 [300秒解码通过 · 线路1]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
+#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="02 卫视",天津卫视 [300秒解码通过 · 线路2]
+http://107.150.60.122/live/tjwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="第一剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/第一剧场.png" group-title="06 地方及其他",第一剧场 [300秒解码通过 · 线路3]
+http://107.150.60.122/live/dyjc.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="02 卫视",江西卫视 [300秒解码通过 · 线路2]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd
+#EXTINF:-1 tvg-id="" tvg-name="CGTN Arabic" tvg-logo="" group-title="06 地方及其他",CGTN Arabic [300秒解码通过 · 线路3]
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="02 卫视",厦门卫视 [300秒解码通过 · 线路6]
+http://198.204.228.26/live/xmws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="02 卫视",湖南卫视 [300秒解码通过 · 线路4]
+http://74.91.26.218:82/live/hnwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三沙卫视.png" group-title="02 卫视",三沙卫视 [300秒解码通过 · 线路3]
+http://198.204.228.26/live/ssws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="02 卫视",广西卫视 [300秒解码通过 · 线路4]
+http://198.204.228.26/live/gxwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="亳州农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/亳州农村.png" group-title="06 地方及其他",亳州农村 [300秒解码通过 · 线路3]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fecbeb79
+#EXTINF:-1 tvg-id="" tvg-name="祁门综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/祁门综合.png" group-title="06 地方及其他",祁门综合 [300秒解码通过 · 线路3]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/dbf20525
+#EXTINF:-1 tvg-id="" tvg-name="招远综艺" tvg-logo="" group-title="06 地方及其他",招远综艺 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/36ecbba9
+#EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="02 卫视",东南卫视 [300秒解码通过 · 线路1]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
+#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="02 卫视",东方卫视 [300秒解码通过 · 线路6]
+http://107.150.60.122/live/dfwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN Spanish" tvg-logo="" group-title="06 地方及其他",CGTN Spanish [300秒解码通过 · 线路3]
+https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="荣成生活" tvg-logo="" group-title="06 地方及其他",荣成生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cc977247
+#EXTINF:-1 tvg-id="" tvg-name="任城影视娱乐" tvg-logo="" group-title="04 影视",任城影视娱乐 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/f81cb0f8
+#EXTINF:-1 tvg-id="" tvg-name="亳州农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/亳州农村.png" group-title="06 地方及其他",亳州农村 [300秒解码通过 · 线路1]
+https://zbbf2.ahbztv.com/live/418.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="即墨综合" tvg-logo="" group-title="06 地方及其他",即墨综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cd24bbc6
+#EXTINF:-1 tvg-id="" tvg-name="成都公共频道" tvg-logo="" group-title="06 地方及其他",成都公共频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/12f05ab0
+#EXTINF:-1 tvg-id="" tvg-name="广饶科教文艺" tvg-logo="" group-title="06 地方及其他",广饶科教文艺 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/da2532c3
+#EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="02 卫视",吉林卫视 [300秒解码通过 · 线路2]
+http://107.150.60.122/live/jlwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="昌乐综合" tvg-logo="" group-title="06 地方及其他",昌乐综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8a0ce9da
+#EXTINF:-1 tvg-id="" tvg-name="博兴生活" tvg-logo="" group-title="06 地方及其他",博兴生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ff89735f
+#EXTINF:-1 tvg-id="" tvg-name="欢腾购物" tvg-logo="" group-title="06 地方及其他",欢腾购物 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4bc02053
+#EXTINF:-1 tvg-id="" tvg-name="济阳影视" tvg-logo="" group-title="04 影视",济阳影视 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/249c0fd2
+#EXTINF:-1 tvg-id="" tvg-name="云霄综合" tvg-logo="" group-title="06 地方及其他",云霄综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3da12544
+#EXTINF:-1 tvg-id="" tvg-name="鱼台新闻" tvg-logo="" group-title="05 新闻",鱼台新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/21bcc9b9
+#EXTINF:-1 tvg-id="" tvg-name="成都生活频道" tvg-logo="" group-title="06 地方及其他",成都生活频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a324bb45
+#EXTINF:-1 tvg-id="" tvg-name="平度新闻综合" tvg-logo="" group-title="05 新闻",平度新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7c0dbb09
+#EXTINF:-1 tvg-id="" tvg-name="高密综合" tvg-logo="" group-title="06 地方及其他",高密综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7600ea46
+#EXTINF:-1 tvg-id="" tvg-name="章丘综合" tvg-logo="" group-title="06 地方及其他",章丘综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a8acae46
+#EXTINF:-1 tvg-id="" tvg-name="滨海新闻综合" tvg-logo="" group-title="05 新闻",滨海新闻综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9dc229d3
+#EXTINF:-1 tvg-id="" tvg-name="泰山TV" tvg-logo="" group-title="06 地方及其他",泰山TV [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4b92440c
+#EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="02 卫视",贵州卫视 [300秒解码通过 · 线路3]
+http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="金川新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/金川新闻综合.png" group-title="05 新闻",金川新闻综合 [300秒解码通过 · 线路3]
+http://139.203.180.9:90/live/zhxw.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="城阳综合" tvg-logo="" group-title="06 地方及其他",城阳综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7b1f6496
+#EXTINF:-1 tvg-id="CCTV13.cn@HD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="01 央视",CCTV-13 新闻 [1080线·300秒解码通过 · 线路2]
+http://go.bkpcp.top/mg/cctv13
+#EXTINF:-1 tvg-id="" tvg-name="成都新闻频道" tvg-logo="" group-title="05 新闻",成都新闻频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/033e5703
+#EXTINF:-1 tvg-id="" tvg-name="栖霞综合" tvg-logo="" group-title="06 地方及其他",栖霞综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/81259f0c
+#EXTINF:-1 tvg-id="" tvg-name="桓台影视" tvg-logo="" group-title="04 影视",桓台影视 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d2231dc1
+#EXTINF:-1 tvg-id="" tvg-name="信阳新闻综合" tvg-logo="" group-title="05 新闻",信阳新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/45a1c3b1
+#EXTINF:-1 tvg-id="" tvg-name="庆云生活" tvg-logo="" group-title="06 地方及其他",庆云生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e8381f92
+#EXTINF:-1 tvg-id="" tvg-name="中国国际教育3" tvg-logo="" group-title="06 地方及其他",中国国际教育3 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e68359d6
+#EXTINF:-1 tvg-id="" tvg-name="河南电视剧" tvg-logo="" group-title="06 地方及其他",河南电视剧 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6c870f7e
+#EXTINF:-1 tvg-id="" tvg-name="胶州生活" tvg-logo="" group-title="06 地方及其他",胶州生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b89c897a
+#EXTINF:-1 tvg-id="" tvg-name="威海都市生活" tvg-logo="" group-title="06 地方及其他",威海都市生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/060c9f98
+#EXTINF:-1 tvg-id="" tvg-name="开封新闻综合" tvg-logo="" group-title="05 新闻",开封新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/be1a0d72
+#EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="02 卫视",吉林卫视 [300秒解码通过 · 线路3]
+http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="" tvg-name="天津宝坻电视台" tvg-logo="" group-title="06 地方及其他",天津宝坻电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/713a68f2
+#EXTINF:-1 tvg-id="" tvg-name="蓬莱综艺" tvg-logo="" group-title="06 地方及其他",蓬莱综艺 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/c4957ba4
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻" tvg-logo="" group-title="05 新闻",哈尔滨新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8e0bf819
+#EXTINF:-1 tvg-id="" tvg-name="滦平新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/滦平新闻.png" group-title="05 新闻",滦平新闻 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/caf391cd
+#EXTINF:-1 tvg-id="" tvg-name="中国国际教育2" tvg-logo="" group-title="06 地方及其他",中国国际教育2 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/335b501e
+#EXTINF:-1 tvg-id="" tvg-name="镇江新闻综合" tvg-logo="" group-title="05 新闻",镇江新闻综合 [300秒解码通过 · 线路3]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3b668759
+#EXTINF:-1 tvg-id="" tvg-name="栖霞苹果" tvg-logo="" group-title="06 地方及其他",栖霞苹果 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d26df089
+#EXTINF:-1 tvg-id="" tvg-name="淄川新闻" tvg-logo="" group-title="05 新闻",淄川新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/d91e7faf
+#EXTINF:-1 tvg-id="" tvg-name="北京财经" tvg-logo="" group-title="06 地方及其他",北京财经 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7843d036
+#EXTINF:-1 tvg-id="" tvg-name="昌黎综合" tvg-logo="" group-title="06 地方及其他",昌黎综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/34c3c66a
+#EXTINF:-1 tvg-id="" tvg-name="亳州综合" tvg-logo="" group-title="06 地方及其他",亳州综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/bc68f5f4
+#EXTINF:-1 tvg-id="" tvg-name="财富天下" tvg-logo="" group-title="06 地方及其他",财富天下 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ddfea589
+#EXTINF:-1 tvg-id="" tvg-name="青州文化旅游" tvg-logo="" group-title="06 地方及其他",青州文化旅游 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/140e38db
+#EXTINF:-1 tvg-id="YichangSanxiaGeneralChannel.cn@SD" tvg-name="Yichang Sanxia General Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg" group-title="06 地方及其他",Yichang Sanxia General Channel [300秒解码通过 · 线路1]
+https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="邯郸科技教育" tvg-logo="https://tb.zbds.top/logo/邯郸科技教育.png" group-title="06 地方及其他",邯郸科技教育 [300秒解码通过 · 线路1]
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="晋城公共" tvg-logo="" group-title="06 地方及其他",晋城公共 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/10323874
+#EXTINF:-1 tvg-id="" tvg-name="成都少儿频道" tvg-logo="" group-title="06 地方及其他",成都少儿频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/029f44c3
+#EXTINF:-1 tvg-id="" tvg-name="溧水新闻综合" tvg-logo="" group-title="05 新闻",溧水新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b5fd18da
+#EXTINF:-1 tvg-id="" tvg-name="涞源综合频道" tvg-logo="" group-title="06 地方及其他",涞源综合频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/a9706b47
+#EXTINF:-1 tvg-id="" tvg-name="东营科教" tvg-logo="" group-title="06 地方及其他",东营科教 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ca71b6eb
+#EXTINF:-1 tvg-id="" tvg-name="淄川生活" tvg-logo="" group-title="06 地方及其他",淄川生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1bbc54bd
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN 纪录频道" tvg-logo="" group-title="01 央视",CGTN 纪录频道 [1080线·300秒解码通过 · 线路1]
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="邯郸公共频道" tvg-logo="https://tb.zbds.top/logo/邯郸公共频道.png" group-title="06 地方及其他",邯郸公共频道 [300秒解码通过 · 线路1]
+https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="东营公共" tvg-logo="" group-title="06 地方及其他",东营公共 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/dafb34fe
+#EXTINF:-1 tvg-id="" tvg-name="上海第一财经" tvg-logo="" group-title="06 地方及其他",上海第一财经 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e7644630
+#EXTINF:-1 tvg-id="" tvg-name="山西经济" tvg-logo="" group-title="06 地方及其他",山西经济 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1acfc74d
+#EXTINF:-1 tvg-id="" tvg-name="江苏国际" tvg-logo="" group-title="06 地方及其他",江苏国际 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/bb439c2e
+#EXTINF:-1 tvg-id="" tvg-name="宿迁新闻综合" tvg-logo="" group-title="05 新闻",宿迁新闻综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b014143f
+#EXTINF:-1 tvg-id="" tvg-name="邯郸公共" tvg-logo="" group-title="06 地方及其他",邯郸公共 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/4f6b20b1
+#EXTINF:-1 tvg-id="" tvg-name="邢台生活" tvg-logo="https://tb.zbds.top/logo/邢台生活.png" group-title="06 地方及其他",邢台生活 [300秒解码通过 · 线路1]
+https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="嘉峪关综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/嘉峪关综合.png" group-title="06 地方及其他",嘉峪关综合 [300秒解码通过 · 线路2]
+http://play.kankanlive.com/live/1720583434627241.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="周口新闻综合" tvg-logo="" group-title="05 新闻",周口新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3eefc89f
+#EXTINF:-1 tvg-id="" tvg-name="武进生活" tvg-logo="https://livecdn.zbds.org/logo/武进生活.png" group-title="06 地方及其他",武进生活 [300秒解码通过 · 线路3]
+http://live.wjyanghu.com/live/CH2.m3u8
+#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-name="Yichang Sanxia Travel & Life Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" group-title="06 地方及其他",Yichang Sanxia Travel & Life Channel [300秒解码通过 · 线路1]
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="新泰综合" tvg-logo="" group-title="06 地方及其他",新泰综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/93e64e49
+#EXTINF:-1 tvg-id="" tvg-name="昌邑经济生活" tvg-logo="" group-title="06 地方及其他",昌邑经济生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/3df505ef
+#EXTINF:-1 tvg-id="" tvg-name="公主岭综合" tvg-logo="" group-title="06 地方及其他",公主岭综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/cac3204c
+#EXTINF:-1 tvg-id="" tvg-name="南京十八频道" tvg-logo="" group-title="06 地方及其他",南京十八频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/25b7cb06
+#EXTINF:-1 tvg-id="" tvg-name="综合频道" tvg-logo="" group-title="06 地方及其他",综合频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e6f7c8b7
+#EXTINF:-1 tvg-id="" tvg-name="阳泉电视" tvg-logo="" group-title="06 地方及其他",阳泉电视 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e609252d
+#EXTINF:-1 tvg-id="" tvg-name="咸阳综合" tvg-logo="" group-title="06 地方及其他",咸阳综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8c6d39af
+#EXTINF:-1 tvg-id="" tvg-name="广东珠江频道" tvg-logo="" group-title="06 地方及其他",广东珠江频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6104373e
+#EXTINF:-1 tvg-id="" tvg-name="大同电视" tvg-logo="" group-title="06 地方及其他",大同电视 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/86a64fe6
+#EXTINF:-1 tvg-id="" tvg-name="海南广播电视总台社会与法频道" tvg-logo="" group-title="06 地方及其他",海南广播电视总台社会与法频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b61354f3
+#EXTINF:-1 tvg-id="" tvg-name="吉林综艺文化频道" tvg-logo="" group-title="06 地方及其他",吉林综艺文化频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ec9c0f25
+#EXTINF:-1 tvg-id="" tvg-name="单县综合" tvg-logo="" group-title="06 地方及其他",单县综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/6b38b8e6
+#EXTINF:-1 tvg-id="" tvg-name="白银综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/白银综合.png" group-title="06 地方及其他",白银综合 [300秒解码通过 · 线路2]
+http://play.kankanlive.com/live/1720408089419110.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN纪录" tvg-logo="https://tb.zbds.top/logo/CGTN纪录.png" group-title="01 央视",CGTN纪录 [300秒解码通过 · 线路1]
+https://0472.org/hls/cgtnd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="巨野新闻" tvg-logo="" group-title="05 新闻",巨野新闻 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e0648e07
+#EXTINF:-1 tvg-id="" tvg-name="德州图文" tvg-logo="" group-title="06 地方及其他",德州图文 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e1df28c1
+#EXTINF:-1 tvg-id="" tvg-name="金川新闻综合" tvg-logo="https://live.fanmingming.cn/tv/金川新闻综合.png" group-title="05 新闻",金川新闻综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ef893d5a
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="" group-title="06 地方及其他",哈尔滨生活 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/edfdba02
+#EXTINF:-1 tvg-id="" tvg-name="温州电视台" tvg-logo="" group-title="06 地方及其他",温州电视台 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/1870866b
+#EXTINF:-1 tvg-id="" tvg-name="荥经综合" tvg-logo="https://live.fanmingming.cn/tv/荥经综合.png" group-title="06 地方及其他",荥经综合 [300秒解码通过 · 线路1]
+https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="集安综合频道" tvg-logo="" group-title="06 地方及其他",集安综合频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/71d27ffa
+#EXTINF:-1 tvg-id="" tvg-name="云霄综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云霄综合.png" group-title="06 地方及其他",云霄综合 [300秒解码通过 · 线路3]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/5cde707f
+#EXTINF:-1 tvg-id="" tvg-name="松原公共频道" tvg-logo="" group-title="06 地方及其他",松原公共频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/7d43254e
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻综合" tvg-logo="https://tb.zbds.top/logo/哈尔滨新闻综合.png" group-title="05 新闻",哈尔滨新闻综合 [300秒解码通过 · 线路1]
+https://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
+#EXTINF:-1 tvg-id="" tvg-name="通化新闻" tvg-logo="" group-title="05 新闻",通化新闻 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/9303c33b
+#EXTINF:-1 tvg-id="" tvg-name="东辽综合" tvg-logo="" group-title="06 地方及其他",东辽综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/fc924ffc
+#EXTINF:-1 tvg-id="" tvg-name="吉林市新闻综合" tvg-logo="" group-title="05 新闻",吉林市新闻综合 [576线·300秒解码通过 · 区域限制 · 线路1]
+https://stream2.jlntv.cn/jilin1/sd/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="井研综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/井研综合.png" group-title="06 地方及其他",井研综合 [300秒解码通过 · 线路1]
+https://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="吉林市新闻综合" tvg-logo="" group-title="05 新闻",吉林市新闻综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/567916ed
+#EXTINF:-1 tvg-id="" tvg-name="井研综合" tvg-logo="" group-title="06 地方及其他",井研综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/e9fde86f
+#EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-name="Harbin Movie Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="04 影视",Harbin Movie Channel [480线·300秒解码通过 · 线路1]
+https://stream.hrbtv.net/yspd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="白城新闻综合" tvg-logo="" group-title="05 新闻",白城新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/feea5223
+#EXTINF:-1 tvg-id="" tvg-name="泉州德化" tvg-logo="" group-title="06 地方及其他",泉州德化 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/49f2723b
+#EXTINF:-1 tvg-id="" tvg-name="嘉兴新闻综合" tvg-logo="https://livecdn.zbds.org/logo/嘉兴新闻综合.png" group-title="05 新闻",嘉兴新闻综合 [300秒解码通过 · 线路2]
+http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="大同电视(2)" tvg-logo="" group-title="06 地方及其他",大同电视(2) [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/2ec4d228
+#EXTINF:-1 tvg-id="" tvg-name="山西文体生活" tvg-logo="" group-title="06 地方及其他",山西文体生活 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/ec12ef96
+#EXTINF:-1 tvg-id="" tvg-name="荥经综合" tvg-logo="https://live.fanmingming.cn/tv/荥经综合.png" group-title="06 地方及其他",荥经综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8bf20b93
+#EXTINF:-1 tvg-id="" tvg-name="南京教科" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京教科.png" group-title="06 地方及其他",南京教科 [300秒解码通过 · 线路5]
+http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="广安公共" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广安公共.png" group-title="06 地方及其他",广安公共 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/b35e49e1
+#EXTINF:-1 tvg-id="" tvg-name="广安公共" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广安公共.png" group-title="06 地方及其他",广安公共 [300秒解码通过 · 线路3]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/79372ca4
+#EXTINF:-1 tvg-id="" tvg-name="集安综合" tvg-logo="" group-title="06 地方及其他",集安综合 [576线·300秒解码通过 · 区域限制 · 线路1]
+https://stream2.jlntv.cn/ja/sd/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="衢江新闻综合" tvg-logo="https://livecdn.zbds.org/logo/衢江新闻综合.png" group-title="05 新闻",衢江新闻综合 [300秒解码通过 · 线路1]
+https://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-id="" tvg-name="武进新闻频道" tvg-logo="" group-title="05 新闻",武进新闻频道 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/8d726f89
+#EXTINF:-1 tvg-id="" tvg-name="南京教科" tvg-logo="" group-title="06 地方及其他",南京教科 [300秒解码通过 · 线路3]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/69c0a265
+#EXTINF:-1 tvg-id="" tvg-name="辉南新闻综合" tvg-logo="" group-title="05 新闻",辉南新闻综合 [300秒解码通过 · 线路2]
+https://iptv-search.com/live/fav/JRU1lmUwcg9kLRTc76IQTrJjyDJUQ7rf/81e246dc
