@@ -18,6 +18,8 @@ jobs:
   prepare:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      shards: ${{ steps.shard_plan.outputs.shards }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,6 +31,9 @@ jobs:
           python -m py_compile build.py audit.py
           python build.py --self-test
           python audit.py --self-test
+      - name: Generate 50-shard plan
+        id: shard_plan
+        run: printf 'shards=%s\n' "$(python audit.py --list-shards)" >> "$GITHUB_OUTPUT"
       - run: python -u build.py
       - uses: actions/upload-artifact@v4
         with:
@@ -42,9 +47,9 @@ jobs:
     timeout-minutes: 180
     strategy:
       fail-fast: false
-      max-parallel: 12
+      max-parallel: 20
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+        shard: ${{ fromJSON(needs.prepare.outputs.shards) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

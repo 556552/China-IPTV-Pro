@@ -13,7 +13,7 @@ POLICY_VERSION = 3
 # Version 2 used the same playback gates with a stricter startup deadline.
 COMPATIBLE_HISTORY_POLICIES = {2, POLICY_VERSION}
 WORKERS = 4
-SHARDS = 12
+SHARDS = 50
 
 def records(path):
     data = path.read_text(encoding="utf-8-sig").splitlines()
@@ -201,12 +201,20 @@ def publish(name, records_, results, global_only=False, label="60秒解码通过
     path.write_text("\n".join(lines)+"\n",encoding="utf-8")
     return {"status":"updated" if seen else "empty","lines":len(seen)}
 
+def shard_ids():
+    return list(range(SHARDS))
+
+
+def shard_indices(total, index):
+    if not 0 <= index < SHARDS:
+        raise ValueError("Invalid shard index")
+    return range(index, total, SHARDS)
+
+
 def run_shard(index):
     path = ROOT/"China-All.m3u"
     rows = records(path)
-    if not 0 <= index < SHARDS:
-        raise ValueError("Invalid shard index")
-    selected = list(range(index, len(rows), SHARDS))
+    selected = shard_indices(len(rows), index)
     results = {}
     with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
         futures = {pool.submit(staged_decode, rows[i]):i for i in selected}
@@ -258,8 +266,6 @@ def export_tv_playlists(root, rows, short_results, long_results):
             if not key or url in seen:
                 continue
             if key not in stations:
-                if stem == "China-300s-TV" and len(stations) >= 100:
-                    continue
                 stations[key] = name
             seen.add(url)
             # Identical display names let HTV merge the tested backup URLs.
@@ -285,11 +291,11 @@ def main():
     rows = records(path)
     fingerprint=hashlib.sha256(path.read_bytes()).hexdigest()
     merged={}
-    for index in range(SHARDS):
+    for index in shard_ids():
         part=json.loads((pathlib.Path("shard-results")/f"shard-{index}.json").read_text(encoding="utf-8"))
         if part["shard"]!=index or part["total"]!=len(rows) or part["input_sha256"]!=fingerprint:
             raise ValueError("Shard input mismatch")
-        expected=set(range(index,len(rows),SHARDS))
+        expected=set(shard_indices(len(rows),index))
         if set(map(int,part["results"]))!=expected or any(i in merged for i in expected):
             raise ValueError("Missing, duplicated or unexpected audit results")
         merged.update({int(i):v for i,v in part["results"].items()})
@@ -340,6 +346,18 @@ def main():
     print({k:v for k,v in summary.items() if k!="lines"},flush=True)
 
 def self_test():
+    assert shard_ids() == list(range(50))
+    for total in (0, 1, 49, 50, 51, 2422):
+        parts = [shard_indices(total, i) for i in shard_ids()]
+        assert sorted(j for part in parts for j in part) == list(range(total))
+        assert max(map(len, parts)) - min(map(len, parts)) <= 1
+    for invalid in (-1, 50):
+        try:
+            shard_indices(2422, invalid)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Out-of-range shard was accepted")
     with tempfile.TemporaryDirectory() as d:
         p = pathlib.Path(d)/"clip.mkv"
         motion = "testsrc2=size=160x120:rate=15"
@@ -414,6 +432,7 @@ Output #0, null, to 'pipe:':
         assert not tv_media_compatible(compatible.replace(b"aac", b"ac3"))
     print("Decoder, media continuity and empty playlist checks passed")
 if __name__=="__main__":
-    if "--self-test" in sys.argv: self_test()
+    if sys.argv[1:] == ["--list-shards"]: print(json.dumps(shard_ids()))
+    elif "--self-test" in sys.argv: self_test()
     elif len(sys.argv)==3 and sys.argv[1]=="--shard": run_shard(int(sys.argv[2]))
     else: main()
