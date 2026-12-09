@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-08T23:51:29.417139+00:00",
-  "input_sha256": "4d65304f0c662b350a8018fc03268550b6e2a420137f9ae5dc62b47cb8a9d70f",
+  "checked_at_utc": "2026-12-09T06:10:20.799184+00:00",
+  "input_sha256": "66c8435f4f4f3656f52fe1fcb1fba7d8fee6c8d844a76ca6c684ee30d8f77aa1",
   "total": 603,
-  "passed": 48,
-  "not_passed": 555,
+  "passed": 42,
+  "not_passed": 561,
   "policy_version": 2,
   "seconds_target": 60,
   "max_progress_gap_seconds": 5,
@@ -13,19 +13,27 @@
   "outputs": {
     "China-Verified.m3u": {
       "status": "updated",
-      "lines": 48
+      "lines": 42
     },
     "China-Verified-Global.m3u": {
       "status": "updated",
-      "lines": 44
+      "lines": 42
     },
     "China-300s.m3u": {
       "status": "updated",
-      "lines": 34
+      "lines": 22
+    },
+    "China-300s-TV.m3u": {
+      "status": "updated",
+      "lines": 22
+    },
+    "China-300s-TV.txt": {
+      "status": "updated",
+      "lines": 22
     },
     "China-Premium.m3u": {
-      "status": "not_created",
-      "lines": 0
+      "status": "updated",
+      "lines": 15
     }
   },
   "lines": [
@@ -80,19 +88,19 @@
       "url_sha256": "966e482692413cd8de0929b1734d9b8b151eff2769d7e90fbe62cb03f404214b",
       "result": "passed",
       "decoded_seconds": 60.0,
-      "video_frames": 1498,
+      "video_frames": 1799,
       "audio_output": true,
-      "elapsed_seconds": 61.21,
+      "elapsed_seconds": 61.27,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.58,
+      "first_progress_seconds": 2.5,
       "long_test": {
         "result": "decoder_error",
-        "decoded_seconds": 30.0,
-        "video_frames": 748,
+        "decoded_seconds": 30.4,
+        "video_frames": 910,
         "audio_output": true,
-        "elapsed_seconds": 42.52,
+        "elapsed_seconds": 31.55,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.91
+        "first_progress_seconds": 2.49
       }
     },
     {
@@ -103,7 +111,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.55,
+      "elapsed_seconds": 0.24,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -118,7 +126,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.24,
+      "elapsed_seconds": 0.25,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -129,57 +137,51 @@
       "line": 7,
       "name": "CCTV-2 财经 [720线·探测通过 · 线路1]",
       "url_sha256": "430fad5ac5cf8af778e907c3120adcd26c374e2e692d8a3075846b8478da015c",
-      "result": "decoder_error",
-      "decoded_seconds": 49.99,
-      "video_frames": 1248,
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1498,
       "audio_output": true,
-      "elapsed_seconds": 50.01,
+      "elapsed_seconds": 60.85,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.51,
+      "first_progress_seconds": 2.25,
       "long_test": {
-        "result": "not_eligible"
+        "result": "decoder_error",
+        "decoded_seconds": 26.24,
+        "video_frames": 654,
+        "audio_output": true,
+        "elapsed_seconds": 27.13,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 2.36
       }
     },
     {
       "line": 8,
       "name": "CCTV-3 综艺 [1080线·探测通过 · 线路1]",
       "url_sha256": "f83c190f8bc52f947ee70d18538e7f19b9055c27c65a1a799a06d3e4faa676bd",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1498,
+      "result": "decoder_error",
+      "decoded_seconds": 25.01,
+      "video_frames": 748,
       "audio_output": true,
-      "elapsed_seconds": 60.15,
+      "elapsed_seconds": 25.89,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.53,
+      "first_progress_seconds": 2.32,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 8998,
-        "audio_output": true,
-        "elapsed_seconds": 301.22,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.33
+        "result": "not_eligible"
       }
     },
     {
       "line": 9,
-      "name": "CCTV-4 中文国际亚洲 [720线·探测通过 · 线路1]",
+      "name": "CCTV-4 中文国际亚洲 [1080线·探测通过 · 线路1]",
       "url_sha256": "03998edf801a34d9db30978b3aa42f057ed5ecdc7a80a3743bd25b36666e1c41",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1498,
+      "result": "decoder_error",
+      "decoded_seconds": 33.32,
+      "video_frames": 998,
       "audio_output": true,
-      "elapsed_seconds": 60.39,
+      "elapsed_seconds": 34.09,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.81,
+      "first_progress_seconds": 2.22,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7498,
-        "audio_output": true,
-        "elapsed_seconds": 300.51,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.91
+        "result": "not_eligible"
       }
     },
     {
@@ -205,17 +207,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1798,
       "audio_output": true,
-      "elapsed_seconds": 61.93,
+      "elapsed_seconds": 61.99,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.37,
+      "first_progress_seconds": 3.41,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 8991,
         "audio_output": true,
-        "elapsed_seconds": 301.92,
+        "elapsed_seconds": 301.78,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 3.34
+        "first_progress_seconds": 3.2
       }
     },
     {
@@ -226,7 +228,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.02,
+      "elapsed_seconds": 0.64,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -241,7 +243,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.5,
+      "elapsed_seconds": 1.91,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -256,7 +258,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.6,
+      "elapsed_seconds": 1.16,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -271,17 +273,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1498,
       "audio_output": true,
-      "elapsed_seconds": 60.25,
+      "elapsed_seconds": 60.36,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.65,
+      "first_progress_seconds": 1.75,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 7498,
         "audio_output": true,
-        "elapsed_seconds": 300.08,
+        "elapsed_seconds": 299.92,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.48
+        "first_progress_seconds": 1.32
       }
     },
     {
@@ -290,9 +292,9 @@
       "url_sha256": "250c2059ba6d115a08ce395b7ed3cadc37eb732dfdd36f75496a2aa380bc3912",
       "result": "passed",
       "decoded_seconds": 60.0,
-      "video_frames": 1498,
+      "video_frames": 1499,
       "audio_output": true,
-      "elapsed_seconds": 60.47,
+      "elapsed_seconds": 60.65,
       "max_progress_gap_seconds": 1.0,
       "first_progress_seconds": 1.86,
       "long_test": {
@@ -300,9 +302,9 @@
         "decoded_seconds": 300.0,
         "video_frames": 7498,
         "audio_output": true,
-        "elapsed_seconds": 300.3,
+        "elapsed_seconds": 300.4,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.71
+        "first_progress_seconds": 1.75
       }
     },
     {
@@ -313,7 +315,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.61,
+      "elapsed_seconds": 0.79,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -324,42 +326,36 @@
       "line": 18,
       "name": "CCTV-7 国防军事 [720线·探测通过 · 线路1]",
       "url_sha256": "5f08c93ca779baa7d99d5d458233527707ceeb7c375dc59d3fc480bb1919c7d2",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1498,
+      "result": "decoder_error",
+      "decoded_seconds": 49.99,
+      "video_frames": 1248,
       "audio_output": true,
-      "elapsed_seconds": 60.45,
+      "elapsed_seconds": 50.01,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.85,
+      "first_progress_seconds": 1.5,
       "long_test": {
-        "result": "progress_stalled",
-        "decoded_seconds": 130.0,
-        "video_frames": 3248,
-        "audio_output": false,
-        "elapsed_seconds": 136.18,
-        "max_progress_gap_seconds": 5.0,
-        "first_progress_seconds": 2.16
+        "result": "not_eligible"
       }
     },
     {
       "line": 19,
-      "name": "CCTV-8 电视剧 [720线·探测通过 · 线路1]",
+      "name": "CCTV-8 电视剧 [1080线·探测通过 · 线路1]",
       "url_sha256": "e78ab0b887581da061f00e7d045903048ef848ab719c31b04714605c781d9cb0",
       "result": "passed",
       "decoded_seconds": 60.0,
-      "video_frames": 1498,
+      "video_frames": 1798,
       "audio_output": true,
-      "elapsed_seconds": 60.01,
+      "elapsed_seconds": 61.46,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.43,
+      "first_progress_seconds": 2.83,
       "long_test": {
         "result": "decoder_error",
-        "decoded_seconds": 30.0,
-        "video_frames": 748,
+        "decoded_seconds": 188.4,
+        "video_frames": 5651,
         "audio_output": true,
-        "elapsed_seconds": 29.94,
+        "elapsed_seconds": 189.28,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.44
+        "first_progress_seconds": 2.32
       }
     },
     {
@@ -370,17 +366,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1500,
       "audio_output": true,
-      "elapsed_seconds": 60.18,
+      "elapsed_seconds": 60.04,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.57,
+      "first_progress_seconds": 1.44,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 7500,
         "audio_output": true,
-        "elapsed_seconds": 300.06,
+        "elapsed_seconds": 301.02,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.44
+        "first_progress_seconds": 2.41
       }
     },
     {
@@ -391,7 +387,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -419,19 +415,19 @@
       "url_sha256": "f9a3da70b56c6e611f0e62ae687952fff0651cf3714d65e3663f08230d5d3407",
       "result": "passed",
       "decoded_seconds": 60.0,
-      "video_frames": 1498,
+      "video_frames": 1799,
       "audio_output": true,
-      "elapsed_seconds": 59.85,
+      "elapsed_seconds": 61.15,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.23,
+      "first_progress_seconds": 2.26,
       "long_test": {
-        "result": "decoder_error",
-        "decoded_seconds": 30.0,
-        "video_frames": 748,
+        "result": "passed",
+        "decoded_seconds": 300.0,
+        "video_frames": 7498,
         "audio_output": true,
-        "elapsed_seconds": 29.69,
+        "elapsed_seconds": 299.77,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.19
+        "first_progress_seconds": 1.18
       }
     },
     {
@@ -442,331 +438,28 @@
       "decoded_seconds": 60.0,
       "video_frames": 1498,
       "audio_output": true,
-      "elapsed_seconds": 60.65,
+      "elapsed_seconds": 61.38,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.07,
+      "first_progress_seconds": 2.61,
       "long_test": {
-        "result": "decoder_error",
-        "decoded_seconds": 28.89,
-        "video_frames": 720,
+        "result": "passed",
+        "decoded_seconds": 300.0,
+        "video_frames": 7499,
         "audio_output": true,
-        "elapsed_seconds": 29.51,
+        "elapsed_seconds": 300.21,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.1
+        "first_progress_seconds": 1.54
       }
     },
     {
       "line": 25,
       "name": "CCTV-12 社会与法 [720线·探测通过 · 线路1]",
       "url_sha256": "0c72b109e7ced934f5a7eddea0e86ab0e0786d55572ab750f547e8c96343f7ee",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1498,
-      "audio_output": true,
-      "elapsed_seconds": 60.4,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.77,
-      "long_test": {
-        "result": "decoder_error",
-        "decoded_seconds": 70.01,
-        "video_frames": 1748,
-        "audio_output": true,
-        "elapsed_seconds": 70.22,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.61
-      }
-    },
-    {
-      "line": 26,
-      "name": "CCTV-13 新闻 [1080线·探测通过 · 线路1]",
-      "url_sha256": "f8d75f496b9bc2ea8ad9ddb4d148343131046704f2e4834256b718608cb120cd",
-      "result": "startup_timeout",
-      "decoded_seconds": 0.0,
-      "video_frames": 0,
-      "audio_output": false,
-      "elapsed_seconds": 5.01,
-      "max_progress_gap_seconds": 0.0,
-      "first_progress_seconds": null,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 27,
-      "name": "CCTV-13 新闻 [720线·探测通过 · 线路2]",
-      "url_sha256": "130e0c59fdddae41eda52fc016fb9d4c243ae86c00d4334f767f2e4673ce32c2",
       "result": "decoder_error",
-      "decoded_seconds": 19.99,
-      "video_frames": 498,
-      "audio_output": true,
-      "elapsed_seconds": 21.5,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.93,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 28,
-      "name": "CCTV-14 少儿 [1080线·探测通过 · 线路1]",
-      "url_sha256": "c88f2f38177919959eb5f4bd806a53ba76a34321815de573ca4924d7a9c336f3",
-      "result": "decoder_error",
-      "decoded_seconds": 32.3,
-      "video_frames": 805,
-      "audio_output": true,
-      "elapsed_seconds": 32.7,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.82,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 29,
-      "name": "CCTV-15 音乐 [1080线·探测通过 · 线路1]",
-      "url_sha256": "f7544fccf78d123ae4063776153e363c8496b451f806180719713f914cfb23a6",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1499,
-      "audio_output": true,
-      "elapsed_seconds": 60.67,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.0,
-      "long_test": {
-        "result": "decoder_error",
-        "decoded_seconds": 100.84,
-        "video_frames": 2519,
-        "audio_output": true,
-        "elapsed_seconds": 101.12,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.68
-      }
-    },
-    {
-      "line": 30,
-      "name": "CCTV-16 奥林匹克 [本轮未通过 · 线路1]",
-      "url_sha256": "fc960b6562477539828baa8214b0c5c6bdd27b75091ba77b888c4b3efedf4d3b",
-      "result": "decoder_error",
-      "decoded_seconds": 0.0,
-      "video_frames": 0,
-      "audio_output": false,
-      "elapsed_seconds": 0.17,
-      "max_progress_gap_seconds": 0.0,
-      "first_progress_seconds": null,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 31,
-      "name": "CCTV-17 农业农村 [1080线·探测通过 · 线路1]",
-      "url_sha256": "a5f161c724413ef20c35179b9aa69c9b9d2ce2db59db9513c1b0c4f687fdd70c",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1499,
-      "audio_output": true,
-      "elapsed_seconds": 59.87,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.31,
-      "long_test": {
-        "result": "decoder_error",
-        "decoded_seconds": 228.65,
-        "video_frames": 5714,
-        "audio_output": true,
-        "elapsed_seconds": 228.4,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.23
-      }
-    },
-    {
-      "line": 32,
-      "name": "CCTV-Billiards [720线·探测通过 · 线路1]",
-      "url_sha256": "8dbf1fcb08ca285db16d243993070d53cb0d00183f9b398ed949f9ae2997d645",
-      "result": "decoder_error",
-      "decoded_seconds": 25.0,
+      "decoded_seconds": 24.98,
       "video_frames": 748,
       "audio_output": true,
-      "elapsed_seconds": 27.13,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.57,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 33,
-      "name": "CCTV-Culture of Quality SD [1080线·探测通过 · 线路1]",
-      "url_sha256": "599b9dafd3f494e73a92df0e1fadecce30e2b94c8cdc3100670314a17b5850d3",
-      "result": "decoder_error",
-      "decoded_seconds": 32.74,
-      "video_frames": 980,
-      "audio_output": true,
-      "elapsed_seconds": 34.02,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.64,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 34,
-      "name": "CCTV-Golf & Tennis [1080线·探测通过 · 线路1]",
-      "url_sha256": "0ebc02ab3d53fc3f0b31883ff643cfe3a68dffc22f691ce1e8f87d7d9ea52f52",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1499,
-      "audio_output": true,
-      "elapsed_seconds": 60.43,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.8,
-      "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7498,
-        "audio_output": true,
-        "elapsed_seconds": 300.72,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.13
-      }
-    },
-    {
-      "line": 35,
-      "name": "CCTV-Health [720线·探测通过 · 线路1]",
-      "url_sha256": "66c45830275ee8dd8a16f264306e519518b17e560d27f5c4b24f7edb6ffed33a",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1498,
-      "audio_output": true,
-      "elapsed_seconds": 60.82,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.15,
-      "long_test": {
-        "result": "decoder_error",
-        "decoded_seconds": 57.51,
-        "video_frames": 1436,
-        "audio_output": true,
-        "elapsed_seconds": 58.15,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.12
-      }
-    },
-    {
-      "line": 36,
-      "name": "CCTV-Nostalgia Theater [1080线·探测通过 · 线路1]",
-      "url_sha256": "3857db4c74eafc00db9d498914883a51ebe311e8b13c3a57b67ff5591646b981",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1798,
-      "audio_output": true,
-      "elapsed_seconds": 61.57,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.96,
-      "long_test": {
-        "result": "decoder_error",
-        "decoded_seconds": 28.89,
-        "video_frames": 720,
-        "audio_output": true,
-        "elapsed_seconds": 29.58,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.17
-      }
-    },
-    {
-      "line": 37,
-      "name": "CCTV-Storm Football [720线·探测通过 · 线路1]",
-      "url_sha256": "ae3369ea089ead66c834af49b8249950da110ab662231f49ac4987e202cb7fb3",
-      "result": "decoder_error",
-      "decoded_seconds": 32.74,
-      "video_frames": 980,
-      "audio_output": true,
-      "elapsed_seconds": 33.87,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.49,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 38,
-      "name": "CCTV-Storm Music [720线·探测通过 · 线路1]",
-      "url_sha256": "fb863aa0792f40e0ce4c5ddc7014d63aabefef1d3fa7832a260832f11a67af79",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1499,
-      "audio_output": true,
-      "elapsed_seconds": 60.5,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.85,
-      "long_test": {
-        "result": "decoder_error",
-        "decoded_seconds": 25.01,
-        "video_frames": 748,
-        "audio_output": true,
-        "elapsed_seconds": 25.8,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.15
-      }
-    },
-    {
-      "line": 39,
-      "name": "CCTV-Storm Theater [1080线·探测通过 · 线路1]",
-      "url_sha256": "b9b2994b0f25d0ebb7ba77c1a8d2af0a0f78419efec52163719dc8153775c2d8",
-      "result": "decoder_error",
-      "decoded_seconds": 32.74,
-      "video_frames": 980,
-      "audio_output": true,
-      "elapsed_seconds": 33.7,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.32,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 40,
-      "name": "CCTV-The First Theater [720线·探测通过 · 线路1]",
-      "url_sha256": "a31de5f41483c3d3045ff3263106b55bb405a7636e6d50a04b7bc62f2f29f8a8",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1499,
-      "audio_output": true,
-      "elapsed_seconds": 60.33,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.77,
-      "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7499,
-        "audio_output": true,
-        "elapsed_seconds": 300.23,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.65
-      }
-    },
-    {
-      "line": 41,
-      "name": "CCTV-Weapon & Technology [720线·探测通过 · 线路1]",
-      "url_sha256": "03817b510854d7335d7af5cd4ddabe4a8129833b77cf8d34612dbdc6e112aaaa",
-      "result": "decoder_error",
-      "decoded_seconds": 23.66,
-      "video_frames": 708,
-      "audio_output": true,
-      "elapsed_seconds": 25.03,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.62,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 42,
-      "name": "CCTV-Women's Fashion SD [720线·探测通过 · 线路1]",
-      "url_sha256": "4471706b4524e14bb7895ba889a63392a1459acda8b35792d64052044fc96f21",
-      "result": "decoder_error",
-      "decoded_seconds": 53.13,
-      "video_frames": 1592,
-      "audio_output": true,
-      "elapsed_seconds": 54.11,
+      "elapsed_seconds": 25.94,
       "max_progress_gap_seconds": 1.0,
       "first_progress_seconds": 2.44,
       "long_test": {
@@ -774,9 +467,9 @@
       }
     },
     {
-      "line": 43,
-      "name": "女性时尚 [本轮未通过 · 线路2]",
-      "url_sha256": "493e457002d96f6b71438c9e99aa6005cd118b709765349de0af908bf117e1b3",
+      "line": 26,
+      "name": "CCTV-13 新闻 [1080线·探测通过 · 线路1]",
+      "url_sha256": "f8d75f496b9bc2ea8ad9ddb4d148343131046704f2e4834256b718608cb120cd",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
@@ -789,24 +482,339 @@
       }
     },
     {
-      "line": 44,
-      "name": "CCTV-World Geography SD [720线·探测通过 · 线路1]",
-      "url_sha256": "d22787e663833b0b3f8590d2fcf8efa52595f38eb892f1b2e192c909119171d5",
+      "line": 27,
+      "name": "CCTV-13 新闻 [720线·探测通过 · 线路2]",
+      "url_sha256": "130e0c59fdddae41eda52fc016fb9d4c243ae86c00d4334f767f2e4673ce32c2",
+      "result": "decoder_error",
+      "decoded_seconds": 24.98,
+      "video_frames": 748,
+      "audio_output": true,
+      "elapsed_seconds": 26.15,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.61,
+      "long_test": {
+        "result": "not_eligible"
+      }
+    },
+    {
+      "line": 28,
+      "name": "CCTV-14 少儿 [720线·探测通过 · 线路1]",
+      "url_sha256": "c88f2f38177919959eb5f4bd806a53ba76a34321815de573ca4924d7a9c336f3",
       "result": "passed",
       "decoded_seconds": 60.0,
       "video_frames": 1499,
       "audio_output": true,
-      "elapsed_seconds": 60.16,
+      "elapsed_seconds": 60.65,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.62,
+      "first_progress_seconds": 1.82,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 61.14,
+        "video_frames": 1832,
+        "audio_output": true,
+        "elapsed_seconds": 62.21,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 2.4
+      }
+    },
+    {
+      "line": 29,
+      "name": "CCTV-15 音乐 [1080线·探测通过 · 线路1]",
+      "url_sha256": "f7544fccf78d123ae4063776153e363c8496b451f806180719713f914cfb23a6",
+      "result": "decoder_error",
+      "decoded_seconds": 33.32,
+      "video_frames": 998,
+      "audio_output": true,
+      "elapsed_seconds": 34.32,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.48,
+      "long_test": {
+        "result": "not_eligible"
+      }
+    },
+    {
+      "line": 30,
+      "name": "CCTV-16 奥林匹克 [本轮未通过 · 线路1]",
+      "url_sha256": "fc960b6562477539828baa8214b0c5c6bdd27b75091ba77b888c4b3efedf4d3b",
+      "result": "decoder_error",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 0.19,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
+      "long_test": {
+        "result": "not_eligible"
+      }
+    },
+    {
+      "line": 31,
+      "name": "CCTV-17 农业农村 [720线·探测通过 · 线路1]",
+      "url_sha256": "a5f161c724413ef20c35179b9aa69c9b9d2ce2db59db9513c1b0c4f687fdd70c",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1499,
+      "audio_output": true,
+      "elapsed_seconds": 60.76,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.08,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 26.24,
+        "video_frames": 654,
+        "audio_output": true,
+        "elapsed_seconds": 27.17,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 2.37
+      }
+    },
+    {
+      "line": 32,
+      "name": "CCTV-Billiards [1080线·探测通过 · 线路1]",
+      "url_sha256": "8dbf1fcb08ca285db16d243993070d53cb0d00183f9b398ed949f9ae2997d645",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1499,
+      "audio_output": true,
+      "elapsed_seconds": 60.05,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.49,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 31.37,
+        "video_frames": 782,
+        "audio_output": true,
+        "elapsed_seconds": 31.51,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 1.62
+      }
+    },
+    {
+      "line": 33,
+      "name": "CCTV-Culture of Quality SD [1080线·探测通过 · 线路1]",
+      "url_sha256": "599b9dafd3f494e73a92df0e1fadecce30e2b94c8cdc3100670314a17b5850d3",
+      "result": "progress_stalled",
+      "decoded_seconds": 43.0,
+      "video_frames": 1075,
+      "audio_output": false,
+      "elapsed_seconds": 48.57,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 1.56,
+      "long_test": {
+        "result": "not_eligible"
+      }
+    },
+    {
+      "line": 34,
+      "name": "CCTV-Golf & Tennis [1080线·探测通过 · 线路1]",
+      "url_sha256": "0ebc02ab3d53fc3f0b31883ff643cfe3a68dffc22f691ce1e8f87d7d9ea52f52",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1499,
+      "audio_output": true,
+      "elapsed_seconds": 61.24,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.2,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 34.2,
+        "video_frames": 853,
+        "audio_output": true,
+        "elapsed_seconds": 34.87,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 2.13
+      }
+    },
+    {
+      "line": 35,
+      "name": "CCTV-Health [1080线·探测通过 · 线路1]",
+      "url_sha256": "66c45830275ee8dd8a16f264306e519518b17e560d27f5c4b24f7edb6ffed33a",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1499,
+      "audio_output": true,
+      "elapsed_seconds": 60.06,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.43,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 141.04,
+        "video_frames": 3525,
+        "audio_output": true,
+        "elapsed_seconds": 140.94,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 1.35
+      }
+    },
+    {
+      "line": 36,
+      "name": "CCTV-Nostalgia Theater [1080线·探测通过 · 线路1]",
+      "url_sha256": "3857db4c74eafc00db9d498914883a51ebe311e8b13c3a57b67ff5591646b981",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1499,
+      "audio_output": true,
+      "elapsed_seconds": 60.49,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.84,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 259.46,
+        "video_frames": 6484,
+        "audio_output": true,
+        "elapsed_seconds": 259.91,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 1.91
+      }
+    },
+    {
+      "line": 37,
+      "name": "CCTV-Storm Football [1080线·探测通过 · 线路1]",
+      "url_sha256": "ae3369ea089ead66c834af49b8249950da110ab662231f49ac4987e202cb7fb3",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1499,
+      "audio_output": true,
+      "elapsed_seconds": 60.26,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.72,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 172.36,
+        "video_frames": 4307,
+        "audio_output": true,
+        "elapsed_seconds": 172.29,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 1.39
+      }
+    },
+    {
+      "line": 38,
+      "name": "CCTV-Storm Music [720线·探测通过 · 线路1]",
+      "url_sha256": "fb863aa0792f40e0ce4c5ddc7014d63aabefef1d3fa7832a260832f11a67af79",
+      "result": "decoder_error",
+      "decoded_seconds": 30.0,
+      "video_frames": 748,
+      "audio_output": true,
+      "elapsed_seconds": 30.34,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.8,
+      "long_test": {
+        "result": "not_eligible"
+      }
+    },
+    {
+      "line": 39,
+      "name": "CCTV-Storm Theater [1080线·探测通过 · 线路1]",
+      "url_sha256": "b9b2994b0f25d0ebb7ba77c1a8d2af0a0f78419efec52163719dc8153775c2d8",
+      "result": "decoder_error",
+      "decoded_seconds": 59.04,
+      "video_frames": 1475,
+      "audio_output": true,
+      "elapsed_seconds": 59.39,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.81,
+      "long_test": {
+        "result": "not_eligible"
+      }
+    },
+    {
+      "line": 40,
+      "name": "CCTV-The First Theater [720线·探测通过 · 线路1]",
+      "url_sha256": "a31de5f41483c3d3045ff3263106b55bb405a7636e6d50a04b7bc62f2f29f8a8",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1499,
+      "audio_output": true,
+      "elapsed_seconds": 60.65,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.82,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 7499,
         "audio_output": true,
-        "elapsed_seconds": 300.12,
+        "elapsed_seconds": 300.16,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.5
+        "first_progress_seconds": 1.62
+      }
+    },
+    {
+      "line": 41,
+      "name": "CCTV-Weapon & Technology [1080线·探测通过 · 线路1]",
+      "url_sha256": "03817b510854d7335d7af5cd4ddabe4a8129833b77cf8d34612dbdc6e112aaaa",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1499,
+      "audio_output": true,
+      "elapsed_seconds": 60.25,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.63,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 20.01,
+        "video_frames": 498,
+        "audio_output": true,
+        "elapsed_seconds": 19.98,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 1.44
+      }
+    },
+    {
+      "line": 42,
+      "name": "CCTV-Women's Fashion SD [1080线·探测通过 · 线路1]",
+      "url_sha256": "4471706b4524e14bb7895ba889a63392a1459acda8b35792d64052044fc96f21",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1499,
+      "audio_output": true,
+      "elapsed_seconds": 60.06,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.52,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 100.87,
+        "video_frames": 2520,
+        "audio_output": true,
+        "elapsed_seconds": 100.86,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 1.47
+      }
+    },
+    {
+      "line": 43,
+      "name": "女性时尚 [本轮未通过 · 线路2]",
+      "url_sha256": "493e457002d96f6b71438c9e99aa6005cd118b709765349de0af908bf117e1b3",
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.01,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
+      "long_test": {
+        "result": "not_eligible"
+      }
+    },
+    {
+      "line": 44,
+      "name": "CCTV-World Geography SD [1080线·探测通过 · 线路1]",
+      "url_sha256": "d22787e663833b0b3f8590d2fcf8efa52595f38eb892f1b2e192c909119171d5",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1499,
+      "audio_output": true,
+      "elapsed_seconds": 60.01,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.46,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 59.65,
+        "video_frames": 1489,
+        "audio_output": true,
+        "elapsed_seconds": 59.45,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 1.28
       }
     },
     {
@@ -817,17 +825,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1798,
       "audio_output": true,
-      "elapsed_seconds": 61.73,
+      "elapsed_seconds": 62.05,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.17,
+      "first_progress_seconds": 3.47,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 8991,
         "audio_output": true,
-        "elapsed_seconds": 301.71,
-        "max_progress_gap_seconds": 1.01,
-        "first_progress_seconds": 3.12
+        "elapsed_seconds": 301.84,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 3.21
       }
     },
     {
@@ -836,19 +844,19 @@
       "url_sha256": "e8be5dc500d0d543c372f6af7e738322ced270830d4aa7d289d682241635739e",
       "result": "passed",
       "decoded_seconds": 60.0,
-      "video_frames": 1776,
+      "video_frames": 1784,
       "audio_output": true,
-      "elapsed_seconds": 60.68,
+      "elapsed_seconds": 60.47,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.08,
+      "first_progress_seconds": 1.93,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 8977,
+        "result": "decoder_error",
+        "decoded_seconds": 236.21,
+        "video_frames": 7068,
         "audio_output": true,
-        "elapsed_seconds": 300.35,
+        "elapsed_seconds": 236.58,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.81
+        "first_progress_seconds": 1.87
       }
     },
     {
@@ -859,7 +867,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.36,
+      "elapsed_seconds": 0.39,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -930,21 +938,15 @@
       "line": 52,
       "name": "中国国际电视台 [720线·探测通过 · 线路3]",
       "url_sha256": "d9d5773a7bbff824b3501891d6cb1c6a398de055f78056f6c64a031fb30cecff",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1500,
-      "audio_output": true,
-      "elapsed_seconds": 61.96,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.27,
+      "result": "progress_stalled",
+      "decoded_seconds": 20.0,
+      "video_frames": 500,
+      "audio_output": false,
+      "elapsed_seconds": 26.91,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 2.91,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7500,
-        "audio_output": true,
-        "elapsed_seconds": 301.68,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 3.01
+        "result": "not_eligible"
       }
     },
     {
@@ -964,15 +966,15 @@
     },
     {
       "line": 54,
-      "name": "中国教育电视台三套 [720线·探测通过 · 线路1]",
+      "name": "中国教育电视台三套 [576线·探测通过 · 线路1]",
       "url_sha256": "d27b2cb3b2a8825dbb878ce6463c23b3d36335de11605b1b1ebbd997219a1bfb",
-      "result": "decoder_error",
-      "decoded_seconds": 53.13,
-      "video_frames": 1592,
-      "audio_output": true,
-      "elapsed_seconds": 54.07,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.39,
+      "result": "progress_stalled",
+      "decoded_seconds": 49.92,
+      "video_frames": 1248,
+      "audio_output": false,
+      "elapsed_seconds": 55.44,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 1.43,
       "long_test": {
         "result": "not_eligible"
       }
@@ -1000,7 +1002,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1060,7 +1062,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1090,7 +1092,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1117,12 +1119,12 @@
       "name": "内蒙古卫视 [1080线·探测通过 · 非全天 · 线路1]",
       "url_sha256": "f404c3914c70b08993c402468a115ad051157da9426697359fb05255982de330",
       "result": "decoder_error",
-      "decoded_seconds": 23.13,
-      "video_frames": 576,
+      "decoded_seconds": 22.87,
+      "video_frames": 570,
       "audio_output": true,
-      "elapsed_seconds": 27.11,
+      "elapsed_seconds": 26.96,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.42,
+      "first_progress_seconds": 4.21,
       "long_test": {
         "result": "not_eligible"
       }
@@ -1135,7 +1137,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1150,7 +1152,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1210,7 +1212,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.46,
+      "elapsed_seconds": 0.39,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1240,7 +1242,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1249,8 +1251,8 @@
     },
     {
       "line": 73,
-      "name": "北京卫视 [720线·探测通过 · 线路1]",
-      "url_sha256": "74f137fa2dd935353173bf9bd6ecbaee14c32fe0b90c280f3f55ea9db178e960",
+      "name": "北京卫视 [本轮未通过 · 非全天 · 线路1]",
+      "url_sha256": "ba8a7c92bb741defba19f512b14b67a1391e118b561a8392ad0fad2bcda320a6",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
@@ -1264,8 +1266,8 @@
     },
     {
       "line": 74,
-      "name": "北京卫视 [本轮未通过 · 非全天 · 线路2]",
-      "url_sha256": "ba8a7c92bb741defba19f512b14b67a1391e118b561a8392ad0fad2bcda320a6",
+      "name": "北京卫视 [本轮未通过 · 线路2]",
+      "url_sha256": "74f137fa2dd935353173bf9bd6ecbaee14c32fe0b90c280f3f55ea9db178e960",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
@@ -1390,7 +1392,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1435,7 +1437,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1450,7 +1452,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.41,
+      "elapsed_seconds": 1.48,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1465,7 +1467,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1510,7 +1512,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1564,7 +1566,7 @@
     },
     {
       "line": 94,
-      "name": "安徽卫视 [720线·探测通过 · 线路1]",
+      "name": "安徽卫视 [1080线·探测通过 · 线路1]",
       "url_sha256": "0721e4897c12e3537923d55bed1ecec128360fb477c2108ea5dbabc61da2228f",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
@@ -1585,7 +1587,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1630,7 +1632,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.41,
+      "elapsed_seconds": 0.49,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1735,17 +1737,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1798,
       "audio_output": true,
-      "elapsed_seconds": 61.0,
+      "elapsed_seconds": 60.48,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.35,
+      "first_progress_seconds": 1.9,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 8998,
         "audio_output": true,
-        "elapsed_seconds": 300.9,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.3
+        "elapsed_seconds": 300.52,
+        "max_progress_gap_seconds": 1.01,
+        "first_progress_seconds": 1.9
       }
     },
     {
@@ -1771,7 +1773,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.12,
+      "elapsed_seconds": 0.1,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1786,7 +1788,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1876,7 +1878,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1891,7 +1893,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1951,7 +1953,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1966,7 +1968,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.44,
+      "elapsed_seconds": 0.38,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -1996,7 +1998,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2056,7 +2058,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2071,7 +2073,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2146,7 +2148,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2161,7 +2163,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2176,7 +2178,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.41,
+      "elapsed_seconds": 0.43,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2191,7 +2193,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2206,7 +2208,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2296,7 +2298,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2311,7 +2313,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2326,7 +2328,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2416,7 +2418,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2428,12 +2430,12 @@
       "name": "海峡卫视 [1080线·探测通过 · 线路1]",
       "url_sha256": "5a11a970b3c664d661db7fe9e37f86a05472f4cdf809bd99b07b76878f556f6d",
       "result": "progress_stalled",
-      "decoded_seconds": 14.02,
-      "video_frames": 200,
+      "decoded_seconds": 26.01,
+      "video_frames": 299,
       "audio_output": false,
-      "elapsed_seconds": 27.91,
+      "elapsed_seconds": 43.66,
       "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 3.9,
+      "first_progress_seconds": 3.65,
       "long_test": {
         "result": "not_eligible"
       }
@@ -2446,7 +2448,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 2.03,
+      "elapsed_seconds": 2.59,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2506,7 +2508,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2551,7 +2553,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.38,
+      "elapsed_seconds": 0.41,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2626,9 +2628,9 @@
       "decoded_seconds": 5.96,
       "video_frames": 148,
       "audio_output": true,
-      "elapsed_seconds": 8.09,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.89,
+      "elapsed_seconds": 10.54,
+      "max_progress_gap_seconds": 1.23,
+      "first_progress_seconds": 4.31,
       "long_test": {
         "result": "not_eligible"
       }
@@ -2656,7 +2658,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.43,
+      "elapsed_seconds": 0.39,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2686,7 +2688,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2701,7 +2703,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2776,7 +2778,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2851,7 +2853,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2866,7 +2868,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2881,7 +2883,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2911,7 +2913,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -2956,7 +2958,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3031,7 +3033,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3046,7 +3048,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3106,7 +3108,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.55,
+      "elapsed_seconds": 0.34,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3211,7 +3213,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3226,7 +3228,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3256,7 +3258,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3271,7 +3273,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.61,
+      "elapsed_seconds": 1.65,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3286,7 +3288,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.14,
+      "elapsed_seconds": 0.28,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3301,7 +3303,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.29,
+      "elapsed_seconds": 0.63,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3331,7 +3333,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 2.01,
+      "elapsed_seconds": 1.54,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3376,7 +3378,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.9,
+      "elapsed_seconds": 0.99,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3406,7 +3408,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3421,9 +3423,9 @@
       "decoded_seconds": 7.19,
       "video_frames": 178,
       "audio_output": true,
-      "elapsed_seconds": 12.22,
+      "elapsed_seconds": 12.43,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.63,
+      "first_progress_seconds": 4.49,
       "long_test": {
         "result": "not_eligible"
       }
@@ -3432,13 +3434,13 @@
       "line": 218,
       "name": "Chuxiong News Channel [720线·探测通过 · 非全天 · 线路1]",
       "url_sha256": "a38a2fe0b63017311dc206283c4cbb62d016b42a6efac3a3e01b8d1d9d034652",
-      "result": "startup_timeout",
-      "decoded_seconds": 0.0,
-      "video_frames": 0,
+      "result": "progress_stalled",
+      "decoded_seconds": 38.4,
+      "video_frames": 779,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
-      "max_progress_gap_seconds": 0.0,
-      "first_progress_seconds": null,
+      "elapsed_seconds": 59.66,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 3.65,
       "long_test": {
         "result": "not_eligible"
       }
@@ -3462,13 +3464,13 @@
       "line": 220,
       "name": "Dongguan Comprehensive News Channel [720线·探测通过 · 线路1]",
       "url_sha256": "6eb6b9d71f35340102f3df1e7193fad1bc71ef91c7947a0e1951d3886d28c13a",
-      "result": "startup_timeout",
-      "decoded_seconds": 0.0,
-      "video_frames": 0,
+      "result": "progress_stalled",
+      "decoded_seconds": 24.02,
+      "video_frames": 604,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
-      "max_progress_gap_seconds": 0.0,
-      "first_progress_seconds": null,
+      "elapsed_seconds": 38.66,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 4.65,
       "long_test": {
         "result": "not_eligible"
       }
@@ -3481,17 +3483,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1500,
       "audio_output": true,
-      "elapsed_seconds": 60.8,
+      "elapsed_seconds": 61.69,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.25,
+      "first_progress_seconds": 3.14,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 7500,
         "audio_output": true,
-        "elapsed_seconds": 300.84,
+        "elapsed_seconds": 301.78,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.29
+        "first_progress_seconds": 3.22
       }
     },
     {
@@ -3517,7 +3519,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3543,11 +3545,11 @@
       "line": 225,
       "name": "Hunan News Channel [本轮未通过 · 区域限制 · 线路1]",
       "url_sha256": "332fce23912c173ae88c1de890c1d838cbe5b32b6a5a236b66e743ed35a35696",
-      "result": "startup_timeout",
+      "result": "decoder_error",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 1.56,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3586,7 +3588,7 @@
     },
     {
       "line": 228,
-      "name": "Jingmen Comprehensive News Channel [1080线·探测通过 · 线路1]",
+      "name": "Jingmen Comprehensive News Channel [本轮未通过 · 线路1]",
       "url_sha256": "80b6ef75ecb215d079176187a764d3de0d835c7cdcde393a4ebc108009e2f80a",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
@@ -3637,7 +3639,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.64,
+      "elapsed_seconds": 2.69,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3652,7 +3654,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.72,
+      "elapsed_seconds": 0.76,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3667,7 +3669,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3682,7 +3684,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3693,11 +3695,11 @@
       "line": 235,
       "name": "乐清新闻 [本轮未通过 · 区域限制 · 线路1]",
       "url_sha256": "d30c4407e3011e420b742ed4fd8733f2cca8bfc965812155b0119cee548368fe",
-      "result": "startup_timeout",
+      "result": "decoder_error",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 1.52,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3742,7 +3744,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3787,7 +3789,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.02,
+      "elapsed_seconds": 2.44,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3802,7 +3804,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.14,
+      "elapsed_seconds": 0.15,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3813,21 +3815,15 @@
       "line": 243,
       "name": "四平新闻综合 [576线·探测通过 · 区域限制 · 线路1]",
       "url_sha256": "9e1c76c5a2105f746060dae4d7cbc3bcd9285388996aed43c4824da91579e3eb",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1498,
-      "audio_output": true,
-      "elapsed_seconds": 63.59,
-      "max_progress_gap_seconds": 2.0,
-      "first_progress_seconds": 4.75,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.01,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7498,
-        "audio_output": true,
-        "elapsed_seconds": 302.97,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 4.42
+        "result": "not_eligible"
       }
     },
     {
@@ -3838,7 +3834,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.22,
+      "elapsed_seconds": 0.23,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3853,7 +3849,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.05,
+      "elapsed_seconds": 0.06,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3868,7 +3864,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.96,
+      "elapsed_seconds": 0.93,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3883,7 +3879,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3892,13 +3888,13 @@
     },
     {
       "line": 248,
-      "name": "松原新闻综合 [576线·探测通过 · 区域限制 · 线路1]",
+      "name": "松原新闻综合 [720线·探测通过 · 区域限制 · 线路1]",
       "url_sha256": "7d88eba5c1d2eb5afd9ef0e1ed32aa0d34513f75922fa67b3e5203e51a67ef80",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -3925,12 +3921,12 @@
       "name": "江津新闻综合 [1080线·探测通过 · 线路1]",
       "url_sha256": "5f7c9796a4445835c3fd10c60b76b73ce9644961915dba12a89681c6551ee2c4",
       "result": "progress_stalled",
-      "decoded_seconds": 17.92,
-      "video_frames": 446,
+      "decoded_seconds": 9.96,
+      "video_frames": 247,
       "audio_output": false,
-      "elapsed_seconds": 84.25,
+      "elapsed_seconds": 58.77,
       "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 4.23,
+      "first_progress_seconds": 3.75,
       "long_test": {
         "result": "not_eligible"
       }
@@ -3939,13 +3935,13 @@
       "line": 251,
       "name": "浙江新闻 [1080线·探测通过 · 线路1]",
       "url_sha256": "363b7d6b752a8ecfcab67614b394f0bb822921d4ec657174a23291483962dbc6",
-      "result": "progress_stalled",
-      "decoded_seconds": 23.99,
-      "video_frames": 598,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 33.89,
-      "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 4.88,
+      "elapsed_seconds": 5.01,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
         "result": "not_eligible"
       }
@@ -3958,7 +3954,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4003,7 +3999,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.6,
+      "elapsed_seconds": 2.45,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4029,27 +4025,6 @@
       "line": 257,
       "name": "白山新闻综合 [576线·探测通过 · 区域限制 · 线路1]",
       "url_sha256": "b2638499b3eddbe3b917599952ab3c063d8d1e18824523bcd98284b02646f5bf",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1498,
-      "audio_output": true,
-      "elapsed_seconds": 61.99,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.41,
-      "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7498,
-        "audio_output": true,
-        "elapsed_seconds": 302.45,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 3.84
-      }
-    },
-    {
-      "line": 258,
-      "name": "福州广播电视台新闻综合频道 (FZTV-1) [1080线·探测通过 · 线路1]",
-      "url_sha256": "1b31923a750663b489bcd1fccd699540a3321e3762be2d7d0e977d0a0165d38f",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
@@ -4057,6 +4032,21 @@
       "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
+      "long_test": {
+        "result": "not_eligible"
+      }
+    },
+    {
+      "line": 258,
+      "name": "福州广播电视台新闻综合频道 (FZTV-1) [1080线·探测通过 · 线路1]",
+      "url_sha256": "1b31923a750663b489bcd1fccd699540a3321e3762be2d7d0e977d0a0165d38f",
+      "result": "sustained_silence",
+      "decoded_seconds": 60.0,
+      "video_frames": 1497,
+      "audio_output": true,
+      "elapsed_seconds": 73.08,
+      "max_progress_gap_seconds": 3.0,
+      "first_progress_seconds": 4.12,
       "long_test": {
         "result": "not_eligible"
       }
@@ -4099,7 +4089,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.38,
+      "elapsed_seconds": 0.9,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4125,21 +4115,15 @@
       "line": 263,
       "name": "通化新闻 [720线·探测通过 · 区域限制 · 线路1]",
       "url_sha256": "2f0c0bf385ebe10ead44eb96f0014a9fa086a4e745fe245b6fc8bca393370f69",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1498,
-      "audio_output": true,
-      "elapsed_seconds": 64.29,
-      "max_progress_gap_seconds": 2.0,
-      "first_progress_seconds": 4.72,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.0,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7498,
-        "audio_output": true,
-        "elapsed_seconds": 303.09,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 4.5
+        "result": "not_eligible"
       }
     },
     {
@@ -4150,7 +4134,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4165,30 +4149,30 @@
       "decoded_seconds": 60.0,
       "video_frames": 1438,
       "audio_output": true,
-      "elapsed_seconds": 61.4,
+      "elapsed_seconds": 60.84,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.07,
+      "first_progress_seconds": 1.83,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7198,
+        "result": "decoder_error",
+        "decoded_seconds": 124.0,
+        "video_frames": 2973,
         "audio_output": true,
-        "elapsed_seconds": 301.75,
+        "elapsed_seconds": 124.76,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.07
+        "first_progress_seconds": 1.78
       }
     },
     {
       "line": 266,
       "name": "Ando TV [576线·探测通过 · 线路1]",
       "url_sha256": "8d83cc9c9206262e5ac25c85078e62ba90d8e1e9d566bd47244020c5102e0d4f",
-      "result": "startup_timeout",
-      "decoded_seconds": 0.0,
-      "video_frames": 0,
+      "result": "progress_stalled",
+      "decoded_seconds": 18.12,
+      "video_frames": 299,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
-      "max_progress_gap_seconds": 0.0,
-      "first_progress_seconds": null,
+      "elapsed_seconds": 32.09,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 4.08,
       "long_test": {
         "result": "not_eligible"
       }
@@ -4227,21 +4211,15 @@
       "line": 269,
       "name": "Baicheng TV [576线·探测通过 · 区域限制 · 线路1]",
       "url_sha256": "87d052d24b405ad8ebc1563bd67c0b934f1747d0e9f8f615e9350856acd44811",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1498,
-      "audio_output": true,
-      "elapsed_seconds": 62.3,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.73,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.0,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7498,
-        "audio_output": true,
-        "elapsed_seconds": 301.94,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 3.39
+        "result": "not_eligible"
       }
     },
     {
@@ -4267,7 +4245,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.56,
+      "elapsed_seconds": 0.11,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4278,13 +4256,13 @@
       "line": 272,
       "name": "Bread TV [1080线·探测通过 · 线路1]",
       "url_sha256": "cfe637d2102b91835007a791fcaced243540d0820cd70adbd668849624a4844f",
-      "result": "startup_timeout",
-      "decoded_seconds": 0.0,
-      "video_frames": 0,
-      "audio_output": false,
-      "elapsed_seconds": 5.01,
-      "max_progress_gap_seconds": 0.0,
-      "first_progress_seconds": null,
+      "result": "sustained_silence",
+      "decoded_seconds": 60.0,
+      "video_frames": 1796,
+      "audio_output": true,
+      "elapsed_seconds": 63.49,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 4.65,
       "long_test": {
         "result": "not_eligible"
       }
@@ -4297,7 +4275,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4321,59 +4299,29 @@
     },
     {
       "line": 275,
-      "name": "CND Film Discovery Channel [720线·探测通过 · 线路1]",
+      "name": "CND Film Discovery Channel [480线·探测通过 · 线路1]",
       "url_sha256": "27bf008779327ae0d43e6fba2c2f26a332b07b3eca863d90018e5d50b2103fb4",
       "result": "passed",
       "decoded_seconds": 60.0,
-      "video_frames": 1799,
+      "video_frames": 1798,
       "audio_output": true,
-      "elapsed_seconds": 60.74,
+      "elapsed_seconds": 61.2,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.11,
+      "first_progress_seconds": 2.47,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 8998,
+        "result": "decoder_error",
+        "decoded_seconds": 33.34,
+        "video_frames": 998,
         "audio_output": true,
-        "elapsed_seconds": 300.91,
+        "elapsed_seconds": 34.23,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.12
+        "first_progress_seconds": 2.24
       }
     },
     {
       "line": 276,
       "name": "CND Film Discovery Channel [本轮未通过 · 线路2]",
       "url_sha256": "db2eb43313f7b0a1e7d80496fd0073ea013fdc61c6bcf4e092883e6ea7329924",
-      "result": "startup_timeout",
-      "decoded_seconds": 0.0,
-      "video_frames": 0,
-      "audio_output": false,
-      "elapsed_seconds": 5.01,
-      "max_progress_gap_seconds": 0.0,
-      "first_progress_seconds": null,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 277,
-      "name": "CND Film Middle School Channel [本轮未通过 · 线路1]",
-      "url_sha256": "aa0776549e1f8f2f5f622dce3191580ec11ecc7207cf393c90201b4387c0b4fc",
-      "result": "decoder_error",
-      "decoded_seconds": 0.0,
-      "video_frames": 0,
-      "audio_output": false,
-      "elapsed_seconds": 1.34,
-      "max_progress_gap_seconds": 0.0,
-      "first_progress_seconds": null,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 278,
-      "name": "CND Film Middle School Channel [本轮未通过 · 线路2]",
-      "url_sha256": "3e0ba05489bef665df30bdd02de213968da12b1f930207abebfc8afa261bfaef",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
@@ -4386,8 +4334,44 @@
       }
     },
     {
+      "line": 277,
+      "name": "CND Film Middle School Channel [1080线·探测通过 · 线路1]",
+      "url_sha256": "3e0ba05489bef665df30bdd02de213968da12b1f930207abebfc8afa261bfaef",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 897,
+      "audio_output": true,
+      "elapsed_seconds": 63.15,
+      "max_progress_gap_seconds": 2.0,
+      "first_progress_seconds": 4.05,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 28.54,
+        "video_frames": 428,
+        "audio_output": true,
+        "elapsed_seconds": 32.09,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 4.43
+      }
+    },
+    {
+      "line": 278,
+      "name": "CND Film Middle School Channel [本轮未通过 · 线路2]",
+      "url_sha256": "aa0776549e1f8f2f5f622dce3191580ec11ecc7207cf393c90201b4387c0b4fc",
+      "result": "decoder_error",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 1.43,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
+      "long_test": {
+        "result": "not_eligible"
+      }
+    },
+    {
       "line": 279,
-      "name": "Chaozhou Public Channel [本轮未通过 · 线路1]",
+      "name": "Chaozhou Public Channel [1080线·探测通过 · 线路1]",
       "url_sha256": "7fef200762a75bf276a79f719be9dee9a448ea422257d168d67a6f8385d7a8f4",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
@@ -4438,7 +4422,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4449,11 +4433,11 @@
       "line": 283,
       "name": "Dragon TV International [本轮未通过 · 线路1]",
       "url_sha256": "c977cb4f7038bf95ebb2d7510638a731e5622c360ff1a43847a6103aa1cdd807",
-      "result": "startup_timeout",
+      "result": "decoder_error",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 2.95,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4494,21 +4478,15 @@
       "line": 286,
       "name": "Fujian Children's Channel [1080线·探测通过 · 线路1]",
       "url_sha256": "e380498f7526ea658487d3c944bb3db8416ddc823d870a3759d7954b7fd8a0f8",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 789,
-      "audio_output": true,
-      "elapsed_seconds": 63.19,
-      "max_progress_gap_seconds": 3.0,
-      "first_progress_seconds": 4.2,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.01,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
-        "result": "progress_stalled",
-        "decoded_seconds": 30.17,
-        "video_frames": 351,
-        "audio_output": false,
-        "elapsed_seconds": 48.48,
-        "max_progress_gap_seconds": 5.0,
-        "first_progress_seconds": 3.48
+        "result": "not_eligible"
       }
     },
     {
@@ -4534,7 +4512,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4549,7 +4527,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4590,21 +4568,15 @@
       "line": 292,
       "name": "Guangxi Variety & Travel Channel [576线·探测通过 · 线路1]",
       "url_sha256": "f068a75461bfc02c179d9e7cb9415b96e0fbc9f27038f0d939ea67be64742226",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1477,
+      "result": "decoder_error",
+      "decoded_seconds": 30.19,
+      "video_frames": 615,
       "audio_output": true,
-      "elapsed_seconds": 61.88,
-      "max_progress_gap_seconds": 1.05,
-      "first_progress_seconds": 2.81,
+      "elapsed_seconds": 51.81,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 2.97,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7475,
-        "audio_output": true,
-        "elapsed_seconds": 301.73,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.86
+        "result": "not_eligible"
       }
     },
     {
@@ -4645,7 +4617,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.59,
+      "elapsed_seconds": 0.71,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4656,15 +4628,21 @@
       "line": 296,
       "name": "Hunan Economy Channel [1080线·探测通过 · 线路1]",
       "url_sha256": "3c467b835bc6040a3de7467a64ccd5bdb29bf3716f571ab749cc9086e4a31af0",
-      "result": "decoder_error",
-      "decoded_seconds": 14.31,
-      "video_frames": 356,
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1498,
       "audio_output": true,
-      "elapsed_seconds": 18.94,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.09,
+      "elapsed_seconds": 62.68,
+      "max_progress_gap_seconds": 2.0,
+      "first_progress_seconds": 3.77,
       "long_test": {
-        "result": "not_eligible"
+        "result": "passed",
+        "decoded_seconds": 300.0,
+        "video_frames": 7498,
+        "audio_output": true,
+        "elapsed_seconds": 301.73,
+        "max_progress_gap_seconds": 1.0,
+        "first_progress_seconds": 3.14
       }
     },
     {
@@ -4675,17 +4653,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1496,
       "audio_output": true,
-      "elapsed_seconds": 59.96,
+      "elapsed_seconds": 59.76,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.42,
+      "first_progress_seconds": 1.22,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 7496,
         "audio_output": true,
-        "elapsed_seconds": 300.26,
+        "elapsed_seconds": 299.75,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.43
+        "first_progress_seconds": 1.2
       }
     },
     {
@@ -4696,7 +4674,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.09,
+      "elapsed_seconds": 1.29,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4707,11 +4685,11 @@
       "line": 299,
       "name": "Hunan Womens Channel [本轮未通过 · 区域限制 · 线路1]",
       "url_sha256": "cee2c4ef61d49631ec8a61bb1bbc47898e03a01b70de121aaabec7173b9e6503",
-      "result": "startup_timeout",
+      "result": "decoder_error",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 1.57,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4726,7 +4704,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4741,7 +4719,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4786,7 +4764,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4799,19 +4777,19 @@
       "url_sha256": "92049c1a59f662876acd76fcf8b5f83439bb398cc60f15cdc587ec30c8397252",
       "result": "passed",
       "decoded_seconds": 60.0,
-      "video_frames": 1494,
+      "video_frames": 1491,
       "audio_output": true,
-      "elapsed_seconds": 61.57,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.03,
+      "elapsed_seconds": 64.91,
+      "max_progress_gap_seconds": 3.0,
+      "first_progress_seconds": 4.44,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7497,
-        "audio_output": true,
-        "elapsed_seconds": 302.05,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 3.13
+        "result": "startup_timeout",
+        "decoded_seconds": 0.0,
+        "video_frames": 0,
+        "audio_output": false,
+        "elapsed_seconds": 5.01,
+        "max_progress_gap_seconds": 0.0,
+        "first_progress_seconds": null
       }
     },
     {
@@ -4837,7 +4815,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4848,13 +4826,13 @@
       "line": 308,
       "name": "Nei Monggol TV 2 Mongolian Culture Channel [1080线·探测通过 · 非全天 · 线路1]",
       "url_sha256": "cb8ef3b723384ddfe9f0af090b6ac05187b2ea8527c0d2b738b3756b0f8b8779",
-      "result": "decoder_error",
-      "decoded_seconds": 9.15,
-      "video_frames": 227,
-      "audio_output": true,
-      "elapsed_seconds": 14.7,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.75,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.0,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
         "result": "not_eligible"
       }
@@ -4897,7 +4875,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.42,
+      "elapsed_seconds": 0.46,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4912,7 +4890,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.45,
+      "elapsed_seconds": 0.34,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -4987,7 +4965,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 4.01,
+      "elapsed_seconds": 4.04,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5002,7 +4980,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5058,11 +5036,11 @@
       "line": 322,
       "name": "QTV-4 [本轮未通过 · 线路2]",
       "url_sha256": "bd9f6e14fb290c3ca5c89cbd7c1acb5172a717a16c6c4c2e93afd237f97bbf27",
-      "result": "startup_timeout",
+      "result": "decoder_error",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 3.84,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5092,7 +5070,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5107,7 +5085,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 4.63,
+      "elapsed_seconds": 4.06,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5122,17 +5100,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1495,
       "audio_output": true,
-      "elapsed_seconds": 61.77,
+      "elapsed_seconds": 61.82,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.22,
+      "first_progress_seconds": 3.28,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 7495,
         "audio_output": true,
-        "elapsed_seconds": 301.87,
+        "elapsed_seconds": 301.99,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 3.32
+        "first_progress_seconds": 3.45
       }
     },
     {
@@ -5143,7 +5121,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.74,
+      "elapsed_seconds": 0.44,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5158,7 +5136,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.39,
+      "elapsed_seconds": 0.05,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5173,7 +5151,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.1,
+      "elapsed_seconds": 0.06,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5188,7 +5166,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.43,
+      "elapsed_seconds": 0.37,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5203,7 +5181,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.37,
+      "elapsed_seconds": 0.54,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5233,17 +5211,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1498,
       "audio_output": true,
-      "elapsed_seconds": 63.38,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.41,
+      "elapsed_seconds": 63.68,
+      "max_progress_gap_seconds": 3.0,
+      "first_progress_seconds": 4.56,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7498,
-        "audio_output": true,
-        "elapsed_seconds": 302.25,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 3.47
+        "result": "startup_timeout",
+        "decoded_seconds": 0.0,
+        "video_frames": 0,
+        "audio_output": false,
+        "elapsed_seconds": 5.01,
+        "max_progress_gap_seconds": 0.0,
+        "first_progress_seconds": null
       }
     },
     {
@@ -5284,7 +5262,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.88,
+      "elapsed_seconds": 0.85,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5299,7 +5277,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.98,
+      "elapsed_seconds": 1.4,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5311,12 +5289,12 @@
       "name": "Xiamen Star TV China [1080线·探测通过 · 线路1]",
       "url_sha256": "577949c1c616e054ce72c6a339da4e92f116424b46b34e745041d64950dee349",
       "result": "progress_stalled",
-      "decoded_seconds": 23.96,
-      "video_frames": 299,
+      "decoded_seconds": 12.14,
+      "video_frames": 201,
       "audio_output": false,
-      "elapsed_seconds": 47.93,
+      "elapsed_seconds": 26.34,
       "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 3.92,
+      "first_progress_seconds": 3.33,
       "long_test": {
         "result": "not_eligible"
       }
@@ -5340,13 +5318,13 @@
       "line": 340,
       "name": "Xinjiang TV 2 [576线·探测通过 · 线路1]",
       "url_sha256": "8d9a2fd0c0ceb2a8f775a2d1687951cd8d974a6a76667ad468b6cf3faec4dcec",
-      "result": "sustained_silence",
-      "decoded_seconds": 60.0,
-      "video_frames": 1499,
-      "audio_output": true,
-      "elapsed_seconds": 64.76,
-      "max_progress_gap_seconds": 2.0,
-      "first_progress_seconds": 3.9,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.01,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
         "result": "not_eligible"
       }
@@ -5356,12 +5334,12 @@
       "name": "Xinjiang TV 2 [480线·探测通过 · 线路2]",
       "url_sha256": "b1989f85bafdb327fe9c04cf39e90907010951d688f7a261f24305353041f409",
       "result": "progress_stalled",
-      "decoded_seconds": 39.0,
+      "decoded_seconds": 31.96,
       "video_frames": 524,
       "audio_output": false,
-      "elapsed_seconds": 72.96,
+      "elapsed_seconds": 61.87,
       "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 3.95,
+      "first_progress_seconds": 3.86,
       "long_test": {
         "result": "not_eligible"
       }
@@ -5374,7 +5352,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5415,57 +5393,6 @@
       "line": 345,
       "name": "Xinjiang TV 3 [1080线·探测通过 · 线路2]",
       "url_sha256": "82b2ae3081fa7f87ab470cd868cd5a6f94d26de2cfe97b3073b3cbb83696373b",
-      "result": "decoder_error",
-      "decoded_seconds": 25.0,
-      "video_frames": 619,
-      "audio_output": true,
-      "elapsed_seconds": 41.78,
-      "max_progress_gap_seconds": 4.18,
-      "first_progress_seconds": 4.53,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 346,
-      "name": "Xinjiang TV 3 [1080线·探测通过 · 线路3]",
-      "url_sha256": "da8f8bf022489c2b61204e50b4e79958d50971e3d59cadc4cb5040d3dc3c13bd",
-      "result": "progress_stalled",
-      "decoded_seconds": 60.0,
-      "video_frames": 1500,
-      "audio_output": false,
-      "elapsed_seconds": 88.68,
-      "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 3.66,
-      "long_test": {
-        "result": "not_eligible"
-      }
-    },
-    {
-      "line": 347,
-      "name": "Xinjiang TV 3 [1080线·探测通过 · 线路4]",
-      "url_sha256": "21f7e2f5adbafa79b67f957188aa6a9169e816a82c2025fdca9f1ca19d6fefc3",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1489,
-      "audio_output": true,
-      "elapsed_seconds": 65.04,
-      "max_progress_gap_seconds": 1.15,
-      "first_progress_seconds": 3.87,
-      "long_test": {
-        "result": "decoder_error",
-        "decoded_seconds": 44.72,
-        "video_frames": 1112,
-        "audio_output": true,
-        "elapsed_seconds": 62.68,
-        "max_progress_gap_seconds": 4.63,
-        "first_progress_seconds": 4.05
-      }
-    },
-    {
-      "line": 348,
-      "name": "Xinjiang TV 3 [本轮未通过 · 线路5]",
-      "url_sha256": "5c0743ade5b88da8a232c9625d2f5de7c26885a104c93fa84872a0c8aee0dd79",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
@@ -5478,51 +5405,39 @@
       }
     },
     {
-      "line": 349,
-      "name": "Xinjiang TV 5 [1080线·探测通过 · 线路1]",
-      "url_sha256": "5557b0c86866ff74b3ef9de5b2629338b91919cc52d4fddc202c5b9bd0af464f",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1488,
-      "audio_output": true,
-      "elapsed_seconds": 62.74,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.79,
+      "line": 346,
+      "name": "Xinjiang TV 3 [1080线·探测通过 · 线路3]",
+      "url_sha256": "da8f8bf022489c2b61204e50b4e79958d50971e3d59cadc4cb5040d3dc3c13bd",
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.01,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
-        "result": "passed",
-        "decoded_seconds": 300.0,
-        "video_frames": 7489,
-        "audio_output": true,
-        "elapsed_seconds": 302.77,
-        "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 3.68
+        "result": "not_eligible"
       }
     },
     {
-      "line": 350,
-      "name": "Xinjiang TV 8 [1080线·探测通过 · 线路1]",
-      "url_sha256": "aa2dbcff7905ba4d4f30db087c2c9e8f9917d6474c589a8eee93efbc9ed13cbb",
-      "result": "passed",
-      "decoded_seconds": 60.0,
-      "video_frames": 1490,
-      "audio_output": true,
-      "elapsed_seconds": 65.26,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.95,
+      "line": 347,
+      "name": "Xinjiang TV 3 [1080线·探测通过 · 线路4]",
+      "url_sha256": "21f7e2f5adbafa79b67f957188aa6a9169e816a82c2025fdca9f1ca19d6fefc3",
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.01,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
-        "result": "decoder_error",
-        "decoded_seconds": 254.76,
-        "video_frames": 6358,
-        "audio_output": true,
-        "elapsed_seconds": 273.74,
-        "max_progress_gap_seconds": 4.73,
-        "first_progress_seconds": 3.97
+        "result": "not_eligible"
       }
     },
     {
-      "line": 351,
-      "name": "Xizang TV Chinese [1080线·探测通过 · 线路1]",
-      "url_sha256": "7e18d603e3c943165a024e2122276efaec23fe7cc21b2404cba82217aafbf376",
+      "line": 348,
+      "name": "Xinjiang TV 3 [本轮未通过 · 线路5]",
+      "url_sha256": "5c0743ade5b88da8a232c9625d2f5de7c26885a104c93fa84872a0c8aee0dd79",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
@@ -5535,9 +5450,51 @@
       }
     },
     {
-      "line": 352,
-      "name": "Xizang TV Tibetan [1080线·探测通过 · 线路1]",
-      "url_sha256": "588ca1457408b3b67ed7af568f3d7e2db113c6beb7ddea4c1c68b0cbf07bc1cd",
+      "line": 349,
+      "name": "Xinjiang TV 5 [1080线·探测通过 · 线路1]",
+      "url_sha256": "5557b0c86866ff74b3ef9de5b2629338b91919cc52d4fddc202c5b9bd0af464f",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1496,
+      "audio_output": true,
+      "elapsed_seconds": 63.16,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 3.41,
+      "long_test": {
+        "result": "passed",
+        "decoded_seconds": 300.0,
+        "video_frames": 7496,
+        "audio_output": true,
+        "elapsed_seconds": 305.1,
+        "max_progress_gap_seconds": 2.0,
+        "first_progress_seconds": 4.5
+      }
+    },
+    {
+      "line": 350,
+      "name": "Xinjiang TV 8 [1080线·探测通过 · 线路1]",
+      "url_sha256": "aa2dbcff7905ba4d4f30db087c2c9e8f9917d6474c589a8eee93efbc9ed13cbb",
+      "result": "passed",
+      "decoded_seconds": 60.0,
+      "video_frames": 1497,
+      "audio_output": true,
+      "elapsed_seconds": 82.34,
+      "max_progress_gap_seconds": 2.0,
+      "first_progress_seconds": 4.09,
+      "long_test": {
+        "result": "decoder_error",
+        "decoded_seconds": 40.0,
+        "video_frames": 996,
+        "audio_output": true,
+        "elapsed_seconds": 55.99,
+        "max_progress_gap_seconds": 4.06,
+        "first_progress_seconds": 4.92
+      }
+    },
+    {
+      "line": 351,
+      "name": "Xizang TV Chinese [1080线·探测通过 · 线路1]",
+      "url_sha256": "7e18d603e3c943165a024e2122276efaec23fe7cc21b2404cba82217aafbf376",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
@@ -5550,16 +5507,31 @@
       }
     },
     {
+      "line": 352,
+      "name": "Xizang TV Tibetan [1080线·探测通过 · 线路1]",
+      "url_sha256": "588ca1457408b3b67ed7af568f3d7e2db113c6beb7ddea4c1c68b0cbf07bc1cd",
+      "result": "progress_stalled",
+      "decoded_seconds": 15.0,
+      "video_frames": 304,
+      "audio_output": false,
+      "elapsed_seconds": 28.7,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 4.69,
+      "long_test": {
+        "result": "not_eligible"
+      }
+    },
+    {
       "line": 353,
       "name": "Xizang TV Tibetan [1080线·探测通过 · 非全天 · 线路2]",
       "url_sha256": "b405b4105f9ced25fd904fdea0ab0d025e75ff1d5a0c5ebac4ee73d3aaa5d5e4",
-      "result": "audio_discontinuity",
-      "decoded_seconds": 57.0,
-      "video_frames": 1050,
-      "audio_output": true,
-      "elapsed_seconds": 63.7,
-      "max_progress_gap_seconds": 3.0,
-      "first_progress_seconds": 4.72,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.01,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
         "result": "not_eligible"
       }
@@ -5581,7 +5553,7 @@
     },
     {
       "line": 355,
-      "name": "Yanbian Cinese Comprehensive Channel [本轮未通过 · 非全天 · 线路1]",
+      "name": "Yanbian Cinese Comprehensive Channel [1080线·探测通过 · 非全天 · 线路1]",
       "url_sha256": "684c78e537e8c41ca11ab132300edd2f13950201216862cc57642a9b2e9366d2",
       "result": "startup_timeout",
       "decoded_seconds": 0.0,
@@ -5647,7 +5619,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5662,17 +5634,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1495,
       "audio_output": true,
-      "elapsed_seconds": 61.64,
+      "elapsed_seconds": 61.78,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.09,
+      "first_progress_seconds": 3.23,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 7495,
         "audio_output": true,
-        "elapsed_seconds": 301.49,
+        "elapsed_seconds": 303.31,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.93
+        "first_progress_seconds": 3.53
       }
     },
     {
@@ -5683,17 +5655,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1495,
       "audio_output": true,
-      "elapsed_seconds": 62.22,
+      "elapsed_seconds": 61.89,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.69,
+      "first_progress_seconds": 3.36,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 7495,
         "audio_output": true,
-        "elapsed_seconds": 301.99,
+        "elapsed_seconds": 301.72,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 3.44
+        "first_progress_seconds": 3.17
       }
     },
     {
@@ -5704,17 +5676,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1495,
       "audio_output": true,
-      "elapsed_seconds": 61.7,
+      "elapsed_seconds": 61.67,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.15,
+      "first_progress_seconds": 3.14,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 7495,
         "audio_output": true,
-        "elapsed_seconds": 301.4,
+        "elapsed_seconds": 301.7,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.85
+        "first_progress_seconds": 3.15
       }
     },
     {
@@ -5725,17 +5697,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1495,
       "audio_output": true,
-      "elapsed_seconds": 61.98,
+      "elapsed_seconds": 61.94,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.44,
+      "first_progress_seconds": 3.39,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 7495,
         "audio_output": true,
-        "elapsed_seconds": 302.18,
+        "elapsed_seconds": 301.67,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 3.63
+        "first_progress_seconds": 3.11
       }
     },
     {
@@ -5791,7 +5763,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5817,13 +5789,13 @@
       "line": 369,
       "name": "之江纪录 [1080线·探测通过 · 线路1]",
       "url_sha256": "a0362fa04a27cd92d9f5708bacf6b9b87fe4dcc2bc5c4867e792c1e642daa07b",
-      "result": "startup_timeout",
-      "decoded_seconds": 0.0,
-      "video_frames": 0,
+      "result": "progress_stalled",
+      "decoded_seconds": 24.0,
+      "video_frames": 598,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
-      "max_progress_gap_seconds": 0.0,
-      "first_progress_seconds": null,
+      "elapsed_seconds": 33.6,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 4.59,
       "long_test": {
         "result": "not_eligible"
       }
@@ -5836,7 +5808,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.04,
+      "elapsed_seconds": 1.25,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5851,7 +5823,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5866,7 +5838,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -5941,7 +5913,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6031,7 +6003,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6046,7 +6018,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6091,7 +6063,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.56,
+      "elapsed_seconds": 0.73,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6106,9 +6078,9 @@
       "decoded_seconds": 60.0,
       "video_frames": 1483,
       "audio_output": true,
-      "elapsed_seconds": 63.24,
+      "elapsed_seconds": 63.25,
       "max_progress_gap_seconds": 2.0,
-      "first_progress_seconds": 4.68,
+      "first_progress_seconds": 4.69,
       "long_test": {
         "result": "not_eligible"
       }
@@ -6151,7 +6123,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6196,7 +6168,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6226,7 +6198,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.17,
+      "elapsed_seconds": 1.38,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6241,7 +6213,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6256,7 +6228,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.48,
+      "elapsed_seconds": 0.33,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6271,7 +6243,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.32,
+      "elapsed_seconds": 0.1,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6297,11 +6269,11 @@
       "line": 401,
       "name": "南陽公共頻道 [本轮未通过 · 非全天 · 线路1]",
       "url_sha256": "269cbb4e1ca7063777bfc6f62598737eabe23dc5b8fc02014fd1d67131df7638",
-      "result": "startup_timeout",
+      "result": "decoder_error",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 3.3,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6316,7 +6288,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.36,
+      "elapsed_seconds": 1.64,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6346,7 +6318,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.69,
+      "elapsed_seconds": 1.67,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6361,7 +6333,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.49,
+      "elapsed_seconds": 1.71,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6376,7 +6348,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.65,
+      "elapsed_seconds": 1.59,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6406,7 +6378,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6421,7 +6393,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6436,7 +6408,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.12,
+      "elapsed_seconds": 0.03,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6451,7 +6423,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.36,
+      "elapsed_seconds": 0.35,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6466,7 +6438,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.3,
+      "elapsed_seconds": 0.35,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6481,7 +6453,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.82,
+      "elapsed_seconds": 0.8,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6496,7 +6468,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.86,
+      "elapsed_seconds": 0.91,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6511,7 +6483,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.78,
+      "elapsed_seconds": 2.69,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6526,7 +6498,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 2.72,
+      "elapsed_seconds": 0.7,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6586,7 +6558,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6646,7 +6618,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6661,7 +6633,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.24,
+      "elapsed_seconds": 0.3,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6676,7 +6648,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.28,
+      "elapsed_seconds": 0.3,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6706,7 +6678,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.38,
+      "elapsed_seconds": 0.79,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6736,7 +6708,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6751,7 +6723,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6766,7 +6738,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.6,
+      "elapsed_seconds": 0.56,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6781,7 +6753,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.41,
+      "elapsed_seconds": 0.31,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6811,7 +6783,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6856,7 +6828,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6871,7 +6843,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6901,7 +6873,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6916,7 +6888,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6931,7 +6903,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.38,
+      "elapsed_seconds": 0.41,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6946,7 +6918,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -6961,7 +6933,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7017,13 +6989,13 @@
       "line": 449,
       "name": "新昌新聞綜合 [1080线·探测通过 · 非全天 · 线路1]",
       "url_sha256": "1dbdf9e159218d19efffbda712a92a5ede80f4454e931a543548cc0c42b46b7f",
-      "result": "progress_stalled",
-      "decoded_seconds": 23.96,
-      "video_frames": 599,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 32.58,
-      "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 3.57,
+      "elapsed_seconds": 5.01,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
         "result": "not_eligible"
       }
@@ -7126,7 +7098,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7186,7 +7158,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7201,7 +7173,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.23,
+      "elapsed_seconds": 0.31,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7216,7 +7188,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.3,
+      "elapsed_seconds": 0.35,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7231,7 +7203,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7246,7 +7218,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7261,7 +7233,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.9,
+      "elapsed_seconds": 3.28,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7306,7 +7278,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 2.18,
+      "elapsed_seconds": 1.69,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7321,7 +7293,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.32,
+      "elapsed_seconds": 2.25,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7336,7 +7308,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.73,
+      "elapsed_seconds": 1.39,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7351,7 +7323,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.06,
+      "elapsed_seconds": 1.49,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7366,7 +7338,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.1,
+      "elapsed_seconds": 1.03,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7411,7 +7383,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.14,
+      "elapsed_seconds": 0.09,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7452,13 +7424,13 @@
       "line": 478,
       "name": "浙江教科 [1080线·探测通过 · 线路1]",
       "url_sha256": "4173ddc9f027e3271286a14f82f8ff1f6d2036a401cc9859778936fc8e8e33bc",
-      "result": "progress_stalled",
-      "decoded_seconds": 24.0,
-      "video_frames": 598,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 33.89,
-      "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 4.88,
+      "elapsed_seconds": 5.0,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
         "result": "not_eligible"
       }
@@ -7497,13 +7469,13 @@
       "line": 481,
       "name": "浙江钱江 [1080线·探测通过 · 线路1]",
       "url_sha256": "95fe30c11eb3b4804f6944ed50c6d3161bfcbb5856b09db965e43471cc13189c",
-      "result": "progress_stalled",
-      "decoded_seconds": 24.0,
-      "video_frames": 598,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 32.44,
-      "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 4.43,
+      "elapsed_seconds": 5.01,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
         "result": "not_eligible"
       }
@@ -7516,7 +7488,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7606,7 +7578,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7621,7 +7593,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.33,
+      "elapsed_seconds": 0.32,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7636,7 +7608,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.33,
+      "elapsed_seconds": 0.29,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7651,7 +7623,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.27,
+      "elapsed_seconds": 0.48,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7666,7 +7638,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.58,
+      "elapsed_seconds": 0.53,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7681,7 +7653,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7696,7 +7668,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7711,7 +7683,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7722,13 +7694,13 @@
       "line": 496,
       "name": "福州电视台少儿频道 (FZTV-少儿) [1080线·探测通过 · 线路1]",
       "url_sha256": "a66da25422fb781c54ceed84277ab24f7a41efc1037ba73020155d0e96134556",
-      "result": "sustained_silence",
+      "result": "progress_stalled",
       "decoded_seconds": 60.0,
       "video_frames": 1497,
       "audio_output": true,
-      "elapsed_seconds": 62.82,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.76,
+      "elapsed_seconds": 72.04,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 2.87,
       "long_test": {
         "result": "not_eligible"
       }
@@ -7756,7 +7728,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7846,7 +7818,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7857,13 +7829,13 @@
       "line": 505,
       "name": "荣昌综合 [404线·探测通过 · 非全天 · 线路1]",
       "url_sha256": "9bc79c99d601e64e75ecb6002728656b346915cd9d27c08f17598c61f760c7e6",
-      "result": "progress_stalled",
-      "decoded_seconds": 21.08,
-      "video_frames": 525,
-      "audio_output": false,
-      "elapsed_seconds": 32.78,
-      "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 2.78,
+      "result": "decoder_error",
+      "decoded_seconds": 11.16,
+      "video_frames": 274,
+      "audio_output": true,
+      "elapsed_seconds": 20.1,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 3.7,
       "long_test": {
         "result": "not_eligible"
       }
@@ -7921,7 +7893,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 3.63,
+      "elapsed_seconds": 1.02,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7936,7 +7908,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 4.32,
+      "elapsed_seconds": 4.35,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7951,7 +7923,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7966,7 +7938,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.35,
+      "elapsed_seconds": 3.17,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -7981,7 +7953,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.4,
+      "elapsed_seconds": 1.05,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8011,7 +7983,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8026,7 +7998,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.41,
+      "elapsed_seconds": 1.29,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8041,7 +8013,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8056,7 +8028,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.26,
+      "elapsed_seconds": 1.07,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8071,7 +8043,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8086,7 +8058,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.0,
+      "elapsed_seconds": 0.88,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8101,7 +8073,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.86,
+      "elapsed_seconds": 1.51,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8116,7 +8088,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.29,
+      "elapsed_seconds": 0.31,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8131,7 +8103,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.31,
+      "elapsed_seconds": 0.29,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8146,7 +8118,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.41,
+      "elapsed_seconds": 1.42,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8161,7 +8133,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.82,
+      "elapsed_seconds": 0.77,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8173,12 +8145,12 @@
       "name": "通化电视台 [本轮未通过 · 线路3]",
       "url_sha256": "f5b6d8c06021bfca459f6c1bd8f71e8175b40f1460ffd433f22864925fc6a1d5",
       "result": "decoder_error",
-      "decoded_seconds": 10.24,
-      "video_frames": 242,
+      "decoded_seconds": 1.84,
+      "video_frames": 37,
       "audio_output": true,
-      "elapsed_seconds": 36.5,
-      "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 3.07,
+      "elapsed_seconds": 3.82,
+      "max_progress_gap_seconds": 0.81,
+      "first_progress_seconds": 3.0,
       "long_test": {
         "result": "not_eligible"
       }
@@ -8206,7 +8178,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.46,
+      "elapsed_seconds": 0.45,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8221,7 +8193,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.39,
+      "elapsed_seconds": 0.35,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8232,11 +8204,11 @@
       "line": 530,
       "name": "长乐综合 [本轮未通过 · 区域限制 · 线路1]",
       "url_sha256": "ae723bbdb6096d62e7861cfc74b21ba50542a3884aa9501a5b096aa4529d99f4",
-      "result": "decoder_error",
+      "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.12,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8247,13 +8219,13 @@
       "line": 531,
       "name": "长春综合 [720线·探测通过 · 区域限制 · 线路1]",
       "url_sha256": "e60908fb44cf4f86eb5f7dd93756be4d812cf2184088357eee9bf29742517514",
-      "result": "decoder_error",
-      "decoded_seconds": 19.8,
-      "video_frames": 498,
-      "audio_output": true,
-      "elapsed_seconds": 26.24,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.53,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
+      "audio_output": false,
+      "elapsed_seconds": 5.0,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
         "result": "not_eligible"
       }
@@ -8266,7 +8238,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.03,
+      "elapsed_seconds": 1.09,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8277,11 +8249,11 @@
       "line": 533,
       "name": "长沙经贸 [本轮未通过 · 区域限制 · 线路1]",
       "url_sha256": "2d4a3af13e5b50fc330eab74b652fa0c02e6349bac8d7e9c3adcc39435bbcfa7",
-      "result": "startup_timeout",
+      "result": "decoder_error",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 0.96,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8292,11 +8264,11 @@
       "line": 534,
       "name": "长沙购物 [本轮未通过 · 区域限制 · 线路1]",
       "url_sha256": "007f9afb68cbf0d9c91b5d44dda089e7edf0f6c4c3de19c12532a0d7b5f97546",
-      "result": "startup_timeout",
+      "result": "decoder_error",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 1.22,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8307,11 +8279,11 @@
       "line": 535,
       "name": "隨州綜合 [本轮未通过 · 非全天 · 线路1]",
       "url_sha256": "d5a2f8d95f3956cc1e374883a5e63ca7b5426afaaa6b8a760ffdc2fc4ddbde9d",
-      "result": "decoder_error",
+      "result": "startup_timeout",
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.89,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8326,7 +8298,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.48,
+      "elapsed_seconds": 1.21,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8356,7 +8328,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.31,
+      "elapsed_seconds": 0.27,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8371,7 +8343,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.27,
+      "elapsed_seconds": 0.52,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8386,7 +8358,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8416,7 +8388,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.69,
+      "elapsed_seconds": 1.93,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8431,7 +8403,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.47,
+      "elapsed_seconds": 0.31,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8446,7 +8418,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.39,
+      "elapsed_seconds": 0.28,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8476,7 +8448,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8536,7 +8508,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.19,
+      "elapsed_seconds": 0.12,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8551,7 +8523,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.17,
+      "elapsed_seconds": 0.16,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8566,7 +8538,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.23,
+      "elapsed_seconds": 0.51,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8581,7 +8553,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8671,7 +8643,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.26,
+      "elapsed_seconds": 0.17,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8686,7 +8658,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.29,
+      "elapsed_seconds": 0.28,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8701,7 +8673,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.3,
+      "elapsed_seconds": 0.24,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8716,7 +8688,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.28,
+      "elapsed_seconds": 0.11,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8731,7 +8703,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 3.11,
+      "elapsed_seconds": 1.08,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8746,7 +8718,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8791,7 +8763,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8806,7 +8778,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.01,
+      "elapsed_seconds": 5.0,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8896,7 +8868,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.02,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8911,7 +8883,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.69,
+      "elapsed_seconds": 0.92,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8926,7 +8898,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.17,
+      "elapsed_seconds": 0.12,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8941,7 +8913,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8971,7 +8943,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.31,
+      "elapsed_seconds": 1.16,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -8986,7 +8958,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 1.03,
+      "elapsed_seconds": 1.63,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -9001,17 +8973,17 @@
       "decoded_seconds": 60.0,
       "video_frames": 1794,
       "audio_output": true,
-      "elapsed_seconds": 61.4,
+      "elapsed_seconds": 61.58,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.86,
+      "first_progress_seconds": 2.9,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 8994,
         "audio_output": true,
-        "elapsed_seconds": 301.3,
+        "elapsed_seconds": 301.52,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.62
+        "first_progress_seconds": 2.97
       }
     },
     {
@@ -9037,7 +9009,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.14,
+      "elapsed_seconds": 0.12,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -9082,7 +9054,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.15,
+      "elapsed_seconds": 0.17,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -9097,7 +9069,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.11,
+      "elapsed_seconds": 0.12,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -9159,15 +9131,15 @@
       "audio_output": true,
       "elapsed_seconds": 60.18,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.64,
+      "first_progress_seconds": 1.63,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
         "video_frames": 8998,
         "audio_output": true,
-        "elapsed_seconds": 300.07,
+        "elapsed_seconds": 300.27,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.5
+        "first_progress_seconds": 1.69
       }
     },
     {
@@ -9178,7 +9150,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.1,
+      "elapsed_seconds": 0.14,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -9189,13 +9161,13 @@
       "line": 593,
       "name": "NTD TV Asia-Pacific [480线·探测通过 · 线路1]",
       "url_sha256": "6ce165b2d79ac2655ed0f1e455deb47f407741c2c8fbac2759ad0689ee02179b",
-      "result": "audio_discontinuity",
-      "decoded_seconds": 60.0,
-      "video_frames": 1798,
-      "audio_output": true,
-      "elapsed_seconds": 60.28,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.68,
+      "result": "progress_stalled",
+      "decoded_seconds": 20.02,
+      "video_frames": 599,
+      "audio_output": false,
+      "elapsed_seconds": 26.09,
+      "max_progress_gap_seconds": 5.0,
+      "first_progress_seconds": 2.08,
       "long_test": {
         "result": "not_eligible"
       }
@@ -9223,7 +9195,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.11,
+      "elapsed_seconds": 0.09,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -9251,19 +9223,19 @@
       "url_sha256": "2a5dbad662ddbb36e412df9419132eb55763af71529ab972ec3811e0f71354bc",
       "result": "passed",
       "decoded_seconds": 60.0,
-      "video_frames": 1799,
+      "video_frames": 1798,
       "audio_output": true,
-      "elapsed_seconds": 61.17,
+      "elapsed_seconds": 60.88,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.58,
+      "first_progress_seconds": 2.27,
       "long_test": {
         "result": "passed",
         "decoded_seconds": 300.0,
-        "video_frames": 8992,
+        "video_frames": 8991,
         "audio_output": true,
-        "elapsed_seconds": 301.22,
+        "elapsed_seconds": 300.9,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 2.64
+        "first_progress_seconds": 2.3
       }
     },
     {
@@ -9274,7 +9246,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.01,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -9289,7 +9261,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.18,
+      "elapsed_seconds": 0.19,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -9304,7 +9276,7 @@
       "decoded_seconds": 0.0,
       "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 0.15,
+      "elapsed_seconds": 0.08,
       "max_progress_gap_seconds": 0.0,
       "first_progress_seconds": null,
       "long_test": {
@@ -9316,33 +9288,33 @@
       "name": "TVBS-Asia [1080线·探测通过 · 线路1]",
       "url_sha256": "187bd475eb50771056b345ad9e5b313f8f839e5dbfd296a60194eee49607c581",
       "result": "passed",
-      "decoded_seconds": 60.01,
-      "video_frames": 1778,
+      "decoded_seconds": 60.0,
+      "video_frames": 1750,
       "audio_output": true,
-      "elapsed_seconds": 61.48,
+      "elapsed_seconds": 60.24,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.33,
+      "first_progress_seconds": 2.61,
       "long_test": {
         "result": "passed",
-        "decoded_seconds": 300.02,
-        "video_frames": 8969,
+        "decoded_seconds": 300.01,
+        "video_frames": 8941,
         "audio_output": true,
-        "elapsed_seconds": 300.59,
+        "elapsed_seconds": 301.19,
         "max_progress_gap_seconds": 1.0,
-        "first_progress_seconds": 1.55
+        "first_progress_seconds": 3.48
       }
     },
     {
       "line": 602,
       "name": "Taiwan Indigenous TV [720线·探测通过 · 线路1]",
       "url_sha256": "ff679de576c04dae743cb208a769b2d0245befb0dd0dea619fb2d29fdf676fe1",
-      "result": "progress_stalled",
-      "decoded_seconds": 30.0,
-      "video_frames": 1263,
+      "result": "startup_timeout",
+      "decoded_seconds": 0.0,
+      "video_frames": 0,
       "audio_output": false,
-      "elapsed_seconds": 43.9,
-      "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 4.89,
+      "elapsed_seconds": 5.0,
+      "max_progress_gap_seconds": 0.0,
+      "first_progress_seconds": null,
       "long_test": {
         "result": "not_eligible"
       }
@@ -9352,12 +9324,12 @@
       "name": "WXTV [480线·探测通过 · 线路1]",
       "url_sha256": "81f6ec18fcb06d8ab236550fe5943a4f7fd60a246a7f3fcec3256d6b9dda4366",
       "result": "progress_stalled",
-      "decoded_seconds": 21.22,
-      "video_frames": 636,
+      "decoded_seconds": 50.48,
+      "video_frames": 1513,
       "audio_output": false,
-      "elapsed_seconds": 31.29,
+      "elapsed_seconds": 67.72,
       "max_progress_gap_seconds": 5.0,
-      "first_progress_seconds": 4.28,
+      "first_progress_seconds": 4.71,
       "long_test": {
         "result": "not_eligible"
       }
@@ -9367,10 +9339,10 @@
   "long_test": {
     "seconds_target": 300,
     "max_progress_gap_seconds": 5,
-    "eligible": 48,
-    "tested": 48,
-    "passed": 34,
-    "distinct_history_runs": 2,
-    "three_consecutive_pass_urls": 0
+    "eligible": 42,
+    "tested": 42,
+    "passed": 22,
+    "distinct_history_runs": 3,
+    "three_consecutive_pass_urls": 15
   }
 }
