@@ -1,0 +1,40 @@
+name: Check HTV import and sample channels
+on:
+  push:
+    branches: [diagnostics/htv-client-dec09]
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: HTWMedia/HTV
+          ref: 9144d3b9096b2a037d11e63d589d09f223435f6c
+          path: upstream-htv
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.35.7
+      - name: Run upstream subscription parser on the published M3U
+        working-directory: upstream-htv
+        run: |
+          cp ../checks/htv_import_test.dart test/subscription_import_test.dart
+          printf 'dependency_overrides:\n  intl: any\n' > pubspec_overrides.yaml
+          flutter pub get
+          flutter test test/subscription_import_test.dart --reporter expanded
+  reception:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Sample video and audio from published channels and catalog entries
+        run: python3 -u checks/reception.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-frame-samples
+          path: samples/
+          retention-days: 1
