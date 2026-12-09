@@ -1,0 +1,14 @@
+name: Check published HTV subscription from mainland networks
+on:
+  push:
+    branches: [diagnostics/htv-cn-reception]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Request the public subscription and broadcaster playlists from CN probes
+        run: python3 -u checks/cn_subscription.py
