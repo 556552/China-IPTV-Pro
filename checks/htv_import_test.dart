@@ -17,9 +17,12 @@ void main() {
     final expected = source.split('\n').where((l)=>l.startsWith('https://')).toList();
     expect(parsed.map((c)=>c.url).toList(), expected);
     expect(parsed.every((c)=>c.name == c.name.trim() && c.url == c.url.trim()), isTrue);
-    expect(groups.map((g)=>g.name).toList(), ['全部频道']);
+    expect(groups.map((g)=>g.name).toList(), ['精选100台', '其他已验证']);
+    final featured = groups.first.list.map((c) => c.name).toSet();
+    expect(featured.length, 100);
+    expect(groups.last.list.any((c) => featured.contains(c.name)), isFalse);
     final old = await parseIptvSource(source.replaceAll('\n','\r\n'));
     expect(old.first.list.first.url.endsWith('\r'), isTrue);
-    print('HTV_RESULT lines=${parsed.length} channel_names=${parsed.map((x)=>x.name).toSet().length} groups=${groups.map((x)=>x.name).join(",")} old_carriage_return_reproduced=true');
+    print('HTV_RESULT featured=${featured.length} lines=${parsed.length} channel_names=${parsed.map((x)=>x.name).toSet().length} groups=${groups.map((x)=>x.name).join(",")} old_carriage_return_reproduced=true');
   });
 }
