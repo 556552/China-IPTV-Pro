@@ -1,5 +1,4 @@
 import concurrent.futures
-import hashlib
 import json
 import threading
 import time
@@ -9,71 +8,69 @@ import urllib.request
 import ipaddress
 from pathlib import Path
 
-API = "https://api.globalping.io/v1/measurements"
-lock = threading.Lock()
-used = 0
-blocked = False
+BASE = "https://api.globalping.io/v1/measurements"
 def request(url, data=None):
     req = urllib.request.Request(url, data=json.dumps(data).encode() if data else None,
-        headers={"Content-Type":"application/json","User-Agent":"China-IPTV-Pro reception check"})
-    with urllib.request.urlopen(req, timeout=18) as reply:
-        return json.load(reply)
-
-def safe_url(url):
-    p = urllib.parse.urlsplit(url)
-    if p.scheme not in {"https","http"} or not p.hostname or p.username or p.password or p.query:
-        return False
-    try: return ipaddress.ip_address(p.hostname).is_global
-    except ValueError: return "." in p.hostname and not p.hostname.endswith((".local",".internal",".localhost"))
-
-def measure(url, country_from=None):
-    global used, blocked
-    p = urllib.parse.urlsplit(url)
-    if not safe_url(url): return {"state":"unverified_redirect"}
-    with lock:
-        if used >= 230 or blocked: return {"state":"budget"}
-        used += 1
-    test = {"type":"http","target":p.hostname,"locations":[{"magic":country_from} if country_from else {"country":"CN"}],"limit":1,
-            "measurementOptions":{"protocol":p.scheme.upper(),"port":p.port or (443 if p.scheme=="https" else 80),
-            "request":{"method":"GET","path":p.path or "/"}}}
+         headers={"Content-Type":"application/json","User-Agent":"China-IPTV-Pro manifest verification"})
+    with urllib.request.urlopen(req,timeout=20) as resp: return json.load(resp)
+lock=threading.Lock()
+used=0
+stopped=False
+limit=int(Path("checks/cn_budget.txt").read_text())
+def follow(item):
+    global used,stopped
+    report={"name":item["name"],"sha256":item["hash"],"previous":item["previous"]}
+    ident=item["previous"]
     try:
-        ident = request(API,test)["id"]
-        for _ in range(14):
-            time.sleep(2)
-            data = request(API+"/"+ident)
-            if data["status"]=="finished": break
-        else: return {"state":"probe_timeout","id":ident}
-        if not data["results"]: return {"state":"no_probe","id":ident}
-        item=data["results"][0]; r=item["result"]; probe=item["probe"]
-        body=(r.get("rawBody") or "").strip()
-        code=r.get("statusCode")
-        hls=body.startswith("#EXTM3U") and ("#EXTINF:" in body or "#EXT-X-STREAM-INF" in body)
-        result={"state":"live_manifest" if code==200 and hls and "#EXT-X-ENDLIST" not in body else "no_live_manifest",
-                "code":code,"city":probe["city"],"cc":probe["country"],"ms":(r.get("timings") or {}).get("total"),
-                "id":ident}
-        redirect=(r.get("headers") or {}).get("location")
-        if code in (301,302,303,307,308) and isinstance(redirect,str) and not country_from:
-            result=measure(urllib.parse.urljoin(url,redirect),ident)
-            result["redirect_id"]=ident
-        return result
-    except urllib.error.HTTPError as error:
-        if error.code == 429:
-            with lock: blocked=True
-        return {"state":"api_error","api_code":error.code}
-    except (ValueError,KeyError,IndexError,OSError) as error:
-        return {"state":"error","kind":type(error).__name__}
-
-def run(item):
-    result=measure(item["url"])
-    result.update(name=item["name"],sha256=item["hash"])
-    print("CHANNEL_CN "+json.dumps(result,ensure_ascii=False),flush=True)
-    return result
+        for hop in range(3):
+            data=request(BASE+"/"+ident)
+            row=data["results"][0]
+            if row["probe"]["country"]!="CN": return dict(report,state="no_cn_probe")
+            r=row["result"]; code=r.get("statusCode")
+            body=(r.get("rawBody") or "").lstrip("\ufeff \t\r\n")
+            live=code==200 and body.startswith("#EXTM3U") and ("#EXTINF:" in body or "#EXT-X-STREAM-INF" in body) and "#EXT-X-ENDLIST" not in body
+            report.update(id=ident,cc="CN",code=code,city=row["probe"]["city"],ms=(r.get("timings") or {}).get("total"))
+            if live: return dict(report,state="live_manifest")
+            if code not in {301,302,303,307,308}: return dict(report,state="no_live_manifest")
+            if hop==2: return dict(report,state="pending_redirect")
+            dest=(r.get("headers") or {}).get("location")
+            if not isinstance(dest,str): return dict(report,state="unverified_redirect")
+            opts=data.get("measurementOptions",{}); req=opts.get("request",{})
+            if not urllib.parse.urlsplit(dest).netloc:
+                origin=opts.get("protocol","HTTPS").lower()+"://"+data["target"]+req.get("path","/")
+                dest=urllib.parse.urljoin(origin,dest)
+            p=urllib.parse.urlsplit(dest)
+            if p.scheme not in {"http","https"} or not p.hostname or p.username or p.password or any(c.isspace() for c in dest):
+                return dict(report,state="unverified_redirect")
+            try:
+                if not ipaddress.ip_address(p.hostname).is_global: return dict(report,state="unverified_redirect")
+            except ValueError:
+                if "." not in p.hostname or p.hostname.endswith((".local",".internal",".localhost")): return dict(report,state="unverified_redirect")
+            with lock:
+                if used>=limit or stopped: return dict(report,state="budget")
+                used+=1
+            get={"method":"GET","path":p.path or "/"}
+            if p.query: get["query"]=p.query
+            ticket=request(BASE,{"type":"http","target":p.hostname,"locations":[{"magic":ident}],"limit":1,
+                 "measurementOptions":{"protocol":p.scheme.upper(),"port":p.port or (443 if p.scheme=="https" else 80),
+                 "request":get}})
+            ident=ticket["id"]
+            for _ in range(12):
+                time.sleep(2)
+                if request(BASE+"/"+ident)["status"]=="finished": break
+            else: return dict(report,state="probe_timeout",id=ident)
+    except urllib.error.HTTPError as e:
+        if e.code==429:
+            with lock: stopped=True
+        return dict(report,state="api_error",api_code=e.code)
+    except (ValueError,KeyError,IndexError,OSError) as e:
+        return dict(report,state="error",kind=type(e).__name__)
 
 if __name__=="__main__":
-    inputs=json.loads(Path("checks/cn_candidates.json").read_text())
-    good=0
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
-        for start in range(0,len(inputs),8):
-            if used>=230 or blocked or good>=108: break
-            good+=sum(row["state"]=="live_manifest" and row.get("cc")=="CN" for row in pool.map(run,inputs[start:start+8]))
-    print("TOTAL_CN",good,"requests",used,flush=True)
+    inputs=json.loads(Path("checks/redirect_checks.json").read_text())
+    with concurrent.futures.ThreadPoolExecutor(5) as pool:
+        for start in range(0,len(inputs),5):
+            if used>=limit or stopped: break
+            for row in pool.map(follow,inputs[start:start+5]):
+                print("CHANNEL_CN "+json.dumps(row,ensure_ascii=False),flush=True)
+    print("TOTAL_PROBES",used,flush=True)
