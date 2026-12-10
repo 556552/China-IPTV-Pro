@@ -1,0 +1,74 @@
+name: Validate and prepare verified HTV stations
+on:
+  push:
+    branches: [diagnostics/htv-verified-rotation-release]
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash .github/scripts/ensure-ffmpeg.sh
+      - name: Run generator and rotation regression checks
+        run: |
+          python -m py_compile htv_routes.py build.py audit.py
+          python build.py --self-test
+          python audit.py --self-test
+      - name: Apply independent station retests and validate each featured primary URL
+        if: hashFiles('dist/htv-address-rechecks.json') != ''
+        run: |
+          python audit.py --refresh-htv
+          python - <<'PY'
+          import datetime, hashlib, json
+          from pathlib import Path
+          import audit
+          root = Path("dist")
+          source = root / "China-300s-TV.m3u"
+          before = source.read_bytes()
+          assert b"\r" not in before and before.startswith(b"#EXTM3U\n")
+          now = datetime.datetime.now(datetime.timezone.utc)
+          summary = audit.refresh_htv(root, now)
+          assert before == source.read_bytes()
+          report = json.loads((root / "playback-audit.json").read_text())
+          recent = json.loads((root / "stability-history.json").read_text())["runs"][-3:]
+          regional = json.loads((root / "htv-mainland-check.json").read_text())
+          receipt = json.loads((root / "htv-address-rechecks.json").read_text())
+          more = {row["sha256"]: row for row in receipt["lines"]}
+          primary = {}
+          names = {}
+          for (tag,), url in audit.records(source):
+              group = tag.split('group-title="')[1].split('"')[0]
+              name = tag.split(",", 1)[1]
+              names.setdefault(group, set()).add(name)
+              if group == "精选100台":
+                  primary.setdefault(name, hashlib.sha256(url.encode()).hexdigest())
+          assert list(names) == ["精选100台", "其他已验证"] and len(primary) == 100
+          head = {row["url_sha256"]: row for row in report["lines"] if row["long_test"]["result"] == "passed"}
+          successful = [set(r["passed_300s"]) for r in recent]
+          confirmed_cn = 0
+          for digest in primary.values():
+              if all(digest in ids for ids in successful):
+                  sample = head[digest]
+                  assert sample["long_test"]["audio_output"] and sample["long_test"]["video_frames"] > 0
+              elif digest in successful[-1]:
+                  assert audit.good_htv_round(head[digest])
+                  assert len(more[digest]["rounds"]) == 2 and all(map(audit.good_htv_round, more[digest]["rounds"]))
+              else:
+                  assert all(digest in ids for ids in successful[:2])
+                  assert len(more[digest]["rounds"]) == 1 and audit.good_htv_round(more[digest]["rounds"][0])
+              observation = regional["lines"].get(digest, {})
+              if observation.get("state") == "reachable":
+                  age = now - datetime.datetime.fromisoformat(observation.get("checked_at_utc", regional["checked_at_utc"]))
+                  confirmed_cn += datetime.timedelta() <= age <= datetime.timedelta(days=2)
+          assert summary["featured_cn_manifest_checked"] == confirmed_cn
+          print("HTV_CONFIRMED", len(primary), "mainland", confirmed_cn, "total", summary["channels"])
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add dist/China-300s-TV.m3u dist/playback-audit.json dist/stability-history.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Prepare HTV lineup and attach exact-address audit results'
+            git push origin HEAD:${GITHUB_REF_NAME}
+          fi

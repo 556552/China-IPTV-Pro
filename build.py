@@ -1,6 +1,7 @@
 import concurrent.futures as cf, urllib.request, re, subprocess, json, pathlib, datetime, sys, tempfile
 import ipaddress
 from urllib.parse import urlsplit
+from htv_routes import published_favourites, station_key
 from collections import defaultdict
 root=pathlib.Path("dist")
 root.mkdir(exist_ok=True)
@@ -100,7 +101,19 @@ def extra_candidates(existing):
             counts[catalog] = len(rows)-before
         except (OSError,ValueError) as error:
             counts[catalog] = {"error":str(error)}
+    retain_previous_routes(root, rows, known)
     return rows, counts
+
+def retain_previous_routes(root, rows, known):
+    # Keep one previously served exact URL per station when the upstream directory rotates.
+    # Both the old URL and the refreshed URL must go through this round's normal audits.
+    previous = published_favourites(root / "China-300s-TV.m3u")
+    refreshed = {station_key(e["name"], e["url"]): e for e in rows}
+    for key, url in previous.items():
+        if key in refreshed and url not in known:
+            rows.append(dict(refreshed[key], url=url))
+            known.add(url)
+
 def write(name,es,cap=0):
     if not es:raise ValueError("Refusing to publish empty playlist "+name)
     groups=defaultdict(list)
@@ -162,6 +175,14 @@ def self_test():
         assert write("test.m3u",es)==1
         out=(root/"test.m3u").read_text()
         assert out.startswith("#EXTM3U\n") and "1080线·探测通过" in out and "区域限制" in out and "logo.png" in out
+        old_url = "https://iptv-search.com/live/fav/" + "a"*32 + "/1234abcd"
+        new_url = old_url.replace("a"*32, "b"*32)
+        (root/"China-300s-TV.m3u").write_text("#EXTM3U\n#EXTINF:-1,示例台\n"+old_url+"\n")
+        candidate = [{"name": "示例台", "url": new_url}]
+        known = {new_url}
+        retain_previous_routes(root, candidate, known)
+        retain_previous_routes(root, candidate, known)
+        assert [r["url"] for r in candidate] == [new_url, old_url]
         try:write("test.m3u",[])
         except ValueError:pass
         else:raise AssertionError("Empty playlist accepted")

@@ -2,6 +2,7 @@
 import concurrent.futures as cf
 import datetime, hashlib, json, math, os, pathlib, re, selectors, subprocess, sys, tempfile, time
 from urllib.parse import urlsplit
+from htv_routes import catalog_name, published_favourites, station_history, station_key
 
 ROOT = pathlib.Path("dist")
 SECONDS = 60
@@ -211,13 +212,73 @@ def shard_indices(total, index):
     return range(index, total, SHARDS)
 
 
+def good_htv_round(result):
+    long = result.get("long_test", {})
+    return (result.get("result") == "passed" and long.get("result") == "passed"
+            and long.get("tv_media_compatible") and long.get("hls_input")
+            and result.get("audio_output") and long.get("audio_output")
+            and result.get("video_frames", 0) > 0 and long.get("video_frames", 0) > 0
+            and result["decoded_seconds"] >= SECONDS and long["decoded_seconds"] >= LONG_SECONDS
+            and max(result["max_progress_gap_seconds"], long["max_progress_gap_seconds"]) <= MAX_GAP
+            and max(result["first_progress_seconds"], long["first_progress_seconds"]) < 12)
+
+
+def rotation_rechecks(root, rows, now):
+    path = root / "stability-history.json"
+    history = json.loads(path.read_text(encoding="utf-8"))["runs"] if path.exists() else []
+    previous = history[-2:]
+    if len(previous) < 2 or any(r.get("policy_version") not in COMPATIBLE_HISTORY_POLICIES
+                                or not datetime.timedelta() <= now - datetime.datetime.fromisoformat(r["checked_at_utc"])
+                                <= datetime.timedelta(days=7) for r in previous):
+        return set()
+    established = set.intersection(*(set(r.get("passed_tv_favourites", [])) for r in previous))
+    served = published_favourites(root / "China-300s-TV.m3u")
+    already_passed = set.intersection(*(set(r["passed_300s"]) for r in previous))
+    already_passed.update(htv_history_passes(history[-3:]))
+    targets = set()
+    for meta, url in rows:
+        key = station_key(catalog_name(meta[0]), url)
+        if key in established and key in served and served[key] != url:
+            digest = hashlib.sha256(url.encode()).hexdigest()
+            if digest not in already_passed:
+                targets.add(url)
+    return targets
+
+
+def audit_candidate(record, rotated):
+    result = staged_decode(record)
+    if record[1] in rotated and good_htv_round(result):
+        result["htv_rechecks"] = []
+        for _ in range(2):
+            test = staged_decode(record)
+            result["htv_rechecks"].append(test)
+            if not good_htv_round(test):
+                break
+    return result
+
+
+def htv_history_passes(recent):
+    """Each exact URL needs actual tests. A later missed or failed full round breaks its streak."""
+    if len(recent) != 3 or any(r.get("policy_version") not in COMPATIBLE_HISTORY_POLICIES for r in recent):
+        return set()
+    clean = [(set(r["passed_300s"]) | set(r.get("htv_supplemental_passes", [])))
+             - set(r.get("htv_recheck_failures", [])) for r in recent]
+    direct = set.intersection(*clean)
+    extra = set()
+    for run, passed in zip(recent, clean):
+        extra.intersection_update(passed)
+        extra.update(passed.intersection(run.get("htv_exact_rechecks", [])))
+    return direct | extra
+
+
 def run_shard(index):
     path = ROOT/"China-All.m3u"
     rows = records(path)
     selected = shard_indices(len(rows), index)
+    rotated = rotation_rechecks(ROOT, rows, datetime.datetime.now(datetime.timezone.utc))
     results = {}
     with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        futures = {pool.submit(staged_decode, rows[i]):i for i in selected}
+        futures = {pool.submit(audit_candidate, rows[i], rotated):i for i in selected}
         for f in cf.as_completed(futures):
             results[str(futures[f])] = f.result()
             if len(results)%5 == 0 or len(results)==len(selected):
@@ -286,28 +347,37 @@ def export_tv_playlists(root, rows, short_results, long_results):
     return outputs
 
 
-def prioritize_htv(root, details, premium, now):
+def prioritize_htv(root, details, premium, now, excluded=(), retained=()):
     """Publish at most 100 triple-tested stations first, with all other verified entries retained."""
     path = root / "China-300s-TV.m3u"
-    if path.read_bytes() == b"#EXTM3U\n":
-        return {"featured_channels": 0, "featured_cn_manifest_checked": 0}
+    playable = records(path) if path.read_bytes() != b"#EXTM3U\n" else []
     by_digest = {
         line["url_sha256"]: line for line in details
         if line["result"] == "passed" and line["long_test"]["result"] == "passed"
         and line["long_test"].get("tv_media_compatible")
     }
+    listed = {url for _, url in playable}
+    for name, url, result in retained:
+        digest = hashlib.sha256(url.encode()).hexdigest()
+        by_digest[digest] = result
+        if url not in listed:
+            playable.append(([f"#EXTINF:-1,{name}"], url))
+            listed.add(url)
     checks = {}
     evidence_path = root / "htv-mainland-check.json"
     if evidence_path.exists():
         evidence = json.loads(evidence_path.read_text(encoding="utf-8"))
-        checked = datetime.datetime.fromisoformat(evidence["checked_at_utc"])
-        if datetime.timedelta() <= now - checked <= datetime.timedelta(days=2):
-            checks = evidence["lines"]
+        for digest, observation in evidence["lines"].items():
+            checked = datetime.datetime.fromisoformat(observation.get("checked_at_utc", evidence["checked_at_utc"]))
+            if datetime.timedelta() <= now - checked <= datetime.timedelta(days=2):
+                checks[digest] = observation
 
     groups = {}
-    for (info,), url in records(path):
+    for (info,), url in playable:
         name = info.split(",", 1)[1]
         digest = hashlib.sha256(url.encode()).hexdigest()
+        if digest in excluded or digest not in by_digest:
+            continue
         line = by_digest[digest]
         long = line["long_test"]
         startup = max(line["first_progress_seconds"], long["first_progress_seconds"])
@@ -358,8 +428,75 @@ def prioritize_htv(root, details, premium, now):
             for _, url in groups[name]:
                 lines.extend([f'#EXTINF:-1 group-title="{group}",{name}', url])
     path.write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
-    return {"featured_channels": len(featured),
+    return {"status": "updated" if groups else "empty", "channels": len(groups),
+            "lines": sum(len(routes) for routes in groups.values()), "featured_channels": len(featured),
             "featured_cn_manifest_checked": sum(not groups[name][0][0][1] for name in featured)}
+
+
+def refresh_htv(root, now):
+    """Apply independent address rechecks to their originating full audit without changing that audit's inputs."""
+    receipt = json.loads((root / "htv-address-rechecks.json").read_text())
+    history_path = root / "stability-history.json"
+    report_path = root / "playback-audit.json"
+    history = json.loads(history_path.read_text())
+    recent = history["runs"][-3:]
+    report = json.loads(report_path.read_text())
+    catalog = root / "China-All.m3u"
+    checked = datetime.datetime.fromisoformat(receipt["checked_at_utc"])
+    if (len(recent) != 3 or recent[-1]["run_id"] != receipt["base_run_id"]
+            or any(r.get("policy_version") not in COMPATIBLE_HISTORY_POLICIES for r in recent)
+            or receipt["policy_version"] != POLICY_VERSION
+            or not datetime.datetime.fromisoformat(recent[-1]["checked_at_utc"]) <= checked <= now
+            or now - checked > datetime.timedelta(days=7)
+            or hashlib.sha256(catalog.read_bytes()).hexdigest() != report["input_sha256"]):
+        raise ValueError("Address rechecks do not match the current full audit")
+    rows = records(catalog)
+    tested = {}
+    listed_names = set()
+    for (meta, url), result in zip(rows, report["lines"], strict=True):
+        key = station_key(catalog_name(meta[0]), url)
+        if key:
+            digest = hashlib.sha256(url.encode()).hexdigest()
+            if digest != result["url_sha256"]:
+                raise ValueError("Playback evidence belongs to another URL")
+            tested[digest] = (key, result)
+            listed_names.add(key)
+    established = set.intersection(*(set(r["passed_tv_favourites"]) for r in recent[:-1]))
+    previous_exact = set.intersection(*(set(r["passed_300s"]) for r in recent[:-1]))
+    latest = recent[-1]
+    verified = set(latest.get("htv_exact_rechecks", []))
+    failures = set(latest.get("htv_recheck_failures", []))
+    retained = []
+    seen = set()
+    for item in receipt["lines"]:
+        url, name = item["url"], item["name"]
+        digest = hashlib.sha256(url.encode()).hexdigest()
+        key = station_key(name, url)
+        if digest in seen or digest != item["sha256"] or key not in established or key not in listed_names:
+            raise ValueError("Unexpected provider station in address rechecks")
+        seen.add(digest)
+        rounds = item["rounds"]
+        if digest in tested:
+            recorded_key, baseline = tested[digest]
+            if key != recorded_key:
+                raise ValueError("Address recheck station does not match the full audit")
+            if not (good_htv_round(baseline) and len(rounds) == 2 and all(map(good_htv_round, rounds))):
+                failures.add(digest)
+                verified.discard(digest)
+                continue
+            verified.add(digest)
+        elif digest in previous_exact and len(rounds) == 1 and good_htv_round(rounds[0]):
+            retained.append((name, url, rounds[0]))
+    latest["htv_exact_rechecks"] = sorted(verified)
+    latest["htv_recheck_failures"] = sorted(failures)
+    latest["htv_supplemental_passes"] = sorted(hashlib.sha256(url.encode()).hexdigest() for _, url, _ in retained)
+    out = report["outputs"]["China-300s-TV.m3u"]
+    out.update(prioritize_htv(root, report["lines"], htv_history_passes(recent), now, failures, retained))
+    out["supplemental_run_id"] = receipt["run_id"]
+    out["supplemental_checked_at_utc"] = receipt["checked_at_utc"]
+    history_path.write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")) + "\n")
+    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+    return out
 
 
 def main():
@@ -403,7 +540,15 @@ def main():
     long_results=[x["long_test"] for x in results]
     ids=[hashlib.sha256(url.encode()).hexdigest() for _,url in rows]
     long_pass={h for h,x in zip(ids,long_results) if x["result"]=="passed"}
-    history["runs"].append({"run_id":run_id,"checked_at_utc":now.isoformat(),"policy_version":POLICY_VERSION,"passed_300s":sorted(long_pass),"candidates":len(rows)})
+    tv_pass = {digest for digest, test in zip(ids, long_results)
+               if test["result"] == "passed" and test.get("tv_media_compatible") and test.get("hls_input")}
+    rechecked = {digest for digest, test in zip(ids, results) if good_htv_round(test)
+                 and len(test.get("htv_rechecks", [])) == 2 and all(map(good_htv_round, test["htv_rechecks"]))}
+    recheck_failures = {digest for digest, test in zip(ids, results) if test.get("htv_rechecks") and digest not in rechecked}
+    history["runs"].append({"run_id": run_id, "checked_at_utc": now.isoformat(), "policy_version": POLICY_VERSION,
+                            "passed_300s": sorted(long_pass), "candidates": len(rows),
+                            "passed_tv_favourites": station_history(rows, tv_pass),
+                            "htv_exact_rechecks": sorted(rechecked), "htv_recheck_failures": sorted(recheck_failures)})
     (ROOT/"stability-history.json").write_text(json.dumps(history,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
     recent=history["runs"][-3:]
     current_policy_runs = [r for r in history["runs"] if r.get("policy_version") in COMPATIBLE_HISTORY_POLICIES]
@@ -417,7 +562,7 @@ def main():
     summary["long_test"]={"seconds_target":LONG_SECONDS,"max_progress_gap_seconds":MAX_GAP,"eligible":passed,"tested":sum(x["result"]!="not_eligible" for x in long_results),"passed":sum(x["result"]=="passed" for x in long_results),"distinct_history_runs":len(current_policy_runs),"three_consecutive_pass_urls":len(premium)}
     summary["outputs"]["China-300s.m3u"]=publish("China-300s.m3u",ranked_rows,ranked_long,label="300秒解码通过")
     summary["outputs"].update(export_tv_playlists(ROOT, ranked_rows, [results[i] for i in ranked], ranked_long))
-    summary["outputs"]["China-300s-TV.m3u"].update(prioritize_htv(ROOT, details, premium, now))
+    summary["outputs"]["China-300s-TV.m3u"].update(prioritize_htv(ROOT, details, htv_history_passes(recent), now, recheck_failures))
     summary["outputs"]["China-Premium.m3u"]=publish("China-Premium.m3u",ranked_rows,premium_results,label="连续3轮300秒通过",always_create=True)
     (ROOT/"playback-audit.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print({k:v for k,v in summary.items() if k!="lines"},flush=True)
@@ -517,6 +662,27 @@ def self_test():
         export_tv_playlists(root, [], [], [])
         assert prioritize_htv(root, [], set(), now)["featured_channels"] == 0
 
+        # A rotated provider address only earns HTV history from its own checks.
+        earlier = "https://iptv-search.com/live/fav/" + "a" * 32 + "/1234abcd"
+        changed = earlier.replace("a" * 32, "b" * 32)
+        station = station_key("示例台", earlier)
+        assert station == station_key("示例台", changed) and station != station_key("其他台", changed)
+        assert station_key("示例台", changed.replace("iptv-search.com", "example.com")) is None
+        old_hash = hashlib.sha256(earlier.encode()).hexdigest()
+        new_hash = hashlib.sha256(changed.encode()).hexdigest()
+        old_run = {"policy_version": POLICY_VERSION, "checked_at_utc": now.isoformat(),
+                   "passed_300s": [old_hash], "passed_tv_favourites": [station]}
+        new_run = dict(old_run, passed_300s=[new_hash], htv_exact_rechecks=[new_hash])
+        sample = [(['#EXTINF:-1 tvg-name="示例台",示例台'], changed)]
+        (root/"China-300s-TV.m3u").write_text("#EXTM3U\n#EXTINF:-1,示例台\n" + earlier + "\n")
+        (root/"stability-history.json").write_text(json.dumps({"runs": [old_run, old_run]}))
+        assert rotation_rechecks(root, sample, now) == {changed}
+        assert htv_history_passes([old_run, old_run, dict(old_run, passed_300s=[new_hash])]) == set()
+        assert htv_history_passes([old_run, old_run, new_run]) == {new_hash}
+        assert not htv_history_passes([old_run, new_run, dict(new_run, htv_recheck_failures=[new_hash])])
+        assert not htv_history_passes([old_run, new_run, old_run])
+        assert not good_htv_round({"result": "decoder_error", "long_test": {"result": "not_eligible"}})
+
         compatible = b"""Input #0, hls, from 'test':
   Stream #0:0: Video: h264 (High), yuv420p, 1920x1080, 25 fps
   Stream #0:1(eng): Audio: aac (LC), 48000 Hz
@@ -530,6 +696,8 @@ Output #0, null, to 'pipe:':
     print("Decoder, media continuity and empty playlist checks passed")
 if __name__=="__main__":
     if sys.argv[1:] == ["--list-shards"]: print(json.dumps(shard_ids()))
+    elif sys.argv[1:] == ["--refresh-htv"]:
+        print(refresh_htv(ROOT, datetime.datetime.now(datetime.timezone.utc)))
     elif "--self-test" in sys.argv: self_test()
     elif len(sys.argv)==3 and sys.argv[1]=="--shard": run_shard(int(sys.argv[2]))
     else: main()

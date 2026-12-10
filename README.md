@@ -3,7 +3,7 @@
 先用 **电视兼容版**：[M3U](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-TV.m3u) · [TXT](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-TV.txt)。复制原始文件地址到播放器，不要复制 GitHub 预览页。如果播放器不支持网络订阅，可以下载匹配格式的文件后本地导入。
 
 - **电视兼容版**：本轮通过至少 60 秒音视频解码的 HTTPS HLS，优先排列通过 300 秒检测的线路。筛除需要额外请求头的线路，只保留最高 1080p 的 H.264/AAC。TXT 不包含地址有逗号的线路，避免两列导入格式被误拆。
-- **电视 300 秒版**：[M3U](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-300s-TV.m3u) · [TXT](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-300s-TV.txt)。仅保留符合电视兼容条件且通过 300 秒检测的线路；不会把 60 秒线路标成 300 秒。 此 M3U 首组优先收录最多 100 个连续三轮通过五分钟检测、最近一轮起播低于 12 秒的不同频道，优先排列最近两天内经大陆节点成功取得直播清单的主线路。其余频道可在「其他已验证」中找到。
+- **电视 300 秒版**：[M3U](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-300s-TV.m3u) · [TXT](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-300s-TV.txt)。仅保留符合电视兼容条件且通过 300 秒检测的线路；不会把 60 秒线路标成 300 秒。 此 M3U 首组优先收录最多 100 个连续三轮通过五分钟检测、最近一轮起播低于 12 秒的不同频道，优先排列最近两天内经大陆节点成功取得直播清单的主线路。对于最近两轮都通过的同一服务商、同一频道编号和台名，遇到目录换址时，同时复测旧址，并对合格的新址追加两次独立的 60 秒初筛及 300 秒复检。新址须凭自身的三次通过记录才能进入精选。其余频道可在「其他已验证」中找到。
 - **Premium**：[M3U](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-Premium.m3u)。仍要求连续三轮通过 300 秒。没有合格线路时返回空的 M3U，而不是 404；日常看台请先用电视兼容版。
 
 检测允许直播流最多 18 秒起播，起播后仍要求进度不能停超过 5 秒。云端通过不等于每台电视或每个网络都能播放。若一个频道都没导入，先确认选的是 M3U 或 TXT 对应的导入类型；若列表已出现但不能播放，请记录播放器名称、订阅文件和频道名称。[自动检测报告](dist/playback-audit.json) 会随完整检测更新。

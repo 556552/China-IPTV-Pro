@@ -5,6 +5,7 @@ on:
     paths:
       - 'build.py'
       - 'audit.py'
+      - 'htv_routes.py'
       - '.github/scripts/ensure-ffmpeg.sh'
       - '.github/workflows/update.yml'
   workflow_dispatch:
