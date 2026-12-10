@@ -7,8 +7,8 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 22
     steps:
       - uses: actions/checkout@v4
-      - name: Request the public subscription and broadcaster playlists from CN probes
+      - name: Check candidate TV manifests from mainland networks
         run: python3 -u checks/cn_subscription.py
