@@ -1,0 +1,13 @@
+name: Check refreshed HTV media addresses from mainland probes
+on:
+  push:
+    branches: [diagnostics/htv-dec10-cn-refresh]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u checks/cn_subscription.py
