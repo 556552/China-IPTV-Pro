@@ -7,8 +7,15 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 22
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Respect previous public measurement window
+        run: |
+          python3 - <<'PY'
+          import datetime, time
+          next_window = datetime.datetime.fromisoformat('2026-12-10T03:07:15+00:00')
+          time.sleep(max(0, next_window.timestamp() - time.time()))
+          PY
       - name: Check candidate TV manifests from mainland networks
         run: python3 -u checks/cn_subscription.py
