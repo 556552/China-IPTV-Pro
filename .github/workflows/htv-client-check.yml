@@ -69,5 +69,6 @@ jobs:
           stats = audit.prioritize_htv(root, report["lines"], passed, datetime.now(timezone.utc))
           assert published == path.read_bytes(), "Public playlist disagrees with audit ranking"
           assert stats["featured_channels"] == 100
+          assert stats["featured_cn_manifest_checked"] == 100
           print("HTV_AUDIT", stats)
           PY
