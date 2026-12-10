@@ -286,6 +286,82 @@ def export_tv_playlists(root, rows, short_results, long_results):
     return outputs
 
 
+def prioritize_htv(root, details, premium, now):
+    """Publish at most 100 triple-tested stations first, with all other verified entries retained."""
+    path = root / "China-300s-TV.m3u"
+    if path.read_bytes() == b"#EXTM3U\n":
+        return {"featured_channels": 0, "featured_cn_manifest_checked": 0}
+    by_digest = {
+        line["url_sha256"]: line for line in details
+        if line["result"] == "passed" and line["long_test"]["result"] == "passed"
+        and line["long_test"].get("tv_media_compatible")
+    }
+    checks = {}
+    evidence_path = root / "htv-mainland-check.json"
+    if evidence_path.exists():
+        evidence = json.loads(evidence_path.read_text(encoding="utf-8"))
+        checked = datetime.datetime.fromisoformat(evidence["checked_at_utc"])
+        if datetime.timedelta() <= now - checked <= datetime.timedelta(days=2):
+            checks = evidence["lines"]
+
+    groups = {}
+    for (info,), url in records(path):
+        name = info.split(",", 1)[1]
+        digest = hashlib.sha256(url.encode()).hexdigest()
+        line = by_digest[digest]
+        long = line["long_test"]
+        startup = max(line["first_progress_seconds"], long["first_progress_seconds"])
+        gap = max(line["max_progress_gap_seconds"], long["max_progress_gap_seconds"])
+        state = checks.get(digest, {}).get("state")
+        eligible = (digest in premium and long["decoded_seconds"] >= LONG_SECONDS
+                    and gap <= MAX_GAP and startup < 12 and state != "failed")
+        rank = (not eligible, state != "reachable", state == "failed", gap, startup)
+        groups.setdefault(name, []).append((rank, url))
+    for routes in groups.values():
+        routes.sort(key=lambda entry: entry[0])
+
+    aliases = {
+        "CCTV-4 America": "CCTV-4 中文国际美洲",
+        "CGTN": "中国国际电视台",
+        "CGTN English": "中国国际电视台",
+        "CGTN Documentary": "CGTN 纪录频道",
+        "CGTN纪录": "CGTN 纪录频道",
+        "CGTN西语": "CGTN Spanish",
+        "CGTN阿语": "CGTN Arabic",
+        "Harbin Comprehensive News Channel": "哈尔滨新闻综合",
+        "哈尔滨新闻": "哈尔滨新闻综合",
+        "Harbin Movie Channel": "哈尔滨影视",
+        "Siping TV": "四平新闻综合",
+        "南京教科频道": "南京教科",
+        "海南广播电视总台少儿频道": "海南少儿",
+        "海南广播电视总台新闻频道": "海南新闻",
+        "陕西秦腔频道": "陕西秦腔",
+        "广安公共频道": "广安公共",
+        "成都简阳新闻综合": "简阳新闻综合",
+    }
+    featured = []
+    station_keys = set()
+    for name in sorted(groups, key=lambda n: (groups[n][0][0], n)):
+        rank = groups[name][0][0]
+        key = re.sub(r"[\s_-]+|超高清|高清|标清", "", aliases.get(name, name)).casefold()
+        if rank[0] or key in station_keys or re.search(r"购物|慢直播", name):
+            continue
+        featured.append(name)
+        station_keys.add(key)
+        if len(featured) == 100:
+            break
+    chosen = set(featured)
+    lines = ["#EXTM3U"]
+    for group, members in ((f"精选{len(featured)}台", featured),
+                           ("其他已验证", [name for name in groups if name not in chosen])):
+        for name in members:
+            for _, url in groups[name]:
+                lines.extend([f'#EXTINF:-1 group-title="{group}",{name}', url])
+    path.write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
+    return {"featured_channels": len(featured),
+            "featured_cn_manifest_checked": sum(not groups[name][0][0][1] for name in featured)}
+
+
 def main():
     path = ROOT/"China-All.m3u"
     rows = records(path)
@@ -341,6 +417,7 @@ def main():
     summary["long_test"]={"seconds_target":LONG_SECONDS,"max_progress_gap_seconds":MAX_GAP,"eligible":passed,"tested":sum(x["result"]!="not_eligible" for x in long_results),"passed":sum(x["result"]=="passed" for x in long_results),"distinct_history_runs":len(current_policy_runs),"three_consecutive_pass_urls":len(premium)}
     summary["outputs"]["China-300s.m3u"]=publish("China-300s.m3u",ranked_rows,ranked_long,label="300秒解码通过")
     summary["outputs"].update(export_tv_playlists(ROOT, ranked_rows, [results[i] for i in ranked], ranked_long))
+    summary["outputs"]["China-300s-TV.m3u"].update(prioritize_htv(ROOT, details, premium, now))
     summary["outputs"]["China-Premium.m3u"]=publish("China-Premium.m3u",ranked_rows,premium_results,label="连续3轮300秒通过",always_create=True)
     (ROOT/"playback-audit.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print({k:v for k,v in summary.items() if k!="lines"},flush=True)
@@ -419,6 +496,26 @@ def self_test():
         assert (root/"China-300s-TV.m3u").read_bytes() == b"#EXTM3U\n"
         assert (root/"China-300s-TV.txt").read_text().splitlines() == ["全部频道,#genre#"]
         assert publish(root/"never-published.m3u", [], [], always_create=True) == {"status":"empty","lines":0}
+
+        names = ["CGTN", "中国国际电视台", "湖南卫视", "湖南卫视"] + [f"Station {i}" for i in range(100)]
+        routes = [([f"#EXTINF:-1,{name}"], f"https://example.invalid/{i}.m3u8")
+                  for i, name in enumerate(names)]
+        timing = dict(healthy, first_progress_seconds=1.0, max_progress_gap_seconds=2.0,
+                      decoded_seconds=300.0)
+        details = [dict(timing, url_sha256=hashlib.sha256(url.encode()).hexdigest(),
+                        long_test=timing) for _, url in routes]
+        export_tv_playlists(root, routes, [timing] * len(routes), [timing] * len(routes))
+        all_pass = {line["url_sha256"] for line in details}
+        now = datetime.datetime.now(datetime.timezone.utc)
+        counts = prioritize_htv(root, details, all_pass, now)
+        selected = [meta[0].split(",", 1)[1] for meta, _ in records(root/"China-300s-TV.m3u")
+                    if 'group-title="精选100台"' in meta[0]]
+        assert counts["featured_channels"] == len(set(selected)) == 100
+        assert len(set(selected) & {"CGTN", "中国国际电视台"}) <= 1
+        assert len(records(root/"China-300s-TV.m3u")) == len(routes)
+        assert prioritize_htv(root, details, set(), now)["featured_channels"] == 0
+        export_tv_playlists(root, [], [], [])
+        assert prioritize_htv(root, [], set(), now)["featured_channels"] == 0
 
         compatible = b"""Input #0, hls, from 'test':
   Stream #0:0: Video: h264 (High), yuv420p, 1920x1080, 25 fps

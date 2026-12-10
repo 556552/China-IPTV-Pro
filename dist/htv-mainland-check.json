@@ -1,0 +1,451 @@
+{
+  "checked_at_utc": "2026-12-10T02:14:32+00:00",
+  "method": "Mainland probe GET of a live HLS playlist. Media decoding is measured separately.",
+  "runs": [
+    "48453514805",
+    "48454694509"
+  ],
+  "lines": {
+    "fbeef55c80a3d026a7501bd41e7ef9e271cde2a476de3e560841c4c5b823bb8e": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2p1lUQmpWmH6PhupA00021en6",
+      "http_status": 200,
+      "elapsed_ms": 140
+    },
+    "f21a518a45ed45c240c832d9bd390f6bd5639214c3d37e895c53f6b5f8711279": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2xeEQlMHHfIIlTrYG00021en6",
+      "http_status": 200,
+      "elapsed_ms": 642
+    },
+    "9f49ce4f1fd44bc7e1119809d1e4d3cc146b0ad1024940ae03e48a0151b11439": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "24fjokf1F0hQ788gB00021en6",
+      "http_status": null,
+      "elapsed_ms": 15001
+    },
+    "f7e63987ad217f8e2684aeb4e52093372e49e176a23e562e75f2bd70baef3330": {
+      "state": "failed",
+      "city": "Guangzhou",
+      "measurement_id": "2OuwW2MPBh58kd7Dv00021en6",
+      "http_status": null,
+      "elapsed_ms": 15000
+    },
+    "7eb475a5ed8bf06bcb9d17c5dff5bbb3a7cd181bca4c5475a1c24e771c16110d": {
+      "state": "failed",
+      "city": "Guangzhou",
+      "measurement_id": "26eNEtv24YNVcKMuS00021en6",
+      "http_status": null,
+      "elapsed_ms": 15000
+    },
+    "2a5dbad662ddbb36e412df9419132eb55763af71529ab972ec3811e0f71354bc": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "2yNp1NKV3mYUVhT9c00021en6",
+      "http_status": null,
+      "elapsed_ms": 15000
+    },
+    "e394d3735e505d4705a2b55e9e3d9ee5064508664af7240bbe0af705db09d0a1": {
+      "state": "failed",
+      "city": "Guangzhou",
+      "measurement_id": "2rXLcO31ygDZHLKSt00021en6",
+      "http_status": null,
+      "elapsed_ms": 15000
+    },
+    "4f7a756c09477061775163742c944575b4a1f851e55e7d169252601ccfeffe6c": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "27MzOT67iiGVNGbah00021en6",
+      "http_status": null,
+      "elapsed_ms": 15000
+    },
+    "db09e05fb4a883ece4b83e017af40789a38eade53a12186697d9e2255419d36e": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "2XLDwK6qBSqCroDTG00021en6",
+      "http_status": 200,
+      "elapsed_ms": 1619
+    },
+    "f4fada64bde052c4d5cf6288c9cb46a0c5d3710f63270f5660837a4473e318ff": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2XhW6HQGwLXFblvla00021en6",
+      "http_status": 200,
+      "elapsed_ms": 880
+    },
+    "4729fc08b732b560e8f2d7eb77992b0c9b73b3e79d80b7a006a40de332d4a9c2": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "2oayw2srsGij4v84D00021en6",
+      "http_status": 200,
+      "elapsed_ms": 1652
+    },
+    "f681a11fec3b022f2ad8b6909ccbfa873a46997e3a2dd9fff7f2faecce41b2a8": {
+      "state": "failed",
+      "city": "Guangzhou",
+      "measurement_id": "2Ih46BjgdOW0IB0YM00021en6",
+      "http_status": 200,
+      "elapsed_ms": 1349
+    },
+    "ce8297ee845a55720a0bf2171dd8ee95eb9cf414b6ccdf0452a5177437e47185": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2WxqgVJOFblANqOm100021en6",
+      "http_status": 200,
+      "elapsed_ms": 99
+    },
+    "961540b3c60f5cf8679be8126ac1fcd17052e6f2e353b0c59df4501b42aec0bf": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2RXS2qnOdFUXnzC1I00021en6",
+      "http_status": 200,
+      "elapsed_ms": 560
+    },
+    "f54c4af2c2298645f08135e1e831adf26ffcb82538b50521b11a0299847eaf61": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2nNhezPN4OLYlZVec00021en6",
+      "http_status": 200,
+      "elapsed_ms": 1885
+    },
+    "2ab608548460dba3bc86d97388d6f15967dae14dbbb3155df88ab600b8b92bad": {
+      "state": "failed",
+      "city": "Guangzhou",
+      "measurement_id": "2wCTIb5Z5o5NCKNAc00021en6",
+      "http_status": 200,
+      "elapsed_ms": 988
+    },
+    "6a0e6756cb74ea1cae24eb1a613b0c64dfa0b1b1253e8c594f38254f2c86dcf8": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "23sM0jpifwZTnktoz00021en6",
+      "http_status": 200,
+      "elapsed_ms": 1526
+    },
+    "1d9360e368a9ae04a5cd3c520554ca3832de9d944c9d46b4dd3f32481564473d": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "2XKL5cUb7H5fimGau00021en6",
+      "http_status": 200,
+      "elapsed_ms": 1598
+    },
+    "5f2dc818f77b3d215ee0c7097755f978f65ce7e6e8082f877891ff204c5fa5c4": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2DJL3sXVf3S9ROmKc00021en6",
+      "http_status": 200,
+      "elapsed_ms": 918
+    },
+    "0b9104ad95a1cbb287cd0d70ac6f6f741083e20239a104005aed6b0d0cc761ce": {
+      "state": "failed",
+      "city": "Guangzhou",
+      "measurement_id": "2f7CuL0TjqbrnCmzz00021en6",
+      "http_status": 200,
+      "elapsed_ms": 1266
+    },
+    "bb218fe200f294fa51a1f9e115337aeee60e10e764b3613d19a814f25f15505f": {
+      "state": "failed",
+      "city": "Guangzhou",
+      "measurement_id": "2KByAsevVvV5S2vNX00021en6",
+      "http_status": 200,
+      "elapsed_ms": 2775
+    },
+    "87539340887ec3cdfb897ef17f8fbcab895f7b94acb3515166be2ae2c72d3a00": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "2gj26nn7RbWNuMI1M00021en6",
+      "http_status": 200,
+      "elapsed_ms": 1328
+    },
+    "4f2b371730fb7133793b2b4de5fb978eaef1283b0ddbfe77f6e5c9e27c435afd": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2KVFzfyTymv9u1G1l00021en6",
+      "http_status": 200,
+      "elapsed_ms": 2479
+    },
+    "e180c6c50af76d9d1823e944032fc5530ee25fceae6f8964ff3210b74d06c88f": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2FyAJzxcs80bPPJzh00021en6",
+      "http_status": 200,
+      "elapsed_ms": 498
+    },
+    "8e3ab53d5adee6d6e83d9f9f8c408cd84e37c9e414e84860a4c9f3abfd262461": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2oMeKduEXJlLtRgvf00021en7",
+      "http_status": 200,
+      "elapsed_ms": 873
+    },
+    "63206b269a028bb5bb70fae63f5b1af77b263528228483615bf1bbfba7fb2142": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2hiD6fKxjARSACvnx00021en7",
+      "http_status": 200,
+      "elapsed_ms": 201
+    },
+    "c4f806a5c268606141d96e3a7070fcf90dbb1c8ae2927b2293f83551579ec1b2": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2tVMn1rr85cDiRKfn00021en7",
+      "http_status": 200,
+      "elapsed_ms": 2113
+    },
+    "4a30470289d49caa0ec7afbe4b33ef4c6b6ae871cb6ab7ccf4d4f2149a9beefa": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2t3Yqs7kARelIcPxM00021en7",
+      "http_status": 200,
+      "elapsed_ms": 118
+    },
+    "62c87888a26bc6a3c1b75d08b5aab78dcb868023152e5cb20c633b693159ac9e": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2uDwgq7xlYZWUuqcN00021en7",
+      "http_status": 200,
+      "elapsed_ms": 56
+    },
+    "76dfd19eb9caf3ae1d4014d529225b99113bb686b721344068b339ed96f8c394": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2CcNe5JyotzZtQ5Js00021en7",
+      "http_status": 200,
+      "elapsed_ms": 1056
+    },
+    "0bd2bbdfbf7adbcce7c65dc5c27c88e26562da01c17e1b4953f5a6ea1ca5a2ec": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2e2z1Em5wlqIN9lzl00021en7",
+      "http_status": 200,
+      "elapsed_ms": 161
+    },
+    "829555d86adb1ac415d4ff37b5a78251f8f2f0ea6e79dbd4f3af0569aa3a7d30": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2VUjnnYNdvKtmk3ne00021en7",
+      "http_status": 200,
+      "elapsed_ms": 1956
+    },
+    "959f1adc9560837d5006c361878c4172dad94332593e2d2d3d26f54e708970dd": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2UoIw4pt7uyzmphy500021en7",
+      "http_status": 200,
+      "elapsed_ms": 1905
+    },
+    "4420b12c0ebe31b07763a3a9f912eb441ca58ee5f629de174404ffa814a656a4": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2I3b46qMOSIzGlGdT00021en7",
+      "http_status": 200,
+      "elapsed_ms": 1809
+    },
+    "2f0c0bf385ebe10ead44eb96f0014a9fa086a4e745fe245b6fc8bca393370f69": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2R5iodBS3OHlUqNzY00021en8",
+      "http_status": 200,
+      "elapsed_ms": 224
+    },
+    "e445a35bb2eefe17a3faf336b5c1b14d19969208f175369f17f423ee7ed03ab3": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2HSvfkYYKejjxwNa600021en8",
+      "http_status": 200,
+      "elapsed_ms": 1958
+    },
+    "e4f1dec398e389ccd645cb318825a156a63c71fe669ede6f251dd1386378145f": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2uWDOTWSQ6hIBgtin00021enF",
+      "http_status": 200,
+      "elapsed_ms": 10495
+    },
+    "757828b98d9f0aa98a076b6668d107ce4b44f69c5bcda48e3421399754ff9a6c": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "27BZvgOC86LBbENxT00021enF",
+      "http_status": 200,
+      "elapsed_ms": 285
+    },
+    "2fde227f0309795a549a5fac664817b6cd39fe7fd44079b85b7d27dab43eedac": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2IQWH7gFFfTKDGIko00021enF",
+      "http_status": 200,
+      "elapsed_ms": 54
+    },
+    "11a20dc692924348539f0f15abd0e3388b2ad4ae2db50c5c6a79ba32b1f72cf7": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "234DsObBOj0l6FBJc00021enF",
+      "http_status": 200,
+      "elapsed_ms": 264
+    },
+    "7745395c0986d0dc0f85d2799e3c96d679971c3fd11307bd78345e76d881b6a4": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2r0DNRcYWHW2ncxBc00021enF",
+      "http_status": 200,
+      "elapsed_ms": 319
+    },
+    "c349c001636d0cb025b54da32fbca791b6ab625100597c2eab35d0e3845a5a2f": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2mjx2XeapyxVa7uht00021enF",
+      "http_status": 200,
+      "elapsed_ms": 172
+    },
+    "27fdb03028fa2a597a69e83775f4dcabe2975359827dae4e18af1639df7215eb": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "233z98jSm0RuaGje200021enF",
+      "http_status": 200,
+      "elapsed_ms": 167
+    },
+    "c4d7ba778b68a5894f0e45eff9f3d85d1f285edba458960ee821af01f95af68b": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2ngtwNqC1AyCmLElU00021enF",
+      "http_status": 200,
+      "elapsed_ms": 176
+    },
+    "a4c40cbe7c6782fae10297c62720220f99fe1c6453d11b418e0dbed545c2d0a9": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2dMc4mF8zGYg0SD3000021enF",
+      "http_status": 200,
+      "elapsed_ms": 167
+    },
+    "82b9c2f6aadfd7122625461e84c3c935089b3b8f4a361d4b7f6d283a7824d303": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2STyLo5zaAZDI8Nog00021enF",
+      "http_status": 200,
+      "elapsed_ms": 188
+    },
+    "496230d82a32710b76a2bdc8c984807e85f5550b566e6e985bf4aaddc16ecc0f": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2uP7d8J1r6MaBVKsG00021enF",
+      "http_status": 200,
+      "elapsed_ms": 164
+    },
+    "fa66d203624599b84fb9a4131fb55c3ae1c44b071b63964028922eaf4d95e63b": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2ETmqTYHBkQU0TdNx00021enF",
+      "http_status": 200,
+      "elapsed_ms": 10519
+    },
+    "c05399121add41e195eda3fabdf3a17b633507b0018d2ef2e8b5ddc615337487": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2ZrD6BWs8WchjrJj500021enF",
+      "http_status": 200,
+      "elapsed_ms": 163
+    },
+    "bd50d0e9734cbe0c07ec8cf2672027515b2d0ec0ff1ecb2f61baef08775790c0": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2cxJyQjzUoFOuCSGD00021enF",
+      "http_status": 200,
+      "elapsed_ms": 263
+    },
+    "144fda119f203acb0b186651e405696606239965d5604624788b772de8a52439": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2FxT1ucOsr3sikIbu00021enF",
+      "http_status": 200,
+      "elapsed_ms": 183
+    },
+    "a48c88270c7b42aaa3276822ed85658dae330e30ad95d2fdb8e712063b52a2b6": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2SieO3WJ6bYbnKmQ800021enG",
+      "http_status": 200,
+      "elapsed_ms": 166
+    },
+    "fb4ac4a4195d53c66efb61a991e5856c973ef173b528573c96859c5c3b91196b": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2if9Y5g7pxDsXTI4G00021enG",
+      "http_status": 200,
+      "elapsed_ms": 17
+    },
+    "405ea6410ec7db8bedbdae7ca5f538bc3ffc448b696537eb62df29f7e0dd79f0": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "206eNqCkshVORVHi300021enF",
+      "http_status": null,
+      "elapsed_ms": null
+    },
+    "7633abaaff3ac39174ce131712eb72206c76b000c3a258c3604d063b126fae5d": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2CFy7y2vlmC5EMZ7Z00021enG",
+      "http_status": 200,
+      "elapsed_ms": 24
+    },
+    "478301a0e30ce47cbc5e99093e5a06b91178c067f0816a944ca3e69640c6dad2": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2edrk1Iyff7rcMlZr00021enG",
+      "http_status": 200,
+      "elapsed_ms": 11047
+    },
+    "518c34f137002e2e7d2adcb38a91d74483a9d1996a34466b9d0f4c09f450f05a": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "2pIFpE0jMxzUW6Dwr00021enG",
+      "http_status": null,
+      "elapsed_ms": null
+    },
+    "a31031646034caf34553be2a3e22127ba1456f06a75dabb4159eb60f19c3d2c7": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2zId3CH5Fh8NY1reu00021enG",
+      "http_status": 200,
+      "elapsed_ms": 1248
+    },
+    "f25e4352fee4b0c1de43b666aeb1d3fec529700a6319cc8b7985bcb141155054": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2WuwZojF2w1cK3Z8C00021enG",
+      "http_status": 200,
+      "elapsed_ms": 27
+    },
+    "efc3cf7c5e1f3f1892d0c9d43ba6f457e30bb542d64c5a3d3a986b29ed5c9750": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2sygy3BJQVMIxbZ0o00021enG",
+      "http_status": 200,
+      "elapsed_ms": 23
+    },
+    "d79d1307baffaf06be8115505c53c2ccdcf855f8e08d9db87ea603b66e9537ec": {
+      "state": "reachable",
+      "city": "Guangzhou",
+      "measurement_id": "2IGY6TaBPQLUmHAxA00021enG",
+      "http_status": 200,
+      "elapsed_ms": 31
+    },
+    "6d185c9a06adcdc7de55463076dfd9e75b59073d9c282b3349112b9abb1585b1": {
+      "state": "reachable",
+      "city": "Beijing",
+      "measurement_id": "2kCrzsfWCe8qoyIf500021enG",
+      "http_status": 200,
+      "elapsed_ms": 41
+    },
+    "cb643dabf746f5cadd96ac6b9dc8b7611711a10fa249e1005d0e04eda5abaa85": {
+      "state": "failed",
+      "city": "Beijing",
+      "measurement_id": "28sGAb0So1ebeGm1300021enG",
+      "http_status": null,
+      "elapsed_ms": null
+    }
+  }
+}
