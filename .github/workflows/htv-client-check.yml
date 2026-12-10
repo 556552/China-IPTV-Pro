@@ -38,3 +38,36 @@ jobs:
           name: live-frame-samples
           path: samples/
           retention-days: 1
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: production
+      - name: Install and test the Ubuntu decoder toolchain
+        run: |
+          bash .github/scripts/ensure-ffmpeg.sh
+          cd production
+          python audit.py --self-test
+      - name: Reproduce the public channel groups from the three audit rounds
+        working-directory: production
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone
+          from pathlib import Path
+          import json, audit
+          root = Path("dist")
+          path = root / "China-300s-TV.m3u"
+          report = json.loads((root / "playback-audit.json").read_text())
+          recent = json.loads((root / "stability-history.json").read_text())["runs"][-3:]
+          assert len(recent) == 3 and all(r["policy_version"] in audit.COMPATIBLE_HISTORY_POLICIES for r in recent)
+          passed = set.intersection(*(set(r["passed_300s"]) for r in recent))
+          published = path.read_bytes()
+          stats = audit.prioritize_htv(root, report["lines"], passed, datetime.now(timezone.utc))
+          assert published == path.read_bytes(), "Public playlist disagrees with audit ranking"
+          assert stats["featured_channels"] == 100
+          print("HTV_AUDIT", stats)
+          PY
