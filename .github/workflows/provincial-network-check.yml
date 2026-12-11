@@ -1,0 +1,20 @@
+name: Verify provincial TV networks for HTV
+on:
+  push:
+    branches: [diagnostics/htv-provincial-ground-channels]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash .github/scripts/ensure-ffmpeg.sh
+      - name: Verify sound and picture of provincial live stations
+        run: PYTHONPATH=. python -u checks/provincial_networks.py ${{ matrix.shard }}
