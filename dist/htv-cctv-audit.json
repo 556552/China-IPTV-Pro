@@ -1,0 +1,268 @@
+{
+  "checked_at_utc": "2026-12-11T02:29:14.411Z",
+  "scan_runs": [
+    48696687716,
+    48696949510,
+    48697376050,
+    48697989070
+  ],
+  "mainland_run": 48697759964,
+  "status": {
+    "cctv_channels": 18,
+    "cctv_missing": [
+      "CCTV-5+ 体育赛事",
+      "CCTV-10 科教"
+    ],
+    "featured_channels": 23,
+    "featured_cn_manifest_checked": 13,
+    "lines": 361,
+    "channels": 320,
+    "cctv_primary_mainland_checked": 12,
+    "cctv_routes": 33
+  },
+  "lines": [
+    {
+      "name": "CCTV-1 综合",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2lLUiNfT4RBWzYfUo00021fAe",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-2 财经",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "21aO74y7cfbA4KPHB00021fAe",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-3 综艺",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2U8xbf7w5GKHEUUIV00021fAe",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-4 中文国际",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2XlwP5KBgJJtN9qwW00021fAe",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-4 中文国际",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-4 中文国际",
+      "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2
+    },
+    {
+      "name": "CCTV-4 中文国际欧洲",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-4 中文国际美洲",
+      "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
+      "decoded_seconds": 300.03,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-5 体育",
+      "url": "http://45.192.97.170:8880/play/1837.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "22mbh4PWi6uQA6tut00021fAe",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-5 体育",
+      "url": "http://122.136.195.178:8085/hls/5/index.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2cVeC82LIQrgXsm1i00021fAe",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-5 体育",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2mDH0osSA1l8bHJ1g00021fAe",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-6 电影",
+      "url": "http://69.30.245.50/live/cctv6.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-6 电影",
+      "url": "http://198.204.240.250:82/live/cctv6.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-6 电影",
+      "url": "http://74.91.26.218:82/live/cctv6hd.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-7 国防军事",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2cjIgfuO4vWtYm4am00021fAe",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-7 国防军事",
+      "url": "http://45.192.97.170:8880/play/1839.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2YwoNF44JTuoSZEZd00021fAf",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "url": "http://121.57.88.206:898/hls/8/index.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2oIAiRJhMSFut1Ilr00021fAf",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "url": "http://198.204.228.26/live/cctv8hd.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-9 纪录",
+      "url": "http://45.192.97.170:8880/play/1841.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-11 戏曲",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2xRo1A6VNxmHeIkMh00021fAf",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-12 社会与法",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 3,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2B3OXQ7UOBo3aWOSB00021fAf",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-13 新闻",
+      "url": "http://122.136.195.178:8085/hls/13/index.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "21wjDoy2VK1l84IqR00021fAf",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-13 新闻",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-14 少儿",
+      "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-14 少儿",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-15 音乐",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2H7iWFlNfYariA5JA00021fAf",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-15 音乐",
+      "url": "http://198.204.228.26/live/cctv15hd.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-15 音乐",
+      "url": "http://122.136.195.178:8085/hls/15/index.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-16 奥林匹克",
+      "url": "http://104.152.209.49:8181/720p/cctv16.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-16 奥林匹克",
+      "url": "http://173.208.212.130:8181/1080p/cctv16.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-17 农业农村",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
+      "mainland_measurement_id": "2xrl26nIZwcopV12500021fAf",
+      "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-17 农业农村",
+      "url": "http://107.150.60.122/live/cctv17hd.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    }
+  ]
+}
