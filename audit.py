@@ -2,6 +2,7 @@
 import concurrent.futures as cf
 import datetime, hashlib, json, math, os, pathlib, re, selectors, subprocess, sys, tempfile, time
 from urllib.parse import urlsplit
+import cctv_htv
 
 ROOT = pathlib.Path("dist")
 SECONDS = 60
@@ -286,6 +287,16 @@ def export_tv_playlists(root, rows, short_results, long_results):
     return outputs
 
 
+def mainland_checks(root, now):
+    evidence_path = root / "htv-mainland-check.json"
+    if evidence_path.exists():
+        evidence = json.loads(evidence_path.read_text(encoding="utf-8"))
+        checked = datetime.datetime.fromisoformat(evidence["checked_at_utc"])
+        if datetime.timedelta() <= now - checked <= datetime.timedelta(days=2):
+            return evidence["lines"]
+    return {}
+
+
 def prioritize_htv(root, details, premium, now):
     """Publish at most 100 triple-tested stations first, with all other verified entries retained."""
     path = root / "China-300s-TV.m3u"
@@ -296,13 +307,7 @@ def prioritize_htv(root, details, premium, now):
         if line["result"] == "passed" and line["long_test"]["result"] == "passed"
         and line["long_test"].get("tv_media_compatible")
     }
-    checks = {}
-    evidence_path = root / "htv-mainland-check.json"
-    if evidence_path.exists():
-        evidence = json.loads(evidence_path.read_text(encoding="utf-8"))
-        checked = datetime.datetime.fromisoformat(evidence["checked_at_utc"])
-        if datetime.timedelta() <= now - checked <= datetime.timedelta(days=2):
-            checks = evidence["lines"]
+    checks = mainland_checks(root, now)
 
     groups = {}
     for (info,), url in records(path):
@@ -418,6 +423,20 @@ def main():
     summary["outputs"]["China-300s.m3u"]=publish("China-300s.m3u",ranked_rows,ranked_long,label="300秒解码通过")
     summary["outputs"].update(export_tv_playlists(ROOT, ranked_rows, [results[i] for i in ranked], ranked_long))
     summary["outputs"]["China-300s-TV.m3u"].update(prioritize_htv(ROOT, details, premium, now))
+    cctv_path = ROOT / "htv-cctv-audit.json"
+    cctv_checked = set()
+    if cctv_path.exists():
+        cctv_evidence = json.loads(cctv_path.read_text(encoding="utf-8"))
+        for entry in cctv_evidence["lines"]:
+            checked_at = entry.get("mainland_checked_at_utc")
+            if checked_at and datetime.timedelta() <= now - datetime.datetime.fromisoformat(checked_at) <= datetime.timedelta(days=2):
+                cctv_checked.add(entry["url"])
+    checks = mainland_checks(ROOT, now)
+    featured_checked = {url for (_, url), digest in zip(rows, ids)
+                        if checks.get(digest, {}).get("state") == "reachable"}
+    cctv_stats = cctv_htv.publish(ROOT / "China-300s-TV.m3u", rows, results,
+                                  cctv_checked, featured_checked)
+    summary["outputs"]["China-300s-TV.m3u"].update(cctv_stats)
     summary["outputs"]["China-Premium.m3u"]=publish("China-Premium.m3u",ranked_rows,premium_results,label="连续3轮300秒通过",always_create=True)
     (ROOT/"playback-audit.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print({k:v for k,v in summary.items() if k!="lines"},flush=True)

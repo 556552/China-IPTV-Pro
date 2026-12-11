@@ -1,24 +1,27 @@
 {
-  "checked_at_utc": "2026-12-11T02:29:14.411Z",
+  "checked_at_utc": "2026-12-11T02:33:49.601Z",
   "scan_runs": [
     48696687716,
     48696949510,
     48697376050,
-    48697989070
+    48697989070,
+    48698514115
   ],
-  "mainland_run": 48697759964,
+  "mainland_run": [
+    48697759964,
+    48698807420
+  ],
   "status": {
-    "cctv_channels": 18,
+    "cctv_channels": 19,
     "cctv_missing": [
-      "CCTV-5+ 体育赛事",
-      "CCTV-10 科教"
+      "CCTV-5+ 体育赛事"
     ],
     "featured_channels": 23,
     "featured_cn_manifest_checked": 13,
-    "lines": 361,
-    "channels": 320,
-    "cctv_primary_mainland_checked": 12,
-    "cctv_routes": 33
+    "lines": 366,
+    "channels": 321,
+    "cctv_primary_mainland_checked": 13,
+    "cctv_routes": 38
   },
   "lines": [
     {
@@ -38,6 +41,12 @@
       "mainland_checked_at_utc": "2026-12-11T02:25:23+00:00",
       "mainland_measurement_id": "21aO74y7cfbA4KPHB00021fAe",
       "mainland_city": "Beijing"
+    },
+    {
+      "name": "CCTV-2 财经",
+      "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
     },
     {
       "name": "CCTV-3 综艺",
@@ -137,6 +146,12 @@
     },
     {
       "name": "CCTV-7 国防军事",
+      "url": "http://192.151.150.154/live/cctv7hd.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-7 国防军事",
       "url": "http://45.192.97.170:8880/play/1839.m3u8",
       "decoded_seconds": 300,
       "max_progress_gap_seconds": 1
@@ -168,6 +183,12 @@
     {
       "name": "CCTV-9 纪录",
       "url": "http://45.192.97.170:8880/play/1841.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-10 科教",
+      "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
       "decoded_seconds": 300,
       "max_progress_gap_seconds": 1
     },
@@ -206,13 +227,22 @@
     },
     {
       "name": "CCTV-14 少儿",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "mainland_checked_at_utc": "2026-12-11T02:31:49+00:00",
+      "mainland_measurement_id": "24tZrYHUuvqq5KPSu00021fAl",
+      "mainland_city": "Guangzhou"
+    },
+    {
+      "name": "CCTV-14 少儿",
       "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
       "decoded_seconds": 300,
       "max_progress_gap_seconds": 1
     },
     {
       "name": "CCTV-14 少儿",
-      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
+      "url": "http://198.204.228.26/live/cctv14hd.m3u8",
       "decoded_seconds": 300,
       "max_progress_gap_seconds": 1
     },
@@ -263,6 +293,78 @@
       "url": "http://107.150.60.122/live/cctv17hd.m3u8",
       "decoded_seconds": 300,
       "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-17 农业农村",
+      "url": "http://116.237.170.51:7788/673168256",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    }
+  ],
+  "pending_candidates": [
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://cctvalih5ca.v.myalicdn.com/live/cctv5plus_2/index.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-5PLUS-CQ.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225761/index.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225706/index.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://183.207.249.14/PLTV/3/224/3221225604/index.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://39.135.138.60:18890/PLTV/88888910/224/3221225649/index.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://117.148.179.136/PLTV/88888888/224/3221231459/index.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001334/index.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://74.91.26.218:82/live/cctv5p.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://107.150.60.122/live/cctv5p.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://110.72.84.47:808/hls/14/index.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "https://cdn16.163189.xyz/163189/cctv5p"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://39.134.18.82/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225761/index.m3u8"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "http://198.204.228.26/live/cctv5p.m3u8"
     }
   ]
 }

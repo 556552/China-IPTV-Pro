@@ -1,6 +1,7 @@
 import concurrent.futures as cf, urllib.request, re, subprocess, json, pathlib, datetime, sys, tempfile
 import ipaddress
 from urllib.parse import urlsplit
+from cctv_htv import public_stream
 from collections import defaultdict
 root=pathlib.Path("dist")
 root.mkdir(exist_ok=True)
@@ -100,6 +101,18 @@ def extra_candidates(existing):
             counts[catalog] = len(rows)-before
         except (OSError,ValueError) as error:
             counts[catalog] = {"error":str(error)}
+    # Keep vetted CCTV relays in scope even when an upstream catalog removes them.
+    path = root / "htv-cctv-audit.json"
+    if path.exists():
+        evidence = json.loads(path.read_text(encoding="utf-8"))
+        for entry in evidence["lines"] + evidence.get("pending_candidates", []):
+            url = entry["url"]
+            if url in known or not public_stream(url):
+                continue
+            rows.append(dict(url=url, name=entry["name"], id="", country="cn",
+                             logo="", flags="", extra=[], height=0,
+                             awaiting_decode=True, group="01 央视"))
+            known.add(url)
     return rows, counts
 def write(name,es,cap=0):
     if not es:raise ValueError("Refusing to publish empty playlist "+name)

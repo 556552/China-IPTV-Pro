@@ -5,6 +5,8 @@ on:
     paths:
       - 'build.py'
       - 'audit.py'
+      - 'cctv_htv.py'
+      - 'test_cctv_htv.py'
       - '.github/scripts/ensure-ffmpeg.sh'
       - '.github/workflows/update.yml'
   workflow_dispatch:
@@ -29,9 +31,10 @@ jobs:
       - run: bash .github/scripts/ensure-ffmpeg.sh
       - name: Validate generators
         run: |
-          python -m py_compile build.py audit.py
+          python -m py_compile build.py audit.py cctv_htv.py
           python build.py --self-test
           python audit.py --self-test
+          python test_cctv_htv.py
       - name: Generate 50-shard plan
         id: shard_plan
         run: printf 'shards=%s\n' "$(python audit.py --list-shards)" >> "$GITHUB_OUTPUT"
