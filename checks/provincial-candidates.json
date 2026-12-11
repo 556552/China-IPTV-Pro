@@ -1,261 +1,142 @@
 [
   {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8",
-    "role": "中央频道",
-    "source": "catalog"
+    "name": "港台电视31",
+    "province": "香港",
+    "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/hk"
   },
   {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
-    "role": "中央频道",
-    "source": "catalog"
+    "name": "港台电视32",
+    "province": "香港",
+    "url": "https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/hk"
   },
   {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "url": "http://cctvalih5ca.v.myalicdn.com/live/cctv5plus_2/index.m3u8",
-    "role": "中央频道",
-    "source": "catalog"
+    "name": "港台电视33",
+    "province": "香港",
+    "url": "https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/hk"
   },
   {
-    "name": "中国教育电视台一频道",
-    "province": "央视",
-    "url": "http://198.204.228.26/live/cetv1hd.m3u8",
-    "role": "中央频道",
-    "source": "catalog"
+    "name": "港台电视34",
+    "province": "香港",
+    "url": "https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/hk"
   },
   {
-    "name": "中国教育电视台一频道",
-    "province": "央视",
-    "url": "http://120.76.248.139/live/bfgd/4200000135.m3u8",
-    "role": "中央频道",
-    "source": "catalog"
+    "name": "港台电视35",
+    "province": "香港",
+    "url": "https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/hk"
   },
   {
-    "name": "山东卫视",
-    "province": "山东",
-    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8",
-    "role": "主卫视",
-    "source": "catalog"
+    "name": "港台电视36",
+    "province": "香港",
+    "url": "https://rthktv36-live.akamaized.net/hls/live/2112176/RTHKTV36/master.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/hk"
   },
   {
-    "name": "山东卫视",
-    "province": "山东",
-    "url": "http://117.169.120.140:8080/live/hdshandongstv/.m3u8",
-    "role": "主卫视",
-    "source": "catalog"
+    "name": "澳视澳门卫星频道",
+    "province": "澳门",
+    "url": "https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/mo"
   },
   {
-    "name": "山东卫视",
-    "province": "山东",
-    "url": "http://223.110.243.171/PLTV/3/224/3221227258/index.m3u8",
-    "role": "主卫视",
-    "source": "catalog"
+    "name": "澳视综艺",
+    "province": "澳门",
+    "url": "https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/mo"
   },
   {
-    "name": "安顺新闻综合",
-    "province": "贵州",
-    "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
-    "role": "市县及相关",
-    "source": "catalog"
+    "name": "澳视澳门",
+    "province": "澳门",
+    "url": "http://61.244.22.4/ch1/ch1.live/playlist.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/mo"
   },
   {
-    "name": "宁夏卫视",
-    "province": "宁夏",
-    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8",
-    "role": "主卫视",
-    "source": "catalog"
+    "name": "澳视澳门",
+    "province": "澳门",
+    "url": "https://live3.tdm.com.mo/ch1/ch1.live/playlist.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/mo"
   },
   {
-    "name": "宁夏卫视",
-    "province": "宁夏",
-    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226454/index.m3u8",
-    "role": "主卫视",
-    "source": "cc"
+    "name": "澳视体育",
+    "province": "澳门",
+    "url": "https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/mo"
   },
   {
-    "name": "宁夏卫视",
-    "province": "宁夏",
-    "url": "http://204.12.221.218:8181/3m1080p/nxws.m3u8",
-    "role": "主卫视",
-    "source": "cc"
+    "name": "人间卫视",
+    "province": "台湾",
+    "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/tw"
   },
   {
-    "name": "昆明市教育电视台",
-    "province": "云南",
-    "url": "https://pili-live-hdl-kmjy.tianma3600.com/kmjy/kmjy.m3u8",
-    "role": "市县及相关",
-    "source": "catalog"
+    "name": "华视新闻资讯",
+    "province": "台湾",
+    "url": "http://seb.sason.top/sc/hsxw_fhd.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/tw"
   },
   {
-    "name": "武汉市教育电视台",
-    "province": "湖北",
-    "url": "http://stream.appwuhan.com/jyzb/sd/live.m3u8",
-    "role": "市县及相关",
-    "source": "catalog"
+    "name": "大立电视台",
+    "province": "台湾",
+    "url": "http://www.dalitv.com.tw:4568/live/dali/index.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/tw"
   },
   {
-    "name": "济南市教育电视台",
-    "province": "山东",
-    "url": "http://livejnedu.chinamcache.com/live/jneduzb01.m3u8",
-    "role": "市县及相关",
-    "source": "catalog"
+    "name": "好消息真理台",
+    "province": "台湾",
+    "url": "https://live.streamingfast.net/osmflivech2.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/tw"
   },
   {
-    "name": "郑州市教育电视台",
-    "province": "河南",
-    "url": "https://livezzutv.chinamcache.com/live/zb01.m3u8",
-    "role": "市县及相关",
-    "source": "catalog"
+    "name": "原住民族电视台",
+    "province": "台湾",
+    "url": "http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/tw"
   },
   {
-    "name": "山东农村科普频道",
-    "province": "山东",
-    "url": "http://livealone302.iqilu.com/iqilu/nkpd.m3u8",
-    "role": "省级地面",
-    "source": "iptv1"
+    "name": "三立新闻",
+    "province": "台湾",
+    "url": "http://seb.sason.top/sc/sllive_fhd.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/tw"
   },
   {
-    "name": "山东农村科普频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/nkpd.m3u8",
-    "role": "省级地面",
-    "source": "rx"
+    "name": "原住民族电视台",
+    "province": "台湾",
+    "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/tw"
   },
   {
-    "name": "山东少儿频道",
-    "province": "山东",
-    "url": "http://livealone302.iqilu.com/iqilu/sepd.m3u8",
-    "role": "省级地面",
-    "source": "iptv1"
+    "name": "TVBS新闻台",
+    "province": "台湾",
+    "url": "http://seb.sason.top/sc/tvbsxw_fhd.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/tw"
   },
   {
-    "name": "山东少儿频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/sepd.m3u8",
-    "role": "省级地面",
-    "source": "rx"
-  },
-  {
-    "name": "山东综艺频道",
-    "province": "山东",
-    "url": "http://livealone302.iqilu.com/iqilu/zypd.m3u8",
-    "role": "省级地面",
-    "source": "iptv1"
-  },
-  {
-    "name": "山东综艺频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/zypd.m3u8",
-    "role": "省级地面",
-    "source": "rx"
-  },
-  {
-    "name": "中国教育电视台二频道",
-    "province": "央视",
-    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226425/index.m3u8",
-    "role": "中央频道",
-    "source": "cc"
-  },
-  {
-    "name": "中国教育电视台二频道",
-    "province": "央视",
-    "url": "http://183.11.239.36:808/hls/78/index.m3u8",
-    "role": "中央频道",
-    "source": "cc"
-  },
-  {
-    "name": "中国教育电视台四频道",
-    "province": "央视",
-    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8",
-    "role": "中央频道",
-    "source": "cc"
-  },
-  {
-    "name": "中国教育电视台四频道",
-    "province": "央视",
-    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-4/G_CETV-4.m3u8",
-    "role": "中央频道",
-    "source": "cc"
-  },
-  {
-    "name": "湖南教育电视台",
-    "province": "湖南",
-    "url": "http://198.204.228.26/live/hnjy.m3u8",
-    "role": "省级地面",
-    "source": "cc"
-  },
-  {
-    "name": "湖南教育电视台",
-    "province": "湖南",
-    "url": "http://192.151.150.154/live/hnjy.m3u8",
-    "role": "省级地面",
-    "source": "cc"
-  },
-  {
-    "name": "齐鲁频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/qlpdhjOF03kn.m3u8",
-    "role": "省级地面",
-    "source": "nk"
-  },
-  {
-    "name": "齐鲁频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/qlpd02.m3u8",
-    "role": "省级地面",
-    "source": "rx"
-  },
-  {
-    "name": "齐鲁频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/qlpd.m3u8",
-    "role": "省级地面",
-    "source": "rx"
-  },
-  {
-    "name": "山东生活频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/shpdhjOF03kn.m3u8",
-    "role": "省级地面",
-    "source": "nk"
-  },
-  {
-    "name": "山东生活频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/shpd02.m3u8",
-    "role": "省级地面",
-    "source": "rx"
-  },
-  {
-    "name": "山东生活频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/shpd.m3u8",
-    "role": "省级地面",
-    "source": "rx"
-  },
-  {
-    "name": "山东新闻频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/ggpdhjOF03kn.m3u8",
-    "role": "省级地面",
-    "source": "nk"
-  },
-  {
-    "name": "山东新闻频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/ggpd.m3u8",
-    "role": "省级地面",
-    "source": "rx"
-  },
-  {
-    "name": "山东文旅频道",
-    "province": "山东",
-    "url": "https://livealone302.iqilu.com/iqilu/yspd.m3u8",
-    "role": "省级地面",
-    "source": "rx"
+    "name": "台视",
+    "province": "台湾",
+    "url": "http://162.19.247.76:22222/live/taishi/index.m3u8",
+    "role": "地区电视",
+    "source": "iptv-org/tw"
   }
 ]
