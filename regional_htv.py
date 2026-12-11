@@ -1,6 +1,7 @@
 """Add verified provincial and capital stations to the existing HTV playlist."""
 
 import datetime
+import hashlib
 import json
 import re
 from urllib.parse import urlsplit
@@ -110,6 +111,12 @@ RELATED_CITIES = {
     "唐山": "河北", "保定": "河北", "大同": "山西", "晋中": "山西",
     "九江": "江西", "赣州": "江西", "曲靖": "云南", "玉溪": "云南",
 }
+OPAQUE_PATH = re.compile(
+    r"(?:^|/)(?:fav|token|auth|signature|session|ticket|livekey)(?:/|$)"
+    r"|(?:^|[=/_-])(?:token|auth_key|signature|session_id|livekey)[=/_-]"
+    r"|(?:^|/)[A-Za-z0-9_-]{36,}(?:/|$)",
+    re.I,
+)
 CORE_CHANNEL = re.compile(
     r"^(?:(?:广播)?电视台)?(?:第?[一二三四五六七八九\d]+套|[一二三四五六七八九\d]+频道"
     r"|综合|新闻综合|综合新闻|新闻资讯|新闻|都市(?:生活)?|生活(?:服务|娱乐)?|文艺|娱乐|"
@@ -162,6 +169,11 @@ def station_key(name):
     return re.sub(r"[\s_\-·]+", "", short).casefold()
 
 
+def report_public_url(url):
+    """Use a digest in the report when a stream path resembles a share token."""
+    return public_stream(url) and not OPAQUE_PATH.search(urlsplit(url).path)
+
+
 def compatible_test(test):
     long = test["long_test"]
     return (test["result"] == long["result"] == "passed" and long.get("hls_input")
@@ -201,7 +213,7 @@ def append_regional(playlist, records, results, reachable=(), featured_reachable
         reserved.add(url)
 
     for url, (entry, gap, startup) in proved.items():
-        if url not in reserved:
+        if url not in reserved and report_public_url(url):
             add_route(regional, entry, url, reachable, gap, startup)
 
     head = []
@@ -260,6 +272,7 @@ def save_audit(root, summary, records, results, now, run_id):
               if test["long_test"]["result"] == "passed"}
     local_groups = {group_title(p): p for p in CAPITALS}
     current = []
+    legacy = []
     now_text = now.isoformat()
     for tag, url in zip(playlist[1::2], playlist[2::2], strict=True):
         group = re.search(r'group-title="([^"]+)"', tag)[1]
@@ -273,13 +286,18 @@ def save_audit(root, summary, records, results, now, run_id):
         for field in ("mainland_city", "mainland_measurement_id"):
             if prior.get(field):
                 line[field] = prior[field]
-        current.append(line)
+        if report_public_url(url):
+            current.append(line)
+        else:
+            line.pop("url")
+            line["url_sha256"] = hashlib.sha256(url.encode()).hexdigest()
+            legacy.append(line)
     published = {line["url"] for line in current}
     pending = {}
     for candidate in old.get("pending_candidates", []) + old["lines"]:
         url = candidate["url"]
         last = datetime.datetime.fromisoformat(candidate.get("tested_at_utc", now_text))
-        if url not in published and now - last <= datetime.timedelta(days=7):
+        if url not in published and report_public_url(url) and now - last <= datetime.timedelta(days=7):
             pending[url] = {"name": candidate["name"], "url": url, "tested_at_utc": last.isoformat()}
     coverage = summary["regions"]
     summary = dict(summary, verified_regions=sum(any(group.values()) for group in coverage.values()),
@@ -288,5 +306,6 @@ def save_audit(root, summary, records, results, now, run_id):
                    missing_capitals=[CAPITALS[p] for p, group in coverage.items() if not group["capital"]],
                    missing_provincial=[p for p, group in coverage.items() if not group["provincial"]])
     evidence = {"checked_at_utc": now_text, "check_runs": [run_id], "summary": summary,
-                "lines": current, "pending_candidates": list(pending.values())}
+                "regional_group_names": [group_title(p) for p, g in coverage.items() if any(g.values())],
+                "lines": current, "legacy_lines": legacy, "pending_candidates": list(pending.values())}
     path.write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

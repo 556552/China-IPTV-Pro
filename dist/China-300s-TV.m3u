@@ -76,33 +76,23 @@ http://107.150.60.122/live/cctv17hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-17 农业农村
 http://116.237.170.51:7788/673168256
 #EXTINF:-1 group-title="河北 · 石家庄",河北农民
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/59e2ab81
+https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="山西 · 太原",大同电视(2)
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/2ec4d228
-#EXTINF:-1 group-title="山西 · 太原",山西文体生活
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/ec12ef96
-#EXTINF:-1 group-title="山西 · 太原",山西社会与法治
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/c65452c9
-#EXTINF:-1 group-title="山西 · 太原",山西经济
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/1acfc74d
-#EXTINF:-1 group-title="山西 · 太原",山西黄河
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/84d23d82
+#EXTINF:-1 group-title="山西 · 太原",山西卫视
+https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 group-title="山西 · 太原",山西卫视
+http://107.150.60.122/live/sxwshd.m3u8
 #EXTINF:-1 group-title="内蒙古 · 呼和浩特",内蒙古卫视
 http://107.150.60.122/live/nmgws.m3u8
 #EXTINF:-1 group-title="内蒙古 · 呼和浩特",鄂尔多斯影像
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/2f3f3acf
 #EXTINF:-1 group-title="辽宁 · 沈阳",辽宁卫视
 http://107.150.60.122/live/lnwshd.m3u8
-#EXTINF:-1 group-title="辽宁 · 沈阳",辽宁卫视
-http://198.204.228.26/live/lnwshd.m3u8
-#EXTINF:-1 group-title="吉林 · 长春",吉林乡村频道
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/934c0e89
-#EXTINF:-1 group-title="吉林 · 长春",吉林卫视
-http://107.150.60.122/live/jlwshd.m3u8
-#EXTINF:-1 group-title="吉林 · 长春",吉林市新闻综合
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/567916ed
 #EXTINF:-1 group-title="吉林 · 长春",吉林市新闻综合
 https://stream2.jlntv.cn/jilin1/sd/live.m3u8
+#EXTINF:-1 group-title="吉林 · 长春",吉林市新闻综合
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/567916ed
 #EXTINF:-1 group-title="吉林 · 长春",吉林生活频道
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/cafd5b51
 #EXTINF:-1 group-title="吉林 · 长春",吉林综艺文化频道
@@ -113,26 +103,16 @@ https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/1bfd3562
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/b35b486b
 #EXTINF:-1 group-title="黑龙江 · 哈尔滨",哈尔滨影视
 https://stream.hrbtv.net/yspd/playlist.m3u8
-#EXTINF:-1 group-title="黑龙江 · 哈尔滨",哈尔滨新闻综合
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/bf2261af
-#EXTINF:-1 group-title="黑龙江 · 哈尔滨",哈尔滨生活
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/037df267
+#EXTINF:-1 group-title="黑龙江 · 哈尔滨",哈尔滨新闻综合频道
+https://stream.hrbtv.net/xwzh/playlist.m3u8
 #EXTINF:-1 group-title="江苏 · 南京",优漫卡通频道
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/e03e1c99
 #EXTINF:-1 group-title="江苏 · 南京",南京十八频道
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/25b7cb06
 #EXTINF:-1 group-title="江苏 · 南京",南京教科
-https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
-#EXTINF:-1 group-title="江苏 · 南京",南京教科
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/620516f0
-#EXTINF:-1 group-title="江苏 · 南京",南京教科
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/69c0a265
-#EXTINF:-1 group-title="江苏 · 南京",南京新闻综合频道
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/976ff10d
 #EXTINF:-1 group-title="江苏 · 南京",徐州新闻综合
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/a8390e03
-#EXTINF:-1 group-title="江苏 · 南京",江苏国际
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/bb439c2e
 #EXTINF:-1 group-title="江苏 · 南京",江苏教育
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/04f298de
 #EXTINF:-1 group-title="江苏 · 南京",江苏综艺频道
@@ -141,14 +121,12 @@ https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/a39511f2
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/ef5b8766
 #EXTINF:-1 group-title="浙江 · 杭州",嘉兴新闻综合
 http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
-#EXTINF:-1 group-title="浙江 · 杭州",浙江少儿
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/9bf8fa6d
 #EXTINF:-1 group-title="浙江 · 杭州",温州电视台
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/1870866b
-#EXTINF:-1 group-title="安徽 · 合肥",安徽卫视
-http://107.150.60.122/live/ahwshd.m3u8
-#EXTINF:-1 group-title="福建 · 福州",福建综合
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/f7d93b63
+#EXTINF:-1 group-title="江西 · 南昌",江西卫视
+http://107.150.60.122/live/jxwshd.m3u8
+#EXTINF:-1 group-title="山东 · 济南",山东教育
+https://iptv.raind.fun/609154353
 #EXTINF:-1 group-title="山东 · 济南",潍坊新闻综合
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/a70e7a4d
 #EXTINF:-1 group-title="山东 · 济南",潍坊生活
@@ -157,40 +135,30 @@ https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/6bda5237
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/e2f27940
 #EXTINF:-1 group-title="河南 · 郑州",开封新闻综合
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/be1a0d72
-#EXTINF:-1 group-title="河南 · 郑州",河南公共
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/fb7641f2
-#EXTINF:-1 group-title="河南 · 郑州",河南新闻
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/deeb7064
+#EXTINF:-1 group-title="河南 · 郑州",河南卫视
+http://107.150.60.122/live/hawshd.m3u8
 #EXTINF:-1 group-title="河南 · 郑州",河南民生
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/90bf5b6a
 #EXTINF:-1 group-title="河南 · 郑州",河南法治
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/adb31bcf
-#EXTINF:-1 group-title="河南 · 郑州",河南电视剧
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/6c870f7e
-#EXTINF:-1 group-title="河南 · 郑州",河南都市
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/1cc55a7a
-#EXTINF:-1 group-title="河南 · 郑州",郑州新闻综合
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/3f188ba3
 #EXTINF:-1 group-title="湖南 · 长沙",湖南卫视
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+#EXTINF:-1 group-title="湖南 · 长沙",湖南卫视
+http://74.91.26.218:82/live/hnwshd.m3u8
+#EXTINF:-1 group-title="广东 · 广州",大湾区卫视
+http://107.150.60.122/live/nfws.m3u8
 #EXTINF:-1 group-title="广东 · 广州",广东卫视
 https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
-#EXTINF:-1 group-title="广东 · 广州",广东卫视
-http://107.150.60.122/live/gdwshd.m3u8
-#EXTINF:-1 group-title="广东 · 广州",广东珠江频道
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/6104373e
-#EXTINF:-1 group-title="广东 · 广州",深圳卫视
-http://107.150.60.122/live/szwshd.m3u8
 #EXTINF:-1 group-title="广西 · 南宁",广西卫视
-http://198.204.228.26/live/gxwshd.m3u8
-#EXTINF:-1 group-title="广西 · 南宁",广西国际
-http://107.150.60.122/live/gxgj.m3u8
+http://107.150.60.122/live/gxwshd.m3u8
 #EXTINF:-1 group-title="广西 · 南宁",广西国际
 http://198.204.228.26/live/gxgj.m3u8
+#EXTINF:-1 group-title="广西 · 南宁",广西国际
+http://192.151.150.154/live/gxgj.m3u8
+#EXTINF:-1 group-title="广西 · 南宁",广西国际
+http://107.150.60.122/live/gxgj.m3u8
 #EXTINF:-1 group-title="广西 · 南宁",广西新闻
 http://198.204.228.26/live/gxxw.m3u8
-#EXTINF:-1 group-title="海南 · 海口",三沙卫视
-http://107.150.60.122/live/ssws.m3u8
 #EXTINF:-1 group-title="海南 · 海口",海南少儿
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/8d569466
 #EXTINF:-1 group-title="海南 · 海口",海南广播电视总台文旅频道
@@ -199,12 +167,10 @@ https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/6bbc1080
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/b61354f3
 #EXTINF:-1 group-title="海南 · 海口",海南广播电视总台自贸频道
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/9eb656a3
-#EXTINF:-1 group-title="海南 · 海口",海南经济
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/5e83919a
+#EXTINF:-1 group-title="四川 · 成都",康巴卫视
+http://110.185.237.164:8888/hls/30/index.m3u8
 #EXTINF:-1 group-title="四川 · 成都",德阳广汉综合
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/9a8ebe0c
-#EXTINF:-1 group-title="四川 · 成都",成都简阳新闻综合
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/00036fbb
 #EXTINF:-1 group-title="四川 · 成都",绵阳梓潼综合
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/50f94aa6
 #EXTINF:-1 group-title="四川 · 成都",绵阳盐亭综合
@@ -213,30 +179,16 @@ https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/472a93f3
 http://192.151.150.154/live/ynwshd.m3u8
 #EXTINF:-1 group-title="陕西 · 西安",咸阳综合
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/8c6d39af
-#EXTINF:-1 group-title="陕西 · 西安",陕西卫视
-http://107.150.60.122/live/snwshd.m3u8
-#EXTINF:-1 group-title="陕西 · 西安",陕西新闻资讯频道
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/8b5b5261
 #EXTINF:-1 group-title="陕西 · 西安",陕西秦腔频道
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/7a4a2982
 #EXTINF:-1 group-title="陕西 · 西安",陕西都市青春频道
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/92f0d838
 #EXTINF:-1 group-title="陕西 · 西安",陕西银龄频道
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/6f4e780b
-#EXTINF:-1 group-title="甘肃 · 兰州",白银综合
-http://play.kankanlive.com/live/1720408089419110.m3u8
 #EXTINF:-1 group-title="新疆 · 乌鲁木齐",新疆卫视
 http://107.150.60.122/live/xjws.m3u8
-#EXTINF:-1 group-title="北京",北京卫视
-http://107.150.60.122/live/bjwshd.m3u8
-#EXTINF:-1 group-title="北京",北京财经
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/7843d036
 #EXTINF:-1 group-title="天津",天津卫视
 http://107.150.60.122/live/tjwshd.m3u8
-#EXTINF:-1 group-title="天津",天津宝坻电视台
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/713a68f2
-#EXTINF:-1 group-title="上海",上海第一财经
-https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/e7644630
 #EXTINF:-1 group-title="精选18台",CGTN Arabic
 https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
 #EXTINF:-1 group-title="精选18台",CGTN Arabic
@@ -769,3 +721,55 @@ https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/12b349cb
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/3e0e0167
 #EXTINF:-1 group-title="其他已验证",汶上综合
 https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/9f84408d
+#EXTINF:-1 group-title="原有频道（待复检）",南京教科
+https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
+#EXTINF:-1 group-title="原有频道（待复检）",南京教科
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/69c0a265
+#EXTINF:-1 group-title="原有频道（待复检）",河北农民
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/59e2ab81
+#EXTINF:-1 group-title="原有频道（待复检）",河南新闻
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/deeb7064
+#EXTINF:-1 group-title="原有频道（待复检）",河南公共
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/fb7641f2
+#EXTINF:-1 group-title="原有频道（待复检）",河南都市
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/1cc55a7a
+#EXTINF:-1 group-title="原有频道（待复检）",成都简阳新闻综合
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/00036fbb
+#EXTINF:-1 group-title="原有频道（待复检）",河南电视剧
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/6c870f7e
+#EXTINF:-1 group-title="原有频道（待复检）",天津宝坻电视台
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/713a68f2
+#EXTINF:-1 group-title="原有频道（待复检）",福建综合
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/f7d93b63
+#EXTINF:-1 group-title="原有频道（待复检）",郑州新闻综合
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/3f188ba3
+#EXTINF:-1 group-title="原有频道（待复检）",南京新闻综合频道
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/976ff10d
+#EXTINF:-1 group-title="原有频道（待复检）",北京财经
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/7843d036
+#EXTINF:-1 group-title="原有频道（待复检）",广东珠江频道
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/6104373e
+#EXTINF:-1 group-title="原有频道（待复检）",吉林乡村频道
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/934c0e89
+#EXTINF:-1 group-title="原有频道（待复检）",山西文体生活
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/ec12ef96
+#EXTINF:-1 group-title="原有频道（待复检）",山西黄河
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/84d23d82
+#EXTINF:-1 group-title="原有频道（待复检）",陕西新闻资讯频道
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/8b5b5261
+#EXTINF:-1 group-title="原有频道（待复检）",江苏国际
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/bb439c2e
+#EXTINF:-1 group-title="原有频道（待复检）",上海第一财经
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/e7644630
+#EXTINF:-1 group-title="原有频道（待复检）",浙江少儿
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/9bf8fa6d
+#EXTINF:-1 group-title="原有频道（待复检）",哈尔滨新闻综合
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/bf2261af
+#EXTINF:-1 group-title="原有频道（待复检）",哈尔滨生活
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/037df267
+#EXTINF:-1 group-title="原有频道（待复检）",海南经济
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/5e83919a
+#EXTINF:-1 group-title="原有频道（待复检）",山西经济
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/1acfc74d
+#EXTINF:-1 group-title="原有频道（待复检）",山西社会与法治
+https://iptv-search.com/live/fav/LTtZk0qEA1aS8fh7F1TstZ3SgCjezEkD/c65452c9
