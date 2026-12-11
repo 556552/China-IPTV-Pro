@@ -12,7 +12,7 @@ Future<String> fetch(HttpClient client, String file) async {
 }
 
 void main() {
-  test('HTV imports the published CCTV group and preserves media addresses', () async {
+  test('HTV imports the latest published CCTV group and preserves media addresses', () async {
     final client = HttpClient();
     final source = await fetch(client, 'China-300s-TV.m3u');
     final audit = jsonDecode(await fetch(client, 'htv-cctv-audit.json'));
