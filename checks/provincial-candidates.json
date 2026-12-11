@@ -1,1 +1,121 @@
-[{"province":"重庆","name":"重庆新闻频道","role":"省级地面","url":"https://cqonsitecdn.cbgcloud.com/qf6jl2/6geisy.m3u8","source":"public channel directory"},{"province":"重庆","name":"重庆新闻频道","role":"省级地面","url":"http://ott.cqccn.com/PLTV/88888888/224/3221227424/index.m3u8","source":"public channel directory"},{"province":"重庆","name":"重庆公共农村频道","role":"省级地面","url":"http://ott.cqccn.com/PLTV/88888888/224/3221227586/index.m3u8","source":"public channel directory"},{"province":"重庆","name":"重庆少儿频道","role":"省级地面","url":"http://ott.cqccn.com/PLTV/88888888/224/3221227613/index.m3u8","source":"public channel directory"},{"province":"重庆","name":"重庆影视频道","role":"省级地面","url":"http://ott.cqccn.com/PLTV/88888888/224/3221227607/index.m3u8","source":"public channel directory"},{"province":"重庆","name":"重庆文体娱乐频道","role":"省级地面","url":"http://ott.cqccn.com/PLTV/88888888/224/3221227604/index.m3u8","source":"public channel directory"},{"province":"重庆","name":"重庆时尚频道","role":"省级地面","url":"http://ott.cqccn.com/PLTV/88888888/224/3221227457/index.m3u8","source":"public channel directory"},{"province":"贵州","name":"贵州公共频道","role":"省级地面","url":"http://58.144.154.93/9bwaz8y2.gzstv.com/live/CH02_lo.m3u8","source":"public channel directory"},{"province":"贵州","name":"贵州影视频道","role":"省级地面","url":"http://58.144.154.93/9bwaz8y2.gzstv.com/live/CH03_lo.m3u8","source":"public channel directory"},{"province":"贵州","name":"贵州影视频道","role":"省级地面","url":"http://39.135.10.66/gz.ucdn.10086.cn/PLTV/88888888/224/3221225704/1/index.m3u8","source":"public channel directory"},{"province":"贵州","name":"贵州生活频道","role":"省级地面","url":"http://39.135.10.66/gz.ucdn.10086.cn/PLTV/88888888/224/3221225740/1/index.m3u8","source":"public channel directory"},{"province":"西藏","name":"西藏影视文化频道","role":"省级地面","url":"https://tv.vtibet.cn/live/FYeIdVzzCTBtvchannel2.m3u8","source":"public channel directory"},{"province":"西藏","name":"西藏藏语卫视","role":"省级地面","url":"https://tv.vtibet.cn/live/de3mrRaaCTBtvchannel1.m3u8","source":"public channel directory"},{"province":"西藏","name":"西藏藏语卫视","role":"省级地面","url":"http://media.vtibet.com/masvod/HLSLive/7/zangyuTV_q1.m3u8","source":"public channel directory"}]
+[
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8",
+    "source": "all"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://117.169.120.140:8080/live/hdshandongstv/.m3u8",
+    "source": "all"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://223.110.243.171/PLTV/3/224/3221227258/index.m3u8",
+    "source": "all"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://223.110.245.139/PLTV/4/224/3221227448/index.m3u8",
+    "source": "all"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225804/index.m3u8",
+    "source": "all"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://120.76.248.139/live/bfgd/4200000099.m3u8",
+    "source": "all"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8",
+    "source": "nk"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://192.151.150.154/live/sdwshd.m3u8",
+    "source": "cc"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://173.208.212.130:8181/720p/sdws.m3u8",
+    "source": "cc"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://sagrad.org:8181/3m1080p/sdws.m3u8",
+    "source": "cc"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://204.12.221.218:8181/3m1080p/sdws.m3u8",
+    "source": "cc"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://221.226.51.220:50081/newlive/live/hls/34/live.m3u8",
+    "source": "cc"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://61.136.172.236:9901/tsfile/live/0131_1.m3u8",
+    "source": "cc"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://183.11.239.36:808/hls/43/index.m3u8",
+    "source": "cc"
+  },
+  {
+    "province": "山东",
+    "name": "山东卫视",
+    "role": "主卫视",
+    "url": "http://iptv.tvfix.org/hls/sdhd.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://107.150.60.122/live/sdwshd.m3u8",
+    "source": "all"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://198.204.228.26/live/sdwshd.m3u8",
+    "source": "all"
+  }
+]
