@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T08:19:34.812Z",
+  "checked_at_utc": "2026-12-11T08:21:50.063Z",
   "sources": {
     "national_broadcast_directory": "https://www.nrta.gov.cn/col/col69/art/2026/art_4049c94fbf01469ba65f5350b2820ce2.html",
     "shandong_broadcaster_channel_names": "https://v.iqilu.com/?utf=1"
@@ -51,13 +51,13 @@
       {
         "run_id": 48742548978,
         "candidates": 65,
-        "measured": 63,
-        "verified": 15
+        "measured": 65,
+        "verified": 16
       },
       {
         "run_id": 48743725576,
         "candidates": 25,
-        "measured": 0,
+        "measured": 25,
         "verified": 0
       }
     ],
@@ -199,7 +199,7 @@
     ],
     "regions": 31,
     "verified_channels": 71,
-    "verified_routes": 110,
+    "verified_routes": 111,
     "unverified_existing_routes": 0,
     "new_channel_names": [
       "河北农民频道",
@@ -222,7 +222,7 @@
       "上海教育频道",
       "客家电视台"
     ],
-    "tested_candidate_count": 441,
+    "tested_candidate_count": 468,
     "cctv_main_names": [
       "CCTV-1 综合",
       "CCTV-2 财经",
@@ -489,7 +489,7 @@
       ],
       "provincial_terrestrial": [],
       "related_channels": [],
-      "line_count": 1
+      "line_count": 2
     },
     "北京": {
       "main_satellite": [
@@ -1173,6 +1173,19 @@
       "job_id": 149838082387,
       "tested_at_utc": "2026-12-11T08:17:19.4558323Z",
       "sha256": "af9bcadf61292f5a5adc4b30edcec2d91e03fa673bb4bf33b337ecccd6a4086a",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "新疆",
+      "name": "新疆卫视",
+      "role": "主卫视",
+      "url": "http://192.151.150.154/live/xjws.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48742548978",
+      "job_id": 149838082395,
+      "tested_at_utc": "2026-12-11T08:19:49.9730969Z",
+      "sha256": "ee1b3f0d02b0710726aae5f43e2374621158c67235a5338b1fc27ba5bade063f",
       "decoded_seconds": 300,
       "max_progress_gap_seconds": 1
     },
