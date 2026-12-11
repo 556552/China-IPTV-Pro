@@ -3,6 +3,7 @@ import concurrent.futures as cf
 import datetime, hashlib, json, math, os, pathlib, re, selectors, subprocess, sys, tempfile, time
 from urllib.parse import urlsplit
 import cctv_htv
+import regional_htv
 
 ROOT = pathlib.Path("dist")
 SECONDS = 60
@@ -437,6 +438,10 @@ def main():
     cctv_stats = cctv_htv.publish(ROOT / "China-300s-TV.m3u", rows, results,
                                   cctv_checked, featured_checked)
     summary["outputs"]["China-300s-TV.m3u"].update(cctv_stats)
+    regional_stats = regional_htv.append_regional(ROOT / "China-300s-TV.m3u", rows, results,
+                                                  featured_checked, featured_checked)
+    summary["outputs"]["China-300s-TV.m3u"].update(regional_stats)
+    regional_htv.save_audit(ROOT, regional_stats, rows, results, now, run_id)
     summary["outputs"]["China-Premium.m3u"]=publish("China-Premium.m3u",ranked_rows,premium_results,label="连续3轮300秒通过",always_create=True)
     (ROOT/"playback-audit.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print({k:v for k,v in summary.items() if k!="lines"},flush=True)

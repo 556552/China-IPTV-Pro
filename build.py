@@ -101,9 +101,12 @@ def extra_candidates(existing):
             counts[catalog] = len(rows)-before
         except (OSError,ValueError) as error:
             counts[catalog] = {"error":str(error)}
-    # Keep vetted CCTV relays in scope even when an upstream catalog removes them.
-    path = root / "htv-cctv-audit.json"
-    if path.exists():
+    # Retest published local and CCTV streams along with newer catalog entries.
+    for filename, group in (("htv-cctv-audit.json", "01 央视"),
+                            ("htv-regional-audit.json", "06 地方及其他")):
+        path = root / filename
+        if not path.exists():
+            continue
         evidence = json.loads(path.read_text(encoding="utf-8"))
         for entry in evidence["lines"] + evidence.get("pending_candidates", []):
             url = entry["url"]
@@ -111,7 +114,7 @@ def extra_candidates(existing):
                 continue
             rows.append(dict(url=url, name=entry["name"], id="", country="cn",
                              logo="", flags="", extra=[], height=0,
-                             awaiting_decode=True, group="01 央视"))
+                             awaiting_decode=True, group=group))
             known.add(url)
     return rows, counts
 def write(name,es,cap=0):
