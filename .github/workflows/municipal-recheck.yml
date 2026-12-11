@@ -1,0 +1,20 @@
+name: Recheck capital city stations for HTV
+on:
+  push:
+    branches: [diagnostics/htv-municipal-sources]
+permissions:
+  contents: read
+jobs:
+  codec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash .github/scripts/ensure-ffmpeg.sh
+      - name: Verify live city sound, picture and advertised AVC variants
+        run: PYTHONPATH=. python -u checks/municipal_recheck.py ${{ matrix.shard }}
