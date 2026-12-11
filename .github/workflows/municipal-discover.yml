@@ -1,0 +1,13 @@
+name: Inspect public municipal TV pages
+on:
+  push:
+    branches: [diagnostics/htv-municipal-public-pages]
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: PYTHONPATH=. python -u checks/municipal_discover.py
