@@ -24,11 +24,13 @@ void main() {
     final parsed = groups.expand((g) => g.list).toList();
     expect(parsed.map((c) => c.url).toList(), urls);
     expect(parsed.every((c) => c.name == c.name.trim() && c.url == c.url.trim()), isTrue);
-    final localUrls = (evidence['lines'] as List).map((r) => r['url']).toSet();
-    final local = parsed.where((c) => localUrls.contains(c.url)).toList();
-    expect(local.length, localUrls.length);
+    final safeUrls = (evidence['lines'] as List).map((r) => r['url']).toSet();
+    final groupNames = (evidence['regional_group_names'] as List).toSet();
+    final localGroups = groups.where((g) => groupNames.contains(g.name)).toList();
+    final local = localGroups.expand((g) => g.list).toList();
+    expect(local.map((c) => c.url).toSet().containsAll(safeUrls), isTrue);
+    expect(local.length, safeUrls.length + (evidence['legacy_lines'] as List).length);
     expect(local.map((c) => c.name).toSet().length, evidence['summary']['regional_channels']);
-    final localGroups = groups.where((g) => g.list.any((c) => localUrls.contains(c.url))).toList();
     expect(localGroups.length, evidence['summary']['verified_regions']);
     print('HTV_REGIONS areas=${localGroups.length} channels=${local.map((c) => c.name).toSet().length} urls=${local.length}');
   });
