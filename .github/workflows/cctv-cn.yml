@@ -1,0 +1,13 @@
+name: Verify CCTV HLS playlist access from mainland China
+on:
+  push:
+    branches: [diagnostics/cctv-cn-dec11]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u checks/cn_subscription.py
