@@ -40,6 +40,8 @@ void main() {
     );
     expect(routes.keys, orderedEquals(expectedUrls));
     expect(published.length, summary['verified_routes']);
+    expect(summary['mainland_with_provincial_tv'], greaterThanOrEqualTo(30));
+    expect(routes.length, greaterThanOrEqualTo(110));
     expect(routes.length,
       (summary['verified_routes'] as int) + (summary['unverified_existing_routes'] as int));
     for (final row in published) {
