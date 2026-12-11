@@ -5,6 +5,8 @@ https://iptv.raind.fun/609154353
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="山西",山西卫视
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 group-title="内蒙古",内蒙古卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
 #EXTINF:-1 group-title="辽宁",辽宁卫视
 http://107.150.60.122/live/lnwshd.m3u8
 #EXTINF:-1 group-title="吉林",吉林卫视
@@ -15,20 +17,36 @@ https://stream2.jlntv.cn/sptv/sd/live.m3u8
 https://stream2.jlntv.cn/jlcc/sd/live.m3u8
 #EXTINF:-1 group-title="吉林",长春综合
 http://stream2.jlntv.cn/jlcc/sd/live.m3u8
+#EXTINF:-1 group-title="黑龙江",黑龙江卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 #EXTINF:-1 group-title="黑龙江",哈尔滨新闻综合
 https://stream.hrbtv.net/xwzh/playlist.m3u8
 #EXTINF:-1 group-title="黑龙江",哈尔滨影视
 https://stream.hrbtv.net/yspd/playlist.m3u8
+#EXTINF:-1 group-title="江苏",江苏卫视
+http://198.204.228.26/live/jswshd.m3u8
+#EXTINF:-1 group-title="江苏",江苏卫视
+http://74.91.26.218:82/live/jswshd.m3u8
 #EXTINF:-1 group-title="浙江",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 group-title="浙江",嘉兴新闻综合
 http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 group-title="安徽",安徽卫视
+http://198.204.228.26/live/ahwshd.m3u8
+#EXTINF:-1 group-title="福建",东南卫视
+http://sagrad.org:8181/3m1080p/dnws.m3u8
+#EXTINF:-1 group-title="福建",东南卫视
+http://204.12.221.218:8181/3m1080p/dnws.m3u8
 #EXTINF:-1 group-title="福建",厦门卫视
 http://107.150.60.122/live/xmws.m3u8
 #EXTINF:-1 group-title="江西",江西新闻频道
 http://107.150.60.122/live/jxtv7.m3u8
 #EXTINF:-1 group-title="河南",河南卫视
 http://107.150.60.122/live/hawshd.m3u8
+#EXTINF:-1 group-title="河南",河南卫视
+http://45.192.97.170:8880/play/1868.m3u8
+#EXTINF:-1 group-title="湖北",湖北卫视
+http://sagrad.org:8181/3m1080p/hbws.m3u8
 #EXTINF:-1 group-title="湖南",湖南卫视
 http://107.150.60.122/live/hnwshd.m3u8
 #EXTINF:-1 group-title="广东",广东卫视
@@ -49,20 +67,52 @@ http://192.151.150.154/live/gxxw.m3u8
 http://107.150.60.122/live/gxxw.m3u8
 #EXTINF:-1 group-title="海南",海南卫视
 http://sagrad.org:8181/3m1080p/lyws.m3u8
-#EXTINF:-1 group-title="海南",三沙卫视
-http://107.150.60.122/live/ssws.m3u8
+#EXTINF:-1 group-title="四川",四川卫视
+http://107.150.60.122/live/scwshd.m3u8
+#EXTINF:-1 group-title="四川",四川卫视
+http://192.151.150.154/live/scwshd.m3u8
+#EXTINF:-1 group-title="贵州",贵州卫视
+http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 group-title="云南",云南卫视
+http://204.12.221.218:8181/3m1080p/ynws.m3u8
+#EXTINF:-1 group-title="云南",云南卫视
+http://198.204.228.26/live/ynwshd.m3u8
+#EXTINF:-1 group-title="西藏",西藏卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
+#EXTINF:-1 group-title="陕西",陕西卫视
+http://107.150.60.122/live/snwshd.m3u8
+#EXTINF:-1 group-title="陕西",农林卫视
+http://192.151.150.154/live/snnl.m3u8
+#EXTINF:-1 group-title="陕西",陕西新闻资讯频道
+http://107.150.60.122/live/sntv1.m3u8
+#EXTINF:-1 group-title="甘肃",甘肃卫视
+http://107.150.60.122/live/gswshd.m3u8
+#EXTINF:-1 group-title="甘肃",甘肃卫视
+http://45.192.97.170:8880/play/1875.m3u8
+#EXTINF:-1 group-title="甘肃",甘肃卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
 #EXTINF:-1 group-title="甘肃",白银综合
 http://play.kankanlive.com/live/1720408089419110.m3u8
 #EXTINF:-1 group-title="甘肃",兰州新闻综合
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 group-title="青海",青海卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
+#EXTINF:-1 group-title="新疆",新疆卫视
+http://107.150.60.122/live/xjws.m3u8
 #EXTINF:-1 group-title="北京",北京卫视
 http://107.150.60.122/live/bjwshd.m3u8
 #EXTINF:-1 group-title="北京",北京卫视
 http://go.bkpcp.top/mg/bjws
 #EXTINF:-1 group-title="天津",天津卫视
 http://107.150.60.122/live/tjwshd.m3u8
+#EXTINF:-1 group-title="上海",东方卫视
+http://sagrad.org:8181/3m1080p/dfwshd.m3u8
+#EXTINF:-1 group-title="上海",上海都市频道
+http://192.151.150.154/live/shylhd.m3u8
+#EXTINF:-1 group-title="上海",上海教育频道
+http://107.150.60.122/live/shjy.m3u8
 #EXTINF:-1 group-title="重庆",重庆卫视
-http://107.150.60.122/live/cqwshd.m3u8
+http://192.151.150.154/live/cqwshd.m3u8
 #EXTINF:-1 group-title="台湾",客家电视台
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 #EXTINF:-1 group-title="央视",CCTV-1 综合
@@ -131,6 +181,10 @@ http://74.91.26.218:82/live/cctv14hd.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 group-title="央视",CCTV-15 音乐
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+#EXTINF:-1 group-title="央视",CCTV-16 奥林匹克
+http://173.208.212.130:8181/1080p/cctv16.m3u8
+#EXTINF:-1 group-title="央视",CCTV-16 奥林匹克
+http://104.152.209.49:8181/720p/cctv16.m3u8
 #EXTINF:-1 group-title="央视",CCTV-17 农业农村
 http://107.150.60.122/live/cctv17hd.m3u8
 #EXTINF:-1 group-title="央视",CCTV-17 农业农村
