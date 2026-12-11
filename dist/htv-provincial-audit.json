@@ -1,0 +1,1537 @@
+{
+  "checked_at_utc": "2026-12-11T08:07:20.214Z",
+  "sources": {
+    "national_broadcast_directory": "https://www.nrta.gov.cn/col/col69/art/2026/art_4049c94fbf01469ba65f5350b2820ce2.html",
+    "shandong_broadcaster_channel_names": "https://v.iqilu.com/?utf=1"
+  },
+  "verification": {
+    "five_minute_audio_video": "real-time HLS decode; H.264 and AAC; maximum 1080p; progress gap up to 5 seconds",
+    "run_ids": [
+      48708023054,
+      48708984445,
+      48740206423,
+      48740502978,
+      48741393633,
+      48741556227,
+      48741738645
+    ],
+    "batch_runs": [
+      {
+        "run_id": 48740206423,
+        "candidates": 228,
+        "measured": 218,
+        "verified": 18
+      },
+      {
+        "run_id": 48740502978,
+        "candidates": 14,
+        "measured": 14,
+        "verified": 0
+      },
+      {
+        "run_id": 48741393633,
+        "candidates": 125,
+        "measured": 47,
+        "verified": 0
+      },
+      {
+        "run_id": 48741556227,
+        "candidates": 17,
+        "measured": 4,
+        "verified": 0
+      },
+      {
+        "run_id": 48741738645,
+        "candidates": 19,
+        "measured": 0,
+        "verified": 0
+      }
+    ],
+    "shandong_new_tests": {
+      "山东卫视": {
+        "tested": 8,
+        "passed": 0,
+        "results": {
+          "decoder_error": 7,
+          "progress_stalled": 1
+        }
+      },
+      "山东教育卫视": {
+        "tested": 5,
+        "passed": 1,
+        "results": {
+          "decoder_error": 4,
+          "passed": 1
+        }
+      },
+      "齐鲁频道": {
+        "tested": 3,
+        "passed": 0,
+        "results": {
+          "decoder_error": 3
+        }
+      },
+      "山东综艺频道": {
+        "tested": 3,
+        "passed": 0,
+        "results": {
+          "startup_timeout": 1,
+          "decoder_error": 2
+        }
+      },
+      "山东新闻频道": {
+        "tested": 3,
+        "passed": 0,
+        "results": {
+          "decoder_error": 3
+        }
+      },
+      "山东生活频道": {
+        "tested": 2,
+        "passed": 0,
+        "results": {
+          "decoder_error": 2
+        }
+      },
+      "山东体育休闲频道": {
+        "tested": 6,
+        "passed": 0,
+        "results": {
+          "decoder_error": 5,
+          "startup_timeout": 1
+        }
+      },
+      "山东文旅频道": {
+        "tested": 2,
+        "passed": 0,
+        "results": {
+          "startup_timeout": 1,
+          "decoder_error": 1
+        }
+      },
+      "山东农科频道": {
+        "tested": 4,
+        "passed": 0,
+        "results": {
+          "decoder_error": 3,
+          "startup_timeout": 1
+        }
+      },
+      "山东少儿频道": {
+        "tested": 4,
+        "passed": 0,
+        "results": {
+          "decoder_error": 3,
+          "startup_timeout": 1
+        }
+      }
+    },
+    "scope": "Five-minute decoding from CI runners. Regional coverage counts provincial satellite or terrestrial television, excluding city-only service and national channels."
+  },
+  "shandong_labels": {
+    "齐鲁卫视": "齐鲁频道",
+    "文艺广播": "山东文艺广播",
+    "文艺类电视": "山东综艺频道",
+    "省级综合电视": "山东卫视"
+  },
+  "summary": {
+    "mainland_target_province_level_regions": 31,
+    "other_regional_groups": [
+      "香港",
+      "澳门",
+      "台湾"
+    ],
+    "mainland_with_provincial_tv": 15,
+    "mainland_with_main_satellite": 12,
+    "mainland_with_terrestrial": 5,
+    "mainland_missing_provincial_tv": [
+      "内蒙古",
+      "黑龙江",
+      "江苏",
+      "安徽",
+      "福建",
+      "湖北",
+      "四川",
+      "贵州",
+      "云南",
+      "西藏",
+      "陕西",
+      "甘肃",
+      "青海",
+      "宁夏",
+      "新疆",
+      "上海"
+    ],
+    "mainland_missing_satellite": [
+      "河北",
+      "内蒙古",
+      "黑龙江",
+      "江苏",
+      "安徽",
+      "福建",
+      "江西",
+      "山东",
+      "湖北",
+      "四川",
+      "贵州",
+      "云南",
+      "西藏",
+      "陕西",
+      "甘肃",
+      "青海",
+      "宁夏",
+      "新疆",
+      "上海"
+    ],
+    "mainland_missing_terrestrial": [
+      "山西",
+      "内蒙古",
+      "辽宁",
+      "吉林",
+      "黑龙江",
+      "江苏",
+      "浙江",
+      "安徽",
+      "福建",
+      "河南",
+      "湖北",
+      "湖南",
+      "广东",
+      "四川",
+      "贵州",
+      "云南",
+      "西藏",
+      "陕西",
+      "甘肃",
+      "青海",
+      "宁夏",
+      "新疆",
+      "北京",
+      "天津",
+      "上海",
+      "重庆"
+    ],
+    "regions": 19,
+    "verified_channels": 52,
+    "verified_routes": 83,
+    "unverified_existing_routes": 0,
+    "new_channel_names": [
+      "河北农民频道",
+      "山西卫视",
+      "吉林卫视",
+      "江西新闻频道",
+      "河南卫视",
+      "海南卫视",
+      "北京卫视",
+      "天津卫视",
+      "客家电视台"
+    ],
+    "tested_candidate_count": 283,
+    "cctv_main_names": [
+      "CCTV-1 综合",
+      "CCTV-2 财经",
+      "CCTV-3 综艺",
+      "CCTV-4 中文国际",
+      "CCTV-4 中文国际美洲",
+      "CCTV-4 中文国际欧洲",
+      "CCTV-5 体育",
+      "CCTV-6 电影",
+      "CCTV-7 国防军事",
+      "CCTV-8 电视剧",
+      "CCTV-9 纪录",
+      "CCTV-10 科教",
+      "CCTV-11 戏曲",
+      "CCTV-12 社会与法",
+      "CCTV-13 新闻",
+      "CCTV-14 少儿",
+      "CCTV-15 音乐",
+      "CCTV-17 农业农村"
+    ],
+    "cgtn_names": [
+      "CGTN 阿语",
+      "CGTN 俄语",
+      "CGTN 法语",
+      "CGTN 纪录",
+      "CGTN 西语",
+      "CGTN 英语"
+    ],
+    "provincial_related_verified_channels": 28,
+    "earlier_routes_removed_after_retest": 17
+  },
+  "regions": {
+    "山东": {
+      "main_satellite": [],
+      "provincial_terrestrial": [
+        "山东教育卫视"
+      ],
+      "related_channels": [],
+      "line_count": 1
+    },
+    "河北": {
+      "main_satellite": [],
+      "provincial_terrestrial": [
+        "河北农民频道"
+      ],
+      "related_channels": [],
+      "line_count": 1
+    },
+    "山西": {
+      "main_satellite": [
+        "山西卫视"
+      ],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 1
+    },
+    "内蒙古": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "辽宁": {
+      "main_satellite": [
+        "辽宁卫视"
+      ],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 1
+    },
+    "吉林": {
+      "main_satellite": [
+        "吉林卫视"
+      ],
+      "provincial_terrestrial": [],
+      "related_channels": [
+        "四平新闻综合",
+        "长春综合"
+      ],
+      "line_count": 4
+    },
+    "黑龙江": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [
+        "哈尔滨新闻综合",
+        "哈尔滨影视"
+      ],
+      "line_count": 2
+    },
+    "江苏": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "浙江": {
+      "main_satellite": [
+        "浙江卫视"
+      ],
+      "provincial_terrestrial": [],
+      "related_channels": [
+        "嘉兴新闻综合"
+      ],
+      "line_count": 2
+    },
+    "安徽": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "福建": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [
+        "厦门卫视"
+      ],
+      "line_count": 1
+    },
+    "江西": {
+      "main_satellite": [],
+      "provincial_terrestrial": [
+        "江西新闻频道"
+      ],
+      "related_channels": [],
+      "line_count": 1
+    },
+    "河南": {
+      "main_satellite": [
+        "河南卫视"
+      ],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 1
+    },
+    "湖北": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "湖南": {
+      "main_satellite": [
+        "湖南卫视"
+      ],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 1
+    },
+    "广东": {
+      "main_satellite": [
+        "广东卫视"
+      ],
+      "provincial_terrestrial": [],
+      "related_channels": [
+        "深圳卫视"
+      ],
+      "line_count": 2
+    },
+    "广西": {
+      "main_satellite": [
+        "广西卫视"
+      ],
+      "provincial_terrestrial": [
+        "广西国际频道",
+        "广西新闻频道"
+      ],
+      "related_channels": [],
+      "line_count": 6
+    },
+    "海南": {
+      "main_satellite": [
+        "海南卫视"
+      ],
+      "provincial_terrestrial": [
+        "三沙卫视"
+      ],
+      "related_channels": [],
+      "line_count": 2
+    },
+    "四川": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "贵州": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "云南": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "西藏": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "陕西": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "甘肃": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [
+        "白银综合",
+        "兰州新闻综合"
+      ],
+      "line_count": 2
+    },
+    "青海": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "宁夏": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "新疆": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "北京": {
+      "main_satellite": [
+        "北京卫视"
+      ],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 2
+    },
+    "天津": {
+      "main_satellite": [
+        "天津卫视"
+      ],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 1
+    },
+    "上海": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "重庆": {
+      "main_satellite": [
+        "重庆卫视"
+      ],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 1
+    },
+    "香港": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "澳门": {
+      "main_satellite": [],
+      "provincial_terrestrial": [],
+      "related_channels": [],
+      "line_count": 0
+    },
+    "台湾": {
+      "main_satellite": [],
+      "provincial_terrestrial": [
+        "客家电视台"
+      ],
+      "related_channels": [],
+      "line_count": 1
+    }
+  },
+  "published": [
+    {
+      "province": "山东",
+      "name": "山东教育卫视",
+      "role": "省级地面",
+      "url": "https://iptv.raind.fun/609154353",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307278,
+      "tested_at_utc": "2026-12-11T08:01:32.7627714Z",
+      "sha256": "9c802a0d3f10c142e4cbf49aef81eaa1d192a8212ba208d1138ec3d3dda0c99c",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "河北",
+      "name": "河北农民频道",
+      "role": "省级地面",
+      "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307751,
+      "tested_at_utc": "2026-12-11T08:01:30.5317881Z",
+      "sha256": "4a30470289d49caa0ec7afbe4b33ef4c6b6ae871cb6ab7ccf4d4f2149a9beefa",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1.24
+    },
+    {
+      "province": "山西",
+      "name": "山西卫视",
+      "role": "主卫视",
+      "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307687,
+      "tested_at_utc": "2026-12-11T08:01:27.7067452Z",
+      "sha256": "87d052d24b405ad8ebc1563bd67c0b934f1747d0e9f8f615e9350856acd44811",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2
+    },
+    {
+      "province": "辽宁",
+      "name": "辽宁卫视",
+      "role": "主卫视",
+      "url": "http://107.150.60.122/live/lnwshd.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307665,
+      "tested_at_utc": "2026-12-11T08:01:16.2975017Z",
+      "sha256": "1c49da6c2b17eea0b6516ececad7eb2613d2f92286134eecf23fa811e7c6083d",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "吉林",
+      "name": "吉林卫视",
+      "role": "主卫视",
+      "url": "http://107.150.60.122/live/jlwshd.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307635,
+      "tested_at_utc": "2026-12-11T08:00:54.7667092Z",
+      "sha256": "244192631de52f87027c5fd7e86075fee897ee1e040e462d2bc01074fdb92de3",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "吉林",
+      "name": "四平新闻综合",
+      "role": "市县及相关",
+      "url": "https://stream2.jlntv.cn/sptv/sd/live.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "吉林",
+      "name": "长春综合",
+      "role": "市县及相关",
+      "url": "https://stream2.jlntv.cn/jlcc/sd/live.m3u8",
+      "origin": "existing verified direct release",
+      "run_id": "48708984445"
+    },
+    {
+      "province": "吉林",
+      "name": "长春综合",
+      "role": "市县及相关",
+      "url": "http://stream2.jlntv.cn/jlcc/sd/live.m3u8",
+      "origin": "existing verified direct release",
+      "run_id": "48708984445"
+    },
+    {
+      "province": "黑龙江",
+      "name": "哈尔滨新闻综合",
+      "role": "市县及相关",
+      "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "黑龙江",
+      "name": "哈尔滨影视",
+      "role": "市县及相关",
+      "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "mainland_city": "Beijing",
+      "mainland_measurement_id": "2tPjD7LEAAqL0PkCx00021fBh",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "浙江",
+      "name": "浙江卫视",
+      "role": "主卫视",
+      "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307667,
+      "tested_at_utc": "2026-12-11T08:01:31.7770125Z",
+      "sha256": "008dcc95034ee401241c3f4f04a06c6a1111e3d50de6299bf277f09934337105",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2
+    },
+    {
+      "province": "浙江",
+      "name": "嘉兴新闻综合",
+      "role": "市县及相关",
+      "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "福建",
+      "name": "厦门卫视",
+      "role": "相关",
+      "url": "http://107.150.60.122/live/xmws.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "江西",
+      "name": "江西新闻频道",
+      "role": "省级地面",
+      "url": "http://107.150.60.122/live/jxtv7.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307532,
+      "tested_at_utc": "2026-12-11T08:01:09.6664443Z",
+      "sha256": "6012ad6b77ab8003438d8d7645f9f82101d20262668295b5caef9d08cb3021c5",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "河南",
+      "name": "河南卫视",
+      "role": "主卫视",
+      "url": "http://107.150.60.122/live/hawshd.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307635,
+      "tested_at_utc": "2026-12-11T08:01:07.2830224Z",
+      "sha256": "416767c824eae6afe7bdd4afcf0b7badad6ea1a57bb79de0cf9f3943f2785c50",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "湖南",
+      "name": "湖南卫视",
+      "role": "主卫视",
+      "url": "http://107.150.60.122/live/hnwshd.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307703,
+      "tested_at_utc": "2026-12-11T08:05:48.5375303Z",
+      "sha256": "29495c2e1a8781f50a2efcc4834ceac9bae972e4a6fb131ebe820bea194aa101",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "广东",
+      "name": "广东卫视",
+      "role": "主卫视",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307667,
+      "tested_at_utc": "2026-12-11T08:01:18.8885534Z",
+      "sha256": "f7e63987ad217f8e2684aeb4e52093372e49e176a23e562e75f2bd70baef3330",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "广东",
+      "name": "深圳卫视",
+      "role": "相关",
+      "url": "http://107.150.60.122/live/szwshd.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "广西",
+      "name": "广西卫视",
+      "role": "主卫视",
+      "url": "http://107.150.60.122/live/gxwshd.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307694,
+      "tested_at_utc": "2026-12-11T08:01:15.4441672Z",
+      "sha256": "bcefc78a171bb08c767174c352fc00953017bb7ede657d67e388f9c2f3106cc4",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "广西",
+      "name": "广西卫视",
+      "role": "主卫视",
+      "url": "http://192.151.150.154/live/gxwshd.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307687,
+      "tested_at_utc": "2026-12-11T08:02:45.1171781Z",
+      "sha256": "2f951716384954f9df370074db1dbc51a7ba154f0d99a86936064b344880315b",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "广西",
+      "name": "广西国际频道",
+      "role": "省级地面",
+      "url": "http://192.151.150.154/live/gxgj.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830308068,
+      "tested_at_utc": "2026-12-11T08:01:24.3711848Z",
+      "sha256": "483a1f445b5e95cccd0ed63df6073a88349ea3a632208d3e879835be9f711eb5",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "广西",
+      "name": "广西国际频道",
+      "role": "省级地面",
+      "url": "http://107.150.60.122/live/gxgj.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "广西",
+      "name": "广西新闻频道",
+      "role": "省级地面",
+      "url": "http://192.151.150.154/live/gxxw.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "广西",
+      "name": "广西新闻频道",
+      "role": "省级地面",
+      "url": "http://107.150.60.122/live/gxxw.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "海南",
+      "name": "海南卫视",
+      "role": "主卫视",
+      "url": "http://sagrad.org:8181/3m1080p/lyws.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307787,
+      "tested_at_utc": "2026-12-11T08:02:16.9767539Z",
+      "sha256": "d09483566026b7597eefea4ef131f7b1390ebd1c47f09dda386a7359a4ead744",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "海南",
+      "name": "三沙卫视",
+      "role": "省级地面",
+      "url": "http://107.150.60.122/live/ssws.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "甘肃",
+      "name": "白银综合",
+      "role": "市县及相关",
+      "url": "http://play.kankanlive.com/live/1720408089419110.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "甘肃",
+      "name": "兰州新闻综合",
+      "role": "市县及相关",
+      "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "北京",
+      "name": "北京卫视",
+      "role": "主卫视",
+      "url": "http://107.150.60.122/live/bjwshd.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307781,
+      "tested_at_utc": "2026-12-11T08:01:16.7298609Z",
+      "sha256": "8fd3bc02fb89a722cc80cf20c8a6f054e3ee9154112849fdef82cf2ed3426d94",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "北京",
+      "name": "北京卫视",
+      "role": "主卫视",
+      "url": "http://go.bkpcp.top/mg/bjws",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307665,
+      "tested_at_utc": "2026-12-11T08:01:58.6645448Z",
+      "sha256": "74f137fa2dd935353173bf9bd6ecbaee14c32fe0b90c280f3f55ea9db178e960",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2
+    },
+    {
+      "province": "天津",
+      "name": "天津卫视",
+      "role": "主卫视",
+      "url": "http://107.150.60.122/live/tjwshd.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307694,
+      "tested_at_utc": "2026-12-11T08:01:26.9457680Z",
+      "sha256": "6b2a6c8650dbd225bca92dd3ca0696f9732e99319fd25ca018463a7fdb7bd849",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "province": "重庆",
+      "name": "重庆卫视",
+      "role": "主卫视",
+      "url": "http://107.150.60.122/live/cqwshd.m3u8",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00",
+      "run_id": "48708023054",
+      "origin": "existing verified regional release"
+    },
+    {
+      "province": "台湾",
+      "name": "客家电视台",
+      "role": "当地台",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
+      "origin": "provincial retest",
+      "run_id": "48740206423",
+      "job_id": 149830307635,
+      "tested_at_utc": "2026-12-11T08:04:55.7427389Z",
+      "sha256": "9f49ce4f1fd44bc7e1119809d1e4d3cc146b0ad1024940ae03e48a0151b11439",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1
+    },
+    {
+      "name": "CCTV-1 综合",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "85cae76272d48c2ea48445479f167d7499cf228dccab22dda964e86eb0a613d2",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-2 财经",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://192.151.150.154/live/cctv2hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "5571e971c7ab5b05103a2c5701dcddff99f12baf11d7eb72bd49d1c84268d03e",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-2 财经",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8",
+      "run_id": 48708023054,
+      "sha256": "99702eab602d0de8d128e3ca52d52e528386a2188561560f8951bff293326ab2",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-2 财经",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "9e65d0866a2bfee7d5ee618b1b1d84b223ace8ac0b5ea7e87b353c4090e02e70",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-3 综艺",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://107.150.60.122/live/cctv3hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "a541a092fb968c76766888044ac7727dec4a4025bd5cec09d4800e461a14411f",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-3 综艺",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "8e85f91d37f6ff95238627314cff3671751f43e8047977de5a8a24779882477f",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 3,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-4 中文国际",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
+      "run_id": 48708023054,
+      "sha256": "e180c6c50af76d9d1823e944032fc5530ee25fceae6f8964ff3210b74d06c88f",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-4 中文国际",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "d571f311202251e6f95c3aa3054a184d56b8e9f3dcca380c4ad74add80a51501",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-4 中文国际美洲",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
+      "run_id": 48708023054,
+      "sha256": "4f7a756c09477061775163742c944575b4a1f851e55e7d169252601ccfeffe6c",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-4 中文国际美洲",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
+      "run_id": 48708023054,
+      "sha256": "8e3ab53d5adee6d6e83d9f9f8c408cd84e37c9e414e84860a4c9f3abfd262461",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-4 中文国际欧洲",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+      "run_id": 48708023054,
+      "sha256": "e445a35bb2eefe17a3faf336b5c1b14d19969208f175369f17f423ee7ed03ab3",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-5 体育",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "35948e1b234d419a1c9ca9da9a36540bfd9a9648a63b5b0e1a331a356eb1623e",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-6 电影",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://198.204.240.250:82/live/cctv6.m3u8",
+      "run_id": 48708023054,
+      "sha256": "250c2059ba6d115a08ce395b7ed3cadc37eb732dfdd36f75496a2aa380bc3912",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-6 电影",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://69.30.245.50/live/cctv6.m3u8",
+      "run_id": 48708023054,
+      "sha256": "be1f5923aa82f3d494f3736ad6591752fe672742082704ec33971f378ae3e11d",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-6 电影",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://198.204.228.26/live/cctv6hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "2ce9cf93ec11ac04e83a230604fa5f39c9b8d6569ef3959a6aa7abb6eee36a4f",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-7 国防军事",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://69.30.245.50/live/cctv7.m3u8",
+      "run_id": 48708023054,
+      "sha256": "23b260ade6d187fdc07439d08a91969f3a3b767c00e5b3caabc8d2e587542431",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-7 国防军事",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "5f08c93ca779baa7d99d5d458233527707ceeb7c375dc59d3fc480bb1919c7d2",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-7 国防军事",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "60634b9b6ba84d2eba335d565c429d724f69cedc32ffcd84807173ac8423cc93",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 3,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://198.204.228.26/live/cctv8hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "c92367f775e71b234a7f996292a745a2d016eae2c4ce60fb692844111c1e9e86",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://69.30.245.50/live/cctv8.m3u8",
+      "run_id": 48708023054,
+      "sha256": "ece14fc9fef2815949d147b6c5a0f11591df75dfd43403e21b66e118d74c6ecc",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "df06bf2c289aeec44810ecca8fb42a010ab05ce732f8c44995b7af543389786b",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-9 纪录",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://192.151.150.154/live/cctv9hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "b07296ace3994d1cbabf13cbe32a7e5e89820e418041f2c5e24a242739d67d45",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-9 纪录",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://45.192.97.170:8880/play/1841.m3u8",
+      "run_id": 48708023054,
+      "sha256": "07bc2ea1c00ca18769fbb3414eb7fd5d18f39ca424b9c9b114476a608cfefc68",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-10 科教",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "f9a3da70b56c6e611f0e62ae687952fff0651cf3714d65e3663f08230d5d3407",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-10 科教",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://69.30.245.50/live/cctv10.m3u8",
+      "run_id": 48708023054,
+      "sha256": "f7471851d65ef359f2f7c09dc35ea011354acde99ad2bc5c70bf06a8d4930a34",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-11 戏曲",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv11.m3u8",
+      "run_id": 48708023054,
+      "sha256": "5b970716bd1125d5d85f422c0d88267944d125630a41d3f078aaeee5da0a0004",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-11 戏曲",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "ee3132fbaab726d42b2fa84be5a447037242cc924af1efea21e3889633ecd7f9",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-12 社会与法",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "806df79991e5ef8c7e0ac7df6e1f1cdfaadac55f0acfdcad98d134a3624f1417",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-13 新闻",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "130e0c59fdddae41eda52fc016fb9d4c243ae86c00d4334f767f2e4673ce32c2",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-13 新闻",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "6eb331b1eeada0877a65acd3a9c1edb0c5128c97d3f7f8cb31967f3f8c59e8aa",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-14 少儿",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "c88f2f38177919959eb5f4bd806a53ba76a34321815de573ca4924d7a9c336f3",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-14 少儿",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "0b24b6da72e447c8a31e6152fb3c07b1694c5366333d27edf948614ea36e050a",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-15 音乐",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
+      "run_id": 48708023054,
+      "sha256": "fcd42d0aeaa98556c0e0daff005fb21763cb6c7f5fd61a947864bf541cb43db5",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 3,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-17 农业农村",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://107.150.60.122/live/cctv17hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "bc9cd6d0afa260b362ef3caaba99b8dad536d6cff92b39e972a2d65f6dfc5688",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-17 农业农村",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "a5f161c724413ef20c35179b9aa69c9b9d2ce2db59db9513c1b0c4f687fdd70c",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CCTV-17 农业农村",
+      "province": "央视",
+      "role": "中央频道",
+      "url": "http://116.237.170.51:7788/673168256",
+      "run_id": 48708023054,
+      "sha256": "a15a88a5d754b34471eb4b0286015c95281be5341f640ef2a955135a8faca87a",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 阿语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://0472.org/hls/cgtna.m3u8",
+      "run_id": 48708023054,
+      "sha256": "6db695da6b1450f98e0c4bee7480619a2d0d4dea5a88c3ddc375c5a85093d3d3",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 阿语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8",
+      "run_id": 48708023054,
+      "sha256": "5f2dc818f77b3d215ee0c7097755f978f65ce7e6e8082f877891ff204c5fa5c4",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 俄语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8",
+      "run_id": 48708023054,
+      "sha256": "f4fada64bde052c4d5cf6288c9cb46a0c5d3710f63270f5660837a4473e318ff",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 法语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8",
+      "run_id": 48708023054,
+      "sha256": "e5aed26e0c7698c27d3da9eeee9aa9df746ab4813c8457bd492ca024b9056c73",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 法语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8",
+      "run_id": 48708023054,
+      "sha256": "4f2b371730fb7133793b2b4de5fb978eaef1283b0ddbfe77f6e5c9e27c435afd",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 2,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 纪录",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "7eb475a5ed8bf06bcb9d17c5dff5bbb3a7cd181bca4c5475a1c24e771c16110d",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 纪录",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://0472.org/hls/cgtnd.m3u8",
+      "run_id": 48708023054,
+      "sha256": "adccac904d6af5987ba290bb96585ca5a647258c931a1eba0c0164ef7347c01c",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 纪录",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8",
+      "run_id": 48708023054,
+      "sha256": "00c102f0e971aeebc1fbe64e847858fce394c54ce78c0351358b149cddb44e61",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 西语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8",
+      "run_id": 48708023054,
+      "sha256": "7683532a8476d56ee625735469557275ee8b3d15243ee2d00b501501dddb533c",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 西语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://0472.org/hls/cgtnx.m3u8",
+      "run_id": 48708023054,
+      "sha256": "a28ea4a059ae0239f36ab2c31f4bca7a558eaa4e78fe36d298a46b2345c2eb45",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 西语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8",
+      "run_id": 48708023054,
+      "sha256": "f54c4af2c2298645f08135e1e831adf26ffcb82538b50521b11a0299847eaf61",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 英语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8",
+      "run_id": 48708023054,
+      "sha256": "e394d3735e505d4705a2b55e9e3d9ee5064508664af7240bbe0af705db09d0a1",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 英语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://dash4.antik.sk/live/test_cgtn/playlist.m3u8",
+      "run_id": 48708023054,
+      "sha256": "f21a518a45ed45c240c832d9bd390f6bd5639214c3d37e895c53f6b5f8711279",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    },
+    {
+      "name": "CGTN 英语",
+      "province": "CGTN",
+      "role": "中央频道",
+      "url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
+      "run_id": 48708023054,
+      "sha256": "fb854ea86546f47c344ab008caab3e2af1be1a6e730eacf12e471abfb3cb492b",
+      "tested_at_utc": "2026-12-11T05:09:06.161654+00:00",
+      "decoded_seconds": 300,
+      "max_progress_gap_seconds": 1,
+      "origin": "completed full audit"
+    }
+  ],
+  "baseline": {
+    "commit": "f754896c3a5964b1b4874971a094ac00d000e888",
+    "earlier_route_names_to_retest": [
+      "山东卫视",
+      "内蒙古卫视",
+      "吉林新闻综合频道",
+      "安徽卫视",
+      "湖北卫视",
+      "大湾区卫视",
+      "广东卫视",
+      "广西卫视",
+      "广西新闻频道",
+      "云南卫视",
+      "西藏卫视",
+      "陕西卫视",
+      "青海卫视",
+      "宁夏卫视",
+      "新疆卫视",
+      "东方卫视"
+    ]
+  }
+}
