@@ -1,0 +1,20 @@
+name: Check CCTV live streams for HTV
+on:
+  push:
+    branches: [diagnostics/cctv-final-two-dec11]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 42
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash .github/scripts/ensure-ffmpeg.sh
+      - name: Check live audio and video at normal speed
+        run: PYTHONPATH=. python -u checks/cctv_scan.py ${{ matrix.shard }}
