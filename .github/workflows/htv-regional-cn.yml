@@ -1,0 +1,13 @@
+name: Check regional HLS playlists from mainland nodes
+on:
+  push:
+    branches: [diagnostics/htv-capital-mainland]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u checks/cn_subscription.py
