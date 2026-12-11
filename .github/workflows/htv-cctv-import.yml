@@ -1,0 +1,25 @@
+name: Test CCTV import through HTV
+on:
+  push:
+    branches: [diagnostics/htv-cctv-import-dec11]
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: HTWMedia/HTV
+          ref: 9144d3b9096b2a037d11e63d589d09f223435f6c
+          path: upstream-htv
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.19.6
+      - working-directory: upstream-htv
+        run: |
+          cp ../checks/cctv_import_test.dart test/cctv_import_test.dart
+          flutter pub get
+          flutter test test/cctv_import_test.dart --reporter expanded
