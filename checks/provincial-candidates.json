@@ -1,142 +1,716 @@
 [
   {
-    "name": "港台电视31",
-    "province": "香港",
-    "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/hk"
+    "name": "山东农村科普频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://sd.jilu8.cn/3221226018/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "港台电视32",
-    "province": "香港",
-    "url": "https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/hk"
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://sd.jilu8.cn/3221226045/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "港台电视33",
-    "province": "香港",
-    "url": "https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/hk"
+    "name": "山东少儿频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://sd.jilu8.cn/3221226195/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "港台电视34",
-    "province": "香港",
-    "url": "https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/hk"
+    "name": "山东生活频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://sd.jilu8.cn/3221225841/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "港台电视35",
-    "province": "香港",
-    "url": "https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/hk"
+    "name": "山东体育休闲频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://sd.jilu8.cn/3221226075/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "港台电视36",
-    "province": "香港",
-    "url": "https://rthktv36-live.akamaized.net/hls/live/2112176/RTHKTV36/master.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/hk"
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://sd.jilu8.cn/3221226144/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "澳视澳门卫星频道",
-    "province": "澳门",
-    "url": "https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/mo"
+    "name": "山东文旅频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://sd.jilu8.cn/3221225802/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "澳视综艺",
-    "province": "澳门",
-    "url": "https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/mo"
+    "name": "山东新闻频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://sd.jilu8.cn/3221226077/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "澳视澳门",
-    "province": "澳门",
-    "url": "http://61.244.22.4/ch1/ch1.live/playlist.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/mo"
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://sd.jilu8.cn/3221225855/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "澳视澳门",
-    "province": "澳门",
-    "url": "https://live3.tdm.com.mo/ch1/ch1.live/playlist.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/mo"
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://222.132.191.125:9901/tsfile/live/0131_1.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "澳视体育",
-    "province": "澳门",
-    "url": "https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/mo"
+    "name": "山东少儿频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://222.132.191.125:9901/tsfile/live/1007_1.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "人间卫视",
-    "province": "台湾",
-    "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/tw"
+    "name": "山东新闻频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://222.132.191.125:9901/tsfile/live/1006_1.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "华视新闻资讯",
-    "province": "台湾",
-    "url": "http://seb.sason.top/sc/hsxw_fhd.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/tw"
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000313/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "大立电视台",
-    "province": "台湾",
-    "url": "http://www.dalitv.com.tw:4568/live/dali/index.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/tw"
+    "name": "山东体育休闲频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000315/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "好消息真理台",
-    "province": "台湾",
-    "url": "https://live.streamingfast.net/osmflivech2.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/tw"
+    "name": "山东新闻频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000314/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "原住民族电视台",
-    "province": "台湾",
-    "url": "http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/tw"
+    "name": "山东农村科普频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000339/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "三立新闻",
-    "province": "台湾",
-    "url": "http://seb.sason.top/sc/sllive_fhd.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/tw"
+    "name": "山东少儿频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000340/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "原住民族电视台",
-    "province": "台湾",
-    "url": "https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/tw"
+    "name": "山东文旅频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000337/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "TVBS新闻台",
-    "province": "台湾",
-    "url": "http://seb.sason.top/sc/tvbsxw_fhd.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/tw"
+    "name": "山东生活频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000336/index.m3u8",
+    "source": "regional-list"
   },
   {
-    "name": "台视",
-    "province": "台湾",
-    "url": "http://162.19.247.76:22222/live/taishi/index.m3u8",
-    "role": "地区电视",
-    "source": "iptv-org/tw"
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000338/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000301/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000052/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东体育休闲频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000057/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东新闻频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000053/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东农村科普频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000058/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东少儿频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000059/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东生活频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000055/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000054/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000051/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "德州新闻综合",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000206/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "烟台影视",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000283/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "烟台新闻综合",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000280/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "潍坊新闻综合",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000215/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "威海新闻综合",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000274/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "烟台公共",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000281/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "日照新闻综合",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://120.221.40.68:6410/shandong_cabletv.live.zte.com////CHANNEL00000262/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "济南鲁中",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "https://quehuamtyoutlive.ijntv.cn/j8pukt/452907.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "威海新闻综合",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://l1.weihai.tv:8081/hls/969O76hb28.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "济南市教育电视台",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://39.136.48.10:8089/PLTV/88888888/224/3221225987/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东农村科普频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.52:8089/PLTV/88888888/224/3221226018/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东农村科普频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.18:8089/PLTV/88888888/224/3221226018/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东农村科普频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.7:8089/PLTV/88888888/224/3221226018/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东农村科普频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.8:8089/PLTV/88888888/224/3221226018/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东农村科普频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.5:8089/PLTV/88888888/224/3221226018/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.25:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.51:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.100:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.10:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.6:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.5:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.52:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.8:8089/PLTV/88888888/224/3221225868/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.7:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.8:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.2:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "齐鲁频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.99:8089/PLTV/88888888/224/3221226045/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东少儿频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.19:8089/PLTV/88888888/224/3221226195/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东少儿频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.51:8089/PLTV/88888888/224/3221226195/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东少儿频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.56:8089/PLTV/88888888/224/3221226195/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东少儿频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.100:8089/PLTV/88888888/224/3221226195/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东少儿频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.25:8089/PLTV/88888888/224/3221226195/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东生活频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.21:8089/PLTV/88888888/224/3221225841/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东生活频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.8:8089/PLTV/88888888/224/3221225841/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东生活频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.2:8089/PLTV/88888888/224/3221225841/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东生活频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.99:8089/PLTV/88888888/224/3221225841/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东生活频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.5:8089/PLTV/88888888/224/3221225841/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东体育休闲频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.28:8089/PLTV/88888888/224/3221226075/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东体育休闲频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.7:8089/PLTV/88888888/224/3221226075/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东体育休闲频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.51:8089/PLTV/88888888/224/3221226075/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东体育休闲频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.52:8089/PLTV/88888888/224/3221226075/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东体育休闲频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.10:8089/PLTV/88888888/224/3221226075/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://39.136.48.99:8089/PLTV/88888888/224/3221226144/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://39.136.48.5:8089/PLTV/88888888/224/3221226144/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://39.136.48.8:8089/PLTV/88888888/224/3221225921/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://39.136.48.2:8089/PLTV/88888888/224/3221226144/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://39.136.48.7:8089/PLTV/88888888/224/3221226144/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东文旅频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.51:8089/PLTV/88888888/224/3221225802/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东文旅频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.52:8089/PLTV/88888888/224/3221225802/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东文旅频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.7:8089/PLTV/88888888/224/3221225802/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东文旅频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.8:8089/PLTV/88888888/224/3221225802/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东文旅频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.2:8089/PLTV/88888888/224/3221225802/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东新闻频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.51:8089/PLTV/88888888/224/3221226077/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东新闻频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.52:8089/PLTV/88888888/224/3221226077/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东新闻频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.18:8089/PLTV/88888888/224/3221226077/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东新闻频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.7:8089/PLTV/88888888/224/3221226077/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东新闻频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.5:8089/PLTV/88888888/224/3221226077/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.18:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.8:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.21:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.99:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.5:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.2:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.6:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.7:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.51:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.27:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.52:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东综艺频道",
+    "province": "山东",
+    "role": "省级地面",
+    "url": "http://39.136.48.28:8089/PLTV/88888888/224/3221225855/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226012/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://39.134.67.226/PLTV/88888888/224/3221226034/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://39.134.67.226/PLTV/88888888/224/3221225952/index.m3u8",
+    "source": "regional-list"
+  },
+  {
+    "name": "菏泽综合",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://live.hznet.tv:1935/live/live1/500k/tzwj_video.m3u8",
+    "source": "regional-list"
   }
 ]
