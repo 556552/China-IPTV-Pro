@@ -3,6 +3,12 @@ on:
   push:
     branches: [main]
     paths:
+      - 'catalog.py'
+      - 'world_catalog.py'
+      - 'route_health.py'
+      - 'data/**'
+      - 'scripts/import_domestic*'
+      - 'test_route_health.py'
       - 'build.py'
       - 'audit.py'
       - 'cctv_htv.py'
@@ -33,7 +39,8 @@ jobs:
       - run: bash .github/scripts/ensure-ffmpeg.sh
       - name: Validate generators
         run: |
-          python -m py_compile build.py audit.py cctv_htv.py regional_htv.py
+          python -m py_compile build.py audit.py cctv_htv.py regional_htv.py catalog.py world_catalog.py route_health.py
+          python test_route_health.py
           python build.py --self-test
           python audit.py --self-test
           python test_cctv_htv.py
@@ -41,11 +48,15 @@ jobs:
       - name: Generate 50-shard plan
         id: shard_plan
         run: printf 'shards=%s\n' "$(python audit.py --list-shards)" >> "$GITHUB_OUTPUT"
+      - name: Refresh international directory and test live sample
+        run: python -u world_catalog.py --refresh --check-sample
       - run: python -u build.py
       - uses: actions/upload-artifact@v4
         with:
           name: prepared-playlists
-          path: dist/
+          path: |
+            dist/
+            !dist/catalog/
           if-no-files-found: error
           retention-days: 1
   audit:
@@ -96,7 +107,10 @@ jobs:
           merge-multiple: true
           path: shard-results
       - name: Verify every line was tested and merge results
-        run: python -u audit.py
+        run: |
+          python -u audit.py
+          python -u catalog.py --candidates dist/audit-candidates.m3u
+          rm dist/audit-candidates.m3u
       - name: Publish playlists
         run: |
           git config user.name 'github-actions[bot]'

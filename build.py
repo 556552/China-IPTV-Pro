@@ -2,7 +2,9 @@ import concurrent.futures as cf, urllib.request, re, subprocess, json, pathlib, 
 import ipaddress
 from urllib.parse import urlsplit
 from cctv_htv import public_stream
+from route_health import CANDIDATE_PLAYLIST
 from collections import defaultdict
+from world_catalog import audit_candidates
 root=pathlib.Path("dist")
 root.mkdir(exist_ok=True)
 sources=[("cn","https://iptv-org.github.io/iptv/countries/cn.m3u"),("cn","https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u")]+[(c,"https://iptv-org.github.io/iptv/countries/"+c+".m3u") for c in ("hk","mo","tw")]
@@ -155,14 +157,16 @@ def main():
     if not valid:raise SystemExit("No verified video; preserving previous output")
     stable=[e for e in valid if "Not 24/7" not in e["flags"]]
     extra, catalogs = extra_candidates(es)
-    plans={"China-All.m3u":(es+extra,0),"China-Stable.m3u":(stable,3),"China-HD.m3u":([e for e in valid if e["height"]>=720],3),"China-Global.m3u":([e for e in stable if "Geo-blocked" not in e["flags"]],3)}
+    world = audit_candidates({row["url"] for row in es + extra}, root=root)
+    extra.extend(world)
+    plans={CANDIDATE_PLAYLIST:(es+extra,0),"China-Stable.m3u":(stable,3),"China-HD.m3u":([e for e in valid if e["height"]>=720],3),"China-Global.m3u":([e for e in stable if "Geo-blocked" not in e["flags"]],3)}
     report={"checked_at_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"sources":source_counts,"candidate_lines":len(es),"probe_passed":len(valid),"probe_not_passed":len(es)-len(valid),"note":"One-time video packet probe on GitHub runner; not proof of sustained playback or overseas accessibility.","outputs":{}}
-    report.update(extra_catalogs=catalogs, candidate_lines=len(es)+len(extra), awaiting_decode=len(extra))
+    report.update(extra_catalogs=catalogs, world_rotation_lines=len(world), candidate_lines=len(es)+len(extra), awaiting_decode=len(extra))
     for name,(items,cap) in plans.items():
         path=root/name
-        old=sum(x.startswith("#EXTINF:") for x in path.read_text(encoding="utf-8").splitlines()) if path.exists() else 0
         if not items:
-            report["outputs"][name]={"status":"retained_previous" if old else "not_created","lines":old}
+            path.write_text("#EXTM3U\n", encoding="utf-8")
+            report["outputs"][name]={"status":"empty","lines":0}
         else:
             report["outputs"][name]={"status":"updated","lines":write(name,items,cap)}
     (root/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

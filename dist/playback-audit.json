@@ -13,32 +13,32 @@
   "outputs": {
     "China-Verified.m3u": {
       "status": "updated",
-      "lines": 718
+      "lines": 385
     },
     "China-Verified-Global.m3u": {
       "status": "updated",
-      "lines": 712
+      "lines": 379
     },
     "China-300s.m3u": {
       "status": "updated",
-      "lines": 423
+      "lines": 193
     },
     "China-TV.m3u": {
       "status": "updated",
-      "lines": 359,
-      "channels": 320
+      "lines": 71,
+      "channels": 60
     },
     "China-TV.txt": {
       "status": "updated",
-      "lines": 359,
-      "channels": 320
+      "lines": 71,
+      "channels": 60
     },
     "China-300s-TV.m3u": {
       "status": "updated",
-      "lines": 315,
-      "channels": 272,
+      "lines": 93,
+      "channels": 68,
       "featured_channels": 13,
-      "featured_cn_manifest_checked": 8,
+      "featured_cn_manifest_checked": 0,
       "cctv_channels": 15,
       "cctv_missing": [
         "CCTV-4 中文国际",
@@ -49,14 +49,14 @@
       ],
       "regions": {
         "河北": {
-          "provincial": 1,
+          "provincial": 0,
           "capital": 0,
           "related": 0
         },
         "山西": {
-          "provincial": 2,
+          "provincial": 1,
           "capital": 0,
-          "related": 3
+          "related": 0
         },
         "内蒙古": {
           "provincial": 0,
@@ -69,19 +69,19 @@
           "related": 0
         },
         "吉林": {
-          "provincial": 1,
+          "provincial": 0,
           "capital": 0,
-          "related": 3
+          "related": 2
         },
         "黑龙江": {
           "provincial": 0,
-          "capital": 3,
-          "related": 2
+          "capital": 1,
+          "related": 0
         },
         "江苏": {
-          "provincial": 3,
-          "capital": 1,
-          "related": 5
+          "provincial": 1,
+          "capital": 0,
+          "related": 0
         },
         "浙江": {
           "provincial": 0,
@@ -96,7 +96,7 @@
         "福建": {
           "provincial": 1,
           "capital": 0,
-          "related": 1
+          "related": 0
         },
         "江西": {
           "provincial": 1,
@@ -106,12 +106,12 @@
         "山东": {
           "provincial": 2,
           "capital": 0,
-          "related": 3
+          "related": 0
         },
         "河南": {
-          "provincial": 5,
+          "provincial": 1,
           "capital": 0,
-          "related": 1
+          "related": 0
         },
         "湖北": {
           "provincial": 0,
@@ -124,7 +124,7 @@
           "related": 0
         },
         "广东": {
-          "provincial": 3,
+          "provincial": 2,
           "capital": 0,
           "related": 1
         },
@@ -134,14 +134,14 @@
           "related": 0
         },
         "海南": {
-          "provincial": 6,
+          "provincial": 1,
           "capital": 0,
           "related": 0
         },
         "四川": {
           "provincial": 1,
           "capital": 0,
-          "related": 3
+          "related": 0
         },
         "贵州": {
           "provincial": 0,
@@ -159,9 +159,9 @@
           "related": 0
         },
         "陕西": {
-          "provincial": 2,
+          "provincial": 1,
           "capital": 0,
-          "related": 3
+          "related": 0
         },
         "甘肃": {
           "provincial": 0,
@@ -195,7 +195,7 @@
         },
         "上海": {
           "provincial": 0,
-          "capital": 1,
+          "capital": 0,
           "related": 0
         },
         "重庆": {
@@ -204,17 +204,41 @@
           "related": 0
         }
       },
-      "regional_channels": 64,
-      "regional_lines": 74
+      "regional_channels": 22,
+      "regional_lines": 25
     },
     "China-300s-TV.txt": {
       "status": "updated",
-      "lines": 279,
-      "channels": 252
+      "lines": 54,
+      "channels": 46
     },
     "China-Premium.m3u": {
       "status": "updated",
-      "lines": 76
+      "lines": 74
+    },
+    "China-All.m3u": {
+      "status": "updated",
+      "lines": 386
+    },
+    "China-HD.m3u": {
+      "status": "updated",
+      "lines": 61
+    },
+    "China-Stable.m3u": {
+      "status": "updated",
+      "lines": 74
+    },
+    "China-Global.m3u": {
+      "status": "updated",
+      "lines": 68
+    },
+    "China-Capital-Direct.m3u": {
+      "status": "updated",
+      "lines": 70
+    },
+    "World-Sample.m3u": {
+      "status": "updated",
+      "lines": 33
     }
   },
   "lines": [
@@ -49066,5 +49090,9 @@
     "passed": 425,
     "distinct_history_runs": 9,
     "three_consecutive_pass_urls": 78
+  },
+  "connection_check": {
+    "report": "connection-check.json",
+    "excluded_urls": 334
   }
 }

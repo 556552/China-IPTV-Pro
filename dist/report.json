@@ -14,19 +14,27 @@
   "outputs": {
     "China-All.m3u": {
       "status": "updated",
-      "lines": 2534
+      "lines": 386
     },
     "China-Stable.m3u": {
       "status": "updated",
-      "lines": 126
+      "lines": 74
     },
     "China-HD.m3u": {
       "status": "updated",
-      "lines": 106
+      "lines": 61
     },
     "China-Global.m3u": {
       "status": "updated",
-      "lines": 114
+      "lines": 68
+    },
+    "China-Capital-Direct.m3u": {
+      "status": "updated",
+      "lines": 70
+    },
+    "World-Sample.m3u": {
+      "status": "updated",
+      "lines": 33
     }
   },
   "extra_catalogs": {

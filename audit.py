@@ -4,6 +4,7 @@ import datetime, hashlib, json, math, os, pathlib, re, selectors, subprocess, sy
 from urllib.parse import urlsplit
 import cctv_htv
 import regional_htv
+from route_health import CANDIDATE_PLAYLIST, check_routes, url_digest
 
 ROOT = pathlib.Path("dist")
 SECONDS = 60
@@ -17,7 +18,7 @@ COMPATIBLE_HISTORY_POLICIES = {2, POLICY_VERSION}
 WORKERS = 4
 SHARDS = 50
 
-def records(path):
+def records(path, allow_empty=False):
     data = path.read_text(encoding="utf-8-sig").splitlines()
     if not data or data[0] != "#EXTM3U":
         raise ValueError("Invalid M3U header")
@@ -35,7 +36,7 @@ def records(path):
                 raise ValueError("Invalid M3U record")
             result.append((pending, line))
             pending = None
-    if pending is not None or not result:
+    if pending is not None or (not allow_empty and not result):
         raise ValueError("Incomplete or empty playlist")
     return result
 
@@ -142,7 +143,14 @@ def decode(record, seconds=SECONDS, realtime=True):
             hls_input = bool(re.search(rb'(?m)^Input #0, (?:hls|applehttp),', input_log))
             errors.seek(0)
             silent = frozen = False
+            network_error = None
             for line in errors:
+                if b"connection refused" in line.lower():
+                    network_error = "connection_refused"
+                elif network_error is None:
+                    status = re.search(rb"(?i)HTTP error (\d{3})|Server returned ([45]\d{2})", line)
+                    if status:
+                        network_error = "http_" + (status[1] or status[2]).decode("ascii")
                 match = re.search(rb"audio:\s*([0-9.]+)\s*(?:KiB|kB|B)", line, flags=re.I)
                 if match and float(match[1]) > 0:
                     audio = True
@@ -150,7 +158,9 @@ def decode(record, seconds=SECONDS, realtime=True):
                     silent = True
                 if b"freezedetect" in line and b"freeze_start:" in line:
                     frozen = True
-            if rc == 0 and reason == "decoder_error":
+            if rc != 0 and network_error:
+                reason = network_error
+            elif rc == 0 and reason == "decoder_error":
                 if first_progress is None or first_progress > MAX_STARTUP:
                     reason = "startup_timeout"
                 elif max_gap > MAX_GAP:
@@ -181,12 +191,12 @@ def staged_decode(record):
     result["long_test"]=decode(record,seconds=LONG_SECONDS) if result["result"]=="passed" else {"result":"not_eligible"}
     return result
 
-def publish(name, records_, results, global_only=False, label="60秒解码通过", always_create=False):
+def publish(name, records_, results, global_only=False, label="60秒解码通过", always_create=False, include_intermittent=False):
     lines = ["#EXTM3U"]; seen = set()
     for (meta, url), result in zip(records_, results):
         if result["result"] != "passed": continue
         if global_only and "区域限制" in meta[0]: continue
-        if "非全天" in meta[0]: continue
+        if not include_intermittent and "非全天" in meta[0]: continue
         match=re.search(r'tvg-id="([^"]*)"',meta[0])
         channel_id=match.group(1).split("@")[0] if match else ""
         match_name=re.search(r'tvg-name="([^"]*)"',meta[0])
@@ -203,6 +213,48 @@ def publish(name, records_, results, global_only=False, label="60秒解码通过
     path.write_text("\n".join(lines)+"\n",encoding="utf-8")
     return {"status":"updated" if seen else "empty","lines":len(seen)}
 
+def publication_results(rows, results, excluded):
+    # Apply the later recheck to every playlist while retaining the original measurements.
+    filtered = []
+    for (_, url), result in zip(rows, results, strict=True):
+        reason = excluded.get(url_digest(url))
+        filtered.append({"result": reason, "long_test": {"result": reason}} if reason else result)
+    return filtered
+
+
+def publish_audited_lists(root, rows, results, excluded=()):
+    outputs = {"China-All.m3u": publish((root / "China-All.m3u").resolve(), rows, results,
+                                       always_create=True, include_intermittent=True)}
+    eligible = {url for (_, url), result in zip(rows, results, strict=True)
+                if result["result"] == "passed"}
+    # Probe-only tiers and the legacy city playlist can still contain stale routes.
+    for name in ("China-HD.m3u", "China-Stable.m3u", "China-Global.m3u", "China-Capital-Direct.m3u", "World-Sample.m3u"):
+        path = root / name
+        if not path.exists():
+            continue
+        existing = records(path, allow_empty=True)
+        if name == "World-Sample.m3u":
+            # Its independently decoded sample includes routes outside this rotation.
+            kept = [(meta, url) for meta, url in existing if url_digest(url) not in excluded]
+        else:
+            kept = [(meta, url) for meta, url in existing if url in eligible]
+        lines = ["#EXTM3U"]
+        for meta, url in kept:
+            lines.extend([*meta, url])
+        path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        outputs[name] = {"status": "updated" if kept else "empty", "lines": len(kept)}
+    return outputs
+
+
+def update_probe_report(root, audited_lists):
+    path = root / "report.json"
+    report = json.loads(path.read_text(encoding="utf-8"))
+    outputs = report["outputs"]
+    outputs.pop(CANDIDATE_PLAYLIST, None)
+    outputs.update(audited_lists)
+    path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def shard_ids():
     return list(range(SHARDS))
 
@@ -214,7 +266,7 @@ def shard_indices(total, index):
 
 
 def run_shard(index):
-    path = ROOT/"China-All.m3u"
+    path = ROOT/CANDIDATE_PLAYLIST
     rows = records(path)
     selected = shard_indices(len(rows), index)
     results = {}
@@ -369,7 +421,7 @@ def prioritize_htv(root, details, premium, now):
 
 
 def main():
-    path = ROOT/"China-All.m3u"
+    path = ROOT/CANDIDATE_PLAYLIST
     rows = records(path)
     fingerprint=hashlib.sha256(path.read_bytes()).hexdigest()
     merged={}
@@ -397,6 +449,14 @@ def main():
              "max_startup_seconds":MAX_STARTUP,"silence_threshold_db":SILENCE_DB,
              "silence_freeze_seconds":MAX_GAP,"outputs":{},"lines":details,
              "scope":"Cloud runner real-time-paced decoding, video and audio output, progress timeout. Not a guarantee of uninterrupted playback, correct content or home TV compatibility."}
+    measured_long = [result["long_test"] for result in results]
+    # Keep the original decode measurements in the audit, even for a later refusal.
+    excluded = check_routes(ROOT, rows, results)
+    results = publication_results(rows, results, excluded)
+    summary["connection_check"] = {"report": "connection-check.json", "excluded_urls": len(excluded)}
+    audited_lists = publish_audited_lists(ROOT, rows, results, excluded)
+    summary["outputs"].update(audited_lists)
+    update_probe_report(ROOT, audited_lists)
     summary["outputs"]["China-Verified.m3u"]=publish("China-Verified.m3u",rows,results)
     summary["outputs"]["China-Verified-Global.m3u"]=publish("China-Verified-Global.m3u",rows,results,True)
     now=datetime.datetime.now(datetime.timezone.utc)
@@ -408,7 +468,7 @@ def main():
     history["runs"].sort(key=lambda r:r["checked_at_utc"])
     long_results=[x["long_test"] for x in results]
     ids=[hashlib.sha256(url.encode()).hexdigest() for _,url in rows]
-    long_pass={h for h,x in zip(ids,long_results) if x["result"]=="passed"}
+    long_pass={h for h,x in zip(ids,measured_long) if x["result"]=="passed"}
     history["runs"].append({"run_id":run_id,"checked_at_utc":now.isoformat(),"policy_version":POLICY_VERSION,"passed_300s":sorted(long_pass),"candidates":len(rows)})
     (ROOT/"stability-history.json").write_text(json.dumps(history,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
     recent=history["runs"][-3:]
@@ -420,7 +480,7 @@ def main():
     ranked_rows=[rows[i] for i in ranked]
     ranked_long=[long_results[i] for i in ranked]
     premium_results=[long_results[i] if ids[i] in premium else {"result":"not_qualified"} for i in ranked]
-    summary["long_test"]={"seconds_target":LONG_SECONDS,"max_progress_gap_seconds":MAX_GAP,"eligible":passed,"tested":sum(x["result"]!="not_eligible" for x in long_results),"passed":sum(x["result"]=="passed" for x in long_results),"distinct_history_runs":len(current_policy_runs),"three_consecutive_pass_urls":len(premium)}
+    summary["long_test"]={"seconds_target":LONG_SECONDS,"max_progress_gap_seconds":MAX_GAP,"eligible":passed,"tested":sum(x["result"]!="not_eligible" for x in measured_long),"passed":sum(x["result"]=="passed" for x in measured_long),"distinct_history_runs":len(current_policy_runs),"three_consecutive_pass_urls":len(premium)}
     summary["outputs"]["China-300s.m3u"]=publish("China-300s.m3u",ranked_rows,ranked_long,label="300秒解码通过")
     summary["outputs"].update(export_tv_playlists(ROOT, ranked_rows, [results[i] for i in ranked], ranked_long))
     summary["outputs"]["China-300s-TV.m3u"].update(prioritize_htv(ROOT, details, premium, now))
