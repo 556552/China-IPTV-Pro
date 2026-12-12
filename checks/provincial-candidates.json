@@ -1,548 +1,1962 @@
 [
   {
-    "name": "辽宁卫视",
-    "province": "辽宁",
+    "name": "CCTV-8K",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://192.151.150.154/live/cctv8k.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "CCTV-16 奥林匹克",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "湖南经视频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/hnjsa.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "五星体育",
+    "province": "上海",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/wxtyhd.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "优漫卡通",
+    "province": "江苏",
+    "role": "省级地面",
+    "url": "http://sagrad.org:8181/3m1080p/ymkt.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "北京卫视",
+    "province": "北京",
     "role": "主卫视",
-    "url": "http://107.150.60.122/live/lnwshd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "吉林卫视",
-    "province": "吉林",
-    "role": "主卫视",
-    "url": "http://107.150.60.122/live/jlwshd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "长春综合",
-    "province": "吉林",
-    "role": "市县及相关",
-    "url": "https://stream2.jlntv.cn/jlcc/sd/live.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "哈尔滨新闻综合",
-    "province": "黑龙江",
-    "role": "市县及相关",
-    "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "浙江卫视",
-    "province": "浙江",
-    "role": "主卫视",
-    "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "嘉兴新闻综合",
-    "province": "浙江",
-    "role": "市县及相关",
-    "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "安徽卫视",
-    "province": "安徽",
-    "role": "主卫视",
-    "url": "http://198.204.228.26/live/ahwshd.m3u8",
-    "source": "retest"
+    "url": "http://104.152.209.49:8181/720p/bjws.m3u8",
+    "source": "cat"
   },
   {
     "name": "厦门卫视",
     "province": "福建",
-    "role": "相关",
-    "url": "http://107.150.60.122/live/xmws.m3u8",
-    "source": "retest"
+    "role": "市县及相关",
+    "url": "http://192.151.150.154/live/xmws.m3u8",
+    "source": "cat"
   },
   {
-    "name": "湖南卫视",
-    "province": "湖南",
-    "role": "主卫视",
-    "url": "http://107.150.60.122/live/hnwshd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "广西卫视",
-    "province": "广西",
-    "role": "主卫视",
-    "url": "http://107.150.60.122/live/gxwshd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "广西国际频道",
-    "province": "广西",
+    "name": "嘉佳卡通",
+    "province": "广东",
     "role": "省级地面",
-    "url": "http://192.151.150.154/live/gxgj.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "广西国际频道",
-    "province": "广西",
-    "role": "省级地面",
-    "url": "http://107.150.60.122/live/gxgj.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "广西新闻频道",
-    "province": "广西",
-    "role": "省级地面",
-    "url": "http://192.151.150.154/live/gxxw.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "贵州卫视",
-    "province": "贵州",
-    "role": "主卫视",
-    "url": "http://107.150.60.122/live/gzwshd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "陕西卫视",
-    "province": "陕西",
-    "role": "主卫视",
-    "url": "http://107.150.60.122/live/snwshd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "白银综合",
-    "province": "甘肃",
-    "role": "市县及相关",
-    "url": "http://play.kankanlive.com/live/1720408089419110.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "兰州新闻综合",
-    "province": "甘肃",
-    "role": "市县及相关",
-    "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "新疆卫视",
-    "province": "新疆",
-    "role": "主卫视",
-    "url": "http://107.150.60.122/live/xjws.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "北京卫视",
-    "province": "北京",
-    "role": "主卫视",
-    "url": "http://107.150.60.122/live/bjwshd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "北京卫视",
-    "province": "北京",
-    "role": "主卫视",
-    "url": "http://go.bkpcp.top/mg/bjws",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-1 综合",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-2 财经",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://192.151.150.154/live/cctv2hd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-2 财经",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-3 综艺",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://107.150.60.122/live/cctv3hd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-3 综艺",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-4 中文国际",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-4 中文国际",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-7 国防军事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://69.30.245.50/live/cctv7.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-7 国防军事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-8 电视剧",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://69.30.245.50/live/cctv8.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-8 电视剧",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-10 科教",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-11 戏曲",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://204.12.221.218:8181/3m1080p/cctv11.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-11 戏曲",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-14 少儿",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-15 音乐",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-16 奥林匹克",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://173.208.212.130:8181/1080p/cctv16.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-16 奥林匹克",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://104.152.209.49:8181/720p/cctv16.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-17 农业农村",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://107.150.60.122/live/cctv17hd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-17 农业农村",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CGTN 阿语",
-    "province": "CGTN",
-    "role": "中央频道",
-    "url": "https://0472.org/hls/cgtna.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "德惠综合",
-    "province": "吉林",
-    "role": "市县及相关",
-    "url": "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "农安新闻综合",
-    "province": "吉林",
-    "role": "市县及相关",
-    "url": "https://stream2.jlntv.cn/naxw/sd/live.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "武进新闻",
-    "province": "江苏",
-    "role": "市县及相关",
-    "url": "https://live.wjyanghu.com/live/CH1.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "辽源新闻综合",
-    "province": "吉林",
-    "role": "市县及相关",
-    "url": "https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "兴隆综合",
-    "province": "河北",
-    "role": "市县及相关",
-    "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "宜昌三峡综合",
-    "province": "湖北",
-    "role": "市县及相关",
-    "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "松原新闻综合",
-    "province": "吉林",
-    "role": "市县及相关",
-    "url": "https://stream2.jlntv.cn/sytv/sd/live.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "兰州文化旅游",
-    "province": "甘肃",
-    "role": "市县及相关",
-    "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
-    "source": "retest"
+    "url": "http://107.150.60.122/live/gdjjkt.m3u8",
+    "source": "cc"
   },
   {
     "name": "山东卫视",
     "province": "山东",
     "role": "主卫视",
-    "url": "http://107.150.60.122/live/sdwshd.m3u8",
-    "source": "retest"
+    "url": "https://livealone302.iqilu.com/iqilu/sdtv02.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "延边卫视",
+    "province": "吉林",
+    "role": "省级地面",
+    "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
+    "source": "sp"
+  },
+  {
+    "name": "徐州新闻综合",
+    "province": "江苏",
+    "role": "市县及相关",
+    "url": "http://223.110.245.165/ott.js.chinamobile.com/PLTV/3/224/3221225945/index.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "新疆卫视",
+    "province": "新疆",
+    "role": "主卫视",
+    "url": "http://198.204.228.26/live/xjws.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "河源新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://45.192.97.170:8880/play/1823.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "浙江卫视",
+    "province": "浙江",
+    "role": "主卫视",
+    "url": "http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
+    "source": "sp"
+  },
+  {
+    "name": "浙江国际频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-xwl.cztv.com/live/channel101080Plxw.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "浙江新闻频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-xwl.cztv.com/live/channel071080Plxw.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湘潭综合",
+    "province": "湖南",
+    "role": "市县及相关",
+    "url": "http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "贵州卫视",
+    "province": "贵州",
+    "role": "主卫视",
+    "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "辽宁卫视",
+    "province": "辽宁",
+    "role": "主卫视",
+    "url": "http://198.204.228.26/live/lnwshd.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "酒泉综合",
+    "province": "甘肃",
+    "role": "市县及相关",
+    "url": "http://117.156.28.119/270000001111/1110000001/index.m3u8",
+    "source": "org"
+  },
+  {
+    "name": "金鹰卡通",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://sagrad.org:8181/3m1080p/hnjykt.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "长沙新闻综合",
+    "province": "湖南",
+    "role": "市县及相关",
+    "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "陕西卫视",
+    "province": "陕西",
+    "role": "主卫视",
+    "url": "http://192.151.150.154/live/snwshd.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "福建少儿频道",
+    "province": "福建",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/fjse.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "南宁影视娱乐",
+    "province": "广西",
+    "role": "市县及相关",
+    "url": "http://hls.nntv.cn/nnlive/YSYL_244.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "浙江教科影视频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-xwl.cztv.com/live/channel04720Pnew.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "福州少儿",
+    "province": "福建",
+    "role": "市县及相关",
+    "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "东莞新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+    "source": "updated"
+  },
+  {
+    "name": "亳州农村",
+    "province": "安徽",
+    "role": "市县及相关",
+    "url": "http://zbbf2.ahbztv.com/live/418.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "嘉峪关综合",
+    "province": "甘肃",
+    "role": "市县及相关",
+    "url": "http://play.kankanlive.com/live/1720583434627241.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "浙江民生休闲频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-xwl.cztv.com/live/channel061080Plxw.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "浙江经济生活频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+    "source": "updated"
+  },
+  {
+    "name": "浙江钱江都市频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+    "source": "updated"
+  },
+  {
+    "name": "绍兴公共",
+    "province": "浙江",
+    "role": "市县及相关",
+    "url": "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8",
+    "source": "updated"
+  },
+  {
+    "name": "镇江新闻综合",
+    "province": "江苏",
+    "role": "市县及相关",
+    "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "安徽卫视",
+    "province": "安徽",
+    "role": "主卫视",
+    "url": "http://107.150.60.122/live/ahwshd.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "广州综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://45.192.97.170:8880/play/1820.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "北京新闻频道",
+    "province": "北京",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/btv9.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "第一财经",
+    "province": "上海",
+    "role": "省级地面",
+    "url": "http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "广西新闻频道",
+    "province": "广西",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/gxxw.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "内蒙古少儿频道",
+    "province": "内蒙古",
+    "role": "省级地面",
+    "url": "http://play1-qk.nmtv.cn/live/1686560464515368.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "内蒙古蒙语文化频道",
+    "province": "内蒙古",
+    "role": "省级地面",
+    "url": "http://play1-qk.nmtv.cn/live/1686561065304370.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "双鸭山新闻综合",
+    "province": "黑龙江",
+    "role": "市县及相关",
+    "url": "http://live.qthnews.org.cn:1935/live/live2/800k/tzwj_video.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "南宁新闻综合",
+    "province": "广西",
+    "role": "市县及相关",
+    "url": "https://hls.nntv.cn/nnlive/XWZH_24.m3u8",
+    "source": "yue"
+  },
+  {
+    "name": "CCTV-5+ 体育赛事",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://173.208.212.130:8181/720p/cctv5p.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "中国教育电视台一频道",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-1-HQ/G_CETV-1-HQ.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "中国教育电视台二频道",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-2/G_CETV-2.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "中国教育电视台四频道",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://183.11.239.36:808/hls/79/index.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "宁夏卫视",
+    "province": "宁夏",
+    "role": "主卫视",
+    "url": "http://sagrad.org:8181/3m1080p/nxws.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "江西卫视",
+    "province": "江西",
+    "role": "主卫视",
+    "url": "http://204.12.221.218:8181/3m1080p/jxwshd.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "河北卫视",
+    "province": "河北",
+    "role": "主卫视",
+    "url": "http://event.pull.hebtv.com/jishi/weishipindao.m3u8",
+    "source": "tools"
+  },
+  {
+    "name": "康巴卫视",
+    "province": "四川",
+    "role": "省级地面",
+    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KANGBA/G_KANGBA.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "兵团卫视",
+    "province": "新疆",
+    "role": "省级地面",
+    "url": "http://sagrad.org:8181/3m1080p/btws.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "大湾区卫视",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://204.12.221.218:8181/3m1080p/nfws.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广东体育频道",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/gdty.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "卡酷少儿",
+    "province": "北京",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/btvkk.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "浙江少儿频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-xwl.cztv.com/live/channel081080Pnew.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南国际频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/hngj.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南娱乐频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/hnyl.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南教育电视台",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/hnjy.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南电影频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://sagrad.org:8181/3m1080p/hndy.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南电视剧频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://sagrad.org:8181/3m1080p/hndsj.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南都市频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://204.12.221.218:8181/3m1080p/hndsa.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "金鹰纪实",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/hnjyjsa.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖北垄上频道",
+    "province": "湖北",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/hbls.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖北影视频道",
+    "province": "湖北",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/hbys.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖北教育频道",
+    "province": "湖北",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/hbjy.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖北综合频道",
+    "province": "湖北",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/hbzh.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "荆门新闻综合",
+    "province": "湖北",
+    "role": "市县及相关",
+    "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
+    "source": "updated"
+  },
+  {
+    "name": "云浮新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "https://vlivestream.yftong.cn/yfLiveSlow/648.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广东新闻频道",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/gdxwa.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广东民生频道",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/gdgg.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广东珠江频道",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/gdzja.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广州新闻",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://45.192.97.170:8880/play/682.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "汕头新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://45.192.97.170:8880/play/1780.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "深圳少儿",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://192.151.150.154/live/gdszse.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "金华综合",
+    "province": "浙江",
+    "role": "市县及相关",
+    "url": "https://l.cztvcloud.com/channels/lantian/sxchannel07/1080p.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "徐州经济生活",
+    "province": "江苏",
+    "role": "市县及相关",
+    "url": "http://stream3.huaihai.tv/xz2t/sd/live.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "苏州新闻综合",
+    "province": "江苏",
+    "role": "市县及相关",
+    "url": "http://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "六安综合",
+    "province": "安徽",
+    "role": "市县及相关",
+    "url": "http://pili-live-rtmp.luan2.hfmt.net/luan2/jjpd.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "海南新闻频道",
+    "province": "海南",
+    "role": "省级地面",
+    "url": "https://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "辽宁公共频道",
+    "province": "辽宁",
+    "role": "省级地面",
+    "url": "http://120.76.248.139/live/bfgd/4200000077.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "辽宁生活频道",
+    "province": "辽宁",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/lnsh.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "辽宁经济频道",
+    "province": "辽宁",
+    "role": "省级地面",
+    "url": "http://120.76.248.139/live/bfgd/4200000076.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "辽宁都市频道",
+    "province": "辽宁",
+    "role": "省级地面",
+    "url": "http://120.76.248.139/live/bfgd/4200000068.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "陕西体育休闲频道",
+    "province": "陕西",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/sntv7.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "陕西西部电影频道",
+    "province": "陕西",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/sntv8.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "陕西都市青春频道",
+    "province": "陕西",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/sntv2.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "运城综合",
+    "province": "山西",
+    "role": "市县及相关",
+    "url": "http://live.0359tv.com/lsdream/ss4Lj11/1000/live.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "北京生活频道",
+    "province": "北京",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/btv7.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "北京财经频道",
+    "province": "北京",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/720p/btv5.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "福建新闻频道",
+    "province": "福建",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/fjxw.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "福建综合频道",
+    "province": "福建",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/1080p/fjzh.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "河北都市频道",
+    "province": "河北",
+    "role": "省级地面",
+    "url": "https://radio.pull.hebtv.com/live/hebnczx.m3u8",
+    "source": "updated"
+  },
+  {
+    "name": "邢台综合",
+    "province": "河北",
+    "role": "市县及相关",
+    "url": "https://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "邯郸科技教育",
+    "province": "河北",
+    "role": "市县及相关",
+    "url": "http://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "河南都市频道",
+    "province": "河南",
+    "role": "省级地面",
+    "url": "http://222.89.19.132:808/hls/17/index.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "鹤壁新闻综合",
+    "province": "河南",
+    "role": "市县及相关",
+    "url": "http://pili-live-hls.hebitv.com/hebi/hbtv.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "哈尔滨新闻综合",
+    "province": "黑龙江",
+    "role": "市县及相关",
+    "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "哈尔滨生活",
+    "province": "黑龙江",
+    "role": "市县及相关",
+    "url": "https://stream.hrbtv.net/shpd/playlist.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "黑龙江新闻法治频道",
+    "province": "黑龙江",
+    "role": "省级地面",
+    "url": "http://satellitepull.cnr.cn/live/wx32hljxwgb/playlist.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "吉林乡村频道",
+    "province": "吉林",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/720p/jlxc.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "吉林都市频道",
+    "province": "吉林",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/jlds.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "江西经济生活频道",
+    "province": "江西",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/jxtv3.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "江西都市频道",
+    "province": "江西",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/jxtv2.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "雅安新闻综合",
+    "province": "四川",
+    "role": "市县及相关",
+    "url": "https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "天津文艺频道",
+    "province": "天津",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/tjtv2.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "天津新闻频道",
+    "province": "天津",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/720p/tjtv1.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "天津都市频道",
+    "province": "天津",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/tjtv4.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "马鞍山新闻综合",
+    "province": "安徽",
+    "role": "市县及相关",
+    "url": "http://live2.jianmaanshan.cn/c01/sd/live.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "福州新闻综合",
+    "province": "福建",
+    "role": "市县及相关",
+    "url": "http://live.zohi.tv/video/s10001-FZTV-1/index.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "漳州新闻综合",
+    "province": "福建",
+    "role": "市县及相关",
+    "url": "http://31182.hlsplay.aodianyun.com/lms_31182/tv_channel_175.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "湛江新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://zjstyhls.tianma3600.com/zjsty/zhpd.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "承德综合",
+    "province": "河北",
+    "role": "市县及相关",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/cdsxwzhtv/1500k/tzwj_video.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "十堰新闻综合",
+    "province": "湖北",
+    "role": "市县及相关",
+    "url": "http://p2bj.weizan.cn/351104/837056569960221505/live.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "淮安综合",
+    "province": "江苏",
+    "role": "市县及相关",
+    "url": "http://live1.habctv.com/zhpd/sd/live.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "吉安综合",
+    "province": "江西",
+    "role": "市县及相关",
+    "url": "http://stream.ijatv.com/jatv1/hd/live.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "东营新闻综合",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://stream.hhek.cn/xwzh/sd/live.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "威海新闻综合",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "https://jsylivealone302.iqilu.com/live/weihai_tv01/index.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "聊城综合",
+    "province": "山东",
+    "role": "市县及相关",
+    "url": "http://m3u8.channellive.lcbtv.com/cms/videos/nmip-media-dz/channellive/channel2/playlist.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "晋城新闻综合",
+    "province": "山西",
+    "role": "市县及相关",
+    "url": "http://live.jinnews.com.cn/xwzh/sd/live.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "绵阳新闻综合",
+    "province": "四川",
+    "role": "市县及相关",
+    "url": "http://live.sctvcloud.com/live/mytvzh/playlist.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "广安综合",
+    "province": "四川",
+    "role": "市县及相关",
+    "url": "http://live1.gatv.com.cn:85/live/XWZH.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "绍兴新闻综合",
+    "province": "浙江",
+    "role": "市县及相关",
+    "url": "http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8",
+    "source": "updated"
+  },
+  {
+    "name": "湖州新闻综合",
+    "province": "浙江",
+    "role": "市县及相关",
+    "url": "http://live.plus.hugd.com/xwzhpd/sd/live.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "温州新闻综合",
+    "province": "浙江",
+    "role": "市县及相关",
+    "url": "http://live.wzqmt.com/wztv1/sd/live.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "黑龙江都市频道",
+    "province": "黑龙江",
+    "role": "省级地面",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226427/index.m3u8",
+    "source": "nk"
+  },
+  {
+    "name": "黑龙江少儿频道",
+    "province": "黑龙江",
+    "role": "省级地面",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226371/index.m3u8",
+    "source": "nk"
+  },
+  {
+    "name": "黑龙江文体频道",
+    "province": "黑龙江",
+    "role": "省级地面",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226424/index.m3u8",
+    "source": "nk"
+  },
+  {
+    "name": "黑龙江影视频道",
+    "province": "黑龙江",
+    "role": "省级地面",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226365/index.m3u8",
+    "source": "nk"
+  },
+  {
+    "name": "云南影视频道",
+    "province": "云南",
+    "role": "省级地面",
+    "url": "http://mqiptv.com:8014/ch/custom20/mqlive.m3u8",
+    "source": "kg"
+  },
+  {
+    "name": "云南娱乐频道",
+    "province": "云南",
+    "role": "省级地面",
+    "url": "http://mqiptv.com:8014/ch/custom22/mqlive.m3u8",
+    "source": "kg"
+  },
+  {
+    "name": "云南都市频道",
+    "province": "云南",
+    "role": "省级地面",
+    "url": "http://mqiptv.com:8014/ch/custom25/mqlive.m3u8",
+    "source": "kg"
+  },
+  {
+    "name": "云南康旅频道",
+    "province": "云南",
+    "role": "省级地面",
+    "url": "http://mqiptv.com:8014/ch/custom23/mqlive.m3u8",
+    "source": "kg"
+  },
+  {
+    "name": "舟山新闻综合",
+    "province": "浙江",
+    "role": "市县及相关",
+    "url": "http://live1.plus.wifizs.cn/xwzh/sd/live.m3u8",
+    "source": "kg"
+  },
+  {
+    "name": "无锡娱乐",
+    "province": "江苏",
+    "role": "市县及相关",
+    "url": "http://m.m3u8.wifiwx.com/live/wifiwx-243.m3u8",
+    "source": "kg"
+  },
+  {
+    "name": "无锡都市资讯",
+    "province": "江苏",
+    "role": "市县及相关",
+    "url": "http://m.m3u8.wifiwx.com/live/wifiwx-240.m3u8",
+    "source": "kg"
+  },
+  {
+    "name": "黄山新闻综合",
+    "province": "安徽",
+    "role": "市县及相关",
+    "url": "http://hslive.hsnewsnet.com/lsdream/hve9Wjs/1000/live.m3u8",
+    "source": "updated"
+  },
+  {
+    "name": "西安新闻综合",
+    "province": "陕西",
+    "role": "市县及相关",
+    "url": "http://112.46.105.20:8009/hls/28/index.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "陕西秦腔频道",
+    "province": "陕西",
+    "role": "省级地面",
+    "url": "http://112.46.105.20:8009/hls/22/index.m3u8",
+    "source": "updated"
+  },
+  {
+    "name": "陕西银龄频道",
+    "province": "陕西",
+    "role": "省级地面",
+    "url": "http://112.46.105.20:8009/hls/20/index.m3u8",
+    "source": "updated"
   },
   {
     "name": "中国教育电视台三频道",
     "province": "央视",
     "role": "中央频道",
-    "url": "http://107.150.60.122/live/cetv3.m3u8",
-    "source": "retest"
+    "url": "http://txycsbl.centv.cn/zb/0822cetv3.m3u8",
+    "source": "tools"
   },
   {
-    "name": "广安公共",
-    "province": "四川",
-    "role": "市县及相关",
-    "url": "http://live1.gatv.com.cn:85/live/GGPD.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://cctvalih5ca.v.myalicdn.com/live/cctv5plus_2/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-5PLUS-CQ.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://39.134.24.161/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225761/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225706/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://183.207.249.14/PLTV/3/224/3221225604/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://39.135.138.60:18890/PLTV/88888910/224/3221225649/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://117.148.179.136/PLTV/88888888/224/3221231459/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://74.91.26.218:82/live/cctv5p.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://107.150.60.122/live/cctv5p.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://110.72.84.47:808/hls/14/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://39.134.18.82/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221225761/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "CCTV-5+ 体育赛事",
-    "province": "央视",
-    "role": "中央频道",
-    "url": "http://198.204.228.26/live/cctv5p.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "江西卫视",
-    "province": "江西",
-    "role": "主卫视",
-    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "江西卫视",
-    "province": "江西",
-    "role": "主卫视",
-    "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225746/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "江西卫视",
-    "province": "江西",
-    "role": "主卫视",
-    "url": "http://112.25.48.68/live/program/live/jxwshd/4000000/mnf.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "江西卫视",
-    "province": "江西",
-    "role": "主卫视",
-    "url": "http://183.207.249.11/PLTV/3/224/3221225536/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "江西卫视",
-    "province": "江西",
-    "role": "主卫视",
-    "url": "http://223.110.245.170/PLTV/3/224/3221225536/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "江西卫视",
-    "province": "江西",
-    "role": "主卫视",
-    "url": "http://223.110.254.199:6610/cntv/live1/jiangxistv/jiangxistv/1.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "江西卫视",
-    "province": "江西",
-    "role": "主卫视",
-    "url": "http://117.169.120.140:8080/live/jiangxistv/.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "江西卫视",
-    "province": "江西",
-    "role": "主卫视",
-    "url": "http://183.207.249.15/PLTV/4/224/3221225798/index.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "河北卫视",
-    "province": "河北",
-    "role": "主卫视",
-    "url": "https://event.pull.hebtv.com/live/live101.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "河北卫视",
-    "province": "河北",
-    "role": "主卫视",
-    "url": "http://120.76.248.139/live/bfgd/4200000108.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "河北卫视",
-    "province": "河北",
-    "role": "主卫视",
-    "url": "http://204.12.221.218:8181/3m1080p/hews.m3u8",
-    "source": "retest"
-  },
-  {
-    "name": "山东新闻",
-    "province": "山东",
+    "name": "吉林影视频道",
+    "province": "吉林",
     "role": "省级地面",
-    "url": "http://livealone302.iqilu.com/iqilu/ggpd.m3u8",
-    "source": "retest"
+    "url": "http://stream1.jlntv.cn/yspd/sd/live.m3u8",
+    "source": "tools"
+  },
+  {
+    "name": "钦州综合",
+    "province": "广西",
+    "role": "市县及相关",
+    "url": "http://stream.gxqzxw.com/qztv/zhhd/live.m3u8",
+    "source": "tools"
+  },
+  {
+    "name": "贺州综合",
+    "province": "广西",
+    "role": "市县及相关",
+    "url": "http://zhz.gxhzxw.com:2935/live/HZXW-HD/playlist.m3u8",
+    "source": "tools"
+  },
+  {
+    "name": "安徽国际频道",
+    "province": "安徽",
+    "role": "省级地面",
+    "url": "http://zbbf2.ahtv.cn/live/dab.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "广东少儿频道",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://nclive.grtn.cn/tvs5/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "广东影视频道",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://nclive.grtn.cn/tvs4/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "茂名新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://dslive.grtn.cn/mmzh/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "江门综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://dslive.grtn.cn/jmzh/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "揭阳新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://dslive.grtn.cn/jyzh/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "阳江综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://dslive.grtn.cn/yjzh/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "梅州综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://dslive.grtn.cn/mzzh/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "潮州新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://live.zscz0768.com/live/zhpd.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "宁德新闻综合",
+    "province": "福建",
+    "role": "市县及相关",
+    "url": "http://220.161.247.82:8199/live/nd1_1128.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "三明综合",
+    "province": "福建",
+    "role": "市县及相关",
+    "url": "http://stream.smntv.cn/smtv1/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "泉州闽南语",
+    "province": "福建",
+    "role": "市县及相关",
+    "url": "http://live.qztvxwgj.com/live/mny.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "荆州新闻综合",
+    "province": "湖北",
+    "role": "市县及相关",
+    "url": "http://33058.hlsplay.aodianyun.com/guangdianyun_33058/tv_channel_216.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "荆州垄上",
+    "province": "湖北",
+    "role": "市县及相关",
+    "url": "http://33058.hlsplay.aodianyun.com/guangdianyun_33058/tv_channel_325.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "襄阳综合",
+    "province": "湖北",
+    "role": "市县及相关",
+    "url": "http://xiangyang.live.cjyun.org/video/s10125-news_hd/index.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "孝感新闻综合",
+    "province": "湖北",
+    "role": "市县及相关",
+    "url": "http://xiaogan.live.cjyun.org/video/s10139-xg/index.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "黄冈新闻综合",
+    "province": "湖北",
+    "role": "市县及相关",
+    "url": "http://huanggang.live.cjyun.org/video/s10120-xwzh.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "咸宁综合",
+    "province": "湖北",
+    "role": "市县及相关",
+    "url": "http://xianning.live.cjyun.org/video/s10140-XNTV-1/index.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "娄底综合",
+    "province": "湖南",
+    "role": "市县及相关",
+    "url": "http://218.77.102.118:1935/live/zonghe/playlist.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "温州都市生活",
+    "province": "浙江",
+    "role": "市县及相关",
+    "url": "http://hls.dhtv.cn:8080/live/v3_13.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "温州公共",
+    "province": "浙江",
+    "role": "市县及相关",
+    "url": "http://hls.dhtv.cn:8080/live/v4_14.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "芜湖新闻综合",
+    "province": "安徽",
+    "role": "市县及相关",
+    "url": "http://live1.wuhubtv.com/channel1/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "芜湖生活",
+    "province": "安徽",
+    "role": "市县及相关",
+    "url": "http://live1.wuhubtv.com/channel2/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "滁州新闻综合",
+    "province": "安徽",
+    "role": "市县及相关",
+    "url": "http://183.167.193.45:1935/live/cztvzh/playlist.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "滁州科教",
+    "province": "安徽",
+    "role": "市县及相关",
+    "url": "http://183.167.193.45:1935/live/cztvkj/playlist.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "蚌埠生活",
+    "province": "安徽",
+    "role": "市县及相关",
+    "url": "http://newvod.ahbbtv.com:1935/live/smil:shpd_copy.smil/playlist.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "四川妇女儿童频道",
+    "province": "四川",
+    "role": "省级地面",
+    "url": "http://scgctvshow.sctv.com/hdlive/sctv7/1.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "临汾综合",
+    "province": "山西",
+    "role": "市县及相关",
+    "url": "http://sxxx.chinashadt.com:2037/live/1.stream/playlist.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "洛阳新闻综合",
+    "province": "河南",
+    "role": "市县及相关",
+    "url": "http://live1.lytv.com.cn:1935/live/LYTV1-2/playlist.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "洛阳科教",
+    "province": "河南",
+    "role": "市县及相关",
+    "url": "http://live2.lytv.com.cn:1935/live/LYTV2-1/playlist.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "甘肃少儿频道",
+    "province": "甘肃",
+    "role": "省级地面",
+    "url": "http://117.156.28.21/PLTV/88888888/224/3221225921/index.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "甘肃文化影视频道",
+    "province": "甘肃",
+    "role": "省级地面",
+    "url": "http://stream.gstv.com.cn/whys/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "天水综合",
+    "province": "甘肃",
+    "role": "市县及相关",
+    "url": "http://61.178.129.74:5021/live_hls/1/playlist.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "通化新闻综合",
+    "province": "吉林",
+    "role": "市县及相关",
+    "url": "http://stream2.jlntv.cn/tonghua1/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "吉林市新闻综合",
+    "province": "吉林",
+    "role": "市县及相关",
+    "url": "http://stream2.jlntv.cn/jilin1/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "杭州综合",
+    "province": "浙江",
+    "role": "市县及相关",
+    "url": "http://112.17.40.247/PLTV/88888888/224/3221229307/index.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "武汉新闻综合",
+    "province": "湖北",
+    "role": "市县及相关",
+    "url": "http://stream.appwuhan.com/1tzb/sd/live.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "江西公共农业频道",
+    "province": "江西",
+    "role": "省级地面",
+    "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "沈阳新闻综合",
+    "province": "辽宁",
+    "role": "市县及相关",
+    "url": "http://39.134.52.153/huaweicdn.ln.chinaUnicom.com/PLTV/88888888/224/3221226593/1.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "海口综合",
+    "province": "海南",
+    "role": "市县及相关",
+    "url": "https://p2.weizan.cn/11763520/218605596729758130/live.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "长春综合",
+    "province": "吉林",
+    "role": "市县及相关",
+    "url": "http://play-bj.quklive.com/live/1609216214058927.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "CCTV-8K",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://107.150.60.122/live/cctv8k.m3u8",
+    "source": "sp"
+  },
+  {
+    "name": "CCTV-16 奥林匹克",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://192.151.150.154/live/cctv16hd.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南经视频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/hnjsa.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "五星体育",
+    "province": "上海",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/wxtyhd.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "优漫卡通",
+    "province": "江苏",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/ymkt.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "北京卫视",
+    "province": "北京",
+    "role": "主卫视",
+    "url": "http://192.151.150.154/live/bjwshd.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "厦门卫视",
+    "province": "福建",
+    "role": "市县及相关",
+    "url": "http://198.204.228.26/live/xmws.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "嘉佳卡通",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://sagrad.org:8181/3m1080p/gdjjkt.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "山东卫视",
+    "province": "山东",
+    "role": "主卫视",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+    "source": "sp"
+  },
+  {
+    "name": "延边卫视",
+    "province": "吉林",
+    "role": "省级地面",
+    "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "新疆卫视",
+    "province": "新疆",
+    "role": "主卫视",
+    "url": "http://204.12.221.218:8181/3m1080p/xjws.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "河源新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "https://tmpstream.hyrtv.cn/xwzh/sd/live.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "浙江卫视",
+    "province": "浙江",
+    "role": "主卫视",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "浙江国际频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "浙江新闻频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "贵州卫视",
+    "province": "贵州",
+    "role": "主卫视",
+    "url": "http://192.151.150.154/live/gzwshd.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "辽宁卫视",
+    "province": "辽宁",
+    "role": "主卫视",
+    "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "金鹰卡通",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "陕西卫视",
+    "province": "陕西",
+    "role": "主卫视",
+    "url": "http://198.204.228.26/live/snwshd.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "福建少儿频道",
+    "province": "福建",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/720p/fjse.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "浙江教科影视频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "浙江民生休闲频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "浙江经济生活频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "浙江钱江都市频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+    "source": "vb"
+  },
+  {
+    "name": "安徽卫视",
+    "province": "安徽",
+    "role": "主卫视",
+    "url": "http://104.152.209.49:8181/720p/ahws.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "广州综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "北京新闻频道",
+    "province": "北京",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/1080p/btv9.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广西新闻频道",
+    "province": "广西",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/1080p/gxxw.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "CCTV-5+ 体育赛事",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://107.150.60.122/live//cctv5p.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "中国教育电视台一频道",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://173.208.212.130:8181/720p/cetv1hd.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "中国教育电视台二频道",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://8.138.7.223/so/tool/live/20261201111421_00025.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "中国教育电视台四频道",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://61.138.99.166:10080/hls/19/index.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "宁夏卫视",
+    "province": "宁夏",
+    "role": "主卫视",
+    "url": "http://192.151.150.154/live/nxws.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "江西卫视",
+    "province": "江西",
+    "role": "主卫视",
+    "url": "http://173.208.212.130:8181/720p/jxwshd.m3u8",
+    "source": "sp"
+  },
+  {
+    "name": "河北卫视",
+    "province": "河北",
+    "role": "主卫视",
+    "url": "http://192.151.150.154/live/hebws.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "康巴卫视",
+    "province": "四川",
+    "role": "省级地面",
+    "url": "http://111.202.12.159:8080/kYGHWzA/1000/live.m3u8",
+    "source": "tools"
+  },
+  {
+    "name": "兵团卫视",
+    "province": "新疆",
+    "role": "省级地面",
+    "url": "http://204.12.221.218:8181/3m1080p/btws.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "大湾区卫视",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://173.208.234.146/live/nfws.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广东体育频道",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/gdty.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "卡酷少儿",
+    "province": "北京",
+    "role": "省级地面",
+    "url": "http://sagrad.org:8181/3m1080p/btvkk.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "浙江少儿频道",
+    "province": "浙江",
+    "role": "省级地面",
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+    "source": "updated"
+  },
+  {
+    "name": "湖南国际频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/1080p/hngj.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南娱乐频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://sagrad.org:8181/3m1080p/hnyla.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南教育电视台",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://204.12.221.218:8181/3m1080p/hnjy.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南电影频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/hndy.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南电视剧频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/1080p/hndsj.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖南都市频道",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/hndsa.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "金鹰纪实",
+    "province": "湖南",
+    "role": "省级地面",
+    "url": "http://204.12.221.218:8181/3m1080p/hnjyjsa.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "湖北综合频道",
+    "province": "湖北",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/hbzh.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "云浮新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://dslive.grtn.cn/yfzh/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "广东新闻频道",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://173.208.234.146/live/gdxw.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广东民生频道",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/gdgg.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广东珠江频道",
+    "province": "广东",
+    "role": "省级地面",
+    "url": "http://107.150.60.122/live/gdzj.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广州新闻",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "https://tencentplaybusiness.gztv.com/live/xinwen.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "汕头新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://xhyx.gz.cn:1698/hls/59/index.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "深圳少儿",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://173.208.212.130:8181/720p/gdszse.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "金华综合",
+    "province": "浙江",
+    "role": "市县及相关",
+    "url": "http://live.plus.jinhua.com.cn/xwzh/playlist.m3u8",
+    "source": "rx"
+  },
+  {
+    "name": "辽宁公共频道",
+    "province": "辽宁",
+    "role": "省级地面",
+    "url": "http://lms.csytv.com/Live/124/live/livestream.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "陕西体育休闲频道",
+    "province": "陕西",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/720p/sntv7.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "陕西西部电影频道",
+    "province": "陕西",
+    "role": "省级地面",
+    "url": "http://204.12.221.218:8181/3m1080p/sntv8.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "陕西都市青春频道",
+    "province": "陕西",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/sntv2.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "北京生活频道",
+    "province": "北京",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/btv7.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "北京财经频道",
+    "province": "北京",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/btv5.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "福建新闻频道",
+    "province": "福建",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/720p/fjxw.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "福建综合频道",
+    "province": "福建",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/fjzh.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "河南都市频道",
+    "province": "河南",
+    "role": "省级地面",
+    "url": "http://222.89.19.16:808/hls/17/index.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "吉林乡村频道",
+    "province": "吉林",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/jlxc.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "吉林都市频道",
+    "province": "吉林",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/jlds.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "江西经济生活频道",
+    "province": "江西",
+    "role": "省级地面",
+    "url": "http://198.204.228.26/live/jxtv3.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "江西都市频道",
+    "province": "江西",
+    "role": "省级地面",
+    "url": "http://173.208.212.130:8181/1080p/jxtv2.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "天津文艺频道",
+    "province": "天津",
+    "role": "省级地面",
+    "url": "http://204.12.221.218:8181/3m1080p/tjtv2.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "天津新闻频道",
+    "province": "天津",
+    "role": "省级地面",
+    "url": "http://192.151.150.154/live/tjtv1.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "天津都市频道",
+    "province": "天津",
+    "role": "省级地面",
+    "url": "http://204.12.221.218:8181/3m1080p/tjtv4.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "马鞍山新闻综合",
+    "province": "安徽",
+    "role": "市县及相关",
+    "url": "http://live.massp.cn:5011/vod/video_hls/c01.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "湛江新闻综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "http://dslive.grtn.cn/zjzh/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "西安新闻综合",
+    "province": "陕西",
+    "role": "市县及相关",
+    "url": "http://39.134.67.226/PLTV/88888888/224/3221225993/index.m3u8",
+    "source": "cat"
+  },
+  {
+    "name": "中国教育电视台三频道",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://txycetvbl.centv.cn/cetv3/bjdm.m3u8",
+    "source": "tools"
+  },
+  {
+    "name": "甘肃少儿频道",
+    "province": "甘肃",
+    "role": "省级地面",
+    "url": "http://stream.gstv.com.cn/sepd/sd/live.m3u8",
+    "source": "rc"
+  },
+  {
+    "name": "广州综合",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "https://tencentplaygzrb01.gztv.com/live/zonghes.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "CCTV-5+ 体育赛事",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://45.192.97.170:8880/play/1837.m3u8",
+    "source": "sp"
+  },
+  {
+    "name": "河北卫视",
+    "province": "河北",
+    "role": "主卫视",
+    "url": "http://198.204.228.26/live/hebws.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "广州新闻",
+    "province": "广东",
+    "role": "市县及相关",
+    "url": "https://tencentplaygzrb01.gztv.com/live/xinwen.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "CCTV-5+ 体育赛事",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://61.136.172.236:9901/tsfile/live/0016_1.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "河北卫视",
+    "province": "河北",
+    "role": "主卫视",
+    "url": "http://sagrad.org:8181/3m1080p/hews.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "CCTV-5+ 体育赛事",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225761/1.m3u8",
+    "source": "tools"
+  },
+  {
+    "name": "河北卫视",
+    "province": "河北",
+    "role": "主卫视",
+    "url": "http://173.208.212.130:8181/720p/hews.m3u8",
+    "source": "cc"
+  },
+  {
+    "name": "CCTV-5+ 体育赛事",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221225761/1.m3u8",
+    "source": "tools"
+  },
+  {
+    "name": "河北卫视",
+    "province": "河北",
+    "role": "主卫视",
+    "url": "http://45.192.97.170:8880/play/1867.m3u8",
+    "source": "sp"
+  },
+  {
+    "name": "CCTV-5+ 体育赛事",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://221.213.43.82:8888/newlive/live/hls/7/live.m3u8",
+    "source": "tools"
+  },
+  {
+    "name": "河北卫视",
+    "province": "河北",
+    "role": "主卫视",
+    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8",
+    "source": "sp"
+  },
+  {
+    "name": "CCTV-5+ 体育赛事",
+    "province": "央视",
+    "role": "中央频道",
+    "url": "http://61.138.99.166:10080/hls/16/index.m3u8",
+    "source": "sp"
+  },
+  {
+    "name": "河北卫视",
+    "province": "河北",
+    "role": "主卫视",
+    "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476920.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "河北卫视",
+    "province": "河北",
+    "role": "主卫视",
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226448/index.m3u8",
+    "source": "js"
+  },
+  {
+    "name": "河北卫视",
+    "province": "河北",
+    "role": "主卫视",
+    "url": "http://61.136.172.236:9901/tsfile/live/0117_1.m3u8",
+    "source": "cc"
   }
 ]
