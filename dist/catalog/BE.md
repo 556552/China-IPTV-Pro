@@ -32,6 +32,7 @@
 | 国外频道 · 比利时 | — | City Music TV | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | Disney Channel | iptv-org | 线路待核 |
+| 国外频道 · 比利时 | — | Disney Jr. | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | Dobbit TV | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | EbS | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | EbS+ | iptv-org | 线路待核 |

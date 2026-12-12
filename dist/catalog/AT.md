@@ -79,7 +79,7 @@
 | 国外频道 · 奥地利 | — | Qufstein.TV | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | R9 | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | RTV | iptv-org | 线路待核 |
-| 国外频道 · 奥地利 | — | Red Bull TV | iptv-org | 线路待核 |
+| 国外频道 · 奥地利 | — | Red Bull TV | iptv-org | 300 秒解码 |
 | 国外频道 · 奥地利 | — | Regional TV Salzburg | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | SAT.1 Austria | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | SAT.1 Gold Austria | iptv-org | 线路待核 |

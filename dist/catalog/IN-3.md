@@ -141,7 +141,7 @@
 | 国外频道 · 印度 | — | Sai Leela | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sai TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Sai TV Telugu | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sairam TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Sairam TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Sakshi TV | iptv-org | 300 秒解码、60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Salaam TV | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Salvation TV | iptv-org | 300 秒解码 |
@@ -471,14 +471,14 @@
 | 国外频道 · 印度 | — | Travelxp | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Travelxp Tamil | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tulja Bhavani | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Tunes 6 | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Tunes 6 | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Twenty Four News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | U Bangla | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | U Bangla | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | UP NOW | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | UTV HD 24x7 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | UTV Palakkad | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Ultimate TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Unique TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | UTV Palakkad | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Ultimate TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Unique TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Unite8 Sports 1 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Unite8 Sports 2 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Uthradam Movies | iptv-org | 线路待核 |

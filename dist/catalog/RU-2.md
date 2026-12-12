@@ -149,12 +149,12 @@
 | 国外频道 · 俄罗斯 | — | STV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | STV 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Saga TV | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Salyam | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Samara 24 | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Salyam | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Samara 24 | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | Samara-GIS | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | San Porto | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Sangat | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Sankt-Peterburg | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Sankt-Peterburg | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | Saphire | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Sarafan | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Saratov 24 | iptv-org | 线路待核 |

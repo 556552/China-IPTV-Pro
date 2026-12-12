@@ -129,13 +129,13 @@
 | 国外频道 · 美国 | — | McKinney TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | McLeod's Daughters | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MeTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MeTV Toons | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MeTV Toons | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | MeTV+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mega Extreno HD | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Mega TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Mega TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Meraj TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Merced Educational TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Merit Street | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Merit Street | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Merit TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Merrimack TV Community Channel 23 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Merrimack TV Education Channel 21 | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 美国 | — | Mesa 11 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mesquite Government TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MetArt HD | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Metaleitor TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Metaleitor TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Methuen Community TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Methuen Government TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Metro Cable 14 | iptv-org | 线路待核 |
@@ -176,13 +176,13 @@
 | 国外频道 · 美国 | — | Miami TV Mystery | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Miami-Dade TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Michigan Learning Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Midnight Pulp | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Midnight Pulp | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Midpen Media Center Channel 26 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Midpen Media Center Channel 28 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Midpen Media Center Channel 29 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Midpen Media Center Channel 30 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Midpen Media Center Channel 75 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Midsomer Murders | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Midpen Media Center Channel 75 | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Midsomer Murders | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Mihan TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Milbury Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Milbury Government Channel | iptv-org | 线路待核 |

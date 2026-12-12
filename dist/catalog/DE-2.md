@@ -149,7 +149,7 @@
 | 国外频道 · 德国 | — | Voxup | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | WDR 1 Live | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | WDR Fernsehen | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | WELT | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | WELT | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | WTV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | WW TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Waidwerk | iptv-org | 线路待核 |

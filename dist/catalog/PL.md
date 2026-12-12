@@ -329,7 +329,7 @@
 | 国外频道 · 波兰 | — | Top Movies Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Travel Channel | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Truso TV | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Twoja.TV | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | Twoja.TV | iptv-org | 短时快检 |
 | 国外频道 · 波兰 | — | Ultra TV 4K | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | V90 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | VOD | iptv-org | 线路待核 |

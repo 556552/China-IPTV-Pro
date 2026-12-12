@@ -56,7 +56,7 @@
 | 国外频道 · 意大利 | — | Telenova | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telepace 1 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telepace 2 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Telepace 3 | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Telepace 3 | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Telepace 4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telepace News | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telepace Trento | iptv-org | 线路待核 |

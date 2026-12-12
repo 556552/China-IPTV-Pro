@@ -263,7 +263,7 @@
 | 国外频道 · 韩国 | — | Silver iTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | SmileTV Plus | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Sosang-gong-in Sijang TV | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | TBS TV | iptv-org | 线路待核 |
+| 国外频道 · 韩国 | — | TBS TV | iptv-org | 短时快检 |
 | 国外频道 · 韩国 | — | TBS eFM | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | THE K-POP | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | TV Chosun | iptv-org | 线路待核 |

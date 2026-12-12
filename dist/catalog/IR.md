@@ -188,7 +188,7 @@
 | 国外频道 · 伊朗 | — | West Azerbaijan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | WiseHumanTv | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Yazd TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | YourTime TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | YourTime TV | iptv-org | 短时快检 |
 | 国外频道 · 伊朗 | — | Zagros TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Zanjan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Zed TV | iptv-org | 线路待核 |

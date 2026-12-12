@@ -6,7 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 加拿大 | — | 3ABN Canada | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | 3ABN Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | 5AAB TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | AMG TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | AMI-tele | iptv-org | 线路待核 |
@@ -297,7 +297,7 @@
 | 国外频道 · 加拿大 | — | Nandan TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 加拿大 | — | Natyf TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Neepawa Access TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Newfoundland TV | iptv-org | 线路待核 |

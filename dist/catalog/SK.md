@@ -127,6 +127,6 @@
 | 国外频道 · 斯洛伐克 | — | VIO TV | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | VTN Vranov | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | Zapadoslovenska TV | iptv-org | 线路待核 |
-| 国外频道 · 斯洛伐克 | — | ducktv | iptv-org | 线路待核 |
+| 国外频道 · 斯洛伐克 | — | ducktv | iptv-org | 300 秒解码 |
 | 国外频道 · 斯洛伐克 | — | ducktv PLUS | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | telKE | iptv-org | 线路待核 |

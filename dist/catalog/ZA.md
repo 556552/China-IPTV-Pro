@@ -186,7 +186,7 @@
 | 国外频道 · 南非 | — | SuperSport Variety 3 | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | SuperSport Variety 4 | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | TBN Africa | iptv-org | 线路待核 |
-| 国外频道 · 南非 | — | TV BRICS Africa | iptv-org | 线路待核 |
+| 国外频道 · 南非 | — | TV BRICS Africa | iptv-org | 60 秒解码 |
 | 国外频道 · 南非 | — | Telemundo Africa | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Tellytrack 1 | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Tellytrack 2 | iptv-org | 线路待核 |

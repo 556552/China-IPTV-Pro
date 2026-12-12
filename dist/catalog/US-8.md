@@ -450,7 +450,7 @@
 | 国外频道 · 美国 | — | Sarasota County TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Savage TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Savannah Government TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Scares by Shudder | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Scares by Shudder | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Scarsdale Government TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Scherzi e risate | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Schwab Network | iptv-org | 线路待核 |
@@ -478,7 +478,7 @@
 | 国外频道 · 美国 | — | Septimo arte | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Serie Teen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Series con N | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Shabakeh 7 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Shabakeh 7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shakopee Government TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shalom America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shalom World | iptv-org | 线路待核 |

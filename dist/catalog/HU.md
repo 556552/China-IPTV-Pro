@@ -122,7 +122,7 @@
 | 国外频道 · 匈牙利 | — | PilisTV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Prime | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | RTL | iptv-org | 线路待核 |
-| 国外频道 · 匈牙利 | — | RTL Gold | iptv-org | 线路待核 |
+| 国外频道 · 匈牙利 | — | RTL Gold | iptv-org | 300 秒解码 |
 | 国外频道 · 匈牙利 | — | RTL Harom | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | RTL Ketto | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | RTL Otthon | iptv-org | 线路待核 |

@@ -11,12 +11,8 @@ https://stream2.jlntv.cn/sptv/sd/live.m3u8
 https://stream.hrbtv.net/xwzh/playlist.m3u8
 #EXTINF:-1 group-title="黑龙江",哈尔滨影视
 https://stream.hrbtv.net/yspd/playlist.m3u8
-#EXTINF:-1 group-title="浙江",浙江卫视
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 group-title="浙江",嘉兴新闻综合
 http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
-#EXTINF:-1 group-title="福建",厦门卫视
-http://107.150.60.122/live/xmws.m3u8
 #EXTINF:-1 group-title="河南",河南卫视
 http://107.150.60.122/live/hawshd.m3u8
 #EXTINF:-1 group-title="广东",广东卫视
@@ -37,8 +33,6 @@ http://107.150.60.122/live/scwshd.m3u8
 http://107.150.60.122/live/snwshd.m3u8
 #EXTINF:-1 group-title="甘肃",白银综合
 http://play.kankanlive.com/live/1720408089419110.m3u8
-#EXTINF:-1 group-title="甘肃",兰州新闻综合
-https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 #EXTINF:-1 group-title="新疆",新疆卫视
 http://107.150.60.122/live/xjws.m3u8
 #EXTINF:-1 group-title="北京",北京卫视
@@ -62,8 +56,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="央视",CCTV-6 电影
 http://198.204.228.26/live/cctv6hd.m3u8
 #EXTINF:-1 group-title="央视",CCTV-7 国防军事
-http://69.30.245.50/live/cctv7.m3u8
-#EXTINF:-1 group-title="央视",CCTV-7 国防军事
 http://74.91.26.218:82/live/cctv7hd.m3u8
 #EXTINF:-1 group-title="央视",CCTV-7 国防军事
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
@@ -85,12 +77,6 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 #EXTINF:-1 group-title="央视",CCTV-15 音乐
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-#EXTINF:-1 group-title="央视",CCTV-16 奥林匹克
-http://173.208.212.130:8181/1080p/cctv16.m3u8
-#EXTINF:-1 group-title="央视",CCTV-16 奥林匹克
-http://104.152.209.49:8181/720p/cctv16.m3u8
-#EXTINF:-1 group-title="央视",CCTV-17 农业农村
-http://116.237.170.51:7788/673168256
 #EXTINF:-1 group-title="CGTN",CGTN 阿语
 https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
 #EXTINF:-1 group-title="CGTN",CGTN 俄语
@@ -107,13 +93,7 @@ https://0472.org/hls/cgtnd.m3u8
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 group-title="CGTN",CGTN 西语
 https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8
-#EXTINF:-1 group-title="CGTN",CGTN 西语
-https://0472.org/hls/cgtnx.m3u8
-#EXTINF:-1 group-title="CGTN",CGTN 西语
-https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
 #EXTINF:-1 group-title="CGTN",CGTN 英语
 https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
-#EXTINF:-1 group-title="CGTN",CGTN 英语
-https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
 #EXTINF:-1 group-title="CGTN",CGTN 英语
 https://english-livebkali.cgtn.com/live/encgtn.m3u8

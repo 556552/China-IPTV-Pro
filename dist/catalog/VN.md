@@ -174,7 +174,7 @@
 | 国外频道 · 越南 | — | VTV10 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | VTV2 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | VTV3 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | VTV4 | iptv-org | 300 秒解码 |
+| 国外频道 · 越南 | — | VTV4 | iptv-org | 短时快检 |
 | 国外频道 · 越南 | — | VTV5 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | VTV5 Tay Nam Bo | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | VTV5 Tay Nguyen | iptv-org | 线路待核 |

@@ -14,7 +14,7 @@
 | 国外频道 · 西班牙 | — | 101tv Sevilla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 11 TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 12tv Alicante | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 24 Horas | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 24 Horas Canarias | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 24 Horas Catalunya | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 25 TV | iptv-org | 线路待核 |
@@ -463,7 +463,7 @@
 | 国外频道 · 西班牙 | — | Popular TV Melilla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Popular TV Murcia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Punt 3 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV El Vendrell | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Eume | iptv-org | 线路待核 |

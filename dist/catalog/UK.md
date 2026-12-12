@@ -20,7 +20,7 @@
 | 国外频道 · 英国 | — | AMC Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ARISEPlay | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ATN Bangla UK | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Aathavan TV | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | Aathavan TV | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Adult Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Afghanistan International | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | African Movie Channel | iptv-org | 线路待核 |
@@ -58,7 +58,7 @@
 | 国外频道 · 英国 | — | BBC Four | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Four/CBeebies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Lifestyle | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC News | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 英国 | — | BBC News | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | BBC News Pashto | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC One | iptv-org | 线路待核 |
@@ -410,7 +410,7 @@
 | 国外频道 · 英国 | — | Planet Fun | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Planet Knowledge | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Politics Punjab | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Pop | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Pop | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | Pop Max | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Pop Up | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Potta-Divine TV UK | iptv-org | 线路待核 |

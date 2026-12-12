@@ -157,7 +157,7 @@
 | 国外频道 · 泰国 | — | T Variety | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TCNN 47 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TNN 2 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | TNN16 | iptv-org | 300 秒解码 |
+| 国外频道 · 泰国 | — | TNN16 | iptv-org | 短时快检 |
 | 国外频道 · 泰国 | — | TTD 2 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TTD 3 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TTD 4 | iptv-org | 线路待核 |

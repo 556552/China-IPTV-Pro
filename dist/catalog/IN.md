@@ -13,17 +13,17 @@
 | 国外频道 · 印度 | — | 1S News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 1Yes News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 22Scope News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | 24 News | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | 24 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 24Hrs TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 3.0 TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 35mm | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 4 SiDES TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 4 Sight News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | 4TV News | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | 4TV News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 6 TV Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 6TV Telangana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | 7S Music | iptv-org | 300 秒解码、短时快检 |
-| 国外频道 · 印度 | — | 7X Music | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | 7S Music | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | 7X Music | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | 9 Plus News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 99TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 9X Jalwa | iptv-org | 线路待核 |
@@ -69,13 +69,13 @@
 | 国外频道 · 印度 | — | Aaseervatham TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha Bhajan | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Aastha Gujarati | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Aastha Gujarati | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha International | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Aastha Kannada | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Aastha Prime 1 | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Aastha Kannada | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Aastha Prime 1 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha Prime 2 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Aastha Tamil | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | Aastha Telugu | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | Aastha Tamil | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Aastha Telugu | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Abzy Cool | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Dhakad | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Movies | iptv-org | 线路待核 |

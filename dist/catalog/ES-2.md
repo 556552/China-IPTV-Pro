@@ -119,7 +119,7 @@
 | 国外频道 · 西班牙 | — | Torrevision Alhaurin de la Torre | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Trailers | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Trebujena TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Trece | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Trece | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Tuya La Janda Television | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | UDTV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ubeat | iptv-org | 线路待核 |

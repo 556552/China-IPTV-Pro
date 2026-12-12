@@ -6,6 +6,12 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 法国 | — | Tech &amp; Co | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Tele Bocal | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | TeleAntilles | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | TeleGohelle | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | TeleGrenoble | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | TeleToon Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Telenantes | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Telesud | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Teletoon+ | iptv-org | 线路待核 |
@@ -31,11 +37,12 @@
 | 国外频道 · 法国 | — | Trace Mziki | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Naija | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Ngoma | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Trace Sport Stars | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Trace Sport Stars | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Trace Toca | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Urban | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Vanilla Islands | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trek | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Trotters TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ubiznews TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ultra Nature | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Unearth | iptv-org | 线路待核 |

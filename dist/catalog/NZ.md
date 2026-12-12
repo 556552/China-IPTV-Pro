@@ -66,7 +66,7 @@
 | 国外频道 · 新西兰 | — | TVNZ 1 | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | TVNZ 2 | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | TVNZ DUKE | iptv-org | 线路待核 |
-| 国外频道 · 新西兰 | — | Te Reo | iptv-org | 短时快检 |
+| 国外频道 · 新西兰 | — | Te Reo | iptv-org | 300 秒解码 |
 | 国外频道 · 新西兰 | — | The Edge TV | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | The Shopping Channel | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | Three | iptv-org | 线路待核 |

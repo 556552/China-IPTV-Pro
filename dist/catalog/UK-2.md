@@ -80,7 +80,7 @@
 | 国外频道 · 英国 | — | Totalmusic 2000s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Totalmusic 80s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Totalmusic Concerts | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Totalmusic Dance | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Totalmusic Dance | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Trace Hits | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Trace UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Trace Vault | iptv-org | 线路待核 |

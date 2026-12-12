@@ -15,7 +15,7 @@
 | 国外频道 · 俄罗斯 | — | 1HD Music Television | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 25 region | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 2x2 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | 360° | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 俄罗斯 | — | 360° | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | 360° News | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 365 days TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 3ABN Russia | iptv-org | 线路待核 |
@@ -132,7 +132,7 @@
 | 国外频道 · 俄罗斯 | — | Bashkortostan 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Beauty.TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Belgorod 24 | iptv-org | 300 秒解码 |
-| 国外频道 · 俄罗斯 | — | Big Asia | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Big Asia | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Big Planet | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Blokbaster | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Bober | iptv-org | 线路待核 |
@@ -147,7 +147,7 @@
 | 国外频道 · 俄罗斯 | — | Cartoon Classics | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Central TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Channel 10 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Channel 12 | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Channel 12 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Channel 4 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Channel 43 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Channel 5 | iptv-org | 线路待核 |

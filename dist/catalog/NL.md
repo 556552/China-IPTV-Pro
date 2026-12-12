@@ -193,7 +193,7 @@
 | 国外频道 · 荷兰 | — | Private TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Proximus TV RegInfo | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Qmusic | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | RN7 | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | RN7 | iptv-org | 300 秒解码 |
 | 国外频道 · 荷兰 | — | ROS TV-Krant | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RPL Woerden | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RTL 4 | iptv-org | 线路待核 |

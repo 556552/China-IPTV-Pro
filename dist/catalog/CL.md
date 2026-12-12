@@ -261,8 +261,8 @@
 | 国外频道 · 智利 | — | Nublevision | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Nueva Region TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Nuevo Tiempo TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Odisea TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Oli TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Odisea TV | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | Oli TV | iptv-org | 60 秒解码 |
 | 国外频道 · 智利 | — | Onda Radio | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Opinionsur | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Orbita Chile TV | iptv-org | 线路待核 |
@@ -367,7 +367,7 @@
 | 国外频道 · 智利 | — | Ruidos FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | SB Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | SUR TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Sabor TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Sabor TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Salesianos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | San Nicolas TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Santa Maria Television | iptv-org | 线路待核 |
@@ -444,7 +444,7 @@
 | 国外频道 · 智利 | — | Tres Puntos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tu Canal Colina | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Turf Movil | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Turismo Travel TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Turismo Travel TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Turno | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | U Los Lagos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | UATV | iptv-org | 线路待核 |

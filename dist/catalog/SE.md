@@ -4,7 +4,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 瑞典 | — | 2900 Happiness | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | 2900 Happiness | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | 7th Heaven | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | ATG | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | ATG Live | iptv-org | 线路待核 |
@@ -104,7 +104,7 @@
 | 国外频道 · 瑞典 | — | Lyxfallan Danmark | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Lyxfallan Norge | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | MTV Awkward | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | MTV Ex On The Beach | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | MTV Ex On The Beach | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | MTV Geordie Shore | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | MTV Siesta Key | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | MTV The Hills | iptv-org | 线路待核 |
@@ -256,7 +256,7 @@
 | 国外频道 · 瑞典 | — | TV8 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The Daily Show | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The L Word | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | The Millers | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | The Millers | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | The Twilight Zone | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Til Middag Hos | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Til julefrokost hos r8Dio | iptv-org | 线路待核 |

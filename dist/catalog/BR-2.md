@@ -207,7 +207,7 @@
 | 国外频道 · 巴西 | — | TV UniSantos | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Uniao Fortaleza | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Uniao Natal | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Universal | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TV Universal | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | TV Universitaria | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Vale do Uruara | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Vanguarda Sao Jose dos Campos | iptv-org | 线路待核 |

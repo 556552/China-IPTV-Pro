@@ -223,7 +223,7 @@
 | 国外频道 · 玻利维亚 | — | UMSA TVU LP | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | UPEA TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Unica TV | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Unifranz | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | Unifranz | iptv-org | 60 秒解码 |
 | 国外频道 · 玻利维亚 | — | Unitel | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Unitepc TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Univalle Television | iptv-org | 线路待核 |

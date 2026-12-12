@@ -57,6 +57,7 @@
 | 国外频道 · 法国 | — | BFM DICI Haute-Provence | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | BFM Grand Lille | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | BFM Grand Littoral | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | BFM Grands Reportages | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | BFM Lyon | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | BFM Marseille | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | BFM Normandie | iptv-org | 线路待核 |
@@ -65,7 +66,7 @@
 | 国外频道 · 法国 | — | BFM TV Vertical | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | BFM Tech &amp; Co | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | BFM Var | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | BFM2 | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | BFM2 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | BIP TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Bblack! Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Bblack! Caribbean | iptv-org | 线路待核 |
@@ -77,6 +78,7 @@
 | 国外频道 · 法国 | — | Beur TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Boomerang | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Bostra TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Box Office Thriller | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Brionnais TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | C Star | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | CDirect | iptv-org | 线路待核 |
@@ -101,7 +103,6 @@
 | 国外频道 · 法国 | — | Canal+ Docs | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Canal+ Elles Centre | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Canal+ Elles Ouest | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Canal+ Family | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Canal+ Family Afrique | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Canal+ Family Centre | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Canal+ Family Ouest | iptv-org | 线路待核 |
@@ -110,6 +111,25 @@
 | 国外频道 · 法国 | — | Canal+ Grand Ecran | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Canal+ Ha Ha! | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Canal+ Kids | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 1 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 10 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 11 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 12 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 13 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 14 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 15 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 16 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 17 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 18 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 19 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 2 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 3 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 4 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 5 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 6 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 7 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 8 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Canal+ Live 9 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Canal+ Magic | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Canal+ MotoGP | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Canal+ Pop Centre | iptv-org | 线路待核 |
@@ -225,7 +245,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -239,7 +259,6 @@
 | 国外频道 · 法国 | — | Generations TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Geneve Region Television | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Golf + | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Golf Channel | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gong | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gong Max | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Grand Geneve TV | iptv-org | 线路待核 |
@@ -281,6 +300,7 @@
 | 国外频道 · 法国 | — | Le Figaro Live | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Le Media TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Ligue 1+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Littoral FM TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Loupe | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ludikids | iptv-org | 线路待核 |
@@ -303,6 +323,7 @@
 | 国外频道 · 法国 | — | Men's UP TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mezzo | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mezzo Live | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Mieux | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mistral TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Monte Carlo Digital Television | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mosaik Cristal | iptv-org | 线路待核 |
@@ -310,12 +331,6 @@
 | 国外频道 · 法国 | — | Motorsport.tv | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mouv' TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Movies Central | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MultiSports 1 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MultiSports 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MultiSports 3 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MultiSports 4 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MultiSports 5 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MultiSports 6 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Museum TV English | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Museum TV French | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | My Gospel TV | iptv-org | 线路待核 |
@@ -345,7 +360,7 @@
 | 国外频道 · 法国 | — | OCS | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | OCtele | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | OFIVE TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | OL TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | OLPLAY | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Olympia TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | P2M TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Paramount Channel Offset | iptv-org | 线路待核 |
@@ -395,32 +410,23 @@
 | 国外频道 · 法国 | — | Proximus TV RegInfo | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Public Senat 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Puissance TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Punch TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Qwest TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Qwest TV Classical | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Qwest TV Jazz &amp; Beyond | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Qwest TV Mix | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RFM TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | RMC After Foot TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Decouverte | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Life | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | RMC Mecanic | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | RMC Mystere | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Sport 1 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport 3 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Sport Access 1 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Access 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 10 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 11 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 12 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 13 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 14 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 15 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 16 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 5 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 6 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 7 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 8 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Sport Live 9 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Story | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | RMC Talk Info | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | RMC Talk Sport | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | RMC Wow | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RT France | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RTL2 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RTVHF | iptv-org | 线路待核 |
@@ -500,9 +506,3 @@
 | 国外频道 · 法国 | — | TZiK | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TebeSud | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Tebeo TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Tech &amp; Co | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Tele Bocal | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TeleAntilles | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TeleGohelle | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TeleGrenoble | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TeleToon Africa | iptv-org | 线路待核 |
