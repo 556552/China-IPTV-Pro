@@ -6,6 +6,8 @@ on:
       - 'catalog.py'
       - 'world_catalog.py'
       - 'route_health.py'
+      - 'local_recheck.py'
+      - 'test_local_catalog.py'
       - 'data/**'
       - 'scripts/import_domestic*'
       - 'test_route_health.py'
@@ -39,7 +41,8 @@ jobs:
       - run: bash .github/scripts/ensure-ffmpeg.sh
       - name: Validate generators
         run: |
-          python -m py_compile build.py audit.py cctv_htv.py regional_htv.py catalog.py world_catalog.py route_health.py
+          python -m py_compile build.py audit.py cctv_htv.py regional_htv.py catalog.py world_catalog.py route_health.py local_recheck.py
+          python test_local_catalog.py
           python test_route_health.py
           python build.py --self-test
           python audit.py --self-test

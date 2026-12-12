@@ -2,6 +2,10 @@
 
 按央级、省级、市级、县级、港澳台、中国国际及国外国家或地区浏览：[电视台与频道目录](dist/catalog/README.md)。按相同分类导入播放器：[分组 M3U](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-Classified.m3u) · [分组 TXT](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-Classified.txt)。每条线路标注本次采用的 60 秒、300 秒解码或国外 8 秒快检结果。
 
+省份索引列出各地已收录的市级频道、县级持证机构，以及仍待补充频道名的机构数。省份页面提供省局批复、播出安排、地方台直播平台和节目指南的出处。第三方节目指南中的名称标为待核，可播线路单独按解码结果统计。[按省查看覆盖情况](dist/catalog/README.md)
+
+市县专项复查逐条记录连接结果和 60 秒音视频解码结果。同源返回 HTTP 429 时，其余线路记录为暂缓。通过复检的市县线路已并入分组订阅，后续由定时审核复测。[市县复检 M3U](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/Local-Recheck.m3u) · [逐条复检记录](dist/local-recheck.json)
+
 国内目录以广电总局 2026 年 11 月名录为底本，并用省级公开资料补充具体节目。县级总表公布 2,097 家持证机构，缺少频道名称的机构保留在相应市县。国外名录使用 iptv-org 的现行频道记录。目录保留待核条目，分组订阅收录通过检测的线路。[国内名录来源](data/domestic-sources.json) · [国际频道数据来源](https://github.com/iptv-org/database) · [本轮连接复核记录](dist/connection-check.json)
 
 电视设备可用 **电视兼容版**：[M3U](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-TV.m3u) · [TXT](https://raw.githubusercontent.com/556552/China-IPTV-Pro/main/dist/China-TV.txt)。复制原始文件地址到播放器，不要复制 GitHub 预览页。如果播放器不支持网络订阅，可以下载匹配格式的文件后本地导入。

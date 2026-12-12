@@ -1,6 +1,7 @@
 """Publish the station directory and group verified routes by broadcaster jurisdiction."""
 import argparse
 import csv
+from itertools import chain
 import json
 import re
 import unicodedata
@@ -8,7 +9,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import quote
 
-from audit import records
+from audit import records, tv_url_compatible
+from route_health import url_digest
 from regional_htv import ALIASES
 from world_catalog import REGIONS, load_channels, read_rows
 
@@ -79,7 +81,7 @@ class Catalog:
                 # Generic names such as 综合频道 recur across unrelated broadcasters.
                 prefixes = prefix_names(row)
                 aliases.update(local_name(p) + row["name"] for p in prefixes
-                               if p in (row.get("county"), row.get("city")) or row["level"] == "province")
+                               if p == (row.get("county") or row.get("city")) or row["level"] == "province")
                 if row["source"] in ("pay", "mobile") or row["name"].startswith("CGTN") or any(
                         local_name(p) and local_name(p) in row["name"] for p in prefixes):
                     aliases.add(row["name"])
@@ -93,6 +95,10 @@ class Catalog:
                     for alias in {place, local_name(place)}:
                         if len(alias) >= 2:
                             self.places[alias].add(geo)
+        self.local_prefixes = defaultdict(set)
+        for prefix, areas in self.places.items():
+            for area in areas:
+                self.local_prefixes[(area[1], prefix)].add(area)
         self.prefixes = sorted(self.places, key=len, reverse=True)
         # Keep official channel aliases as a separate lookup while importing world IDs.
         domestic_alias = {name: ids.copy() for name, ids in self.by_alias["cn"].items()}
@@ -128,8 +134,20 @@ class Catalog:
             if re.match(r"^(CCTV|CGTN|CETV|中央电视台|中国教育电视台|中国国际电视台)", name, re.I):
                 return {"level": "central"}
             for prefix in self.prefixes:
-                if name.startswith(prefix) and len(self.places[prefix]) == 1:
-                    return dict(zip(("level", "province", "city", "county"), next(iter(self.places[prefix]))))
+                if not name.startswith(prefix) or len(self.places[prefix]) != 1:
+                    continue
+                area = next(iter(self.places[prefix]))
+                tail = name[len(prefix):].lstrip("省市 ·|Ⅰ丨-")
+                # Some playlists prefix municipal and county callsigns with a province or city.
+                for child in self.prefixes:
+                    if tail.startswith(child):
+                        choices = {a for a in self.local_prefixes.get((area[1], child), ())
+                                   if (area[0] == "province" and a[0] in ("county", "city")) or
+                                      (area[0] == "city" and a[0] == "county" and a[2] == area[2])}
+                        if len(choices) == 1:
+                            area = next(iter(choices))
+                            break
+                return dict(zip(("level", "province", "city", "county"), area))
             if name in ALIASES:
                 province, _, canonical = ALIASES[name]
                 if name != canonical and any(canonical.startswith(p) for p in self.prefixes):
@@ -145,7 +163,15 @@ class Catalog:
         if country not in self.by_alias:
             country = next((c for c, n in (("hk", "香港"), ("mo", "澳门"), ("tw", "台湾"))
                             if n in group), "cn")
-        ident = unique(self.by_alias[country], [name])
+        aliases = [name]
+        if country == "cn":
+            # Recognize region banners such as “四川 Ⅰ 达州综合台” before consulting aliases.
+            split = re.split(r"\s*[Ⅰ丨|·]\s*", name, maxsplit=1)
+            if len(split) == 2 and any(a[0] == "province" for a in self.places.get(split[0].strip(), ())):
+                located = self.location([split[1]])
+                if located.get("province") == split[0].strip():
+                    aliases.append(split[1])
+        ident = unique(self.by_alias[country], aliases)
         if ident:
             return ident
         # A shared alias from different territories is insufficient to join their records.
@@ -212,12 +238,24 @@ def write_playlists(root, routes):
         (root / f"China-Classified.{ext}").write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
 
 
-def regroup_tv(root, by_url):
+def regroup_tv(root, by_url, local_checks):
     # Retain the codec, HTTP-header and TXT restrictions of the original TV exports.
     path = root / "China-TV.m3u"
     entries = records(path, allow_empty=True)
     txt_path = root / "China-TV.txt"
     text_urls = {line.partition(",")[2] for line in txt_path.read_text(encoding="utf-8").splitlines()}
+    seen = {url for _, url in entries}
+    if local_checks:
+        for meta, url in records(root / "Local-Recheck.m3u", allow_empty=True):
+            test = local_checks.get(url_digest(url), {}).get("decode", {})
+            if (url in seen or test.get("result") != "passed" or not test.get("tv_media_compatible")
+                    or not tv_url_compatible((meta, url), test.get("hls_input", False))):
+                continue
+            name = dict(ATTR.findall(meta[0])).get("tvg-name") or meta[0].split(",", 1)[1].split(" [")[0]
+            entries.append(([f"#EXTINF:-1,{name.replace(',', '，')}"], url))
+            seen.add(url)
+            if "," not in url:
+                text_urls.add(url)
     sections = defaultdict(list)
     for (info,), url in entries:
         group = by_url.get(url, "归属待核")
@@ -264,14 +302,22 @@ def write_directory(root, catalog, coverage, checked_at):
     index = ["# 电视台与频道目录", "", f"国内线路最近一次完整解码审核时间为 {checked_at}。各页列出收录的频道及持证机构，可在省份页内搜索市、县或台名。",
              "", "「线路待核」表示本期没有通过检测的线路。「持证机构」用于仅有机构名称的记录。国外收录范围随上游数据库更新。", "",
              "[分组播放列表 M3U](../China-Classified.m3u) · [TXT](../China-Classified.txt) · [线路检测报告](../playback-audit.json) · [名录来源](../../data/domestic-sources.json)"]
+    registry = json.loads((DATA / "domestic-sources.json").read_text(encoding="utf-8"))
     written, previous = set(), None
     for (section, slug, label), items in sorted(pages.items(), key=lambda p: (
             ("中国内地", "中国国际", "港澳台", "国外频道").index(p[0][0]), p[0][1] != "中央", p[0][2])):
         if section != previous:
             index.extend(["", "## " + section, ""])
             previous = section
+            if section == "中国内地":
+                index.extend(["| 地区 | 市级频道记录 | 县级持证机构 | 已有名录或平台频道的机构 | 仅有第三方节目表的机构 | 尚无具体频道的机构 |",
+                              "| --- | ---: | ---: | ---: | ---: | ---: |"])
         items.sort(key=lambda i: (list(LEVEL).index(i[1]["level"]), i[1].get("city", ""),
                                   i[1].get("county", ""), i[1]["station"], i[1]["name"], i[0]))
+        stations = {r["station"] for _, r in items if r["kind"] == "station" and r["level"] == "county"}
+        named = {r["station"] for _, r in items if r["level"] == "county" and r["kind"] == "channel"
+                 and r["source"] in registry and r["source"] != "programme-guide"}
+        guide_only = ({r["station"] for _, r in items if r["source"] == "programme-guide"} & stations) - named
         chunk_links = []
         for offset in range(0, len(items), PAGE_SIZE):
             page_no = offset // PAGE_SIZE + 1
@@ -279,6 +325,9 @@ def write_directory(root, catalog, coverage, checked_at):
             written.add(filename)
             chunk_links.append(f"[{cell(label) if page_no == 1 else str(page_no)}]({quote(filename)})")
             lines = [f"# {cell(label)}", "", "[返回目录](README.md)", ""]
+            if stations:
+                lines.extend([f"持证县级机构 {len(stations)} 家，已收录具体频道 {len(named & stations)} 家，"
+                              f"其余 {len(stations - named)} 家中，{len(guide_only)} 家有待核实的第三方节目表记录。", ""])
             if len(items) > PAGE_SIZE:
                 total = (len(items) + PAGE_SIZE - 1) // PAGE_SIZE
                 navigation = (f"[{n}]({quote(slug + ('-' + str(n) if n > 1 else '') + '.md')})" for n in range(1, total+1))
@@ -286,15 +335,25 @@ def write_directory(root, catalog, coverage, checked_at):
             lines.extend(["| 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |", "| --- | --- | --- | --- | --- |"])
             for ident, row in items[offset:offset + PAGE_SIZE]:
                 status = "、".join(sorted(coverage[ident])) if ident in coverage else (
-                    "持证机构" if row["kind"] == "station" else "线路待核")
+                    "持证机构" if row["kind"] == "station" else "播出及线路待核" if row["source"] == "programme-guide" else "线路待核")
                 alias = row.get("aliases", "")
                 alias = alias.split("|")[0] if isinstance(alias, str) else ""
                 name = row["name"] + ("（" + alias + "）" if alias and alias != row["name"] else "")
                 source = {"iptv-org": "iptv-org", "订阅源": "订阅源名称待核"}.get(row["source"], "广电名录")
-                lines.append("| " + " | ".join(map(cell, (group_title(row), row["station"] or "—",
-                                                         name, source, status))) + " |")
+                evidence = registry.get(row["source"], {})
+                if row.get("evidence_page"):
+                    source = f'[{cell(evidence["label"])}]({row["evidence_page"]})'
+                elif evidence.get("label"):
+                    source = f'[{cell(evidence["label"])}]({evidence["page"]})'
+                lines.append("| " + " | ".join([cell(group_title(row)), cell(row["station"] or "—"),
+                                                cell(name), source, cell(status)]) + " |")
             (dest / filename).write_text("\n".join(lines) + "\n", encoding="utf-8")
-        index.append("- " + " · ".join(chunk_links) + f"（{len(items):,} 项）")
+        if section == "中国内地":
+            city = sum(r["level"] == "city" and r["source"] in registry for _, r in items)
+            index.append(f"| {' · '.join(chunk_links)} | {city} | {len(stations)} | {len(stations & named)} | "
+                         f"{len(guide_only)} | {len(stations - named - guide_only)} |")
+        else:
+            index.append("- " + " · ".join(chunk_links) + f"（{len(items):,} 项）")
     # Only this directory contains our generated navigation pages.
     for old in dest.glob("*.md"):
         if old.name != "README.md" and old.name not in written:
@@ -316,20 +375,35 @@ def candidate_names(root, path):
     return read_rows(snapshot)
 
 
+def load_catalog(root=DIST):
+    with (DATA / "domestic.tsv").open(encoding="utf-8", newline="") as official, (
+        DATA / "local-programmes.tsv"
+    ).open(encoding="utf-8", newline="") as programmes:
+        return Catalog(chain(csv.DictReader(official, delimiter="\t"),
+                                csv.DictReader(programmes, delimiter="\t")), load_channels(root))
+
+
 def main(root=DIST, candidates=None):
-    with (DATA / "domestic.tsv").open(encoding="utf-8", newline="") as f:
-        catalog = Catalog(csv.DictReader(f, delimiter="\t"), load_channels())
+    catalog = load_catalog(root)
     for channel_id, name, group in candidate_names(root, candidates):
         if name:
             catalog.resolve(channel_id, name, group)
     sources = [(root / "China-300s.m3u", "300 秒解码"), (root / "China-All.m3u", "60 秒解码"),
                (root / "World-Sample.m3u", "短时快检")]
+    checked = json.loads((root / "playback-audit.json").read_text(encoding="utf-8"))["checked_at_utc"]
+    # A complete later audit supersedes this targeted supplement.
+    local_report = root / "local-recheck.json"
+    local = json.loads(local_report.read_text(encoding="utf-8")) if local_report.exists() else {}
+    local_checked = local.get("checked_at_utc", "")
+    if local_checked > checked:
+        sources.append((root / "Local-Recheck.m3u", "60 秒专项复检"))
     routes, coverage = categorized_routes(catalog, sources)
     write_playlists(root, routes)
-    regroup_tv(root, {r[3]: r[0] for r in reversed(routes)})
-    checked = json.loads((root / "playback-audit.json").read_text(encoding="utf-8"))["checked_at_utc"]
+    regroup_tv(root, {r[3]: r[0] for r in reversed(routes)}, local.get("lines") if local_checked > checked else None)
     stats = write_directory(root, catalog, coverage, checked)
     stats.update(with_routes=len(coverage), routes=len(routes), checked_at_utc=checked)
+    if local_checked > checked:
+        stats["local_recheck_at_utc"] = local_checked
     (root / "catalog" / "coverage.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(stats)
 

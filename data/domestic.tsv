@@ -328,7 +328,7 @@ nrta-3311006-003	channel	city	浙江	绍兴市		绍兴广播电视台	文化影�
 nrta-3311007-001	channel	city	浙江	嘉兴市		嘉兴广播电视台	新闻综合频道	general	0	
 nrta-3311007-002	channel	city	浙江	嘉兴市		嘉兴广播电视台	文化影视频道	general	0	
 nrta-3311007-003	channel	city	浙江	嘉兴市		嘉兴广播电视台	公共频道	general	0	
-nrta-3311008-001	channel	city	浙江	金华市		金华广播电视台	综合频道	general	0	
+nrta-3311008-001	channel	city	浙江	金华市		金华广播电视台	综合频道	general	0	金华新闻综合
 nrta-3311008-002	channel	city	浙江	金华市		金华广播电视台	教育科技频道	general	0	
 nrta-3311008-003	channel	city	浙江	金华市		金华广播电视台	公共频道	general	0	
 nrta-3311009-001	channel	city	浙江	衢州市		衢州广播电视台	新闻综合频道	general	0	
@@ -411,7 +411,7 @@ nrta-3314009-001	channel	city	江西	赣州市		赣州广播电视台	新闻综�
 nrta-3314009-002	channel	city	江西	赣州市		赣州广播电视台	公共频道	general	0	
 nrta-3314002-001	channel	city	江西	南昌市		南昌广播电视台	新闻综合频道	general	0	
 nrta-3314002-002	channel	city	江西	南昌市		南昌广播电视台	都市频道	general	0	
-nrta-3314006-001	channel	city	江西	鹰潭市		鹰潭广播电视台	综合频道	general	0	
+nrta-3314006-001	channel	city	江西	鹰潭市		鹰潭广播电视台	综合频道	general	0	鹰潭新闻综合
 nrta-3314010-001	channel	city	江西	吉安市		吉安广播电视台	综合频道	general	0	
 nrta-3314010-002	channel	city	江西	吉安市		吉安广播电视台	民生·经济频道	general	0	
 nrta-3314005-001	channel	city	江西	景德镇市		景德镇广播电视台	新闻综合频道	general	0	
@@ -535,8 +535,8 @@ nrta-3217001-005	channel	province	湖北			湖北广播电视台	教育频道	ge
 nrta-3217001-006	channel	province	湖北			湖北广播电视台	垄上频道	general	0	
 nrta-3317003-001	channel	city	湖北	黄石市		黄石广播电视台	新闻综合频道	general	0	
 nrta-3317003-002	channel	city	湖北	黄石市		黄石广播电视台	都市频道	general	0	
-nrta-3317004-001	channel	city	湖北	孝感市		孝感广播电视台	新闻综合频道	general	0	
-nrta-3317004-002	channel	city	湖北	孝感市		孝感广播电视台	生活频道；	general	0	
+nrta-3317004-001	channel	city	湖北	孝感市		孝感广播电视台	新闻综合频道	general	0	孝感新闻
+nrta-3317004-002	channel	city	湖北	孝感市		孝感广播电视台	生活频道；	general	0	孝感生活
 nrta-2317007-001	channel	city	湖北	宜昌市		宜昌三峡电视台	综合频道	general	0	
 nrta-2317007-002	channel	city	湖北	宜昌市		宜昌三峡电视台	旅游生活频道	general	0	
 nrta-3317008-001	channel	city	湖北	荆州市		荆州广播电视台	新闻综合频道	general	0	
@@ -701,11 +701,11 @@ nrta-3223001-007	channel	province	四川			四川广播电视台	科技教育频
 nrta-3223001-008	channel	province	四川			四川广播电视台	四川乡村频道	general	0	
 nrta-3223001-009	channel	province	四川			四川广播电视台	峨眉电影频道	general	0	
 nrta-3223001-010	channel	province	四川			四川广播电视台	康巴藏语卫视频道	general	0	
-nrta-3323015-001	channel	city	四川	阿坝藏族羌族自治州		阿坝藏族羌族自治州广播电视台	新闻综合频道	general	0	
-nrta-3323015-002	channel	city	四川	阿坝藏族羌族自治州		阿坝藏族羌族自治州广播电视台	安多藏语综合频道	general	0	
+nrta-3323015-001	channel	city	四川	阿坝藏族羌族自治州		阿坝藏族羌族自治州广播电视台	新闻综合频道	general	0	阿坝州新闻综合|阿坝新闻综合
+nrta-3323015-002	channel	city	四川	阿坝藏族羌族自治州		阿坝藏族羌族自治州广播电视台	安多藏语综合频道	general	0	阿坝州藏语综合|阿坝藏语综合
 nrta-3323010-001	channel	city	四川	眉山市		眉山广播电视台	综合频道）	general	0	
 nrta-3323002-001	channel	city	四川	成都市		成都广播电视台	新闻综合频道	general	0	
-nrta-3323002-002	channel	city	四川	成都市		成都广播电视台	经济资讯服务频道	general	0	
+nrta-3323002-002	channel	city	四川	成都市		成都广播电视台	经济资讯服务频道	general	0	成都经济资讯
 nrta-3323002-003	channel	city	四川	成都市		成都广播电视台	都市生活频道	general	0	
 nrta-3323002-004	channel	city	四川	成都市		成都广播电视台	文旅体育频道	general	0	
 nrta-3323002-005	channel	city	四川	成都市		成都广播电视台	少儿频道	general	0	
@@ -721,12 +721,12 @@ nrta-3323017-001	channel	city	四川	攀枝花市		攀枝花广播电视台	新�
 nrta-3323008-001	channel	city	四川	遂宁市		遂宁广播电视台	综合频道	general	0	
 nrta-3323014-001	channel	city	四川	广安市		广安广播电视台	综合频道	general	0	
 nrta-3323014-002	channel	city	四川	广安市		广安广播电视台	文旅乡村频道	general	0	
-nrta-3323004-001	channel	city	四川	广元市		广元广播电视台	综合频道	general	0	
+nrta-3323004-001	channel	city	四川	广元市		广元广播电视台	综合频道	general	0	广元新闻综合
 nrta-3323007-001	channel	city	四川	南充市		南充广播电视台	综合频道	general	0	
 nrta-3323009-001	channel	city	四川	宜宾市		宜宾广播电视台	新闻综合频道	general	0	
 nrta-3323009-002	channel	city	四川	宜宾市		宜宾广播电视台	科教文旅频道	general	0	
-nrta-3323022-001	channel	city	四川	资阳市		资阳广播电视台	综合频道	general	0	
-nrta-3323020-001	channel	city	四川	甘孜藏族自治州		甘孜藏族自治州广播电视台	综合频道	general	0	
+nrta-3323022-001	channel	city	四川	资阳市		资阳广播电视台	综合频道	general	0	资阳新闻综合
+nrta-3323020-001	channel	city	四川	甘孜藏族自治州		甘孜藏族自治州广播电视台	综合频道	general	0	甘孜州综合|甘孜综合
 nrta-3323018-001	channel	city	四川	凉山彝族自治州		凉山彝族自治州广播电视台	新闻综合频道	general	0	
 nrta-3323018-002	channel	city	四川	凉山彝族自治州		凉山彝族自治州广播电视台	彝语综合频道	general	0	
 nrta-3323013-001	channel	city	四川	雅安市		雅安广播电视台	新闻综合频道	general	0	
@@ -1403,45 +1403,78 @@ nrta-3406048	station	county	辽宁	葫芦岛市	连山区	葫芦岛市连山区�
 nrta-3406049	station	county	辽宁	营口市	鲅鱼圈区	营口市鲅鱼圈区广播电视台	营口市鲅鱼圈区广播电视台	county	0	
 nrta-3407001	station	county	吉林	长春市	农安县	农安县融媒体中心（农安县广播电视台）	农安县融媒体中心（农安县广播电视台）	county	0	
 nrta-3407002	station	county	吉林	延边朝鲜族自治州	汪清县	汪清县融媒体中心（汪清县广播电视台）	汪清县融媒体中心（汪清县广播电视台）	county	0	
+nrta-3407002-001	channel	county	吉林	延边朝鲜族自治州	汪清县	汪清县融媒体中心（汪清县广播电视台）	一套	jilin-schedule	0	
 nrta-3407003	station	county	吉林	延边朝鲜族自治州	图们市	图们市融媒体中心（图们市广播电视台）	图们市融媒体中心（图们市广播电视台）	county	0	
+nrta-3407003-001	channel	county	吉林	延边朝鲜族自治州	图们市	图们市融媒体中心（图们市广播电视台）	一套	jilin-schedule	0	
 nrta-3407004	station	county	吉林	白城市	洮南市	洮南市融媒体中心（洮南市广播电视台）	洮南市融媒体中心（洮南市广播电视台）	county	0	
+nrta-3407004-001	channel	county	吉林	白城市	洮南市	洮南市融媒体中心（洮南市广播电视台）	一套	jilin-schedule	0	
 nrta-3407005	station	county	吉林	白山市	靖宇县	靖宇县融媒体中心（靖宇县广播电视台）	靖宇县融媒体中心（靖宇县广播电视台）	county	0	
+nrta-3407005-001	channel	county	吉林	白山市	靖宇县	靖宇县融媒体中心（靖宇县广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407006	station	county	吉林	延边朝鲜族自治州	敦化市	敦化市融媒体中心（敦化市广播电视台）	敦化市融媒体中心（敦化市广播电视台）	county	0	
+nrta-3407006-001	channel	county	吉林	延边朝鲜族自治州	敦化市	敦化市融媒体中心（敦化市广播电视台）	新闻综合频道	jilin-schedule	0	
 nrta-3407007	station	county	吉林	延边朝鲜族自治州	珲春市	珲春市融媒体中心（珲春市广播电视台）	珲春市融媒体中心（珲春市广播电视台）	county	0	
+nrta-3407007-001	channel	county	吉林	延边朝鲜族自治州	珲春市	珲春市融媒体中心（珲春市广播电视台）	新闻综合频道	jilin-schedule	0	
 nrta-3407008	station	county	吉林	长春市	德惠市	德惠市融媒体中心（德惠市广播电视台）	德惠市融媒体中心（德惠市广播电视台）	county	0	
+nrta-3407008-001	channel	county	吉林	长春市	德惠市	德惠市融媒体中心（德惠市广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407009	station	county	吉林	延边朝鲜族自治州	和龙市	和龙市融媒体中心（和龙市广播电视台）	和龙市融媒体中心（和龙市广播电视台）	county	0	
+nrta-3407009-001	channel	county	吉林	延边朝鲜族自治州	和龙市	和龙市融媒体中心（和龙市广播电视台）	新闻综合频道	jilin-schedule	0	
 nrta-3407010	station	county	吉林	延边朝鲜族自治州	龙井市	龙井市融媒体中心（龙井市广播电视台）	龙井市融媒体中心（龙井市广播电视台）	county	0	
+nrta-3407010-001	channel	county	吉林	延边朝鲜族自治州	龙井市	龙井市融媒体中心（龙井市广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407011	station	county	吉林	延边朝鲜族自治州	延吉市	延吉市融媒体中心（延吉市广播电视台）	延吉市融媒体中心（延吉市广播电视台）	county	0	
+nrta-3407011-001	channel	county	吉林	延边朝鲜族自治州	延吉市	延吉市融媒体中心（延吉市广播电视台）	新闻综合频道	jilin-schedule	0	
 nrta-3407012	station	county	吉林	通化市	柳河县	柳河县融媒体中心（柳河县广播电视台）	柳河县融媒体中心（柳河县广播电视台）	county	0	
+nrta-3407012-001	channel	county	吉林	通化市	柳河县	柳河县融媒体中心（柳河县广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407013	station	county	吉林	四平市	伊通满族自治县	伊通满族自治县融媒体中心（伊通满族自治县广播电视台）	伊通满族自治县融媒体中心（伊通满族自治县广播电视台）	county	0	
+nrta-3407013-001	channel	county	吉林	四平市	伊通满族自治县	伊通满族自治县融媒体中心（伊通满族自治县广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407014	station	county	吉林	通化市	集安市	集安市融媒体中心（集安市广播电视台）	集安市融媒体中心（集安市广播电视台）	county	0	
+nrta-3407014-001	channel	county	吉林	通化市	集安市	集安市融媒体中心（集安市广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407015	station	county	吉林	吉林市	永吉县	永吉县融媒体中心（永吉县广播电视台）	永吉县融媒体中心（永吉县广播电视台）	county	0	
 nrta-3407016	station	county	吉林	吉林市	舒兰市	舒兰市融媒体中心（舒兰市广播电视台）	舒兰市融媒体中心（舒兰市广播电视台）	county	0	
 nrta-3407017	station	county	吉林	吉林市	蛟河市	蛟河市融媒体中心（蛟河市广播电视台）	蛟河市融媒体中心（蛟河市广播电视台）	county	0	
 nrta-3407018	station	county	吉林	长春市	九台区	长春市九台区融媒体中心（长春市九台区广播电视台）	长春市九台区融媒体中心（长春市九台区广播电视台）	county	0	
+nrta-3407018-001	channel	county	吉林	长春市	九台区	长春市九台区融媒体中心（长春市九台区广播电视台）	新闻综合频道	jilin-schedule	0	
 nrta-3407019	station	county	吉林	四平市	梨树县	梨树县融媒体中心（梨树县广播电视台）	梨树县融媒体中心（梨树县广播电视台）	county	0	
+nrta-3407019-001	channel	county	吉林	四平市	梨树县	梨树县融媒体中心（梨树县广播电视台）	新闻频道	jilin-schedule	0	
 nrta-3407020	station	county	吉林	长春市	公主岭市	公主岭市融媒体中心（公主岭市广播电视台）	公主岭市融媒体中心（公主岭市广播电视台）	county	0	
+nrta-3407020-001	channel	county	吉林	长春市	公主岭市	公主岭市融媒体中心（公主岭市广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407021	station	county	吉林	吉林市	磐石市	磐石市融媒体中心（磐石市广播电视台）	磐石市融媒体中心（磐石市广播电视台）	county	0	
+nrta-3407021-001	channel	county	吉林	吉林市	磐石市	磐石市融媒体中心（磐石市广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407022	station	county	吉林	通化市	梅河口市	梅河口市融媒体中心（梅河口市广播电视台）	梅河口市融媒体中心（梅河口市广播电视台）	county	0	
+nrta-3407022-001	channel	county	吉林	通化市	梅河口市	梅河口市融媒体中心（梅河口市广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407023	station	county	吉林	辽源市	东丰县	东丰县融媒体中心（东丰县广播电视台）	东丰县融媒体中心（东丰县广播电视台）	county	0	
 nrta-3407024	station	county	吉林	吉林市	桦甸市	桦甸市融媒体中心（桦甸市广播电视台）	桦甸市融媒体中心（桦甸市广播电视台）	county	0	
+nrta-3407024-001	channel	county	吉林	吉林市	桦甸市	桦甸市融媒体中心（桦甸市广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407025	station	county	吉林	长春市	榆树市	榆树市融媒体中心（榆树市广播电视台）	榆树市融媒体中心（榆树市广播电视台）	county	0	
+nrta-3407025-001	channel	county	吉林	长春市	榆树市	榆树市融媒体中心（榆树市广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407026	station	county	吉林	白山市	江源区	白山市江源区融媒体中心（白山市江源区广播电视台）	白山市江源区融媒体中心（白山市江源区广播电视台）	county	0	
+nrta-3407026-001	channel	county	吉林	白山市	江源区	白山市江源区融媒体中心（白山市江源区广播电视台）	一套	jilin-schedule	0	
 nrta-3407027	station	county	吉林	通化市	辉南县	辉南县融媒体中心（辉南县广播电视台）	辉南县融媒体中心（辉南县广播电视台）	county	0	
+nrta-3407027-001	channel	county	吉林	通化市	辉南县	辉南县融媒体中心（辉南县广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407028	station	county	吉林	白山市	长白朝鲜族自治县	长白朝鲜族自治县融媒体中心（长白朝鲜族自治县广播电视台）	长白朝鲜族自治县融媒体中心（长白朝鲜族自治县广播电视台）	county	0	
+nrta-3407028-001	channel	county	吉林	白山市	长白朝鲜族自治县	长白朝鲜族自治县融媒体中心（长白朝鲜族自治县广播电视台）	一频道	jilin-schedule	0	
+nrta-3407028-002	channel	county	吉林	白山市	长白朝鲜族自治县	长白朝鲜族自治县融媒体中心（长白朝鲜族自治县广播电视台）	二频道	jilin-schedule	0	
 nrta-3407029	station	county	吉林	松原市	长岭县	长岭县融媒体中心（长岭县广播电视台）	长岭县融媒体中心（长岭县广播电视台）	county	0	
+nrta-3407029-001	channel	county	吉林	松原市	长岭县	长岭县融媒体中心（长岭县广播电视台）	新闻综合频道	jilin-schedule	0	
 nrta-3407030	station	county	吉林	白城市	大安市	大安市融媒体中心（大安市广播电视台）	大安市融媒体中心（大安市广播电视台）	county	0	
+nrta-3407030-001	channel	county	吉林	白城市	大安市	大安市融媒体中心（大安市广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407031	station	county	吉林	松原市	乾安县	乾安县融媒体中心（乾安县广播电视台）	乾安县融媒体中心（乾安县广播电视台）	county	0	
+nrta-3407031-001	channel	county	吉林	松原市	乾安县	乾安县融媒体中心（乾安县广播电视台）	新闻综合频道	jilin-schedule	0	
 nrta-3407032	station	county	吉林	松原市	前郭尔罗斯蒙古族自治县	前郭尔罗斯蒙古族自治县融媒体中心（前郭尔罗斯蒙古族自治县广播电视台）	前郭尔罗斯蒙古族自治县融媒体中心（前郭尔罗斯蒙古族自治县广播电视台）	county	0	
 nrta-3407033	station	county	吉林	白山市	抚松县	抚松县融媒体中心（抚松县广播电视台）	抚松县融媒体中心（抚松县广播电视台）	county	0	
+nrta-3407033-001	channel	county	吉林	白山市	抚松县	抚松县融媒体中心（抚松县广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407034	station	county	吉林	通化市	通化县	通化县融媒体中心（通化县广播电视台）	通化县融媒体中心（通化县广播电视台）	county	0	
 nrta-3407035	station	county	吉林	白城市	通榆县	通榆县融媒体中心（通榆县广播电视台）	通榆县融媒体中心（通榆县广播电视台）	county	0	
+nrta-3407035-001	channel	county	吉林	白城市	通榆县	通榆县融媒体中心（通榆县广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407036	station	county	吉林	四平市	双辽市	双辽市融媒体中心（双辽市广播电视台）	双辽市融媒体中心（双辽市广播电视台）	county	0	
+nrta-3407036-001	channel	county	吉林	四平市	双辽市	双辽市融媒体中心（双辽市广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407037	station	county	吉林	白山市	临江市	临江市融媒体中心（临江市广播电视台）	临江市融媒体中心（临江市广播电视台）	county	0	
 nrta-3407038	station	county	吉林	辽源市	东辽县	东辽县融媒体中心（东辽县广播电视台）	东辽县融媒体中心（东辽县广播电视台）	county	0	
 nrta-3407039	station	county	吉林	松原市	扶余市	扶余市融媒体中心（扶余市广播电视台）	扶余市融媒体中心（扶余市广播电视台）	county	0	
+nrta-3407039-001	channel	county	吉林	松原市	扶余市	扶余市融媒体中心（扶余市广播电视台）	新闻综合频道	jilin-schedule	0	
 nrta-3407040	station	county	吉林	白城市	镇赉县	镇赉县融媒体中心（镇赉县广播电视台）	镇赉县融媒体中心（镇赉县广播电视台）	county	0	
+nrta-3407040-001	channel	county	吉林	白城市	镇赉县	镇赉县融媒体中心（镇赉县广播电视台）	综合频道	jilin-schedule	0	
 nrta-3407041	station	county	吉林	延边朝鲜族自治州	安图县	安图县融媒体中心（安图县广播电视台）	安图县融媒体中心（安图县广播电视台）	county	0	
+nrta-3407041-001	channel	county	吉林	延边朝鲜族自治州	安图县	安图县融媒体中心（安图县广播电视台）	综合频道	jilin-schedule	0	
 nrta-3408001	station	county	黑龙江	齐齐哈尔市	依安县	依安县融媒体中心（依安县广播电视台）	依安县融媒体中心（依安县广播电视台）	county	0	
 nrta-3408002	station	county	黑龙江	牡丹江市	宁安市	宁安市融媒体中心（宁安市广播电视台）	宁安市融媒体中心（宁安市广播电视台）	county	0	
 nrta-3408003	station	county	黑龙江	黑河市	嫩江市	嫩江市融媒体中心（嫩江市广播电视台）	嫩江市融媒体中心（嫩江市广播电视台）	county	0	
@@ -1799,6 +1832,7 @@ nrta-3413029	station	county	福建	三明市	宁化县	宁化县融媒体中心�
 nrta-3413030	station	county	福建	三明市	永安市	永安市融媒体中心（永安市广播电视台）	永安市融媒体中心（永安市广播电视台）	county	0	
 nrta-3413031	station	county	福建	漳州市	龙海区	漳州市龙海区融媒体中心（漳州市龙海区广播电视台）	漳州市龙海区融媒体中心（漳州市龙海区广播电视台）	county	0	
 nrta-3413032	station	county	福建	福州市	闽侯县	闽侯县融媒体中心（闽侯县广播电视台）	闽侯县融媒体中心（闽侯县广播电视台）	county	0	
+nrta-3413032-001	channel	county	福建	福州市	闽侯县	闽侯县融媒体中心（闽侯县广播电视台）	综合频道	minhou	0	
 nrta-3413033	station	county	福建	福州市	闽清县	闽清县融媒体中心（闽清县广播电视台）	闽清县融媒体中心（闽清县广播电视台）	county	0	
 nrta-3413034	station	county	福建	泉州市	永春县	永春县融媒体中心（永春县广播电视台）	永春县融媒体中心（永春县广播电视台）	county	0	
 nrta-3413034-001	channel	county	福建	泉州市	永春县	永春县融媒体中心（永春县广播电视台）	综合频道	quanzhou	0	
@@ -2324,6 +2358,7 @@ nrta-3418028	station	county	湖南	永州市	新田县	新田县融媒体中心�
 nrta-3418033	station	county	湖南	怀化市	辰溪县	辰溪县融媒体中心	辰溪县融媒体中心	county	0	
 nrta-3418074	station	county	湖南	岳阳市	岳阳县	岳阳县融媒体中心	岳阳县融媒体中心	county	0	
 nrta-3418082	station	county	湖南	怀化市	沅陵县	沅陵县融媒体中心（沅陵县广播电视台）	沅陵县融媒体中心（沅陵县广播电视台）	county	0	
+nrta-3418082-001	channel	county	湖南	怀化市	沅陵县	沅陵县融媒体中心（沅陵县广播电视台）	综合频道	yuanling	0	
 nrta-3418083	station	county	湖南	怀化市	新晃侗族自治县	新晃侗族自治县融媒体中心（新晃侗族自治县广播电视台）	新晃侗族自治县融媒体中心（新晃侗族自治县广播电视台）	county	0	
 nrta-3418084	station	county	湖南	怀化市	麻阳苗族自治县	麻阳苗族自治县融媒体中心（麻阳苗族自治县广播电视台）	麻阳苗族自治县融媒体中心（麻阳苗族自治县广播电视台）	county	0	
 nrta-3418085	station	county	湖南	怀化市	中方县	中方县融媒体中心	中方县融媒体中心	county	0	
@@ -2357,6 +2392,7 @@ nrta-3419013	station	county	广东	汕头市	潮阳区	汕头市潮阳区广播�
 nrta-3419015	station	county	广东	广州市	增城区	广州市增城区广播电视台	广州市增城区广播电视台	county	0	
 nrta-3419016	station	county	广东	广州市	从化区	广州市从化区广播电视台	广州市从化区广播电视台	county	0	
 nrta-3419017	station	county	广东	广州市	番禺区	广州市番禺区广播电视台	广州市番禺区广播电视台	county	0	
+nrta-3419017-001	channel	county	广东	广州市	番禺区	广州市番禺区广播电视台	综合频道	panyu	0	
 nrta-3419025	station	county	广东	清远市	连山壮族瑶族自治县	连山壮族瑶族自治县融媒体中心	连山壮族瑶族自治县融媒体中心	county	0	
 nrta-3419026	station	county	广东	清远市	连州市	连州市融媒体中心	连州市融媒体中心	county	0	
 nrta-3419027	station	county	广东	清远市	阳山县	阳山县广播电视台	阳山县广播电视台	county	0	
@@ -3169,18 +3205,24 @@ nrta-3032011	station	county	兵团	新疆生产建设兵团	第十三师	新疆�
 nrta-3032012	station	county	兵团	新疆生产建设兵团	第十四师	新疆生产建设兵团第十四师融媒体中心	新疆生产建设兵团第十四师融媒体中心	county	0	
 nrta-3032013	station	county	兵团	新疆生产建设兵团	第三师	新疆生产建设兵团第三师融媒体中心	新疆生产建设兵团第三师融媒体中心	county	0	
 nrta-3431001	station	county	新疆	塔城地区	额敏县	额敏县融媒体中心	额敏县融媒体中心	county	0	
+nrta-3431001-001	channel	county	新疆	塔城地区	额敏县	额敏县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431002	station	county	新疆	昌吉回族自治州	木垒哈萨克自治县	木垒哈萨克自治县融媒体中心	木垒哈萨克自治县融媒体中心	county	0	
 nrta-3431003	station	county	新疆	昌吉回族自治州	玛纳斯县	玛纳斯县融媒体中心	玛纳斯县融媒体中心	county	0	
 nrta-3431004	station	county	新疆	昌吉回族自治州	呼图壁县	呼图壁县融媒体中心	呼图壁县融媒体中心	county	0	
 nrta-3431005	station	county	新疆	伊犁哈萨克自治州	伊宁市	伊宁市融媒体中心	伊宁市融媒体中心	county	0	
 nrta-3431006	station	county	新疆	和田地区	洛浦县	洛浦县融媒体中心	洛浦县融媒体中心	county	0	
+nrta-3431006-001	channel	county	新疆	和田地区	洛浦县	洛浦县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431007	station	county	新疆	伊犁哈萨克自治州	察布查尔锡伯自治县	察布查尔锡伯自治县融媒体中心	察布查尔锡伯自治县融媒体中心	county	0	
+nrta-3431007-001	channel	county	新疆	伊犁哈萨克自治州	察布查尔锡伯自治县	察布查尔锡伯自治县融媒体中心	综合频道	xj-d98d1a37	0	
 nrta-3431008	station	county	新疆	吐鲁番市	托克逊县	托克逊县融媒体中心	托克逊县融媒体中心	county	0	
+nrta-3431008-001	channel	county	新疆	吐鲁番市	托克逊县	托克逊县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431009	station	county	新疆	喀什地区	喀什市	喀什市融媒体中心	喀什市融媒体中心	county	0	
 nrta-3431010	station	county	新疆	巴音郭楞蒙古自治州	库尔勒市	库尔勒市融媒体中心	库尔勒市融媒体中心	county	0	
 nrta-3431011	station	county	新疆	克孜勒苏柯尔克孜自治州	阿图什市	阿图什市融媒体中心	阿图什市融媒体中心	county	0	
+nrta-3431011-001	channel	county	新疆	克孜勒苏柯尔克孜自治州	阿图什市	阿图什市融媒体中心	综合频道	xj-308e2130	0	
 nrta-3431012	station	county	新疆	阿勒泰地区	富蕴县	富蕴县融媒体中心	富蕴县融媒体中心	county	0	
 nrta-3431013	station	county	新疆	吐鲁番市	鄯善县	鄯善县融媒体中心	鄯善县融媒体中心	county	0	
+nrta-3431013-001	channel	county	新疆	吐鲁番市	鄯善县	鄯善县融媒体中心	综合频道	xj-d98d1a37	0	
 nrta-3431015	station	county	新疆	伊犁哈萨克自治州	奎屯市	奎屯市融媒体中心	奎屯市融媒体中心	county	0	
 nrta-3431016	station	county	新疆	昌吉回族自治州	吉木萨尔县	吉木萨尔县融媒体中心	吉木萨尔县融媒体中心	county	0	
 nrta-3431017	station	county	新疆	塔城地区	乌苏市	乌苏市融媒体中心	乌苏市融媒体中心	county	0	
@@ -3188,28 +3230,41 @@ nrta-3431018	station	county	新疆	塔城地区	沙湾市	沙湾市融媒体中�
 nrta-3431019	station	county	新疆	伊犁哈萨克自治州	新源县	新源县融媒体中心	新源县融媒体中心	county	0	
 nrta-3431020	station	county	新疆	阿克苏地区	库车市	库车市融媒体中心	库车市融媒体中心	county	0	
 nrta-3431021	station	county	新疆	昌吉回族自治州	阜康市	阜康市融媒体中心	阜康市融媒体中心	county	0	
+nrta-3431021-001	channel	county	新疆	昌吉回族自治州	阜康市	阜康市融媒体中心	综合频道	xj-308e2130	0	
 nrta-3431022	station	county	新疆	乌鲁木齐市	米东区	乌鲁木齐市米东区融媒体中心	乌鲁木齐市米东区融媒体中心	county	0	
 nrta-3431023	station	county	新疆	喀什地区	莎车县	莎车县融媒体中心	莎车县融媒体中心	county	0	
+nrta-3431023-001	channel	county	新疆	喀什地区	莎车县	莎车县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431024	station	county	新疆	昌吉回族自治州	奇台县	奇台县融媒体中心	奇台县融媒体中心	county	0	
 nrta-3431029	station	county	新疆	和田地区	和田县	和田县融媒体中心	和田县融媒体中心	county	0	
+nrta-3431029-001	channel	county	新疆	和田地区	和田县	和田县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431030	station	county	新疆	塔城地区	托里县	托里县融媒体中心	托里县融媒体中心	county	0	
 nrta-3431031	station	county	新疆	塔城地区	和布克赛尔蒙古自治县	和布克赛尔蒙古自治县融媒体中心	和布克赛尔蒙古自治县融媒体中心	county	0	
 nrta-3431032	station	county	新疆	和田地区	策勒县	策勒县融媒体中心	策勒县融媒体中心	county	0	
+nrta-3431032-001	channel	county	新疆	和田地区	策勒县	策勒县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431033	station	county	新疆	喀什地区	叶城县	叶城县融媒体中心	叶城县融媒体中心	county	0	
+nrta-3431033-001	channel	county	新疆	喀什地区	叶城县	叶城县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431034	station	county	新疆	阿勒泰地区	青河县	青河县融媒体中心	青河县融媒体中心	county	0	
 nrta-3431035	station	county	新疆	和田地区	皮山县	皮山县融媒体中心	皮山县融媒体中心	county	0	
+nrta-3431035-001	channel	county	新疆	和田地区	皮山县	皮山县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431036	station	county	新疆	和田地区	民丰县	民丰县融媒体中心	民丰县融媒体中心	county	0	
 nrta-3431037	station	county	新疆	和田地区	于田县	于田县融媒体中心	于田县融媒体中心	county	0	
+nrta-3431037-001	channel	county	新疆	和田地区	于田县	于田县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431038	station	county	新疆	和田地区	墨玉县	墨玉县融媒体中心	墨玉县融媒体中心	county	0	
+nrta-3431038-001	channel	county	新疆	和田地区	墨玉县	墨玉县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431039	station	county	新疆	和田地区	和田市	和田市融媒体中心	和田市融媒体中心	county	0	
 nrta-3431040	station	county	新疆	喀什地区	泽普县	泽普县融媒体中心	泽普县融媒体中心	county	0	
+nrta-3431040-001	channel	county	新疆	喀什地区	泽普县	泽普县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431041	station	county	新疆	喀什地区	伽师县	伽师县融媒体中心	伽师县融媒体中心	county	0	
+nrta-3431041-001	channel	county	新疆	喀什地区	伽师县	伽师县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431042	station	county	新疆	喀什地区	麦盖提县	麦盖提县融媒体中心	麦盖提县融媒体中心	county	0	
+nrta-3431042-001	channel	county	新疆	喀什地区	麦盖提县	麦盖提县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431043	station	county	新疆	塔城地区	裕民县	裕民县融媒体中心	裕民县融媒体中心	county	0	
 nrta-3431044	station	county	新疆	伊犁哈萨克自治州	特克斯县	特克斯县融媒体中心	特克斯县融媒体中心	county	0	
+nrta-3431044-001	channel	county	新疆	伊犁哈萨克自治州	特克斯县	特克斯县融媒体中心	综合频道	xj-308e2130	0	
 nrta-3431045	station	county	新疆	阿勒泰地区	哈巴河县	哈巴河县融媒体中心	哈巴河县融媒体中心	county	0	
 nrta-3431046	station	county	新疆	喀什地区	疏附县	疏附县融媒体中心	疏附县融媒体中心	county	0	
 nrta-3431047	station	county	新疆	喀什地区	岳普湖县	岳普湖县融媒体中心	岳普湖县融媒体中心	county	0	
+nrta-3431047-001	channel	county	新疆	喀什地区	岳普湖县	岳普湖县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431048	station	county	新疆	巴音郭楞蒙古自治州	轮台县	轮台县融媒体中心	轮台县融媒体中心	county	0	
 nrta-3431049	station	county	新疆	阿克苏地区	拜城县	拜城县融媒体中心	拜城县融媒体中心	county	0	
 nrta-3431050	station	county	新疆	阿勒泰地区	吉木乃县	吉木乃县融媒体中心	吉木乃县融媒体中心	county	0	
@@ -3217,16 +3272,21 @@ nrta-3431051	station	county	新疆	阿克苏地区	温宿县	温宿县融媒体�
 nrta-3431052	station	county	新疆	阿克苏地区	新和县	新和县融媒体中心	新和县融媒体中心	county	0	
 nrta-3431053	station	county	新疆	伊犁哈萨克自治州	霍城县	霍城县融媒体中心	霍城县融媒体中心	county	0	
 nrta-3431054	station	county	新疆	巴音郭楞蒙古自治州	和硕县	和硕县融媒体中心	和硕县融媒体中心	county	0	
+nrta-3431054-001	channel	county	新疆	巴音郭楞蒙古自治州	和硕县	和硕县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431055	station	county	新疆	巴音郭楞蒙古自治州	焉耆回族自治县	焉耆回族自治县融媒体中心	焉耆回族自治县融媒体中心	county	0	
+nrta-3431055-001	channel	county	新疆	巴音郭楞蒙古自治州	焉耆回族自治县	焉耆回族自治县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431056	station	county	新疆	巴音郭楞蒙古自治州	且末县	且末县融媒体中心	且末县融媒体中心	county	0	
 nrta-3431057	station	county	新疆	巴音郭楞蒙古自治州	尉犁县	尉犁县融媒体中心	尉犁县融媒体中心	county	0	
+nrta-3431057-001	channel	county	新疆	巴音郭楞蒙古自治州	尉犁县	尉犁县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431058	station	county	新疆	哈密市	巴里坤哈萨克自治县	巴里坤哈萨克自治县融媒体中心	巴里坤哈萨克自治县融媒体中心	county	0	
 nrta-3431059	station	county	新疆	博尔塔拉蒙古自治州	精河县	精河县融媒体中心	精河县融媒体中心	county	0	
 nrta-3431060	station	county	新疆	博尔塔拉蒙古自治州	温泉县	温泉县融媒体中心	温泉县融媒体中心	county	0	
+nrta-3431060-001	channel	county	新疆	博尔塔拉蒙古自治州	温泉县	温泉县融媒体中心	综合频道	xj-d98d1a37	0	
 nrta-3431061	station	county	新疆	哈密市	伊吾县	伊吾县融媒体中心	伊吾县融媒体中心	county	0	
 nrta-3431062	station	county	新疆	巴音郭楞蒙古自治州	若羌县	若羌县融媒体中心	若羌县融媒体中心	county	0	
 nrta-3431063	station	county	新疆	巴音郭楞蒙古自治州	博湖县	博湖县融媒体中心	博湖县融媒体中心	county	0	
 nrta-3431064	station	county	新疆	巴音郭楞蒙古自治州	和静县	和静县融媒体中心	和静县融媒体中心	county	0	
+nrta-3431064-001	channel	county	新疆	巴音郭楞蒙古自治州	和静县	和静县融媒体中心	综合频道	xj-07d7b81b	0	
 nrta-3431065	station	county	新疆	喀什地区	英吉沙县	英吉沙县融媒体中心	英吉沙县融媒体中心	county	0	
 nrta-3431066	station	county	新疆	喀什地区	巴楚县	巴楚县融媒体中心	巴楚县融媒体中心	county	0	
 nrta-3431067	station	county	新疆	喀什地区	塔什库尔干塔吉克自治县	塔什库尔干县融媒体中心	塔什库尔干县融媒体中心	county	0	
@@ -3235,6 +3295,7 @@ nrta-3431069	station	county	新疆	伊犁哈萨克自治州	巩留县	巩留县�
 nrta-3431070	station	county	新疆	伊犁哈萨克自治州	伊宁县	伊宁县融媒体中心	伊宁县融媒体中心	county	0	
 nrta-3431071	station	county	新疆	伊犁哈萨克自治州	尼勒克县	尼勒克县融媒体中心	尼勒克县融媒体中心	county	0	
 nrta-3431072	station	county	新疆	伊犁哈萨克自治州	昭苏县	昭苏县融媒体中心	昭苏县融媒体中心	county	0	
+nrta-3431072-001	channel	county	新疆	伊犁哈萨克自治州	昭苏县	昭苏县融媒体中心	综合频道	xj-308e2130	0	
 nrta-3431073	station	county	新疆	阿克苏地区	阿克苏市	阿克苏市融媒体中心	阿克苏市融媒体中心	county	0	
 nrta-3431074	station	county	新疆	阿克苏地区	柯坪县	柯坪县融媒体中心	柯坪县融媒体中心	county	0	
 nrta-3431075	station	county	新疆	阿克苏地区	乌什县	乌什县融媒体中心	乌什县融媒体中心	county	0	
@@ -3249,6 +3310,7 @@ nrta-3431083	station	county	新疆	克孜勒苏柯尔克孜自治州	乌恰县	�
 nrta-3431084	station	county	新疆	博尔塔拉蒙古自治州	博乐市	博乐市融媒体中心	博乐市融媒体中心	county	0	
 nrta-3431085	station	county	新疆	昌吉回族自治州	昌吉市	昌吉市融媒体中心	昌吉市融媒体中心	county	0	
 nrta-3431086	station	county	新疆	塔城地区	塔城市	塔城市融媒体中心	塔城市融媒体中心	county	0	
+nrta-3431086-001	channel	county	新疆	塔城地区	塔城市	塔城市融媒体中心	综合频道	xj-d98d1a37	0	
 nrta-3431087	station	county	新疆	吐鲁番市	高昌区	吐鲁番市高昌区融媒体中心	吐鲁番市高昌区融媒体中心	county	0	
 nrta-3431088	station	county	新疆	哈密市	伊州区	哈密市伊州区融媒体中心	哈密市伊州区融媒体中心	county	0	
 nrta-3431089	station	county	新疆	博尔塔拉蒙古自治州	阿拉山口市	阿拉山口市融媒体中心	阿拉山口市融媒体中心	county	0	

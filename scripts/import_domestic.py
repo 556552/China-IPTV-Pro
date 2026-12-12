@@ -121,9 +121,16 @@ def make_catalog(sources, rules, directory):
     for province, station, licence in sheet(source_bytes(sources["county"], directory))[1:]:
         key = str(int(licence))
         add("nrta-" + key, "station", "county", province, station.strip(), station.strip(), "county")
-        for i, channel in enumerate(local.get(key, []), 1):
+        programmes = local.pop(key, [])
+        if len({r["name"] for r in programmes}) != len(programmes):
+            raise ValueError(f"{station} 的县级频道名称重复")
+        for i, channel in enumerate(programmes, 1):
+            if channel["source"] not in sources:
+                raise ValueError(f"{station} 的频道缺少来源记录")
             add(f"nrta-{key}-{i:03}", "channel", "county", province, station.strip(), channel["name"], channel["source"])
 
+    if local:
+        raise ValueError(f"县级频道表含未知许可证 {', '.join(local)}")
     for source in ("pay", "mobile"):
         for row in sheet(source_bytes(sources[source], directory))[2:]:
             alias = ""

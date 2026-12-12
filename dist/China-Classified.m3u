@@ -67,6 +67,8 @@ http://198.204.228.26/live/gxgj.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="中国国际 · 省级 · 广西",广西国际 [60 秒解码]
 http://192.151.150.154/live/gxgj.m3u8
+#EXTINF:-1 group-title="县级 · 吉林 · 吉林市 · 桦甸市" tvg-id="" tvg-name="桦甸",桦甸 [60 秒专项复检]
+http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="磐石" tvg-logo="https://tb.zbds.top/logo/磐石.png" group-title="县级 · 吉林 · 吉林市 · 磐石市",磐石 [300 秒解码]
 http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="舒兰新闻" tvg-logo="https://tb.zbds.top/logo/舒兰新闻.png" group-title="县级 · 吉林 · 吉林市 · 舒兰市",舒兰新闻 [60 秒解码]
@@ -77,12 +79,18 @@ http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
 http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="龙井" tvg-logo="https://tb.zbds.top/logo/龙井.png" group-title="县级 · 吉林 · 延边朝鲜族自治州 · 龙井市",龙井 [60 秒解码]
 http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild
+#EXTINF:-1 group-title="县级 · 吉林 · 辽源市 · 东丰县" tvg-id="" tvg-name="东丰",东丰 [60 秒专项复检]
+http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="辉南新闻" tvg-logo="https://tb.zbds.top/logo/辉南新闻.png" group-title="县级 · 吉林 · 通化市 · 辉南县",辉南新闻 [60 秒解码]
 http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="辉南新闻综合" tvg-logo="https://livecdn.zbds.org/logo/辉南新闻综合.png" group-title="县级 · 吉林 · 通化市 · 辉南县",辉南新闻综合 [300 秒解码]
 http://stream5.jlntv.cn/hn/sd/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="集安综合" tvg-logo="" group-title="县级 · 吉林 · 通化市 · 集安市",集安综合 [60 秒解码]
 https://stream2.jlntv.cn/ja/sd/live.m3u8
+#EXTINF:-1 group-title="县级 · 吉林 · 长春市 · 农安县" tvg-id="" tvg-name="农安新闻综合",农安新闻综合 [60 秒专项复检]
+https://stream2.jlntv.cn/naxw/sd/live.m3u8
+#EXTINF:-1 group-title="县级 · 吉林 · 长春市 · 德惠市" tvg-id="" tvg-name="德惠综合",德惠综合 [60 秒专项复检]
+http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="井研综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/井研综合.png" group-title="县级 · 四川 · 乐山市 · 井研县",井研综合 [300 秒解码]
 https://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="井研综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/井研综合.png" group-title="县级 · 四川 · 乐山市 · 井研县",井研综合 [300 秒解码]
@@ -101,10 +109,24 @@ http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd
 https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="津南一套" tvg-logo="https://livecdn.zbds.org/logo/津南一套.png" group-title="县级 · 天津 · 天津市 · 津南区",津南一套 [300 秒解码]
 http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
+#EXTINF:-1 group-title="县级 · 安徽 · 黄山市 · 祁门县" tvg-id="" tvg-name="祁门综合",祁门综合 [60 秒专项复检]
+https://zbbf2.ahbztv.com/live/416.m3u8?zanhd
+#EXTINF:-1 group-title="县级 · 安徽 · 黄山市 · 祁门县" tvg-id="" tvg-name="祁门综合",祁门综合 [60 秒专项复检]
+http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
+#EXTINF:-1 group-title="县级 · 山东 · 东营市 · 东营区" tvg-id="" tvg-name="东营区新闻综合",东营区新闻综合 [60 秒专项复检]
+https://iptv-search.com/live/fav/ZzhhDxkQqrwqzhdSaaaIGZGvMSdklcgD/937a0a43
 #EXTINF:-1 tvg-id="" tvg-name="沂南红色影视" tvg-logo="" group-title="县级 · 山东 · 临沂市 · 沂南县",沂南红色影视 [300 秒解码]
 https://iptv-search.com/live/fav/ZzhhDxkQqrwqzhdSaaaIGZGvMSdklcgD/b42366d3
+#EXTINF:-1 group-title="县级 · 山东 · 德州市 · 乐陵市" tvg-id="" tvg-name="乐陵新闻综合",乐陵新闻综合 [60 秒专项复检]
+https://iptv-search.com/live/fav/ZzhhDxkQqrwqzhdSaaaIGZGvMSdklcgD/d3805748
 #EXTINF:-1 tvg-id="" tvg-name="武城综艺影视" tvg-logo="" group-title="县级 · 山东 · 德州市 · 武城县",武城综艺影视 [300 秒解码]
 https://iptv-search.com/live/fav/ZzhhDxkQqrwqzhdSaaaIGZGvMSdklcgD/473aaf5a
+#EXTINF:-1 group-title="县级 · 山东 · 济宁市 · 任城区" tvg-id="" tvg-name="任城新闻综合",任城新闻综合 [60 秒专项复检]
+https://iptv-search.com/live/fav/ZzhhDxkQqrwqzhdSaaaIGZGvMSdklcgD/a48be74d
+#EXTINF:-1 group-title="县级 · 山东 · 菏泽市 · 东明县" tvg-id="" tvg-name="东明新闻综合",东明新闻综合 [60 秒专项复检]
+https://iptv-search.com/live/fav/ZzhhDxkQqrwqzhdSaaaIGZGvMSdklcgD/45563e07
+#EXTINF:-1 group-title="县级 · 河北 · 承德市 · 兴隆县" tvg-id="" tvg-name="兴隆综合",兴隆综合 [60 秒专项复检]
+https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="滦平新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/滦平新闻.png" group-title="县级 · 河北 · 承德市 · 滦平县",滦平新闻 [300 秒解码]
 http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="滦平新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/滦平新闻.png" group-title="县级 · 河北 · 承德市 · 滦平县",滦平新闻 [300 秒解码]
@@ -117,6 +139,8 @@ http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
 http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
 #EXTINF:-1 tvg-id="" tvg-name="象山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" group-title="县级 · 浙江 · 宁波市 · 象山县",象山综合 [300 秒解码]
 https://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 group-title="县级 · 浙江 · 绍兴市 · 柯桥区" tvg-name="柯桥新闻" tvg-id="",柯桥新闻 [60 秒专项复检]
+https://play-a2.quklive.com/live/1640945211435051.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="嵊泗综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/嵊泗综合.png" group-title="县级 · 浙江 · 舟山市 · 嵊泗县",嵊泗综合 [60 秒解码]
 https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="县级 · 海南 · 省直辖 · 东方市",东方卫视 [300 秒解码]
@@ -413,8 +437,12 @@ https://stream2.jlntv.cn/sptv/sd/live.m3u8
 https://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-name="Baicheng TV" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="市级 · 吉林 · 白城市",Baicheng TV [300 秒解码]
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 group-title="市级 · 吉林 · 白山市" tvg-id="" tvg-name="白山新闻综合",白山新闻综合 [60 秒专项复检]
+https://stream2.jlntv.cn/baishan1/sd/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广安公共" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广安公共.png" group-title="市级 · 四川 · 广安市",广安公共 [60 秒解码]
 http://live1.gatv.com.cn:85/live/GGPD.m3u8
+#EXTINF:-1 group-title="市级 · 四川 · 泸州市" tvg-name="泸州新闻综合" tvg-id="",泸州新闻综合 [60 秒专项复检]
+https://m3u8channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="亳州农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/亳州农村.png" group-title="市级 · 安徽 · 亳州市",亳州农村 [300 秒解码]
 http://zbbf2.ahbztv.com/live/418.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="亳州农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/亳州农村.png" group-title="市级 · 安徽 · 亳州市",亳州农村 [300 秒解码]
@@ -427,6 +455,8 @@ http://107.150.60.122/live/szwshd.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="市级 · 广东 · 深圳市",深圳卫视 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
+#EXTINF:-1 group-title="市级 · 江苏 · 苏州市" tvg-id="" tvg-name="苏州生活资讯",苏州生活资讯 [60 秒专项复检]
+https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="邢台生活" tvg-logo="https://tb.zbds.top/logo/邢台生活.png" group-title="市级 · 河北 · 邢台市",邢台生活 [300 秒解码]
 https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="邢台综合" tvg-logo="https://tb.zbds.top/logo/邢台综合.png" group-title="市级 · 河北 · 邢台市",邢台综合 [300 秒解码]
@@ -439,6 +469,8 @@ https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
 https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="邯郸科技教育" tvg-logo="https://tb.zbds.top/logo/邯郸科技教育.png" group-title="市级 · 河北 · 邯郸市",邯郸科技教育 [300 秒解码]
 https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="市级 · 河南 · 三门峡市" tvg-id="" tvg-name="三门峡新闻综合",三门峡新闻综合 [60 秒专项复检]
+https://iptv-search.com/live/fav/ZzhhDxkQqrwqzhdSaaaIGZGvMSdklcgD/23eaf427
 #EXTINF:-1 tvg-id="" tvg-name="嘉兴新闻综合" tvg-logo="https://livecdn.zbds.org/logo/嘉兴新闻综合.png" group-title="市级 · 浙江 · 嘉兴市",嘉兴新闻综合 [60 秒解码]
 http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="杭州综合" tvg-logo="" group-title="市级 · 浙江 · 杭州市",杭州综合 [60 秒解码]
@@ -453,6 +485,8 @@ http://198.204.228.26/live/ssws.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" tvg-name="Lanzhou Comprehensive News Channel" tvg-logo="https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662" group-title="市级 · 甘肃 · 兰州市",Lanzhou Comprehensive News Channel [60 秒解码]
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 group-title="市级 · 甘肃 · 嘉峪关市" tvg-id="" tvg-name="嘉峪关综合",嘉峪关综合 [60 秒专项复检]
+https://play.kankanlive.com/live/1720583434627241.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="白银综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/白银综合.png" group-title="市级 · 甘肃 · 白银市",白银综合 [60 秒解码]
 http://play.kankanlive.com/live/1720408089419110.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="市级 · 福建 · 厦门市",厦门卫视 [300 秒解码]

@@ -118,6 +118,15 @@ def extra_candidates(existing):
                              logo="", flags="", extra=[], height=0,
                              awaiting_decode=True, group=group))
             known.add(url)
+    # Retest locally discovered public routes in the same shards as upstream candidates.
+    supplement = pathlib.Path("data/local-candidates.m3u")
+    for source_path in (supplement, root / "Local-Recheck.m3u"):
+        if not source_path.exists():
+            continue
+        for e in parse(source_path.read_text(encoding="utf-8"), "cn"):
+            if e["url"] not in known and public_stream(e["url"]):
+                rows.append(dict(e, height=0, awaiting_decode=True))
+                known.add(e["url"])
     return rows, counts
 def write(name,es,cap=0):
     if not es:raise ValueError("Refusing to publish empty playlist "+name)

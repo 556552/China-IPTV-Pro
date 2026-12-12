@@ -1,0 +1,157 @@
+#EXTM3U
+# 发现来源 https://www.yunbo.net/livestream.html 与 https://github.com/dxawi/0/blob/main/tvlive.txt
+#EXTINF:-1 tvg-name="苏州4K",苏州4K
+https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
+#EXTINF:-1 tvg-name="郑州教育电视台",郑州教育电视台
+https://livezzutv.chinamcache.com/live/zb02.m3u8
+#EXTINF:-1 tvg-name="洛阳新闻",洛阳新闻
+https://live.lytv.com.cn/live/LYTV1.m3u8
+#EXTINF:-1 tvg-name="洛阳科教频道",洛阳科教频道
+https://live.lytv.com.cn/live/LYTV2.m3u8
+#EXTINF:-1 tvg-name="洛阳文旅频道",洛阳文旅频道
+https://live.lytv.com.cn/live/LYTV3.m3u8
+#EXTINF:-1 tvg-name="南京文旅纪录",南京文旅纪录
+https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
+#EXTINF:-1 tvg-name="南京十八生活频道",南京十八生活频道
+https://nklive.nbs.cn/hls/1173a815-bfdb-4c3c-9f73-89ec37ae7716/index.m3u8
+#EXTINF:-1 tvg-name="苏州吴江新闻综合",苏州吴江新闻综合
+https://ctlive2.wjdaily.com/wjtv/ch1.m3u8
+#EXTINF:-1 tvg-name="苏州电影娱乐信息",苏州电影娱乐信息
+https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+#EXTINF:-1 tvg-name="扬州新闻",扬州新闻
+https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
+#EXTINF:-1 tvg-name="扬州民生",扬州民生
+https://yztv-wshls.yzbtv.cn/live/8bd.m3u8
+#EXTINF:-1 tvg-name="江都频道",江都频道
+https://yztv-wshls.yzbtv.cn/live/8c1.m3u8
+#EXTINF:-1 tvg-name="邗江频道",邗江频道
+https://yztv-wshls.yzbtv.cn/live/8c3.m3u8
+#EXTINF:-1 tvg-name="镇江教育民生",镇江教育民生
+http://cm-wshls.homecdn.com/live/2aa16.m3u8
+#EXTINF:-1 tvg-name="泰州2套",泰州2套
+https://stream1.mytaizhou.net/jjshnew/playlist.m3u8
+#EXTINF:-1 tvg-name="泰州3套",泰州3套
+https://stream1.mytaizhou.net/ysylnew/playlist.m3u8
+#EXTINF:-1 tvg-name="台州新闻综合",台州新闻综合
+https://l.cztvcloud.com/channels/lantian/sxchannel10/1080p.m3u8
+#EXTINF:-1 tvg-name="绍兴新闻综合",绍兴新闻综合
+https://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8
+#EXTINF:-1 tvg-name="绍兴公共",绍兴公共
+https://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
+#EXTINF:-1 tvg-name="绍兴综合",绍兴综合
+https://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8
+#EXTINF:-1 tvg-name="绍兴文化影视",绍兴文化影视
+https://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
+#EXTINF:-1 tvg-name="柯桥新闻",柯桥新闻
+https://play-a2.quklive.com/live/1640945211435051.m3u8
+#EXTINF:-1 tvg-name="诸暨新闻综合",诸暨新闻综合
+https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+#EXTINF:-1 tvg-name="平湖新闻综合",平湖新闻综合
+https://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
+#EXTINF:-1 tvg-name="松阳县电视台",松阳县电视台
+https://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
+#EXTINF:-1 tvg-name="衢江区电视台",衢江区电视台
+https://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
+#EXTINF:-1 tvg-name="颍上新闻综合",颍上新闻综合
+https://ahlive.ahwanyun.cn/live/de47e449e994449fa34ed8aa4638ec30/hls.m3u8
+#EXTINF:-1 tvg-name="淮北新闻综合",淮北新闻综合
+https://vms-x.hbnews.net/video/xwzh/index.m3u8
+#EXTINF:-1 tvg-name="绩溪综合",绩溪综合
+https://live.cnjxxw.com/hls/jxzh/playlist.m3u8
+#EXTINF:-1 tvg-name="泾县新闻综合",泾县新闻综合
+https://apisave.jxnn.cn/hls/xwzonhe/playlist.m3u8
+#EXTINF:-1 tvg-name="六安生活",六安生活
+https://vd.luaninfo.com.cn:32000/video2/main_stream.m3u8
+#EXTINF:-1 tvg-name="六安综合",六安综合
+https://vd.luaninfo.com.cn:32000/video1/main_stream.m3u8
+#EXTINF:-1 tvg-name="晋江电视台",晋江电视台
+https://live.ijjnews.com/jjtv/sd/live.m3u8
+#EXTINF:-1 tvg-name="石狮新闻综合",石狮新闻综合
+https://live-new.chinashishi.net/SSTV/sd/live.m3u8
+#EXTINF:-1 tvg-name="吉安综合频道",吉安综合频道
+https://play.jarmt.cn/live/b7431049d491429db72abcad0422f98c.m3u8
+#EXTINF:-1 tvg-name="抚州公共频道",抚州公共频道
+https://api.zgfznews.com/fztv/gonggong.m3u8
+#EXTINF:-1 tvg-name="抚州综合频道",抚州综合频道
+https://api.zgfznews.com/fztv/zonghe.m3u8
+#EXTINF:-1 tvg-name="宜春综合频道",宜春综合频道
+https://liveds-yc.newsyc.com/wetef/sd/live.m3u8
+#EXTINF:-1 tvg-name="宜春公共频道",宜春公共频道
+https://liveds-yc.newsyc.com/two/sd/live.m3u8
+#EXTINF:-1 tvg-name="赣州新闻综合",赣州新闻综合
+https://p8.vzan.com/slowlive/951727839795873617/live.m3u8
+#EXTINF:-1 tvg-name="赣州公共频道",赣州公共频道
+https://p8.vzan.com/slowlive/756309254992270892/live.m3u8
+#EXTINF:-1 tvg-name="曹县综合频道",曹县综合频道
+https://jsylivealone302.iqilu.com/live/caoxian_tv01.m3u8
+#EXTINF:-1 tvg-name="张店区电视台",张店区电视台
+https://jsylivealone302.iqilu.com/zhangdian/zhangdian_tv01.m3u8
+#EXTINF:-1 tvg-name="茌平区综合频道",茌平区综合频道
+https://jsylivealone302.iqilu.com/live/chiping_tv01/index.m3u8
+#EXTINF:-1 tvg-name="茌平区生活频道",茌平区生活频道
+https://jsylivealone302.iqilu.com/live/chiping_tv02/index.m3u8
+#EXTINF:-1 tvg-name="威海海洋",威海海洋
+https://v.whnews.cn/hls1/y1Y8U3KWei.m3u8
+#EXTINF:-1 tvg-name="威海综合",威海综合
+https://v.whnews.cn/hls2/0k9ludd7N4.m3u8
+#EXTINF:-1 tvg-name="嘉祥县电视台",嘉祥县电视台
+https://jsylivealone302.iqilu.com/jiaxiang/jiaxiang_tv01.m3u8
+#EXTINF:-1 tvg-name="肇庆综合频道",肇庆综合频道
+https://zqvlivestream.xjrb.com/zqLiveSlow/209.m3u8
+#EXTINF:-1 tvg-name="韶关综合",韶关综合
+https://live.sgmsw.cn/hls/lhx1FUeZg/playlist.m3u8
+#EXTINF:-1 tvg-name="中山综合频道",中山综合频道
+https://v.zsbtv.com.cn/lsdream/qTl38me/1000/live.m3u8
+#EXTINF:-1 tvg-name="东莞新闻综合",东莞新闻综合
+https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8
+# 发现来源 https://github.com/akiralereal/iptv/blob/d8be3ba4718cd17bb101581421f197a65b63db3f/extractors/sichuan-cities/channels.js
+#EXTINF:-1 tvg-name="绵阳新闻综合",绵阳新闻综合
+http://fjgcl.myxwcm.cn/live/9ff5a9b001971000b986a10c00000000/playlist.m3u8
+#EXTINF:-1 tvg-name="泸州新闻综合",泸州新闻综合
+https://m3u8channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
+#EXTINF:-1 tvg-name="泸州科教生活",泸州科教生活
+https://m3u8channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8
+#EXTINF:-1 tvg-name="遂宁综合",遂宁综合
+https://szyplaytv.snxw.com/live/xwzh/playlist.m3u8
+#EXTINF:-1 tvg-name="内江综合",内江综合
+https://njzb.scnj.tv/hls_njtv_direct/1.m3u8
+#EXTINF:-1 tvg-name="达州新闻综合",达州新闻综合
+https://m3u8channel.dzrm.cn/nmip-media/channellive/channel104234/playlist.m3u8
+#EXTINF:-1 tvg-name="达州文化生活",达州文化生活
+https://m3u8channel.dzrm.cn/nmip-media/channellive/channel104727/playlist.m3u8
+#EXTINF:-1 tvg-name="达州通川",达州通川
+https://m3u8channel.dzrm.cn/nmip-media/channellive/channel105011/playlist.m3u8
+#EXTINF:-1 tvg-name="巴中综合",巴中综合
+https://livetv.bzitv.cn/live/260315BZTVlive1001/hls.m3u8
+#EXTINF:-1 tvg-name="巴中文旅生活",巴中文旅生活
+https://livetv.bzitv.cn/live/260613BZTVlive1002/hls.m3u8
+#EXTINF:-1 tvg-name="甘孜州综合",甘孜州综合
+https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
+#EXTINF:-1 tvg-name="阿坝州新闻综合",阿坝州新闻综合
+https://apppull.aba-news.com.cn/live/be5325350190100009f6751d00000000/playlist.m3u8
+#EXTINF:-1 tvg-name="阿坝州藏语综合",阿坝州藏语综合
+https://apppull.aba-news.com.cn/live/be57fb5401901000b611a82100000000/playlist.m3u8
+#EXTINF:-1 tvg-name="广元新闻综合",广元新闻综合
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8
+#EXTINF:-1 tvg-name="宜宾新闻综合",宜宾新闻综合
+https://aliplay.yibinrm.cn/live/1.m3u8
+#EXTINF:-1 tvg-name="宜宾科教文旅",宜宾科教文旅
+https://aliplay.yibinrm.cn/live/2.m3u8
+#EXTINF:-1 tvg-name="凉山新闻综合",凉山新闻综合
+https://tvlive.i0834.cn/nmip-media/channellive/channel114103/playlist.m3u8
+#EXTINF:-1 tvg-name="凉山彝语综合",凉山彝语综合
+https://tvlive.i0834.cn/nmip-media/channellive/channel115044/playlist.m3u8
+#EXTINF:-1 tvg-name="雅安新闻综合",雅安新闻综合
+http://m3u8channel.yunxya.com/nmip-media/channellive/channel100966/playlist.m3u8
+#EXTINF:-1 tvg-name="乐山新闻综合",乐山新闻综合
+http://pwpull.leshan.cn/live/21609091019110008654ed1a00000000/playlist.m3u8
+#EXTINF:-1 tvg-name="眉山综合",眉山综合
+http://mspull.scmstv.cn/live/4c0403ef019d1000d9803a5e00000000/playlist.m3u8
+#EXTINF:-1 tvg-name="资阳新闻综合",资阳新闻综合
+https://zytvpull.zyrb.com.cn/live/sobeystream_1752554871.m3u8
+#EXTINF:-1 tvg-name="德阳新闻综合",德阳新闻综合
+https://zb.dywang.cn/live/xwpd.m3u8
+#EXTINF:-1 tvg-name="攀枝花新闻综合",攀枝花新闻综合
+https://pzhlive.pzhxinwen.cn/pzhxw/pzh_xw.m3u8
+#EXTINF:-1 tvg-name="南充综合",南充综合
+https://ncpull.cnncw.cn/live/2be69226019c10009bf1323e00000000/playlist.m3u8

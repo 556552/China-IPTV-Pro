@@ -228,7 +228,7 @@ def publish_audited_lists(root, rows, results, excluded=()):
     eligible = {url for (_, url), result in zip(rows, results, strict=True)
                 if result["result"] == "passed"}
     # Probe-only tiers and the legacy city playlist can still contain stale routes.
-    for name in ("China-HD.m3u", "China-Stable.m3u", "China-Global.m3u", "China-Capital-Direct.m3u", "World-Sample.m3u"):
+    for name in ("China-HD.m3u", "China-Stable.m3u", "China-Global.m3u", "China-Capital-Direct.m3u", "World-Sample.m3u", "Local-Recheck.m3u"):
         path = root / name
         if not path.exists():
             continue
