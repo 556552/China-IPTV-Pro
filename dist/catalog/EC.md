@@ -50,7 +50,7 @@
 | 国外频道 · 厄瓜多尔 | — | Duran TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | ELITE Television | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | ESTV Canal Peninsular | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Ecotel TV | iptv-org | 线路待核 |
+| 国外频道 · 厄瓜多尔 | — | Ecotel TV | iptv-org | 300 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | Ecovision | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Ecua Stereo Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | EcuaMundo Radio TV | iptv-org | 线路待核 |

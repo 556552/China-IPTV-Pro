@@ -4,8 +4,8 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 瑞典 | — | 2900 Happiness | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | 7th Heaven | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | 2900 Happiness | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | 7th Heaven | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | ATG | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | ATG Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aftonbladet TV | iptv-org | 线路待核 |

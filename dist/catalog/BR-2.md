@@ -55,7 +55,7 @@
 | 国外频道 · 巴西 | — | TV Futuro | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV GRANDE NATAL HDTV BRASIL | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Galega Blumenau | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Gazeta | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | TV Gazeta | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Gazeta Acre | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Gazeta Alagoas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Gazeta Espirito Santo | iptv-org | 线路待核 |

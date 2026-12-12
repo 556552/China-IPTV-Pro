@@ -111,7 +111,7 @@
 | 国外频道 · 塞尔维亚 | — | Kazbuka | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | Kitchen TV | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | Koreni | iptv-org | 线路待核 |
-| 国外频道 · 塞尔维亚 | — | Kurir TV | iptv-org | 线路待核 |
+| 国外频道 · 塞尔维亚 | — | Kurir TV | iptv-org | 300 秒解码 |
 | 国外频道 · 塞尔维亚 | — | LOL | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | Lov i ribolov | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | MOBA | iptv-org | 线路待核 |

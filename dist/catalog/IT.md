@@ -54,11 +54,11 @@
 | 国外频道 · 意大利 | — | Boing | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Boing Africa | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Boing Plus | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Bom Channel | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Bom Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Boomerang | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Brindiamo Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | ByoBlu | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | CG Entertainment | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | CG Entertainment | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Caccia e Pesca | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | CafeTV24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Calabria TV | iptv-org | 线路待核 |

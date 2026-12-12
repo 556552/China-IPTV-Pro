@@ -13,9 +13,9 @@
 | 国外频道 · 德国 | — | 17:30 SAT.1 LIVE | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | 17:30 SAT.1 REGIONAL Hamburg &amp; Schleswig-Holstein | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | 17:30 SAT.1 REGIONAL Lower Saxony &amp; Bremen | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | 3sat | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | 3sat | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | 5 on Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | 90210 | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | 90210 | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | ANIMAL KINGDOM | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ARD Event 1 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ARD-alpha | iptv-org | 线路待核 |
@@ -39,8 +39,8 @@
 | 国外频道 · 德国 | — | Autentic History | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Autentic Travel | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Avatar | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Awkward | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | BIG BROTHER CLASSIC | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Awkward | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | BIG BROTHER CLASSIC | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | BLK Regional TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BR Fernsehen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BW TV Alpha | iptv-org | 线路待核 |

@@ -330,7 +330,7 @@
 | 国外频道 · 土耳其 | — | TRT Cocuk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Cocuk +8 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Diyanet Cocuk | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TRT EBA | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | TRT EBA | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | TRT Genc | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Haber | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Kurdi | iptv-org | 线路待核 |

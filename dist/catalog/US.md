@@ -16,17 +16,17 @@
 | 国外频道 · 美国 | — | 24x7 Live Holy Mass | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A Darcizzle Offshore | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A Georgia Hollywood Review | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 30A Golf Kingdom | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 30A Investment Pitch | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | 30A Golf Kingdom | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | 30A Investment Pitch | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | 30A Lionel Nation | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A Loomered TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 30A Luxe Life Discovered | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | 30A Luxe Life Discovered | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | 30A Music | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A Nothing Scripted | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 30A Ridiculous TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 30A Sidewalks | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 30A TV Classic Movies | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 30A Television Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | 30A Ridiculous TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | 30A Sidewalks | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | 30A TV Classic Movies | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | 30A Television Channel | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | 30A The Beach Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A We Love Cars | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 365BLK | iptv-org | 线路待核 |
@@ -83,7 +83,7 @@
 | 国外频道 · 美国 | — | ABN Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Banghali | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Bible Movies Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABN China | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | ABN China | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | ABN TV India | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Turkey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Urdu | iptv-org | 线路待核 |
@@ -290,46 +290,46 @@
 | 国外频道 · 美国 | — | All Elite Wrestling | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | All Reality by WE tv | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | All Sports TV Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | All Weddings WE tv | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | All Weddings WE tv | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Allen City TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Almagd TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Almagd TV Middle East | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Almagd TV North America | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Almagd TV North America | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Almavision | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Altavision | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Altitude 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Altitude Sports | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Always Funny Videos | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Always Funny Videos | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Amantes del romance | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AmateurBoxxx | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Amazing Facts TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Amazing Facts TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | America TeVe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | America vs. Addiction | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | America's Auction Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | America's Next Top Model | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | America's Test Kitchen | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | America's Test Kitchen | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | America's Value Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | America's Voice | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | America's Voice News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | America's Voice | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | America's Voice News | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | American Classics | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | American Country Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | American Gladiators | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | American Heroes Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | American Horrors | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | American Horrors Classic | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | American Ninja Warrior | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | American Ninja Warrior | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Ameritrade | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ames Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Amhara Broadcasting Center | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Amour Gloire et Beaute | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Amphibia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Amu TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Ana y los 7 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Amu TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Ana y los 7 | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Anal Mom | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Anderson County TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Anderson County TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Andover TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Andromeda | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Andromeda | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Aneflix Live | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Angela Anaconda | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Anger Management Channel | iptv-org | 线路待核 |

@@ -14,7 +14,7 @@
 | 国外频道 · 摩尔多瓦 | — | Axial TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | BAS-TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Balti TV | iptv-org | 线路待核 |
-| 国外频道 · 摩尔多瓦 | — | Busuioc TV | iptv-org | 线路待核 |
+| 国外频道 · 摩尔多瓦 | — | Busuioc TV | iptv-org | 300 秒解码 |
 | 国外频道 · 摩尔多瓦 | — | Canal 5 | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Canal Regional | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Cinema 1 | iptv-org | 线路待核 |

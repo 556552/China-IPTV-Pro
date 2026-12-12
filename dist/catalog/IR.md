@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 伊朗 | — | 1TV Persian | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | 247 Box TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | 247 Box TV | iptv-org | 300 秒解码 |
 | 国外频道 · 伊朗 | — | AFN TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | AVA Family | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | AVA Series | iptv-org | 线路待核 |

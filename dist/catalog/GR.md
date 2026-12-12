@@ -187,7 +187,7 @@
 | 国外频道 · 希腊 | — | Pronews TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | RISE TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Radio Epistrofi | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Real Music TV | iptv-org | 短时快检 |
+| 国外频道 · 希腊 | — | Real Music TV | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | RedMusic | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Reload Play | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Samiaki TV | iptv-org | 线路待核 |

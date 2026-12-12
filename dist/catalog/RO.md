@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 罗马尼亚 | — | 24 Mix Teleshop | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | A7TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | A7TV | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | AS TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Acasa | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Acasa Gold | iptv-org | 线路待核 |
@@ -21,7 +21,7 @@
 | 国外频道 · 罗马尼亚 | — | Antena 3 Constanta | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena 3 Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena International | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Antena Monden | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Antena Monden | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Antena Stars | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | AntenaPlay Events | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | AntenaSport | iptv-org | 线路待核 |
@@ -231,7 +231,7 @@
 | 国外频道 · 罗马尼亚 | — | TV1000 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVPlus Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR 1 | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TVR 3 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Cluj | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Craiova | iptv-org | 线路待核 |

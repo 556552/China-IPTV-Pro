@@ -14,7 +14,7 @@
 | 国外频道 · 西班牙 | — | 101tv Sevilla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 11 TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 12tv Alicante | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 24 Horas | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | 24 Horas | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | 24 Horas Canarias | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 24 Horas Catalunya | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 25 TV | iptv-org | 线路待核 |
@@ -27,7 +27,7 @@
 | 国外频道 · 西班牙 | — | 3Cat Plats bruts | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 3CatInfo | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 7 La Rioja | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 7TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | 7TV | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 西班牙 | — | 8 La Marina TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 8 TV Cadiz | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 8madrid TV | iptv-org | 线路待核 |

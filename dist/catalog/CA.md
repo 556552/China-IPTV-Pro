@@ -6,7 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 加拿大 | — | 3ABN Canada | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | 3ABN Canada | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | 5AAB TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | AMG TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | AMI-tele | iptv-org | 线路待核 |
@@ -440,7 +440,7 @@
 | 国外频道 · 加拿大 | — | Stingray Hits | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Holiday Favourites | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Holiday Hits | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Holidayscapes | iptv-org | 短时快检 |
+| 国外频道 · 加拿大 | — | Stingray Holidayscapes | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Stingray Hooked | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Hot Country | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Jammin' | iptv-org | 线路待核 |

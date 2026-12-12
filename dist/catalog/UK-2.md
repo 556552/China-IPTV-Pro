@@ -20,7 +20,7 @@
 | 国外频道 · 英国 | — | Star Gold | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | StarPlus | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Strongman Champions League | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | TBN UK | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | TBN UK | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | TJC | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | TJC Beauty | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | TLC | iptv-org | 线路待核 |

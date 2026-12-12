@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 牙买加 | — | BOJTV | iptv-org | 线路待核 |
 | 国外频道 · 牙买加 | — | Bess 100 FM | iptv-org | 线路待核 |
-| 国外频道 · 牙买加 | — | Bless TV | iptv-org | 线路待核 |
+| 国外频道 · 牙买加 | — | Bless TV | iptv-org | 300 秒解码 |
 | 国外频道 · 牙买加 | — | Business Access TV | iptv-org | 线路待核 |
 | 国外频道 · 牙买加 | — | CEEN TV | iptv-org | 线路待核 |
 | 国外频道 · 牙买加 | — | CNS TV | iptv-org | 线路待核 |

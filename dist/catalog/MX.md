@@ -48,7 +48,7 @@
 | 国外频道 · 墨西哥 | — | Cadena Sur Multimedios | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | California Medios TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 10 Cancun | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Canal 10 Durango | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Canal 10 Durango | iptv-org | 300 秒解码 |
 | 国外频道 · 墨西哥 | — | Canal 10 San Pedro TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 10 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 10.1 | iptv-org | 线路待核 |

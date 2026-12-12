@@ -76,8 +76,8 @@
 | 国外频道 · 巴西 | — | Canal 29 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal 38 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Brasil | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal Educacao | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal FDR | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Canal Educacao | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Canal FDR | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Canal Futura | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Gov | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Libras | iptv-org | 线路待核 |

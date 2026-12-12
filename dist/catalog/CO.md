@@ -6,7 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 哥伦比亚 | — | ANC Television | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | ANC Television | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | APT Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | ATN Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | ATV Colombia | iptv-org | 线路待核 |
@@ -98,7 +98,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal 4 Arauca | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal 4 Mas Que TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal 5 Tu Canal | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal 55 Telemorisco TV | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Canal 55 Telemorisco TV | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Canal 6 de Alfasurt Pitalito | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal 8 Canal Popular | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal 8 Digioriente | iptv-org | 线路待核 |

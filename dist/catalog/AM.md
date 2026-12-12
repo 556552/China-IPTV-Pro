@@ -40,7 +40,7 @@
 | 国外频道 · 亚美尼亚 | — | Fast Sports | iptv-org | 线路待核 |
 | 国外频道 · 亚美尼亚 | — | Fast Sports 1 | iptv-org | 线路待核 |
 | 国外频道 · 亚美尼亚 | — | Fast Sports 2 | iptv-org | 线路待核 |
-| 国外频道 · 亚美尼亚 | — | First Channel News | iptv-org | 短时快检 |
+| 国外频道 · 亚美尼亚 | — | First Channel News | iptv-org | 300 秒解码 |
 | 国外频道 · 亚美尼亚 | — | Fortuna TV | iptv-org | 线路待核 |
 | 国外频道 · 亚美尼亚 | — | Freenews | iptv-org | 线路待核 |
 | 国外频道 · 亚美尼亚 | — | Fresh TV | iptv-org | 线路待核 |

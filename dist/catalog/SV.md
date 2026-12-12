@@ -10,7 +10,7 @@
 | 国外频道 · 萨尔瓦多 | — | Arbol de Vida TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Awapa Sports TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Canal 10 | iptv-org | 线路待核 |
-| 国外频道 · 萨尔瓦多 | — | Canal 11 TuTV | iptv-org | 线路待核 |
+| 国外频道 · 萨尔瓦多 | — | Canal 11 TuTV | iptv-org | 300 秒解码 |
 | 国外频道 · 萨尔瓦多 | — | Canal 12 | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Canal 14 TLM | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Canal 15 Acajutla Channel | iptv-org | 线路待核 |

@@ -69,8 +69,8 @@
 | 国外频道 · 多米尼加共和国 | — | Celestial TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Cenovision HD | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Chinola TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Cibaena TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Cielo TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Cibaena TV | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Cielo TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Cinevision Canal 19 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Citrico TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Claro Television Dominicana | iptv-org | 线路待核 |

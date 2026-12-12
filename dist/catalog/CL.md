@@ -367,7 +367,7 @@
 | 国外频道 · 智利 | — | Ruidos FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | SB Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | SUR TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Sabor TV | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | Sabor TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Salesianos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | San Nicolas TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Santa Maria Television | iptv-org | 线路待核 |

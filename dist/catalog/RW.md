@@ -8,7 +8,7 @@
 | 国外频道 · 卢旺达 | — | Ahupa Visual Radio | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | B+ TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | BCN TV | iptv-org | 线路待核 |
-| 国外频道 · 卢旺达 | — | BTN TV | iptv-org | 线路待核 |
+| 国外频道 · 卢旺达 | — | BTN TV | iptv-org | 300 秒解码 |
 | 国外频道 · 卢旺达 | — | BTV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | Contact TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | EAMG TV | iptv-org | 线路待核 |

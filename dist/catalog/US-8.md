@@ -478,7 +478,7 @@
 | 国外频道 · 美国 | — | Septimo arte | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Serie Teen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Series con N | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Shabakeh 7 | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Shabakeh 7 | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Shakopee Government TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shalom America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shalom World | iptv-org | 线路待核 |

@@ -4,7 +4,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 秘鲁 | — | 36 TV Huacho | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | 36 TV Huacho | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | ABC Teleshow | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ABTelevision | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATL Television | iptv-org | 线路待核 |
@@ -30,7 +30,7 @@
 | 国外频道 · 秘鲁 | — | Antena 1 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena 2 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena Regional TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Antena SUR | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Antena SUR | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Antena Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Arpegio TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Arussa Television | iptv-org | 线路待核 |

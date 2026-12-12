@@ -65,7 +65,7 @@
 | 国外频道 · 法国 | — | BFM TV Vertical | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | BFM Tech &amp; Co | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | BFM Var | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | BFM2 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | BFM2 | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | BIP TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Bblack! Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Bblack! Caribbean | iptv-org | 线路待核 |
@@ -442,7 +442,7 @@
 | 国外频道 · 法国 | — | Sikka TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Blacklist | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Favoris | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Sony One Hits Action | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | Sony One Hits Action | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | Sony One Hits Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Thriller | iptv-org | 线路待核 |
