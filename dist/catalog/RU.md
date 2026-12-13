@@ -15,7 +15,7 @@
 | 国外频道 · 俄罗斯 | — | 1HD Music Television | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 25 region | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 2x2 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | 360° | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | 360° | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 360° News | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 365 days TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 3ABN Russia | iptv-org | 线路待核 |
@@ -96,7 +96,7 @@
 | 国外频道 · 俄罗斯 | — | Ani | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Appetitniy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Arig Us | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Aris 24 | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Aris 24 | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | Arkhyz 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Arktika 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Arsenal | iptv-org | 线路待核 |
@@ -131,7 +131,7 @@
 | 国外频道 · 俄罗斯 | — | Balet Opera | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Bashkortostan 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Beauty.TV | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Belgorod 24 | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Belgorod 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Big Asia | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Big Planet | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Blokbaster | iptv-org | 线路待核 |
@@ -142,7 +142,7 @@
 | 国外频道 · 俄罗斯 | — | Bolt | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | BubOkko TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | CNL Siberia | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Carousel | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Carousel | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Carousel International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Cartoon Classics | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Central TV | iptv-org | 线路待核 |
@@ -326,7 +326,7 @@
 | 国外频道 · 俄罗斯 | — | Khokkeynyy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kineko | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Kino 1 | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Kino 1 | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | Kino 1 International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kino 18+ | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kino 18+ International | iptv-org | 线路待核 |
@@ -408,7 +408,7 @@
 | 国外频道 · 俄罗斯 | — | Lyubimoe.TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MCM Top | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MMA-TV.com | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | MTV Volgograd | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | MTV Volgograd | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | MTVmix | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MY | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Magas | iptv-org | 线路待核 |

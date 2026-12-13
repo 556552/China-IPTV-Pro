@@ -42,5 +42,5 @@
 | 国外频道 · 巴勒斯坦领土 | — | Salam TV | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Seraj TV | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Shabab FM | iptv-org | 线路待核 |
-| 国外频道 · 巴勒斯坦领土 | — | Watar TV | iptv-org | 线路待核 |
+| 国外频道 · 巴勒斯坦领土 | — | Watar TV | iptv-org | 60 秒解码 |
 | 国外频道 · 巴勒斯坦领土 | — | Wattan TV | iptv-org | 线路待核 |

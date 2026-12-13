@@ -74,8 +74,8 @@
 | 国外频道 · 印度 | — | Aastha Kannada | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha Prime 1 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha Prime 2 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Aastha Tamil | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Aastha Telugu | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Aastha Tamil | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Aastha Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Cool | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Dhakad | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Movies | iptv-org | 线路待核 |

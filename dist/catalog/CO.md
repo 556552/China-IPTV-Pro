@@ -6,7 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 哥伦比亚 | — | ANC Television | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | ANC Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | APT Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | ATN Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | ATV Colombia | iptv-org | 线路待核 |
@@ -372,7 +372,7 @@
 | 国外频道 · 哥伦比亚 | — | San Pedro TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | San Rafael TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | San Vicente TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Santel TV | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Santel TV | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Santoto Stereo | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Satel Canal 4 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Segovision | iptv-org | 线路待核 |

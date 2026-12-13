@@ -77,7 +77,7 @@
 | 国外频道 · 巴西 | — | Canal 38 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Educacao | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal FDR | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Canal FDR | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Canal Futura | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Gov | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Libras | iptv-org | 线路待核 |
@@ -169,7 +169,7 @@
 | 国外频道 · 巴西 | — | Fala Litoral | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | FashionTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Fish TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Fonte TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Fonte TV | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | Fora Tedio TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Fox Box Web | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Futura | iptv-org | 线路待核 |
@@ -484,11 +484,11 @@
 | 国外频道 · 巴西 | — | TV Brasil Internacional | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Brasil Oeste | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Brusque | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV CAJUI WEB | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV CN Agitos | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV COM Santos | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cabo Branco | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cachoeira | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TV Cajui Piaui | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Camara | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Camara 2 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Camara Porto Alegre | iptv-org | 线路待核 |

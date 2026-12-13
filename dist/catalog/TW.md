@@ -4,9 +4,9 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 港澳台 · 台湾 | — | Beautiful Life TV | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | Beautiful Life TV | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | Buddha Compassion TV Station | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | CGN中文台 | iptv-org | 线路待核 |
+| 港澳台 · 台湾 | — | CGN中文台 | iptv-org | 60 秒解码 |
 | 港澳台 · 台湾 | — | CTS | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | CTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | CTV Bravo | iptv-org | 线路待核 |

@@ -125,7 +125,7 @@
 | 国外频道 · 伊拉克 | — | NUBAR tv | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Net TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Parwardayi TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Payam TV | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Payam TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊拉克 | — | QTV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Quran TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Rudaw TV | iptv-org | 线路待核 |

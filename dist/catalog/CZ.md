@@ -148,7 +148,7 @@
 | 国外频道 · 捷克 | — | TV DAKR | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Morava | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Natura | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | TV Noe | iptv-org | 线路待核 |
+| 国外频道 · 捷克 | — | TV Noe | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | TV Noe+ | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Nova | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Paprika | iptv-org | 线路待核 |

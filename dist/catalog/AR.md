@@ -52,7 +52,7 @@
 | 国外频道 · 阿根廷 | — | Cabletel Zarate Canal 4 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Cadena Cover's Clasicos | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Cadena VIVO | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Cadena103.TV | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Cadena103.TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Calchaqui TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 1 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 10 Cordoba | iptv-org | 线路待核 |
@@ -345,7 +345,7 @@
 | 国外频道 · 阿根廷 | — | Power Max Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | PowerHD | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Primired | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Quantica TV | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Quantica TV | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Quatro TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Quiero Musica en mi Idioma | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | RBD Radio Multimedia | iptv-org | 线路待核 |
@@ -360,7 +360,7 @@
 | 国外频道 · 阿根廷 | — | Radio Rivadavia AM 630 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Radio Sublime Gracia TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Radio TV Neuquen | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Radio UP | iptv-org | 短时快检 |
+| 国外频道 · 阿根廷 | — | Radio UP | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Radio Yguazu TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Radiocanal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Red Vision Radio | iptv-org | 线路待核 |

@@ -27,7 +27,7 @@
 | 国外频道 · 西班牙 | — | 3Cat Plats bruts | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 3CatInfo | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 7 La Rioja | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 7TV | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 西班牙 | — | 7TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 8 La Marina TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 8 TV Cadiz | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 8madrid TV | iptv-org | 线路待核 |
@@ -463,7 +463,7 @@
 | 国外频道 · 西班牙 | — | Popular TV Melilla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Popular TV Murcia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Punt 3 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 60 秒解码 |
+| 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV El Vendrell | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Eume | iptv-org | 线路待核 |

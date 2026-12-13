@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 瑞典 | — | 2900 Happiness | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | 7th Heaven | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | 7th Heaven | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | ATG | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | ATG Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aftonbladet TV | iptv-org | 线路待核 |
@@ -104,7 +104,7 @@
 | 国外频道 · 瑞典 | — | Lyxfallan Danmark | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Lyxfallan Norge | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | MTV Awkward | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | MTV Ex On The Beach | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | MTV Ex On The Beach | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | MTV Geordie Shore | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | MTV Siesta Key | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | MTV The Hills | iptv-org | 线路待核 |
@@ -194,7 +194,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Wild West | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | PodRadio pa Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | RTV AlbSe | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nya avsnitt | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye afsnit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye episoder | iptv-org | 线路待核 |
@@ -288,6 +288,6 @@
 | 国外频道 · 瑞典 | — | Viasat Explore | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Viasat History | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Viasat Nature | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Wildfire | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Wildfire | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 瑞典 | — | eSportsTV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | r8Dio TV | iptv-org | 线路待核 |

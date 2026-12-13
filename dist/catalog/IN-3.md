@@ -97,10 +97,10 @@
 | 国外频道 · 印度 | — | Rengoni | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Reporter TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Bangla | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Republic Bharat | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Republic Bharat | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Republic Business | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Republic Kannada | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Republic TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Republic Kannada | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Republic TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Roja Movies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Roja TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Romedy Now | iptv-org | 线路待核 |
@@ -139,10 +139,10 @@
 | 国外频道 · 印度 | — | Sahana News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sahara One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sai Leela | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sai TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Sai TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Sai TV Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sairam TV | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Sakshi TV | iptv-org | 300 秒解码、60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Sakshi TV | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Salaam TV | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Salvation TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Samachar 24 | iptv-org | 线路待核 |

@@ -125,17 +125,17 @@
 | 国外频道 · 印度 | — | Janataa TV Kannada | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jano Duniya | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Janta TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Jantantra TV | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | Jantantra TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jay Jagannath | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jaya Max | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jaya Movie | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jaya Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jaya TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Jeevan TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Jeevan TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jehovah TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jia News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jigyasa TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Jinvani Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Jinvani Channel | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jk Samachar News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jonack | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Jothi TV | iptv-org | 线路待核 |
@@ -160,7 +160,7 @@
 | 国外频道 · 印度 | — | Kairali News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kairali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kairali We | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalaignar TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalika TV | iptv-org | 线路待核 |
@@ -177,7 +177,7 @@
 | 国外频道 · 印度 | — | Kappa TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Karnataka News Beat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kartavya TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kasargod Vision | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kasargod Vision | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Kashish News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kasthuri News 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kasutta | iptv-org | 线路待核 |

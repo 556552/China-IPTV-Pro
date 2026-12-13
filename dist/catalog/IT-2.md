@@ -28,7 +28,7 @@
 | 国外频道 · 意大利 | — | TeleReggio | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TeleSanDomenico | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TeleTerni | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TeleTusciaSabina 2000 | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | TeleTusciaSabina 2000 | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | TeleVenezia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TeleVideo Agrigento | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Teleacras | iptv-org | 线路待核 |
@@ -41,7 +41,7 @@
 | 国外频道 · 意大利 | — | Telecity Valle d'Aosta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telecolor Lombardia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telecupole | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Telefoggia | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Telefoggia | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Telefriuli | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telegela 647 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telegranda | iptv-org | 线路待核 |

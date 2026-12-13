@@ -50,7 +50,7 @@
 | 国外频道 · 厄瓜多尔 | — | Duran TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | ELITE Television | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | ESTV Canal Peninsular | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Ecotel TV | iptv-org | 300 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | Ecotel TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Ecovision | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Ecua Stereo Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | EcuaMundo Radio TV | iptv-org | 线路待核 |
@@ -194,7 +194,7 @@
 | 国外频道 · 厄瓜多尔 | — | Telecom TV Canal 2 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Telecosta | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Teledigital | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Telemar | iptv-org | 短时快检 |
+| 国外频道 · 厄瓜多尔 | — | Telemar | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Telepremier Plus | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Telerama | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Telesucesos | iptv-org | 线路待核 |

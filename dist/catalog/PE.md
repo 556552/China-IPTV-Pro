@@ -4,7 +4,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 秘鲁 | — | 36 TV Huacho | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | 36 TV Huacho | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ABC Teleshow | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ABTelevision | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATL Television | iptv-org | 线路待核 |
@@ -389,7 +389,7 @@
 | 国外频道 · 秘鲁 | — | Tropical TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TuSami by Bitel | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Tumpis TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Turbo Mix Radio TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Turbo Mix Radio TV | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | UCI | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | UNC TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | UPAO Television | iptv-org | 线路待核 |

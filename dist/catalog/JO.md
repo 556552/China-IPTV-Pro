@@ -49,7 +49,7 @@
 | 国外频道 · 约旦 | — | Rotana Radio Jordan City View | iptv-org | 线路待核 |
 | 国外频道 · 约旦 | — | Rotana Radio Jordan Control Studio | iptv-org | 线路待核 |
 | 国外频道 · 约旦 | — | Rotana Radio Jordan Studio | iptv-org | 线路待核 |
-| 国外频道 · 约旦 | — | Rotana Tarab Jordan City View | iptv-org | 线路待核 |
+| 国外频道 · 约旦 | — | Rotana Tarab Jordan City View | iptv-org | 60 秒解码 |
 | 国外频道 · 约旦 | — | Rotana Tarab Jordan Control Studio | iptv-org | 线路待核 |
 | 国外频道 · 约旦 | — | Roya Comedy | iptv-org | 线路待核 |
 | 国外频道 · 约旦 | — | Roya Drama | iptv-org | 线路待核 |
