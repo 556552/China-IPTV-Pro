@@ -261,7 +261,7 @@
 | 国外频道 · 加拿大 | — | Love Nature | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Love Pets | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MAtv | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | MHZ | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | MHZ | iptv-org | 短时快检 |
 | 国外频道 · 加拿大 | — | Magnolia Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Makeful | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Maleflixxx Television | iptv-org | 线路待核 |
@@ -297,7 +297,7 @@
 | 国外频道 · 加拿大 | — | Nandan TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 60 秒解码 |
+| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Natyf TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Neepawa Access TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Newfoundland TV | iptv-org | 线路待核 |
@@ -320,7 +320,7 @@
 | 国外频道 · 加拿大 | — | PTC Punjabi Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | PalmaresADISQ par Stingray | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Pamir TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Pardesi TV | iptv-org | 60 秒解码 |
+| 国外频道 · 加拿大 | — | Pardesi TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Parnian TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Penthouse TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Planete+ Canada | iptv-org | 线路待核 |

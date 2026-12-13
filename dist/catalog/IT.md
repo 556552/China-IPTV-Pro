@@ -11,7 +11,7 @@
 | 国外频道 · 意大利 | — | 20 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | 50 Canale | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | 51 Radio TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | 7 Gold | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | 7 Gold | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | 7 Gold Marche | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | 7 Gold Telepadova | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | 7 RadioVisione | iptv-org | 线路待核 |
@@ -256,7 +256,7 @@
 | 国外频道 · 意大利 | — | Quarto Canale Flegreo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | R101 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RDS Relax | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | RDS Social TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | RDS Social TV | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | RMK TV Sciacca | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTC Quarta Rete | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTC Telecalabria | iptv-org | 线路待核 |

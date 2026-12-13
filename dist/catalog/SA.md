@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 沙特阿拉伯 | — | 22 Arab TV | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | 3.16 Channel | iptv-org | 线路待核 |
+| 国外频道 · 沙特阿拉伯 | — | 3.16 Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 沙特阿拉伯 | — | 7lim BIGOTV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | ART Aflam 1 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | ART Aflam 2 | iptv-org | 线路待核 |
@@ -93,7 +93,7 @@
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros 9 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Iqraa Africa &amp; Europe | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Iqraa Arabic | iptv-org | 60 秒解码 |
+| 国外频道 · 沙特阿拉伯 | — | Iqraa Arabic | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Iqraa Duea Wabtihal | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Iqraa Mukhtarat 1 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Iqraa Quran | iptv-org | 线路待核 |

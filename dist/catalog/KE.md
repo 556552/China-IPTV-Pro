@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 肯尼亚 | — | 3 Stones TV | iptv-org | 线路待核 |
-| 国外频道 · 肯尼亚 | — | Akili Kids! | iptv-org | 线路待核 |
+| 国外频道 · 肯尼亚 | — | Akili Kids! | iptv-org | 300 秒解码 |
 | 国外频道 · 肯尼亚 | — | Al Huda TV | iptv-org | 线路待核 |
 | 国外频道 · 肯尼亚 | — | Alltime TV | iptv-org | 线路待核 |
 | 国外频道 · 肯尼亚 | — | Aviation TV | iptv-org | 线路待核 |

@@ -20,15 +20,15 @@
 | 国外频道 · 英国 | — | AMC Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ARISEPlay | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ATN Bangla UK | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Aathavan TV | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Aathavan TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Adult Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Afghanistan International | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | African Movie Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | African Movie Channel Series | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Africayo | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Afrobeat TV Entertainment | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Afrobeat TV Entertainment | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Ahlebait TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Ahlulbayt TV | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Ahlulbayt TV | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Ahwazna | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Akaal Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Al Hiwar TV | iptv-org | 线路待核 |
@@ -372,7 +372,7 @@
 | 国外频道 · 英国 | — | Most Haunted | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 + | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Mr Bean Live Action | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Music &amp; Memories | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Must Have Ideas | iptv-org | 线路待核 |

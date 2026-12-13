@@ -137,7 +137,7 @@
 | 国外频道 · 印度 | — | Jigyasa TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jinvani Channel | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jk Samachar News 24x7 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Jonack | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Jonack | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jothi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Joy TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jyotish Duniya | iptv-org | 线路待核 |
@@ -160,7 +160,7 @@
 | 国外频道 · 印度 | — | Kairali News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kairali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kairali We | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalaignar TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalika TV | iptv-org | 线路待核 |
@@ -177,7 +177,7 @@
 | 国外频道 · 印度 | — | Kappa TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Karnataka News Beat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kartavya TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kasargod Vision | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Kasargod Vision | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kashish News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kasthuri News 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kasutta | iptv-org | 线路待核 |
@@ -291,12 +291,12 @@
 | 国外频道 · 印度 | — | Max Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Maya TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mayyazhi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Mazhavil Manorama | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | MediBizTV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Mazhavil Manorama | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | MediBizTV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Media One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Media Today News HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Media Vision Live TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Media9 | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Media9 | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Mediavision TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mega 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mega Musiq | iptv-org | 线路待核 |

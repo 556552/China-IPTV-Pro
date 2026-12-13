@@ -41,7 +41,7 @@
 | 国外频道 · 缅甸 | — | MWD Documentary | iptv-org | 线路待核 |
 | 国外频道 · 缅甸 | — | MWD Movies | iptv-org | 线路待核 |
 | 国外频道 · 缅甸 | — | MWD Shopping | iptv-org | 线路待核 |
-| 国外频道 · 缅甸 | — | MWD Variety | iptv-org | 60 秒解码 |
+| 国外频道 · 缅甸 | — | MWD Variety | iptv-org | 线路待核 |
 | 国外频道 · 缅甸 | — | Mahar Bawdi TV | iptv-org | 线路待核 |
 | 国外频道 · 缅甸 | — | Mahar Esports | iptv-org | 线路待核 |
 | 国外频道 · 缅甸 | — | Mahar TV | iptv-org | 线路待核 |

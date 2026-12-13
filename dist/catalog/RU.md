@@ -18,9 +18,9 @@
 | 国外频道 · 俄罗斯 | — | 360° | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 360° News | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 365 days TV | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | 3ABN Russia | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | 3ABN Russia | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | 41 region | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | 5 minut tishiny | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | 5 minut tishiny | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | 555 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 6 TV Gorlovka | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 78 | iptv-org | 线路待核 |
@@ -31,7 +31,7 @@
 | 国外频道 · 俄罗斯 | — | A3 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | AIST TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | AIVA TV | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | ANTENNA 2000s Movies | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | ANTENNA 2000s Movies | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | ANTENNA 70s Movies | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA 80s Movies | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Action Comedy | iptv-org | 线路待核 |
@@ -96,7 +96,7 @@
 | 国外频道 · 俄罗斯 | — | Ani | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Appetitniy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Arig Us | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Aris 24 | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Aris 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Arkhyz 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Arktika 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Arsenal | iptv-org | 线路待核 |
@@ -326,7 +326,7 @@
 | 国外频道 · 俄罗斯 | — | Khokkeynyy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kineko | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Kino 1 | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Kino 1 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kino 1 International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kino 18+ | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kino 18+ International | iptv-org | 线路待核 |
@@ -408,7 +408,7 @@
 | 国外频道 · 俄罗斯 | — | Lyubimoe.TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MCM Top | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MMA-TV.com | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | MTV Volgograd | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | MTV Volgograd | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MTVmix | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MY | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Magas | iptv-org | 线路待核 |

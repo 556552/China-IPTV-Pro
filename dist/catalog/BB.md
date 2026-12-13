@@ -13,6 +13,7 @@
 | 国外频道 · 巴巴多斯 | — | Hitz 106.7 FM | iptv-org | 线路待核 |
 | 国外频道 · 巴巴多斯 | — | MCTV Channel 118 | iptv-org | 线路待核 |
 | 国外频道 · 巴巴多斯 | — | Parliament TV | iptv-org | 线路待核 |
+| 国外频道 · 巴巴多斯 | — | RUSH Live &amp; Louder | iptv-org | 线路待核 |
 | 国外频道 · 巴巴多斯 | — | RUSH Prime | iptv-org | 线路待核 |
 | 国外频道 · 巴巴多斯 | — | RUSH Sports | iptv-org | 线路待核 |
 | 国外频道 · 巴巴多斯 | — | RUSH Sports 2 | iptv-org | 线路待核 |

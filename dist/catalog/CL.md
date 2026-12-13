@@ -219,6 +219,7 @@
 | 国外频道 · 智利 | — | Latinos Radio | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Lautaro Educa TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Legua TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | LibelulaChile TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Lila TV Pencahue | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Llanquihue TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Lo Hermida Television | iptv-org | 线路待核 |
@@ -261,7 +262,7 @@
 | 国外频道 · 智利 | — | Nublevision | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Nueva Region TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Nuevo Tiempo TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Odisea TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Odisea TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Oli TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Onda Radio | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Opinionsur | iptv-org | 线路待核 |
@@ -440,7 +441,7 @@
 | 国外频道 · 智利 | — | Tendencias Prime | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Terranova Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tevex | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Thema Television | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | Thema Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tres Puntos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tu Canal Colina | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Turf Movil | iptv-org | 线路待核 |

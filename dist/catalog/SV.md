@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 萨尔瓦多 | — | 99 TV | iptv-org | 线路待核 |
-| 国外频道 · 萨尔瓦多 | — | Agape TV | iptv-org | 线路待核 |
+| 国外频道 · 萨尔瓦多 | — | Agape TV | iptv-org | 60 秒解码 |
 | 国外频道 · 萨尔瓦多 | — | Anamoros TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Arbol de Vida TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Awapa Sports TV | iptv-org | 线路待核 |
@@ -58,6 +58,7 @@
 | 国外频道 · 萨尔瓦多 | — | Morazan TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Orbita FM | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Orbita TV | iptv-org | 线路待核 |
+| 国外频道 · 萨尔瓦多 | — | Quantum | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | RD Click TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | RTV Canal 57 | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | RTV Catolica | iptv-org | 线路待核 |

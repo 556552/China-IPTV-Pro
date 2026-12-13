@@ -9,7 +9,7 @@
 | 国外频道 · 玻利维亚 | — | ABE TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | ANTv | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | ATB | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | AYNI TV | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | AYNI TV | iptv-org | 60 秒解码 |
 | 国外频道 · 玻利维亚 | — | Abya Yala TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Activa TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Agenda Minera TV | iptv-org | 线路待核 |

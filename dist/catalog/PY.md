@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 巴拉圭 | — | 4Dmas Noticias TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | 5Dias TV | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | A24 Paraguay | iptv-org | 线路待核 |
+| 国外频道 · 巴拉圭 | — | A24 Paraguay | iptv-org | 300 秒解码 |
 | 国外频道 · 巴拉圭 | — | ABC-TV Paraguay | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | AGR FM TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | AlberdiNET TV | iptv-org | 线路待核 |
@@ -134,6 +134,7 @@
 | 国外频道 · 巴拉圭 | — | Regional TV Yaguaron | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Republica TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | SNT | iptv-org | 线路待核 |
+| 国外频道 · 巴拉圭 | — | SOL TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | SP TV Online | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | SUR TV Itapua | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Salto TV | iptv-org | 线路待核 |

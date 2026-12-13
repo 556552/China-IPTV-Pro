@@ -68,7 +68,7 @@
 | 国外频道 · 塞浦路斯 | — | RIK 1 | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | RIK 2 | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | RIK HD | iptv-org | 线路待核 |
-| 国外频道 · 塞浦路斯 | — | RIK Sat | iptv-org | 60 秒解码 |
+| 国外频道 · 塞浦路斯 | — | RIK Sat | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Sat 7 Arabic | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Sat 7 Kids | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Sat 7 Pars | iptv-org | 线路待核 |

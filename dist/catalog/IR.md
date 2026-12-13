@@ -5,8 +5,8 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 伊朗 | — | 1TV Persian | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | 247 Box TV | iptv-org | 短时快检 |
-| 国外频道 · 伊朗 | — | AFN TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | 247 Box TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | AFN TV | iptv-org | 300 秒解码 |
 | 国外频道 · 伊朗 | — | AVA Family | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | AVA Series | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Abadan TV | iptv-org | 线路待核 |
@@ -98,7 +98,7 @@
 | 国外频道 · 伊朗 | — | Khabarbin TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khalij TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khalij-e Fars TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Khavaran TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Khavaran TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Khorasan Razavi TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khozestan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Kish TV | iptv-org | 线路待核 |
@@ -188,7 +188,7 @@
 | 国外频道 · 伊朗 | — | West Azerbaijan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | WiseHumanTv | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Yazd TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | YourTime TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | YourTime TV | iptv-org | 短时快检 |
 | 国外频道 · 伊朗 | — | Zagros TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Zanjan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Zed TV | iptv-org | 线路待核 |

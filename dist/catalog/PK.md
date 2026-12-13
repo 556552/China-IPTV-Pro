@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 巴基斯坦 | — | 24 News HD | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | 24/7 News | iptv-org | 线路待核 |
-| 国外频道 · 巴基斯坦 | — | 365 News | iptv-org | 线路待核 |
+| 国外频道 · 巴基斯坦 | — | 365 News | iptv-org | 300 秒解码 |
 | 国外频道 · 巴基斯坦 | — | 48 News UK | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | 7 News | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | 8XM | iptv-org | 线路待核 |
@@ -147,7 +147,7 @@
 | 国外频道 · 巴基斯坦 | — | One Golf | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Oxygene TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | PK Sports | iptv-org | 线路待核 |
-| 国外频道 · 巴基斯坦 | — | PMI TV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴基斯坦 | — | PMI TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | PNN News | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | PTV Bolan | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | PTV Global | iptv-org | 线路待核 |

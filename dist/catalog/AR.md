@@ -10,7 +10,7 @@
 | 国外频道 · 阿根廷 | — | 5 TV Olavarria | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | 5tv | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | A24 | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | ABTV Bariloche | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | ABTV Bariloche | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | ANIMESTATION | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | ATV Argentina | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | AVC HD | iptv-org | 线路待核 |
@@ -345,7 +345,7 @@
 | 国外频道 · 阿根廷 | — | Power Max Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | PowerHD | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Primired | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Quantica TV | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Quantica TV | iptv-org | 短时快检 |
 | 国外频道 · 阿根廷 | — | Quatro TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Quiero Musica en mi Idioma | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | RBD Radio Multimedia | iptv-org | 线路待核 |

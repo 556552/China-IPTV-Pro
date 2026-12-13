@@ -19,7 +19,7 @@
 | 国外频道 · 巴西 | — | All Sports | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Allegro WebTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Alpha Channel | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Amazon Sat | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Amazon Sat | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Anime TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Animestation | iptv-org | 线路待核 |
@@ -77,7 +77,7 @@
 | 国外频道 · 巴西 | — | Canal 38 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Educacao | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal FDR | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Canal FDR | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | Canal Futura | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Gov | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Libras | iptv-org | 线路待核 |
@@ -169,7 +169,7 @@
 | 国外频道 · 巴西 | — | Fala Litoral | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | FashionTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Fish TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Fonte TV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Fonte TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Fora Tedio TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Fox Box Web | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Futura | iptv-org | 线路待核 |
@@ -393,7 +393,7 @@
 | 国外频道 · 巴西 | — | SBT Internacional America | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Kids | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT MS | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | SBT News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Nova Mutum | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Para | iptv-org | 线路待核 |

@@ -223,7 +223,7 @@
 | 国外频道 · 美国 | — | Retro TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RetroCrush | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | RetroPlex | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Reuters TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Reuters TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Rev and Roll | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revenue Frontier | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revival TV | iptv-org | 线路待核 |

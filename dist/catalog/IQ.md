@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 伊拉克 | — | 7 Sky | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | ABNsat | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | ABNsat | iptv-org | 60 秒解码 |
 | 国外频道 · 伊拉克 | — | AVA Media | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Afaq TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Afarin Baxcha | iptv-org | 线路待核 |
@@ -88,7 +88,7 @@
 | 国外频道 · 伊拉克 | — | Imam Hussein TV 6 | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Iraq 24 | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Iraq Educational Sat | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Iraq Future | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Iraq Future | iptv-org | 300 秒解码 |
 | 国外频道 · 伊拉克 | — | Iraq Kids | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Iraq Now | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Ishtar TV | iptv-org | 线路待核 |
@@ -125,7 +125,7 @@
 | 国外频道 · 伊拉克 | — | NUBAR tv | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Net TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Parwardayi TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Payam TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊拉克 | — | Payam TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | QTV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Quran TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Rudaw TV | iptv-org | 线路待核 |

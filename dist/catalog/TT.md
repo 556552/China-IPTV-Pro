@@ -23,6 +23,7 @@
 | 国外频道 · 特立尼达和多巴哥 | — | Flow Sports Extra 8 | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Freedom 106.5 FM | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Gayelle The Caribbean | iptv-org | 线路待核 |
+| 国外频道 · 特立尼达和多巴哥 | — | I.A.N Network | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | IBN TV | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | M&amp;E TV | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Plus TV | iptv-org | 线路待核 |

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 乌克兰 | — | 1+1 | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 1+1 International | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | 1+1 Marafon | iptv-org | 线路待核 |
+| 国外频道 · 乌克兰 | — | 1+1 Marafon | iptv-org | 300 秒解码 |
 | 国外频道 · 乌克兰 | — | 1+1 Ukraina | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 100% NEWS | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 2+2 | iptv-org | 线路待核 |

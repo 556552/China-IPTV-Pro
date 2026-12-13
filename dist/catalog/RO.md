@@ -6,10 +6,10 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 罗马尼亚 | — | 24 Mix Teleshop | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | A7TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | AS TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | AS TV | iptv-org | 60 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Acasa | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Acasa Gold | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Acces Direct | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Acces Direct | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Agro TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Alba Carolina TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Aleph Business | iptv-org | 线路待核 |
@@ -145,7 +145,7 @@
 | 国外频道 · 罗马尼亚 | — | Mooz Love | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Mooz Retro | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Mooz Ro! | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Muscel TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Muscel TV | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Music Channel | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | NBA AntenaPlay | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | NCN | iptv-org | 线路待核 |
@@ -231,7 +231,7 @@
 | 国外频道 · 罗马尼亚 | — | TV1000 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVPlus Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR 1 | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 60 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TVR 3 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Cluj | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Craiova | iptv-org | 线路待核 |

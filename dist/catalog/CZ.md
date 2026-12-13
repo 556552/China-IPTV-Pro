@@ -8,7 +8,7 @@
 | 国外频道 · 捷克 | — | ABC TV | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Ballcasterz | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Barrandov Krimi | iptv-org | 线路待核 |
+| 国外频道 · 捷克 | — | Barrandov Krimi | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | CMS TV | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | CNN Prima News | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | CS Film | iptv-org | 线路待核 |

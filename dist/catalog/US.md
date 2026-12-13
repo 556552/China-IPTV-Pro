@@ -20,10 +20,10 @@
 | 国外频道 · 美国 | — | 30A Investment Pitch | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A Lionel Nation | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A Loomered TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 30A Luxe Life Discovered | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | 30A Luxe Life Discovered | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A Music | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A Nothing Scripted | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 30A Ridiculous TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | 30A Ridiculous TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A Sidewalks | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A TV Classic Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 30A Television Channel | iptv-org | 线路待核 |
@@ -33,27 +33,27 @@
 | 国外频道 · 美国 | — | 3ABN English | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 3ABN French | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 3ABN International | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 3ABN Kids | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 3ABN Latino | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 3ABN Praise Him Music Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 3ABN Proclaim! Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | 3ABN Kids | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | 3ABN Latino | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | 3ABN Praise Him Music Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | 3ABN Proclaim! Network | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | 3TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 45TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 48 Hours | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | 48 Hours | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | 4K HERiTAGE | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 4KUniverse | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 5 Building Britain | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 5 Cops | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | 5 Cops | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | 5 Cruising with Jane McDonald | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 5 Destination Britain | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 5 GP's | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 50 Cent Action | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 6 Wise Tv | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 60 Days In by A&amp;E | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | 50 Cent Action | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | 6 Wise Tv | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | 60 Days In by A&amp;E | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | 69News Weather Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 70s Cinema | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 77 Cable Access | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 80s Rewind | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | 80s Rewind | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | 88 Films | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 88 TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 90's Kids | iptv-org | 线路待核 |
@@ -83,7 +83,7 @@
 | 国外频道 · 美国 | — | ABN Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Banghali | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Bible Movies Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABN China | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | ABN China | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | ABN TV India | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Turkey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Urdu | iptv-org | 线路待核 |

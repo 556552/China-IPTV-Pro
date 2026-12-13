@@ -14,8 +14,8 @@
 | 国外频道 · 西班牙 | — | 101tv Sevilla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 11 TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 12tv Alicante | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 24 Horas | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 24 Horas Canarias | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | 24 Horas | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | 24 Horas Canarias | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | 24 Horas Catalunya | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 25 TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 28 Kanala Tolosa | iptv-org | 线路待核 |
@@ -382,7 +382,7 @@
 | 国外频道 · 西班牙 | — | Liga de Campeones 9 por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Liga de Campeones UHD por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Liga de Campeones por Movistar Plus+ | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | LiraTV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | LiraTV | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | Lleida Televisio | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV Estudio | iptv-org | 线路待核 |

@@ -12,7 +12,7 @@
 | 国外频道 · 法国 | — | 4 Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | 4 Sports | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | 4 Turk | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | 4Kurd | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | 4Kurd | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | 6ter | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | 7ALimoges | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | A la une | iptv-org | 线路待核 |
@@ -259,7 +259,7 @@
 | 国外频道 · 法国 | — | Generations TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Geneve Region Television | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Golf + | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Gong | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Gong | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Gong Max | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Grand Geneve TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gulli | iptv-org | 线路待核 |

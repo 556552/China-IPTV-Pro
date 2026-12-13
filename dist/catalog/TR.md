@@ -9,7 +9,7 @@
 | 国外频道 · 土耳其 | — | 363 TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | 365 TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | 4 Eylul TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | 4U TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | 4U TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | A Haber | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | A News | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | A Para | iptv-org | 线路待核 |
