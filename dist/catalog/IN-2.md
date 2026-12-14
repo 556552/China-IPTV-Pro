@@ -292,11 +292,11 @@
 | 国外频道 · 印度 | — | Maya TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mayyazhi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mazhavil Manorama | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | MediBizTV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | MediBizTV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Media One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Media Today News HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Media Vision Live TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Media9 | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Media9 | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Mediavision TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mega 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mega Musiq | iptv-org | 线路待核 |
@@ -455,11 +455,11 @@
 | 国外频道 · 印度 | — | Nick HD+ | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nickelodeon | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nijam TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Nijam TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Nimbark TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nireekshana TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Nireekshana TV | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Nistha | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Non Stop Bharat | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Non Stop Bharat | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Northeast Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | OM TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Odisha TV | iptv-org | 线路待核 |

@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 瑞典 | — | 2900 Happiness | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | 7th Heaven | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | 7th Heaven | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | ATG | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | ATG Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aftonbladet TV | iptv-org | 线路待核 |
@@ -166,7 +166,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Komedia | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Komedie | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kultfilm | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Kultfilmer | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Kultfilmer | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Kulttileffat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Leffat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Maailmansodat | iptv-org | 线路待核 |
@@ -181,7 +181,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Snooker 900 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Space | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Sport | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknade klassiker | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tegnefilm | iptv-org | 线路待核 |
@@ -194,7 +194,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Wild West | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | PodRadio pa Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | RTV AlbSe | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nya avsnitt | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye afsnit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye episoder | iptv-org | 线路待核 |
@@ -256,7 +256,7 @@
 | 国外频道 · 瑞典 | — | TV8 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The Daily Show | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The L Word | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | The Millers | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | The Millers | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | The Twilight Zone | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Til Middag Hos | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Til julefrokost hos r8Dio | iptv-org | 线路待核 |

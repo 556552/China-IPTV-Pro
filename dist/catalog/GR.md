@@ -177,7 +177,7 @@
 | 国外频道 · 希腊 | — | Pame Stoixima Virtual Sports 1 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Pame Stoixima Virtual Sports 2 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Panathinaikos Super League Pass | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Panik TV | iptv-org | 60 秒解码 |
+| 国外频道 · 希腊 | — | Panik TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Patra TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Patrida TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Pella TV | iptv-org | 线路待核 |

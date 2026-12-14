@@ -124,7 +124,7 @@
 | 国外频道 · 美国 | — | Maxcine | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Maxcine 2 | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Maxcine Comedy | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Maxcine Family | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Maxcine Family | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Maxcine Kids | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | McKinney TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | McLeod's Daughters | iptv-org | 线路待核 |
@@ -135,7 +135,7 @@
 | 国外频道 · 美国 | — | Mega TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Meraj TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Merced Educational TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Merit Street | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Merit Street | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Merit TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Merrimack TV Community Channel 23 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Merrimack TV Education Channel 21 | iptv-org | 线路待核 |

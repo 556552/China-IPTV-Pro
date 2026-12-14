@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 港澳台 · 台湾 | — | Beautiful Life TV | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | Buddha Compassion TV Station | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | CGN中文台 | iptv-org | 线路待核 |
+| 港澳台 · 台湾 | — | CGN中文台 | iptv-org | 60 秒解码 |
 | 港澳台 · 台湾 | — | CTS | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | CTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | CTV Bravo | iptv-org | 线路待核 |
@@ -63,7 +63,7 @@
 | 港澳台 · 台湾 | — | SJTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Sinda TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Sportcast Golf 2 | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | Supreme Master TV | iptv-org | 300 秒解码 |
+| 港澳台 · 台湾 | — | Supreme Master TV | iptv-org | 60 秒解码 |
 | 港澳台 · 台湾 | — | TLC | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TTV Finance | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TTV News | iptv-org | 线路待核 |
@@ -71,8 +71,8 @@
 | 港澳台 · 台湾 | — | TVBS | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TVBS Entertainment Channel | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TVBS News | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | TVBS-Asia | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | Taiwan Indigenous TV | iptv-org | 线路待核 |
+| 港澳台 · 台湾 | — | TVBS-Asia | iptv-org | 300 秒解码 |
+| 港澳台 · 台湾 | — | Taiwan Indigenous TV | iptv-org | 60 秒解码 |
 | 中国国际 · 港澳台 · 台湾 | — | Taiwan Plus TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Top TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | UCTV | iptv-org | 线路待核 |

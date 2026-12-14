@@ -5,11 +5,13 @@ https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-4 中文国际" tvg-logo="" group-title="中国国际 · 央级",CCTV-4 中文国际 [300 秒解码]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-4 中文国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="中国国际 · 央级",CCTV-4 中文国际 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-4 中文国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="中国国际 · 央级",CCTV-4 中文国际 [60 秒解码]
 http://107.150.60.122/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-4 中文国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="中国国际 · 央级",CCTV-4 中文国际 [60 秒解码]
+http://173.208.212.130:8181/1080p/cctv4.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-4 中文国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="中国国际 · 央级",CCTV-4 中文国际 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV4Asia.cn@SD" tvg-name="CCTV-4 中文国际亚洲" tvg-logo="" group-title="中国国际 · 央级",CCTV-4 中文国际亚洲 [60 秒解码]
+#EXTINF:-1 tvg-id="CCTV4Asia.cn@SD" tvg-name="CCTV-4 中文国际亚洲" tvg-logo="" group-title="中国国际 · 央级",CCTV-4 中文国际亚洲 [300 秒解码]
 http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV4Europe.cn@SD" tvg-name="CCTV-4 中文国际欧洲" tvg-logo="" group-title="中国国际 · 央级",CCTV-4 中文国际欧洲 [300 秒解码]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
@@ -21,8 +23,6 @@ https://english-livebkali.cgtn.com/live/encgtn.m3u8
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CGTN Arabic" tvg-logo="" group-title="中国国际 · 央级",CGTN Arabic [300 秒解码]
 https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CGTN Arabic" tvg-logo="" group-title="中国国际 · 央级",CGTN Arabic [300 秒解码]
-https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CGTN Documentary" tvg-logo="" group-title="中国国际 · 央级",CGTN Documentary [300 秒解码]
 https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CGTN Documentary" tvg-logo="" group-title="中国国际 · 央级",CGTN Documentary [300 秒解码]
@@ -39,6 +39,8 @@ https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8
 https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CGTN Russian" tvg-logo="" group-title="中国国际 · 央级",CGTN Russian [300 秒解码]
 https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN Russian" tvg-logo="" group-title="中国国际 · 央级",CGTN Russian [300 秒解码]
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="" group-title="中国国际 · 央级",CGTN Spanish [300 秒解码]
 https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="" group-title="中国国际 · 央级",CGTN Spanish [300 秒解码]
@@ -46,13 +48,21 @@ http://45.186.106.147:8880/play/a06f/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CGTN Spanish" tvg-logo="" group-title="中国国际 · 央级",CGTN Spanish [300 秒解码]
 https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CGTN Spanish" tvg-logo="" group-title="中国国际 · 央级",CGTN Spanish [300 秒解码]
+https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN Spanish" tvg-logo="" group-title="中国国际 · 央级",CGTN Spanish [60 秒解码]
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN法语" tvg-logo="https://tb.zbds.top/logo/CGTN法语.png" group-title="中国国际 · 央级",CGTN法语 [300 秒解码]
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN法语" tvg-logo="https://tb.zbds.top/logo/CGTN法语.png" group-title="中国国际 · 央级",CGTN法语 [60 秒解码]
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN 纪录频道" tvg-logo="" group-title="中国国际 · 央级",CGTN 纪录频道 [300 秒解码]
 https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CGTN纪录" tvg-logo="https://tb.zbds.top/logo/CGTN纪录.png" group-title="中国国际 · 央级",CGTN纪录 [300 秒解码]
 https://0472.org/hls/cgtnd.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-name="CGTN 纪录频道" tvg-logo="" group-title="中国国际 · 央级",CGTN 纪录频道 [60 秒解码]
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN西语" tvg-logo="https://tb.zbds.top/logo/CGTN西语.png" group-title="中国国际 · 央级",CGTN西语 [300 秒解码]
+https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CGTN阿语" tvg-logo="https://tb.zbds.top/logo/CGTN阿语.png" group-title="中国国际 · 央级",CGTN阿语 [300 秒解码]
 https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="中国国际电视台" tvg-logo="" group-title="中国国际 · 央级",中国国际电视台 [300 秒解码]
@@ -64,297 +74,273 @@ https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="中国国际 · 省级 · 广西",广西国际 [300 秒解码]
 http://198.204.228.26/live/gxgj.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="中国国际 · 省级 · 广西",广西国际 [300 秒解码]
+http://107.150.60.122/live/gxgj.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="中国国际 · 省级 · 广西",广西国际 [300 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj
+#EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="中国国际 · 省级 · 广西",广西国际 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="中国国际 · 省级 · 广西",广西国际 [60 秒解码]
 http://192.151.150.154/live/gxgj.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="广西国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西国际.png" group-title="中国国际 · 省级 · 广西",广西国际 [60 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj
-#EXTINF:-1 tvg-id="" tvg-name="桦甸" tvg-logo="https://tb.zbds.top/logo/桦甸.png" group-title="县级 · 吉林 · 吉林市 · 桦甸市",桦甸 [60 秒解码]
-http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-id="" tvg-name="磐石" tvg-logo="https://tb.zbds.top/logo/磐石.png" group-title="县级 · 吉林 · 吉林市 · 磐石市",磐石 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="磐石" tvg-logo="https://tb.zbds.top/logo/磐石.png" group-title="县级 · 吉林 · 吉林市 · 磐石市",磐石 [60 秒解码]
 http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-id="" tvg-name="舒兰新闻" tvg-logo="https://tb.zbds.top/logo/舒兰新闻.png" group-title="县级 · 吉林 · 吉林市 · 舒兰市",舒兰新闻 [300 秒解码]
-http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="舒兰新闻综合" tvg-logo="https://livecdn.zbds.org/logo/舒兰新闻综合.png" group-title="县级 · 吉林 · 吉林市 · 舒兰市",舒兰新闻综合 [300 秒解码]
 http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
-#EXTINF:-1 tvg-id="" tvg-name="珲春新闻" tvg-logo="https://tb.zbds.top/logo/珲春新闻.png" group-title="县级 · 吉林 · 延边朝鲜族自治州 · 珲春市",珲春新闻 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="珲春新闻" tvg-logo="https://tb.zbds.top/logo/珲春新闻.png" group-title="县级 · 吉林 · 延边朝鲜族自治州 · 珲春市",珲春新闻 [60 秒解码]
 http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="龙井" tvg-logo="https://tb.zbds.top/logo/龙井.png" group-title="县级 · 吉林 · 延边朝鲜族自治州 · 龙井市",龙井 [300 秒解码]
 http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-id="" tvg-name="靖宇" tvg-logo="https://tb.zbds.top/logo/靖宇.png" group-title="县级 · 吉林 · 白山市 · 靖宇县",靖宇 [300 秒解码]
-http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-id="" tvg-name="东丰" tvg-logo="https://tb.zbds.top/logo/东丰.png" group-title="县级 · 吉林 · 辽源市 · 东丰县",东丰 [60 秒解码]
+http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="柳河" tvg-logo="https://tb.zbds.top/logo/柳河.png" group-title="县级 · 吉林 · 通化市 · 柳河县",柳河 [300 秒解码]
 http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="辉南新闻" tvg-logo="https://tb.zbds.top/logo/辉南新闻.png" group-title="县级 · 吉林 · 通化市 · 辉南县",辉南新闻 [300 秒解码]
 http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="辉南新闻综合" tvg-logo="https://livecdn.zbds.org/logo/辉南新闻综合.png" group-title="县级 · 吉林 · 通化市 · 辉南县",辉南新闻综合 [300 秒解码]
 http://stream5.jlntv.cn/hn/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="集安综合" tvg-logo="" group-title="县级 · 吉林 · 通化市 · 集安市",集安综合 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="集安综合" tvg-logo="" group-title="县级 · 吉林 · 通化市 · 集安市",集安综合 [60 秒解码]
 https://stream2.jlntv.cn/ja/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="农安新闻综合" tvg-logo="" group-title="县级 · 吉林 · 长春市 · 农安县",农安新闻综合 [60 秒解码]
-https://stream2.jlntv.cn/naxw/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="德惠综合 [60秒音视频复检]" tvg-logo="" group-title="县级 · 吉林 · 长春市 · 德惠市",德惠综合 [60秒音视频复检] [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="德惠综合" tvg-logo="https://livecdn.zbds.org/logo/德惠综合.png" group-title="县级 · 吉林 · 长春市 · 德惠市",德惠综合 [60 秒解码]
 http://stream11.jlntv.cn/dehuitv/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="青川综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/青川综合.png" group-title="县级 · 四川 · 广元市 · 青川县",青川综合 [300 秒解码]
-http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="青川综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/青川综合.png" group-title="县级 · 四川 · 广元市 · 青川县",青川综合 [60 秒解码]
-https://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="井研综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/井研综合.png" group-title="县级 · 四川 · 乐山市 · 井研县",井研综合 [300 秒解码]
+https://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="井研综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/井研综合.png" group-title="县级 · 四川 · 乐山市 · 井研县",井研综合 [60 秒解码]
+http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="乐至综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/乐至综合.png" group-title="县级 · 四川 · 资阳市 · 乐至县",乐至综合 [300 秒解码]
 http://175.155.106.72:89/live1/live1.m3u8?zsicd
-#EXTINF:-1 tvg-id="" tvg-name="金川乡村" tvg-logo="https://tb.zbds.top/logo/金川乡村.png" group-title="县级 · 四川 · 阿坝藏族羌族自治州 · 金川县",金川乡村 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="松潘新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/松潘新闻综合.png" group-title="县级 · 四川 · 阿坝藏族羌族自治州 · 松潘县",松潘新闻综合 [300 秒解码]
+http://live.spccmc.com:90/live/spxwzh.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="金川乡村" tvg-logo="https://tb.zbds.top/logo/金川乡村.png" group-title="县级 · 四川 · 阿坝藏族羌族自治州 · 金川县",金川乡村 [60 秒解码]
 http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
 #EXTINF:-1 tvg-id="" tvg-name="金川新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/金川新闻综合.png" group-title="县级 · 四川 · 阿坝藏族羌族自治州 · 金川县",金川新闻综合 [300 秒解码]
 http://139.203.180.9:90/live/zhxw.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="金川新闻综合" tvg-logo="https://live.fanmingming.cn/tv/金川新闻综合.png" group-title="县级 · 四川 · 阿坝藏族羌族自治州 · 金川县",金川新闻综合 [300 秒解码]
 http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd
-#EXTINF:-1 tvg-id="" tvg-name="固镇新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/固镇新闻.png" group-title="县级 · 安徽 · 蚌埠市 · 固镇县",固镇新闻 [60 秒解码]
-http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-#EXTINF:-1 tvg-id="" tvg-name="玛纳斯综合" tvg-logo="https://livecdn.zbds.org/logo/玛纳斯综合.png" group-title="县级 · 新疆 · 昌吉回族自治州 · 玛纳斯县",玛纳斯综合 [300 秒解码]
-http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,
+#EXTINF:-1 tvg-id="" tvg-name="名山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/名山综合.png" group-title="县级 · 四川 · 雅安市 · 名山区",名山综合 [300 秒解码]
+https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="荥经综合" tvg-logo="https://live.fanmingming.cn/tv/荥经综合.png" group-title="县级 · 四川 · 雅安市 · 荥经县",荥经综合 [60 秒解码]
+https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="津南一套" tvg-logo="https://livecdn.zbds.org/logo/津南一套.png" group-title="县级 · 天津 · 天津市 · 津南区",津南一套 [300 秒解码]
+http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
+#EXTINF:-1 tvg-id="" tvg-name="祁门综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/祁门综合.png" group-title="县级 · 安徽 · 黄山市 · 祁门县",祁门综合 [300 秒解码]
+http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
+#EXTINF:-1 tvg-id="" tvg-name="祁门综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/祁门综合.png" group-title="县级 · 安徽 · 黄山市 · 祁门县",祁门综合 [300 秒解码]
+https://zbbf2.ahbztv.com/live/416.m3u8?zanhd
+#EXTINF:-1 tvg-id="" tvg-name="武城综艺影视频道" tvg-logo="" group-title="县级 · 山东 · 德州市 · 武城县",武城综艺影视频道 [60 秒解码]
+https://iptv-search.com/live/fav/lVfDFVx4t0MJNauKIsUAQpFXzYynL4Gm/d316be2f
+#EXTINF:-1 tvg-id="" tvg-name="武进新闻" tvg-logo="" group-title="县级 · 江苏 · 常州市 · 武进区",武进新闻 [60 秒解码]
+https://live.wjyanghu.com/live/CH1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="武进生活" tvg-logo="https://livecdn.zbds.org/logo/武进生活.png" group-title="县级 · 江苏 · 常州市 · 武进区",武进生活 [60 秒解码]
+http://live.wjyanghu.com/live/CH2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="滨海新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/滨海新闻综合.png" group-title="县级 · 江苏 · 盐城市 · 滨海县",滨海新闻综合 [300 秒解码]
+http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="苏州吴江新闻综合" tvg-logo="" group-title="县级 · 江苏 · 苏州市 · 吴江区",苏州吴江新闻综合 [300 秒解码]
+https://ctlive2.wjdaily.com/wjtv/ch1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="兴隆综合" tvg-logo="" group-title="县级 · 河北 · 承德市 · 兴隆县",兴隆综合 [300 秒解码]
 https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="滦平新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/滦平新闻.png" group-title="县级 · 河北 · 承德市 · 滦平县",滦平新闻 [300 秒解码]
+http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="滦平新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/滦平新闻.png" group-title="县级 · 河北 · 承德市 · 滦平县",滦平新闻 [300 秒解码]
+https://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="任丘新闻综合" tvg-logo="" group-title="县级 · 河北 · 沧州市 · 任丘市",任丘新闻综合 [300 秒解码]
+https://iptv-search.com/live/fav/lVfDFVx4t0MJNauKIsUAQpFXzYynL4Gm/a150d3ff
+#EXTINF:-1 tvg-id="" tvg-name="任丘综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/任丘综合.png" group-title="县级 · 河北 · 沧州市 · 任丘市",任丘综合 [300 秒解码]
+https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="昌黎综合" tvg-logo="https://tb.zbds.top/logo/昌黎综合.png" group-title="县级 · 河北 · 秦皇岛市 · 昌黎县",昌黎综合 [300 秒解码]
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="象山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" group-title="县级 · 浙江 · 宁波市 · 象山县",象山综合 [300 秒解码]
-https://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 tvg-id="" tvg-name="云和新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云和新闻综合.png" group-title="县级 · 浙江 · 丽水市 · 云和县",云和新闻综合 [60 秒解码]
+https://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-id="" tvg-name="象山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" group-title="县级 · 浙江 · 宁波市 · 象山县",象山综合 [300 秒解码]
 http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 tvg-id="" tvg-name="象山综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" group-title="县级 · 浙江 · 宁波市 · 象山县",象山综合 [300 秒解码]
+https://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 tvg-id="" tvg-name="上虞文化影院" tvg-logo="https://livecdn.zbds.org/logo/上虞文化影院.png" group-title="县级 · 浙江 · 绍兴市 · 上虞区",上虞文化影院 [60 秒解码]
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="上虞新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/上虞新闻综合.png" group-title="县级 · 浙江 · 绍兴市 · 上虞区",上虞新闻综合 [60 秒解码]
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
-#EXTINF:-1 tvg-id="" tvg-name="柯桥新闻" tvg-logo="" group-title="县级 · 浙江 · 绍兴市 · 柯桥区",柯桥新闻 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="柯桥新闻" tvg-logo="" group-title="县级 · 浙江 · 绍兴市 · 柯桥区",柯桥新闻 [60 秒解码]
 https://play-a2.quklive.com/live/1640945211435051.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="诸暨新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/诸暨新闻综合.png" group-title="县级 · 浙江 · 绍兴市 · 诸暨市",诸暨新闻综合 [60 秒解码]
-https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
-#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="县级 · 海南 · 省直辖 · 东方市",东方卫视 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="县级 · 海南 · 省直辖 · 东方市",东方卫视 [300 秒解码]
 http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="县级 · 海南 · 省直辖 · 东方市",东方卫视 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="县级 · 海南 · 省直辖 · 东方市",东方卫视 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
 #EXTINF:-1 tvg-id="" tvg-name="东方卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="县级 · 海南 · 省直辖 · 东方市",东方卫视 [60 秒解码]
 http://107.150.60.122/live/dfwshd.m3u8
-#EXTINF:-1 tvg-id="1Plus1Marafon.ua@SD" tvg-name="1+1 Marafon" tvg-logo="" group-title="国外频道 · 乌克兰",1+1 Marafon [300 秒解码]
-https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
-#EXTINF:-1 tvg-id="TelekanalRAI.ua@SD" tvg-name="Telekanal RAI" group-title="国外频道 · 乌克兰",Telekanal RAI [短时快检]
-https://stream.rai.ua/rai/stream.m3u8
-#EXTINF:-1 tvg-id="FirstChannelNews.am@SD" tvg-name="First Channel News" tvg-logo="" group-title="国外频道 · 亚美尼亚",First Channel News [300 秒解码]
-https://amtvusdvr.tulix.tv/am3abr/index.m3u8
-#EXTINF:-1 tvg-id="5Max.il@SD" tvg-name="5Max" tvg-logo="" group-title="国外频道 · 以色列",5Max [300 秒解码]
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ABNsat.iq@SD" tvg-name="ABNsat" tvg-logo="" group-title="国外频道 · 伊拉克",ABNsat [60 秒解码]
-https://mediaserver.abnvideos.com/streams/abnsat.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="江夏新闻综合" tvg-logo="https://tb.zbds.top/logo/江夏新闻综合.png" group-title="县级 · 湖北 · 武汉市 · 江夏区",江夏新闻综合 [60 秒解码]
+http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
+#EXTINF:-1 tvg-id="" tvg-name="西峰综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西峰综合.png" group-title="县级 · 甘肃 · 庆阳市 · 西峰区",西峰综合 [60 秒解码]
+https://play.kankanlive.com/live/1683944827526991.m3u8
+#EXTINF:-1 tvg-id="Muzvar.ua@SD" tvg-name="Muzvar" group-title="国外频道 · 乌克兰",Muzvar [短时快检]
+https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="TelekanalRAI.ua@SD" tvg-name="Telekanal RAI" tvg-logo="" group-title="国外频道 · 乌克兰",Telekanal RAI [300 秒解码]
+http://92.253.233.136/uploads/playlist.m3u8
+#EXTINF:-1 tvg-id="One2.il@SD" tvg-name="One 2" group-title="国外频道 · 以色列",One 2 [短时快检]
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="IraqFuture.iq@SD" tvg-name="Iraq Future" tvg-logo="" group-title="国外频道 · 伊拉克",Iraq Future [300 秒解码]
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="AFNTV.ir@SD" tvg-name="AFN TV" tvg-logo="" group-title="国外频道 · 伊朗",AFN TV [300 秒解码]
-https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
 #EXTINF:-1 tvg-id="KhavaranTV.ir@SD" tvg-name="Khavaran TV" tvg-logo="" group-title="国外频道 · 伊朗",Khavaran TV [60 秒解码]
 https://ncdn.telewebion.ir/khavaran/live/playlist.m3u8
-#EXTINF:-1 tvg-id="YourTimeTV.ir@SD" tvg-name="YourTime TV" group-title="国外频道 · 伊朗",YourTime TV [短时快检]
-https://live.yourtime.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-id="3ABNRussia.ru@SD" tvg-name="3ABN Russia" tvg-logo="" group-title="国外频道 · 俄罗斯",3ABN Russia [300 秒解码]
-https://3abn.bozztv.com/3abn2/Rus_live/smil:Rus_live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="3ABNRussia.ru@SD" tvg-name="3ABN Russia" tvg-logo="" group-title="国外频道 · 俄罗斯",3ABN Russia [300 秒解码]
-https://hls.tv.3angels.ru/stream.m3u8
-#EXTINF:-1 tvg-id="5minuttishiny.ru@SD" tvg-name="5 minut tishiny" tvg-logo="" group-title="国外频道 · 俄罗斯",5 minut tishiny [300 秒解码]
-https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru@HD" tvg-name="ANTENNA 2000s Movies" tvg-logo="" group-title="国外频道 · 俄罗斯",ANTENNA 2000s Movies [60 秒解码]
-https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-id="RasoulallahTv.ir@HD" tvg-name="RasoulallahTv" tvg-logo="" group-title="国外频道 · 伊朗",RasoulallahTv [300 秒解码]
+https://avr.host247.net/live/rasoulallahtv/playlist.m3u8
+#EXTINF:-1 tvg-id="Nano.ru@HD" tvg-name="Nano · HD" tvg-logo="" group-title="国外频道 · 俄罗斯",Nano · HD [300 秒解码]
+http://s1.tv-nano.com/Nano_rec/index.m3u8
 #EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-name="Russia-1" tvg-logo="" group-title="国外频道 · 俄罗斯",Russia-1 [60 秒解码]
 https://live-gtrk.smotrim.ru/vgtrk/hantimansisk/russia1-sd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-name="Russia-24" tvg-logo="" group-title="国外频道 · 俄罗斯",Russia-24 [60 秒解码]
-https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8
-#EXTINF:-1 tvg-id="AgroTV.bg@SD" tvg-name="Agro TV" tvg-logo="" group-title="国外频道 · 保加利亚",Agro TV [60 秒解码]
-https://restr2.bgtv.bg/agro/hls/agro.m3u8
-#EXTINF:-1 tvg-id="AfrikInfoTV.gn@SD" tvg-name="Afrik Info TV" tvg-logo="" group-title="国外频道 · 几内亚",Afrik Info TV [300 秒解码]
-https://kali.vdopanel.com:3119/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-name="Russia-24" group-title="国外频道 · 俄罗斯",Russia-24 [短时快检]
+https://live-gtrk.smotrim.ru/vgtrk/kisil/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="GaundaPunjabTV.ca@SD" tvg-name="Gaunda Punjab TV" tvg-logo="" group-title="国外频道 · 加拿大",Gaunda Punjab TV [300 秒解码]
+http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MHZ.ca@SD" tvg-name="MHZ" group-title="国外频道 · 加拿大",MHZ [短时快检]
 https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PrimeAsiaTV.ca@SD" tvg-name="Prime Asia TV" tvg-logo="" group-title="国外频道 · 加拿大",Prime Asia TV [300 秒解码]
+https://stream.ottlive.co.in/primeasia/index.m3u8
 #EXTINF:-1 tvg-id="RTLGold.hu@SD" tvg-name="RTL Gold" tvg-logo="" group-title="国外频道 · 匈牙利",RTL Gold [300 秒解码]
 https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBRICSAfrica.za@SD" tvg-name="TV BRICS Africa" tvg-logo="" group-title="国外频道 · 南非",TV BRICS Africa [60 秒解码]
 https://cdn.freevisiontv.co.za/sttv/smil:brics.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BTNTV.rw@SD" tvg-name="BTN TV" tvg-logo="" group-title="国外频道 · 卢旺达",BTN TV [300 秒解码]
 https://tv.btnrwanda.com:3973/live/btnv2live.m3u8
-#EXTINF:-1 tvg-id="9XJalwa.in@SD" tvg-name="9X Jalwa" tvg-logo="" group-title="国外频道 · 印度",9X Jalwa [300 秒解码]
-https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
-#EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas" tvg-logo="" group-title="国外频道 · 印度",9X Jhakaas [300 秒解码]
-https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
-#EXTINF:-1 tvg-id="9XM.in@SD" tvg-name="9XM" tvg-logo="" group-title="国外频道 · 印度",9XM [300 秒解码]
-https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
 #EXTINF:-1 tvg-id="MazhavilManorama.in@SD" tvg-name="Mazhavil Manorama" group-title="国外频道 · 印度",Mazhavil Manorama [短时快检]
 https://samitaorigin.tangotv.in/MAZHAVILMANORAMAINT/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="MazhavilManorama.in@SD" tvg-name="Mazhavil Manorama" group-title="国外频道 · 印度",Mazhavil Manorama [短时快检]
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mazhavilmanorama_nim_https/050522/mazhavilmanorama/playlist.m3u8
-#EXTINF:-1 tvg-id="Media9.in@SD" tvg-name="Media9" tvg-logo="" group-title="国外频道 · 印度",Media9 [60 秒解码]
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3a24ad7f-632f-47f2-acdd-6409bd2e9ec2/playlist.m3u8
 #EXTINF:-1 tvg-id="Media9.in@SD" tvg-name="Media9" group-title="国外频道 · 印度",Media9 [短时快检]
 https://media9news.akamaized.net/media9/hls/media9tv.m3u8
-#EXTINF:-1 tvg-id="MediBizTV.in@SD" tvg-name="MediBizTV" group-title="国外频道 · 印度",MediBizTV [短时快检]
-https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
+#EXTINF:-1 tvg-id="Media9.in@SD" tvg-name="Media9" group-title="国外频道 · 印度",Media9 [短时快检]
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3a24ad7f-632f-47f2-acdd-6409bd2e9ec2/playlist.m3u8
+#EXTINF:-1 tvg-id="NijamTV.in@SD" tvg-name="Nijam TV" group-title="国外频道 · 印度",Nijam TV [短时快检]
+https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8
+#EXTINF:-1 tvg-id="NireekshanaTV.in@SD" tvg-name="Nireekshana TV" tvg-logo="" group-title="国外频道 · 印度",Nireekshana TV [60 秒解码]
+https://samitaorigin.tangotv.in/NIREEKSHANATV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="NireekshanaTV.in@SD" tvg-name="Nireekshana TV" group-title="国外频道 · 印度",Nireekshana TV [短时快检]
+https://cdn.pishow.tv/ott/live/965/master.m3u8
+#EXTINF:-1 tvg-id="NonStopBharat.in@SD" tvg-name="Non Stop Bharat" tvg-logo="" group-title="国外频道 · 印度",Non Stop Bharat [60 秒解码]
+https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8
+#EXTINF:-1 tvg-id="NonStopBharat.in@SD" tvg-name="Non Stop Bharat" tvg-logo="" group-title="国外频道 · 印度",Non Stop Bharat [60 秒解码]
+https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in@SD" tvg-name="Puthiya Thalaimurai" tvg-logo="" group-title="国外频道 · 印度",Puthiya Thalaimurai [300 秒解码]
+https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
+#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in@SD" tvg-name="Puthiya Thalaimurai" tvg-logo="" group-title="国外频道 · 印度",Puthiya Thalaimurai [60 秒解码]
+https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8
+#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in@SD" tvg-name="Puthiya Thalaimurai" tvg-logo="" group-title="国外频道 · 印度",Puthiya Thalaimurai [60 秒解码]
+https://mumt07.tangotv.in/zHjX9OFlPUTHIYATHALAIMURAI/index.m3u8
+#EXTINF:-1 tvg-id="PuthiyaThalaimuraiExpress.in@SD" tvg-name="Puthiya Thalaimurai Express" tvg-logo="" group-title="国外频道 · 印度",Puthiya Thalaimurai Express [60 秒解码]
+https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="QTV.in@SD" tvg-name="Q TV" tvg-logo="" group-title="国外频道 · 印度",Q TV [60 秒解码]
+https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
+#EXTINF:-1 tvg-id="QTV.in@SD" tvg-name="Q TV" tvg-logo="" group-title="国外频道 · 印度",Q TV [60 秒解码]
+https://samitaorigin.tangotv.in/THEQ/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="RepublicTV.in@SD" tvg-name="Republic TV" group-title="国外频道 · 印度",Republic TV [短时快检]
 https://cdn.pishow.tv/ott/live/271/master.m3u8
-#EXTINF:-1 tvg-id="SaiTV.in@SD" tvg-name="Sai TV" tvg-logo="" group-title="国外频道 · 印度",Sai TV [300 秒解码]
-https://samitaorigin.tangotv.in/SAITV/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="Tunes6.in@SD" tvg-name="Tunes 6" group-title="国外频道 · 印度",Tunes 6 [短时快检]
-https://stream.d6-pro.com/Tunes6music/live/video.m3u8
-#EXTINF:-1 tvg-id="UBangla.in@SD" tvg-name="U Bangla" group-title="国外频道 · 印度",U Bangla [短时快检]
-https://stream.ottlive.co.in/ubangla/index.m3u8
+#EXTINF:-1 tvg-id="RPlus.in@SD" tvg-name="R Plus" tvg-logo="" group-title="国外频道 · 印度",R Plus [60 秒解码]
+https://mumt05.tangotv.in/87NeALx2RPLUS/index.m3u8
+#EXTINF:-1 tvg-id="RPlus.in@SD" tvg-name="R Plus" tvg-logo="" group-title="国外频道 · 印度",R Plus [60 秒解码]
+https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 #EXTINF:-1 tvg-id="UltimateTV.in@SD" tvg-name="Ultimate TV" group-title="国外频道 · 印度",Ultimate TV [短时快检]
 https://mumbai-edge.smartplaytv.in/utv/index.m3u8
 #EXTINF:-1 tvg-id="UltimateTV.in@SD" tvg-name="Ultimate TV" group-title="国外频道 · 印度",Ultimate TV [短时快检]
 https://stream.ottlive.co.in/utvtamil/index.m3u8
-#EXTINF:-1 tvg-id="UTVPalakkad.in@SD" tvg-name="UTV Palakkad" group-title="国外频道 · 印度",UTV Palakkad [短时快检]
-https://em4qj6nedyvg-hls-live.wmncdn.net/liveunit/89b1e919eed04e59383cf820d644c20e.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVRI.id@SouthSulawesi" tvg-name="TVRI · South Sulawesi" tvg-logo="" group-title="国外频道 · 印度尼西亚",TVRI · South Sulawesi [300 秒解码]
 https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8
-#EXTINF:-1 tvg-id="TVUniversalEcuador.ec@SD" tvg-name="TV Universal Ecuador" tvg-logo="" group-title="国外频道 · 厄瓜多尔",TV Universal Ecuador [60 秒解码]
-https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
-#EXTINF:-1 tvg-id="AupurTelevision.co@SD" tvg-name="Aupur Television" tvg-logo="" group-title="国外频道 · 哥伦比亚",Aupur Television [300 秒解码]
-https://canal.aupurtv.co/live/stream/index.m3u8
-#EXTINF:-1 tvg-id="BendicionChannel.co@HD" tvg-name="Bendicion Channel" tvg-logo="" group-title="国外频道 · 哥伦比亚",Bendicion Channel [60 秒解码]
-https://s.emisoras.tv:8081/bendicionchannel/index.m3u8
+#EXTINF:-1 tvg-id="PenielKY.gt@SD" tvg-name="Peniel K&Y" tvg-logo="" group-title="国外频道 · 危地马拉",Peniel K&Y [300 秒解码]
+https://s.emisoras.tv:8081/penielkids/index.m3u8
 #EXTINF:-1 tvg-id="SantelTV.co@SD" tvg-name="Santel TV" tvg-logo="" group-title="国外频道 · 哥伦比亚",Santel TV [300 秒解码]
 https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
-#EXTINF:-1 tvg-id="4UTV.tr@SD" tvg-name="4U TV" tvg-logo="" group-title="国外频道 · 土耳其",4U TV [300 秒解码]
-https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PowerTV.tr@SD" tvg-name="Power TV" group-title="国外频道 · 土耳其",Power TV [短时快检]
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TRTEBA.tr@SD" tvg-name="TRT EBA" tvg-logo="" group-title="国外频道 · 土耳其",TRT EBA [60 秒解码]
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="KurirTV.rs@SD" tvg-name="Kurir TV" tvg-logo="" group-title="国外频道 · 塞尔维亚",Kurir TV [300 秒解码]
 https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
-#EXTINF:-1 tvg-id="Carivision.do@SD" tvg-name="Carivision" tvg-logo="" group-title="国外频道 · 多米尼加共和国",Carivision [300 秒解码]
-https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
-#EXTINF:-1 tvg-id="AntenneKaernten.at@SD" tvg-name="Antenne Kaernten" tvg-logo="" group-title="国外频道 · 奥地利",Antenne Kaernten [300 秒解码]
-https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleHit.mx@SD" tvg-name="TeleHit" tvg-logo="" group-title="国外频道 · 墨西哥",TeleHit [300 秒解码]
+http://186.148.196.100:8000/play/a01s
+#EXTINF:-1 tvg-id="RETV.do@SD" tvg-name="R&E TV" tvg-logo="" group-title="国外频道 · 多米尼加共和国",R&E TV [60 秒解码]
+https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8
+#EXTINF:-1 tvg-id="RDN.do@SD" tvg-name="RDN" tvg-logo="" group-title="国外频道 · 多米尼加共和国",RDN [60 秒解码]
+https://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@DE" tvg-name="Red Bull TV · DE" group-title="国外频道 · 奥地利",Red Bull TV · DE [短时快检]
 https://jmp2.uk/plu-5e7cb84a172a0f0007da69e4.m3u8
-#EXTINF:-1 tvg-id="ACNN.ng@SD" tvg-name="ACNN" tvg-logo="" group-title="国外频道 · 尼日利亚",ACNN [300 秒解码]
-https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_014/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BCSStarCrossTV.ng@SD" tvg-name="BCS StarCross TV" tvg-logo="" group-title="国外频道 · 尼日利亚",BCS StarCross TV [300 秒解码]
+#EXTINF:-1 tvg-id="BCSStarCrossTV.ng@SD" tvg-name="BCS StarCross TV" tvg-logo="" group-title="国外频道 · 尼日利亚",BCS StarCross TV [60 秒解码]
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_001/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="365News.pk@SD" tvg-name="365 News" tvg-logo="" group-title="国外频道 · 巴基斯坦",365 News [300 秒解码]
-https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
-#EXTINF:-1 tvg-id="MadaniChannelUrdu.pk@SD" tvg-name="Madani Channel Urdu" tvg-logo="" group-title="国外频道 · 巴基斯坦",Madani Channel Urdu [300 秒解码]
+#EXTINF:-1 tvg-id="MadaniChannelUrdu.pk@SD" tvg-name="Madani Channel Urdu" tvg-logo="" group-title="国外频道 · 巴基斯坦",Madani Channel Urdu [60 秒解码]
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
-#EXTINF:-1 tvg-id="A24Paraguay.py@SD" tvg-name="A24 Paraguay" tvg-logo="" group-title="国外频道 · 巴拉圭",A24 Paraguay [300 秒解码]
-https://a24-live.argosworkspace.com/a24/index.m3u8
-#EXTINF:-1 tvg-id="AmazonSat.br@SD" tvg-name="Amazon Sat" tvg-logo="" group-title="国外频道 · 巴西",Amazon Sat [300 秒解码]
-https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
-#EXTINF:-1 tvg-id="CanalFDR.br@SD" tvg-name="Canal FDR" tvg-logo="" group-title="国外频道 · 巴西",Canal FDR [60 秒解码]
-https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
-#EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-name="SBT Nacional" group-title="国外频道 · 巴西",SBT Nacional [短时快检]
+#EXTINF:-1 tvg-id="VenusMedia.py@SD" tvg-name="Venus Media" tvg-logo="" group-title="国外频道 · 巴拉圭",Venus Media [300 秒解码]
+https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br@SD" tvg-name="Rede CNT Rio de Janeiro" tvg-logo="" group-title="国外频道 · 巴西",Rede CNT Rio de Janeiro [300 秒解码]
+http://186.219.52.187/cnt/index.m3u8
+#EXTINF:-1 tvg-id="RedeFamilia.br@SD" tvg-name="Rede Familia" tvg-logo="" group-title="国外频道 · 巴西",Rede Familia [300 秒解码]
+http://186.219.52.187/rede_familia/index.m3u8
+#EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-name="SBT Nacional" tvg-logo="" group-title="国外频道 · 巴西",SBT Nacional [300 秒解码]
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
-#EXTINF:-1 tvg-id="PanikTV.gr@SD" tvg-name="Panik TV" tvg-logo="" group-title="国外频道 · 希腊",Panik TV [60 秒解码]
-https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
-#EXTINF:-1 tvg-id="ARDalpha.de@SD" tvg-name="ARD-alpha" tvg-logo="" group-title="国外频道 · 德国",ARD-alpha [300 秒解码]
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCrime.de@DACH" tvg-name="Pluto TV Crime" tvg-logo="" group-title="国外频道 · 德国",Pluto TV Crime [300 秒解码]
-https://jmp2.uk/plu-5e7b6c60fd20c50007910bf5.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCrime.de@GB" tvg-name="Pluto TV Crime · GB" tvg-logo="" group-title="国外频道 · 德国",Pluto TV Crime · GB [300 秒解码]
-https://jmp2.uk/plu-5d767790d0438aceb41d03ae.m3u8
-#EXTINF:-1 tvg-id="PlutoTVDating.de@FR" tvg-name="Pluto TV Dating" group-title="国外频道 · 德国",Pluto TV Dating [短时快检]
+#EXTINF:-1 tvg-id="TVBRICSPortuguese.br@SD" tvg-name="TV BRICS Portuguese" tvg-logo="" group-title="国外频道 · 巴西",TV BRICS Portuguese [300 秒解码]
+https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
+#EXTINF:-1 tvg-id="PlutoTVDating.de@FR" tvg-name="Pluto TV Dating" tvg-logo="" group-title="国外频道 · 德国",Pluto TV Dating [60 秒解码]
 https://jmp2.uk/plu-682318568e6c0f2f6c6e0038.m3u8
-#EXTINF:-1 tvg-id="WELT.de@SD" tvg-name="WELT" group-title="国外频道 · 德国",WELT [短时快检]
-https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="7Gold.it@SD" tvg-name="7 Gold" tvg-logo="" group-title="国外频道 · 意大利",7 Gold [60 秒解码]
-https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
-#EXTINF:-1 tvg-id="RDSSocialTV.it@SD" tvg-name="RDS Social TV" tvg-logo="" group-title="国外频道 · 意大利",RDS Social TV [60 秒解码]
+#EXTINF:-1 tvg-id="PlutoTVRealLife.de@IT" tvg-name="Pluto TV Real Life" group-title="国外频道 · 德国",Pluto TV Real Life [短时快检]
+https://jmp2.uk/plu-60801976f92a750007a0699c.m3u8
+#EXTINF:-1 tvg-id="MilanTV.it@SD" tvg-name="Milan TV" tvg-logo="" group-title="国外频道 · 意大利",Milan TV [300 秒解码]
+http://team-tv.co:81/milan/index.m3u8
+#EXTINF:-1 tvg-id="Rai3.it@HD" tvg-name="Rai 3" tvg-logo="" group-title="国外频道 · 意大利",Rai 3 [300 秒解码]
+https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="RDSSocialTV.it@SD" tvg-name="RDS Social TV" group-title="国外频道 · 意大利",RDS Social TV [短时快检]
 https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
-#EXTINF:-1 tvg-id="Telepace3.it@SD" tvg-name="Telepace 3" group-title="国外频道 · 意大利",Telepace 3 [短时快检]
-https://932y4273djv8-hls-live.mariatvcdn.it/teleradiopace3/d2274c22e9ee09eb2eda01ed0496f8f5.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TLTMolise.it@SD" tvg-name="TLT Molise" tvg-logo="" group-title="国外频道 · 意大利",TLT Molise [300 秒解码]
 https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
-#EXTINF:-1 tvg-id="BarrandovKrimi.cz@SD" tvg-name="Barrandov Krimi" tvg-logo="" group-title="国外频道 · 捷克",Barrandov Krimi [300 秒解码]
-https://dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="TVNoe.cz@SD" tvg-name="TV Noe" tvg-logo="" group-title="国外频道 · 捷克",TV Noe [300 秒解码]
-https://n105.quickmedia.tv/noetv/live/noetv/Ifd4_1_4/chunks_dvr_timeshift-0-7200.m3u8
-#EXTINF:-1 tvg-id="AntikInfoTV.sk@HD" tvg-name="Antik Info TV" tvg-logo="" group-title="国外频道 · 斯洛伐克",Antik Info TV [60 秒解码]
-https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ducktv.sk@SD" tvg-name="ducktv" tvg-logo="" group-title="国外频道 · 斯洛伐克",ducktv [300 秒解码]
+#EXTINF:-1 tvg-id="ducktv.sk@SD" tvg-name="ducktv" tvg-logo="" group-title="国外频道 · 斯洛伐克",ducktv [60 秒解码]
 https://jmp2.uk/stvp-ESBC4700001GR
-#EXTINF:-1 tvg-id="TeReo.nz@SD" tvg-name="Te Reo" tvg-logo="" group-title="国外频道 · 新西兰",Te Reo [60 秒解码]
+#EXTINF:-1 tvg-id="TeReo.nz@SD" tvg-name="Te Reo" tvg-logo="" group-title="国外频道 · 新西兰",Te Reo [300 秒解码]
 https://i.mjh.nz/.r/te-reo.m3u8
-#EXTINF:-1 tvg-id="OdiseaTV.cl@SD" tvg-name="Odisea TV" tvg-logo="" group-title="国外频道 · 智利",Odisea TV [300 秒解码]
+#EXTINF:-1 tvg-id="OdiseaTV.cl@SD" tvg-name="Odisea TV" group-title="国外频道 · 智利",Odisea TV [短时快检]
 https://v2.tustreaming.cl/odiseatv/index.m3u8
 #EXTINF:-1 tvg-id="SaborTV.cl@SD" tvg-name="Sabor TV" tvg-logo="" group-title="国外频道 · 智利",Sabor TV [300 秒解码]
 https://v1.tustreaming.cl/sabortv/index.m3u8
-#EXTINF:-1 tvg-id="TurismoTravelTV.cl@SD" tvg-name="Turismo Travel TV" group-title="国外频道 · 智利",Turismo Travel TV [短时快检]
-https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8
-#EXTINF:-1 tvg-id="316Channel.sa@SD" tvg-name="3.16 Channel" tvg-logo="" group-title="国外频道 · 沙特阿拉伯",3.16 Channel [60 秒解码]
+#EXTINF:-1 tvg-id="316Channel.sa@SD" tvg-name="3.16 Channel" tvg-logo="" group-title="国外频道 · 沙特阿拉伯",3.16 Channel [300 秒解码]
 https://316hls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="4Kurd.fr@SD" tvg-name="4Kurd" tvg-logo="" group-title="国外频道 · 法国",4Kurd [300 秒解码]
-https://4kuhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Gong.fr@SD" tvg-name="Gong" tvg-logo="" group-title="国外频道 · 法国",Gong [300 秒解码]
+#EXTINF:-1 tvg-id="Gong.fr@SD" tvg-name="Gong" group-title="国外频道 · 法国",Gong [短时快检]
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
-#EXTINF:-1 tvg-id="SonyOneHitsAction.fr@HD" tvg-name="Sony One Hits Action" tvg-logo="" group-title="国外频道 · 法国",Sony One Hits Action [60 秒解码]
-https://d1tvu4639eiqii.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-name="Trace Sport Stars" group-title="国外频道 · 法国",Trace Sport Stars [短时快检]
-https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WKAQTV22.pr@HD" tvg-name="WKAQ-TV 2.2" tvg-logo="" group-title="国外频道 · 波多黎各",WKAQ-TV 2.2 [60 秒解码]
+#EXTINF:-1 tvg-id="PersianaDocs.fr@HD" tvg-name="Persiana Docs" group-title="国外频道 · 法国",Persiana Docs [短时快检]
+https://scihls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PersianaFamily.fr@SD" tvg-name="Persiana Family" tvg-logo="" group-title="国外频道 · 法国",Persiana Family [300 秒解码]
+https://familyhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr@SD" tvg-name="TV5Monde Europe" tvg-logo="" group-title="国外频道 · 法国",TV5Monde Europe [300 秒解码]
+https://hls01ns.antenaplay.ro/hls/tv5-monde-europe-sd/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr@SD" tvg-name="TV5Monde Europe" tvg-logo="" group-title="国外频道 · 法国",TV5Monde Europe [60 秒解码]
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8
+#EXTINF:-1 tvg-id="TOPBarca.pl@SD" tvg-name="TOP Barca" tvg-logo="" group-title="国外频道 · 波兰",TOP Barca [60 秒解码]
+https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8
+#EXTINF:-1 tvg-id="WKAQTV22.pr@HD" tvg-name="WKAQ-TV 2.2" tvg-logo="" group-title="国外频道 · 波多黎各",WKAQ-TV 2.2 [300 秒解码]
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master_720.m3u8
+#EXTINF:-1 tvg-id="ThaiPBS.th@SD" tvg-name="Thai PBS" tvg-logo="" group-title="国外频道 · 泰国",Thai PBS [300 秒解码]
+https://live-us1.thaimomo.com/live-as/chThaipbshd-2/playlist.m3u8
 #EXTINF:-1 tvg-id="TNN16.th@SD" tvg-name="TNN16" tvg-logo="" group-title="国外频道 · 泰国",TNN16 [300 秒解码]
 https://live-us1.thaimomo.com/live-as/chtnn24-2/playlist.m3u8
 #EXTINF:-1 tvg-id="SuyapaTV.hn@SD" tvg-name="Suyapa TV" tvg-logo="" group-title="国外频道 · 洪都拉斯",Suyapa TV [300 秒解码]
 https://streamingcws30.com/suyapa2/videosuyapa2/playlist.m3u8
-#EXTINF:-1 tvg-id="10Bold.au@Sydney" tvg-name="10 Bold" tvg-logo="" group-title="国外频道 · 澳大利亚",10 Bold [300 秒解码]
-https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
 #EXTINF:-1 tvg-id="BlessTV.jm@SD" tvg-name="Bless TV" tvg-logo="" group-title="国外频道 · 牙买加",Bless TV [300 秒解码]
 https://932y483pdjv8-hls-live.5centscdn.com/blesstv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="BizzTV.tt@SD" tvg-name="Bizz TV" tvg-logo="" group-title="国外频道 · 特立尼达和多巴哥",Bizz TV [300 秒解码]
 https://stream.bizzmedia.biz/bizz_tv/index.m3u8
-#EXTINF:-1 tvg-id="AYNITV.bo@SD" tvg-name="AYNI TV" tvg-logo="" group-title="国外频道 · 玻利维亚",AYNI TV [60 秒解码]
-https://edge.enhdtv.com/aynitv/index.m3u8
+#EXTINF:-1 tvg-id="RedCCTV.bo@SD" tvg-name="Red CCTV" group-title="国外频道 · 玻利维亚",Red CCTV [短时快检]
+https://solo.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
 #EXTINF:-1 tvg-id="Unifranz.bo@HD" tvg-name="Unifranz" tvg-logo="" group-title="国外频道 · 玻利维亚",Unifranz [300 秒解码]
 https://live.enhdtv.com:8081/8192/index.m3u8
-#EXTINF:-1 tvg-id="7thHeaven.se@NO" tvg-name="7th Heaven · NO" tvg-logo="" group-title="国外频道 · 瑞典",7th Heaven · NO [60 秒解码]
-https://jmp2.uk/plu-6728ca75529ac9000830ab14.m3u8
 #EXTINF:-1 tvg-id="ParadiseHotelUnderlagnerne.se@DK" tvg-name="Paradise Hotel: Under lagnerne" group-title="国外频道 · 瑞典",Paradise Hotel: Under lagnerne [短时快检]
 https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8
-#EXTINF:-1 tvg-id="Reno911.se@SE" tvg-name="Reno 911" group-title="国外频道 · 瑞典",Reno 911 [短时快检]
-https://jmp2.uk/plu-65e9781a2873090008b48d8a.m3u8
-#EXTINF:-1 tvg-id="TheMillers.se@NO" tvg-name="The Millers · NO" group-title="国外频道 · 瑞典",The Millers · NO [短时快检]
+#EXTINF:-1 tvg-id="PlutoTVKultfilmer.se@SE" tvg-name="Pluto TV Kultfilmer" tvg-logo="" group-title="国外频道 · 瑞典",Pluto TV Kultfilmer [60 秒解码]
+https://jmp2.uk/plu-63dbe8c8a9957100087798a3.m3u8
+#EXTINF:-1 tvg-id="PlutoTVStarTrek.se@DK" tvg-name="Pluto TV Star Trek" tvg-logo="" group-title="国外频道 · 瑞典",Pluto TV Star Trek [300 秒解码]
+https://jmp2.uk/plu-61c1979dfa307000070bbe4d.m3u8
+#EXTINF:-1 tvg-id="TheMillers.se@NO" tvg-name="The Millers · NO" tvg-logo="" group-title="国外频道 · 瑞典",The Millers · NO [60 秒解码]
 https://jmp2.uk/plu-69afef233bd16a4ed07108e9.m3u8
-#EXTINF:-1 tvg-id="ABTelevision.pe@SD" tvg-name="ABTelevision" tvg-logo="" group-title="国外频道 · 秘鲁",ABTelevision [300 秒解码]
-https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="IvoireChannel.ci@SD" tvg-name="Ivoire Channel" group-title="国外频道 · 科特迪瓦",Ivoire Channel [短时快检]
+https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
+#EXTINF:-1 tvg-id="TVArta.xk@SD" tvg-name="TV Arta" tvg-logo="" group-title="国外频道 · 科索沃",TV Arta [300 秒解码]
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
 #EXTINF:-1 tvg-id="OndaTV.pe@SD" tvg-name="Onda TV" tvg-logo="" group-title="国外频道 · 秘鲁",Onda TV [300 秒解码]
 https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8
-#EXTINF:-1 tvg-id="AccesDirect.ro@SD" tvg-name="Acces Direct" tvg-logo="" group-title="国外频道 · 罗马尼亚",Acces Direct [300 秒解码]
-https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8
-#EXTINF:-1 tvg-id="ASTV.ro@SD" tvg-name="AS TV" tvg-logo="" group-title="国外频道 · 罗马尼亚",AS TV [60 秒解码]
-https://s2.netstreaming.eu/astv.m3u8
-#EXTINF:-1 tvg-id="MuscelTV.ro@SD" tvg-name="Muscel TV" group-title="国外频道 · 罗马尼亚",Muscel TV [短时快检]
+#EXTINF:-1 tvg-id="MuscelTV.ro@SD" tvg-name="Muscel TV" tvg-logo="" group-title="国外频道 · 罗马尼亚",Muscel TV [60 秒解码]
 https://cdn.streamnet.pro/musceltv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="TequilaMusicTV.ro@SD" tvg-name="Tequila Music TV" group-title="国外频道 · 罗马尼亚",Tequila Music TV [短时快检]
-https://stream.tequilamusic.net/hls/tequila_tv.m3u8
-#EXTINF:-1 tvg-id="TVR2.ro@SD" tvg-name="TVR 2" tvg-logo="" group-title="国外频道 · 罗马尼亚",TVR 2 [60 秒解码]
-https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="3ABNKids.us@SD" tvg-name="3ABN Kids" tvg-logo="" group-title="国外频道 · 美国",3ABN Kids [300 秒解码]
-https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="3ABNLatino.us@SD" tvg-name="3ABN Latino" tvg-logo="" group-title="国外频道 · 美国",3ABN Latino [300 秒解码]
-https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="3ABNPraiseHimMusicNetwork.us@SD" tvg-name="3ABN Praise Him Music Network" tvg-logo="" group-title="国外频道 · 美国",3ABN Praise Him Music Network [300 秒解码]
-https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="3ABNProclaimNetwork.us@SD" tvg-name="3ABN Proclaim! Network" tvg-logo="" group-title="国外频道 · 美国",3ABN Proclaim! Network [300 秒解码]
-https://3abn.bozztv.com/3abn2/Pro_live/smil:Pro_live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="48Hours.us@US" tvg-name="48 Hours" tvg-logo="" group-title="国外频道 · 美国",48 Hours [60 秒解码]
-https://jmp2.uk/plu-6176f39e709f160007ec61c3.m3u8
-#EXTINF:-1 tvg-id="48Hours.us@US" tvg-name="48 Hours" tvg-logo="" group-title="国外频道 · 美国",48 Hours [60 秒解码]
-https://jmp2.uk/plu-634690323ce5fa0007c621f2.m3u8
-#EXTINF:-1 tvg-id="48Hours.us@US" tvg-name="48 Hours" tvg-logo="" group-title="国外频道 · 美国",48 Hours [60 秒解码]
-https://jmp2.uk/plu-6346935b94aa8c0007c5b7a2.m3u8
-#EXTINF:-1 tvg-id="48Hours.us@US" tvg-name="48 Hours" tvg-logo="" group-title="国外频道 · 美国",48 Hours [60 秒解码]
-https://jmp2.uk/plu-6346937a46f9a2000889073d.m3u8
-#EXTINF:-1 tvg-id="48Hours.us@CA" tvg-name="48 Hours · CA" tvg-logo="" group-title="国外频道 · 美国",48 Hours · CA [60 秒解码]
-https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
-#EXTINF:-1 tvg-id="50CentAction.us@SD" tvg-name="50 Cent Action" tvg-logo="" group-title="国外频道 · 美国",50 Cent Action [60 秒解码]
-https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
-#EXTINF:-1 tvg-id="5Cops.us@UK" tvg-name="5 Cops" tvg-logo="" group-title="国外频道 · 美国",5 Cops [60 秒解码]
-https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
-#EXTINF:-1 tvg-id="60DaysInbyAE.us@SD" tvg-name="60 Days In by A&E" tvg-logo="" group-title="国外频道 · 美国",60 Days In by A&E [60 秒解码]
-https://jmp2.uk/stvp-USBD42000073E
-#EXTINF:-1 tvg-id="6WiseTv.us@SD" tvg-name="6 Wise Tv" tvg-logo="" group-title="国外频道 · 美国",6 Wise Tv [60 秒解码]
-https://edge.enhdtv.com/8150/index.m3u8
-#EXTINF:-1 tvg-id="80sRewind.us@SD" tvg-name="80s Rewind" tvg-logo="" group-title="国外频道 · 美国",80s Rewind [60 秒解码]
-https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
+#EXTINF:-1 tvg-id="RadioZU.ro@720p" tvg-name="Radio ZU" tvg-logo="" group-title="国外频道 · 罗马尼亚",Radio ZU [300 秒解码]
+https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8
 #EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN China" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="国外频道 · 美国",ABN China [300 秒解码]
 https://mediaserver.abnvideos.com/streams/abnchina.m3u8
 #EXTINF:-1 tvg-id="MaverickBlackCinema.us@SD" tvg-name="Maverick Black Cinema" group-title="国外频道 · 美国",Maverick Black Cinema [短时快检]
@@ -367,13 +353,13 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
 #EXTINF:-1 tvg-id="MaxcineComedy.us@HD" tvg-name="Maxcine Comedy" group-title="国外频道 · 美国",Maxcine Comedy [短时快检]
 https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
-#EXTINF:-1 tvg-id="MaxcineFamily.us@HD" tvg-name="Maxcine Family" tvg-logo="" group-title="国外频道 · 美国",Maxcine Family [300 秒解码]
+#EXTINF:-1 tvg-id="MaxcineFamily.us@HD" tvg-name="Maxcine Family" group-title="国外频道 · 美国",Maxcine Family [短时快检]
 https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
 #EXTINF:-1 tvg-id="MaxcineKids.us@HD" tvg-name="Maxcine Kids" group-title="国外频道 · 美国",Maxcine Kids [短时快检]
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 #EXTINF:-1 tvg-id="MegaTV.us@WSBSTV" tvg-name="Mega TV · WSBS-TV" tvg-logo="" group-title="国外频道 · 美国",Mega TV · WSBS-TV [300 秒解码]
 https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8
-#EXTINF:-1 tvg-id="MeritStreet.us@SD" tvg-name="Merit Street" tvg-logo="" group-title="国外频道 · 美国",Merit Street [60 秒解码]
+#EXTINF:-1 tvg-id="MeritStreet.us@SD" tvg-name="Merit Street" tvg-logo="" group-title="国外频道 · 美国",Merit Street [300 秒解码]
 https://d9069ugodwkju.cloudfront.net/Merit_Street.m3u8
 #EXTINF:-1 tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-logo="" group-title="国外频道 · 美国",Metaleitor TV [300 秒解码]
 https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
@@ -384,171 +370,185 @@ https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="MidnightPulp.us@SD" tvg-name="Midnight Pulp" tvg-logo="" group-title="国外频道 · 美国",Midnight Pulp [300 秒解码]
 https://d18l78mi5ujmqr.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="MidsomerMurders.us@SD" tvg-name="Midsomer Murders" tvg-logo="" group-title="国外频道 · 美国",Midsomer Murders [300 秒解码]
-https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MidsomerMurders.us@SD" tvg-name="Midsomer Murders" tvg-logo="" group-title="国外频道 · 美国",Midsomer Murders [60 秒解码]
 https://jmp2.uk/plu-62e92447ea1e2a000735ed33.m3u8
+#EXTINF:-1 tvg-id="MidsomerMurders.us@SD" tvg-name="Midsomer Murders" tvg-logo="" group-title="国外频道 · 美国",Midsomer Murders [60 秒解码]
+https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" tvg-name="NTD TV Asia-Pacific" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="国外频道 · 美国",NTD TV Asia-Pacific [300 秒解码]
 https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac-12 Insider" tvg-logo="" group-title="国外频道 · 美国",Pac-12 Insider [300 秒解码]
+https://pac12-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac-12 Insider" tvg-logo="" group-title="国外频道 · 美国",Pac-12 Insider [300 秒解码]
+https://pac12-samsungus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac-12 Insider" tvg-logo="" group-title="国外频道 · 美国",Pac-12 Insider [300 秒解码]
+https://pac12-roku-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac-12 Insider" tvg-logo="" group-title="国外频道 · 美国",Pac-12 Insider [300 秒解码]
+https://pac12-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PacificIslandNetwork.us@HD" tvg-name="Pacific Island Network" group-title="国外频道 · 美国",Pacific Island Network [短时快检]
+https://cdn.vegasplus.us/vegas/mpin/playlist.m3u8
+#EXTINF:-1 tvg-id="PalmBeachesTV.us@SD" tvg-name="Palm Beaches TV" tvg-logo="" group-title="国外频道 · 美国",Palm Beaches TV [60 秒解码]
+https://live.feed.thepalmbeaches.tv/index.m3u8
+#EXTINF:-1 tvg-id="ParamountMovieChannel.us@SD" tvg-name="Paramount Movie Channel" tvg-logo="" group-title="国外频道 · 美国",Paramount Movie Channel [60 秒解码]
+https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
 #EXTINF:-1 tvg-id="RetroCrush.us@SD" tvg-name="RetroCrush" tvg-logo="" group-title="国外频道 · 美国",RetroCrush [300 秒解码]
 https://linear-899.frequency.stream/mt/vizio/899/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RetroCrush.us@SD" tvg-name="RetroCrush" tvg-logo="" group-title="国外频道 · 美国",RetroCrush [300 秒解码]
 https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="ReutersTV.us@SD" tvg-name="Reuters TV" tvg-logo="" group-title="国外频道 · 美国",Reuters TV [300 秒解码]
 https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
-#EXTINF:-1 tvg-id="Revry.us@SD" tvg-name="Revry" tvg-logo="" group-title="国外频道 · 美国",Revry [60 秒解码]
-https://d36jpyyja698yd.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="Revry.us@SD" tvg-name="Revry" group-title="国外频道 · 美国",Revry [短时快检]
-https://f5549b59.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fUmV2cnlfSExT/playlist.m3u8
-#EXTINF:-1 tvg-id="Revry.us@SD" tvg-name="Revry" group-title="国外频道 · 美国",Revry [短时快检]
-https://jmp2.uk/plu-674f735a2fb8a100087bf253.m3u8
-#EXTINF:-1 tvg-id="Revry.us@Poland" tvg-name="Revry · Poland" tvg-logo="" group-title="国外频道 · 美国",Revry · Poland [60 秒解码]
-https://99d8b4b6.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1JldnJ5X0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="Vevo70s.us@SD" tvg-name="Vevo '70s" group-title="国外频道 · 美国",Vevo '70s [短时快检]
-https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8
-#EXTINF:-1 tvg-id="Vevo90s.us@SD" tvg-name="Vevo '90s" group-title="国外频道 · 美国",Vevo '90s [短时快检]
-https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8
+#EXTINF:-1 tvg-id="ThePointTelevsionNetwork.us@SD" tvg-name="The Point Televsion Network" tvg-logo="" group-title="国外频道 · 美国",The Point Televsion Network [300 秒解码]
+https://tgn.bozztv.com/watc57/watc57-2/watc57-2/index.m3u8
+#EXTINF:-1 tvg-id="ThePriceIsRight.us@HD" tvg-name="The Price Is Right" tvg-logo="" group-title="国外频道 · 美国",The Price Is Right [60 秒解码]
+https://jmp2.uk/plu-643f035d5a0cd50008361534.m3u8
+#EXTINF:-1 tvg-id="ThePriceIsRightTheBarkerEra.us@SD" tvg-name="The Price Is Right: The Barker Era" tvg-logo="" group-title="国外频道 · 美国",The Price Is Right: The Barker Era [60 秒解码]
+https://jmp2.uk/plu-5f7791b8372da90007fd45e6.m3u8
+#EXTINF:-1 tvg-id="ThePriceIsRight.us@CA" tvg-name="The Price Is Right · CA" tvg-logo="" group-title="国外频道 · 美国",The Price Is Right · CA [60 秒解码]
+https://jmp2.uk/plu-64c2214c2a7f2200089a0c4b.m3u8
+#EXTINF:-1 tvg-id="TheWalkingDeadenEspanol.us@SD" tvg-name="The Walking Dead en Espanol" tvg-logo="" group-title="国外频道 · 美国",The Walking Dead en Espanol [300 秒解码]
+https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8
+#EXTINF:-1 tvg-id="TheWalkingDeadUniverse.us@SD" tvg-name="The Walking Dead Universe" tvg-logo="" group-title="国外频道 · 美国",The Walking Dead Universe [60 秒解码]
+https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheWalkTV.us@SD" tvg-name="The Walk TV" tvg-logo="" group-title="国外频道 · 美国",The Walk TV [300 秒解码]
+https://wggstv16.ddns.net:9953/hls/walk1.m3u8
+#EXTINF:-1 tvg-id="TheWeatherChannel.us@SD" tvg-name="The Weather Channel" tvg-logo="" group-title="国外频道 · 美国",The Weather Channel [300 秒解码]
+https://a-cdn.klowdtv.com/live2/theweatherchannel_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="TheWeatherChannel.us@SD" tvg-name="The Weather Channel" tvg-logo="" group-title="国外频道 · 美国",The Weather Channel [60 秒解码]
+https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
+#EXTINF:-1 tvg-id="TheWildWildWest.us@SD" tvg-name="The Wild Wild West" tvg-logo="" group-title="国外频道 · 美国",The Wild Wild West [60 秒解码]
+https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8
+#EXTINF:-1 tvg-id="TheYoungTurks.us@SD" tvg-name="The Young Turks" tvg-logo="" group-title="国外频道 · 美国",The Young Turks [60 秒解码]
+https://tyt-samsungus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="VevoCountry.us@SD" tvg-name="Vevo Country" group-title="国外频道 · 美国",Vevo Country [短时快检]
 https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
 #EXTINF:-1 tvg-id="VevoLatino.us@SD" tvg-name="Vevo Latino" group-title="国外频道 · 美国",Vevo Latino [短时快检]
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AkiliKids.ke@SD" tvg-name="Akili Kids!" tvg-logo="" group-title="国外频道 · 肯尼亚",Akili Kids! [300 秒解码]
 https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AfrobeatTVEntertainment.uk@SD" tvg-name="Afrobeat TV Entertainment" tvg-logo="" group-title="国外频道 · 英国",Afrobeat TV Entertainment [300 秒解码]
-https://stream.ecable.tv/afrobeats/index.m3u8
-#EXTINF:-1 tvg-id="AhlulbaytTV.uk@SD" tvg-name="Ahlulbayt TV" tvg-logo="" group-title="国外频道 · 英国",Ahlulbayt TV [300 秒解码]
-https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
-#EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-name="Mr Bean Animated" tvg-logo="" group-title="国外频道 · 英国",Mr Bean Animated [300 秒解码]
-https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-name="Mr Bean Animated" tvg-logo="" group-title="国外频道 · 英国",Mr Bean Animated [300 秒解码]
 https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk@English" tvg-name="Mr Bean Animated" group-title="国外频道 · 英国",Mr Bean Animated [短时快检]
+https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PanjabTV.uk@SD" tvg-name="Panjab TV" group-title="国外频道 · 英国",Panjab TV [短时快检]
+https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8
 #EXTINF:-1 tvg-id="TotalmusicDance.uk@HD" tvg-name="Totalmusic Dance" group-title="国外频道 · 英国",Totalmusic Dance [短时快检]
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="RN7.nl@SD" tvg-name="RN7" tvg-logo="" group-title="国外频道 · 荷兰",RN7 [300 秒解码]
 https://streams.rn7.nl/memfs/49823eea-a17d-4e39-a435-75b6d60df96e.m3u8
-#EXTINF:-1 tvg-id="AgapeTV.sv@SD" tvg-name="Agape TV" tvg-logo="" group-title="国外频道 · 萨尔瓦多",Agape TV [60 秒解码]
-https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal11TuTV.sv@SD" tvg-name="Canal 11 TuTV" tvg-logo="" group-title="国外频道 · 萨尔瓦多",Canal 11 TuTV [300 秒解码]
 https://stream.giostreaming.app/canal11/canal11.m3u8
-#EXTINF:-1 tvg-id="24Horas.es@SD" tvg-name="24 Horas" tvg-logo="" group-title="国外频道 · 西班牙",24 Horas [300 秒解码]
-https://ztnr.rtve.es/ztnr/1694255.m3u8
-#EXTINF:-1 tvg-id="24HorasCanarias.es@SD" tvg-name="24 Horas Canarias" tvg-logo="" group-title="国外频道 · 西班牙",24 Horas Canarias [300 秒解码]
-https://rtvelivestream.rtve.es/rtvesec/can/24h_can_main_dvr.m3u8
-#EXTINF:-1 tvg-id="LiraTV.es@SD" tvg-name="LiraTV" tvg-logo="" group-title="国外频道 · 西班牙",LiraTV [60 秒解码]
+#EXTINF:-1 tvg-id="LiraTV.es@SD" tvg-name="LiraTV" group-title="国外频道 · 西班牙",LiraTV [短时快检]
 https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
+#EXTINF:-1 tvg-id="ROTVValencia.es@SD" tvg-name="ROTV Valencia" group-title="国外频道 · 西班牙",ROTV Valencia [短时快检]
+https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
 #EXTINF:-1 tvg-id="Trece.es@SD" tvg-name="Trece" group-title="国外频道 · 西班牙",Trece [短时快检]
 https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVAlmassora.es@SD" tvg-name="TV Almassora" tvg-logo="" group-title="国外频道 · 西班牙",TV Almassora [300 秒解码]
+#EXTINF:-1 tvg-id="TVAlmassora.es@SD" tvg-name="TV Almassora" tvg-logo="" group-title="国外频道 · 西班牙",TV Almassora [60 秒解码]
 https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
-#EXTINF:-1 tvg-id="TVEStar.es@HD" tvg-name="TVE Star · HD" group-title="国外频道 · 西班牙",TVE Star · HD [短时快检]
+#EXTINF:-1 tvg-id="TVEStar.es@HD" tvg-name="TVE Star · HD" tvg-logo="" group-title="国外频道 · 西班牙",TVE Star · HD [300 秒解码]
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
-#EXTINF:-1 tvg-id="SCTV14.vn@SD" tvg-name="SCTV14" tvg-logo="" group-title="国外频道 · 越南",SCTV14 [300 秒解码]
+#EXTINF:-1 tvg-id="SCTV14.vn@SD" tvg-name="SCTV14" tvg-logo="" group-title="国外频道 · 越南",SCTV14 [60 秒解码]
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8
-#EXTINF:-1 tvg-id="VTV4.vn@HD" tvg-name="VTV4 · HD" group-title="国外频道 · 越南",VTV4 · HD [短时快检]
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
-#EXTINF:-1 tvg-id="SkyNewsArabia.ae@HD" tvg-name="Sky News Arabia" tvg-logo="" group-title="国外频道 · 阿拉伯联合酋长国",Sky News Arabia [60 秒解码]
-https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
-#EXTINF:-1 tvg-id="ABTVBariloche.ar@SD" tvg-name="ABTV Bariloche" tvg-logo="" group-title="国外频道 · 阿根廷",ABTV Bariloche [300 秒解码]
-https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
-#EXTINF:-1 tvg-id="MasFM.ar@SD" tvg-name="Mas FM" tvg-logo="" group-title="国外频道 · 阿根廷",Mas FM [300 秒解码]
-https://vivo.solumedia.com:19360/masfm/masfm.m3u8
-#EXTINF:-1 tvg-id="QuanticaTV.ar@SD" tvg-name="Quantica TV" group-title="国外频道 · 阿根廷",Quantica TV [短时快检]
+#EXTINF:-1 tvg-id="QuanticaTV.ar@SD" tvg-name="Quantica TV" tvg-logo="" group-title="国外频道 · 阿根廷",Quantica TV [300 秒解码]
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
+#EXTINF:-1 tvg-id="EBS1TV.kr@SD" tvg-name="EBS 1TV" tvg-logo="" group-title="国外频道 · 韩国",EBS 1TV [60 秒解码]
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="AlImanTV.lb@SD" tvg-name="Al-Iman TV" tvg-logo="" group-title="国外频道 · 黎巴嫩",Al-Iman TV [60 秒解码]
+https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTVPlus2.cn@SD" tvg-name="CCTV+ 2" tvg-logo="https://i.imgur.com/qSg862A.png" group-title="央级",CCTV+ 2 [60 秒解码]
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-10 科教" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="央级",CCTV-10 科教 [300 秒解码]
+#EXTINF:-1 tvg-id="CCTV10.cn@SD" tvg-name="CCTV-10 科教" tvg-logo="https://i.imgur.com/sSSO7UD.png" group-title="央级",CCTV-10 科教 [60 秒解码]
+http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-10 科教" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="央级",CCTV-10 科教 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="CCTV11.cn@SD" tvg-name="CCTV-11 戏曲" tvg-logo="https://i.imgur.com/CjOWx7L.png" group-title="央级",CCTV-11 戏曲 [300 秒解码]
+http://74.91.26.218:82/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-11 戏曲" tvg-logo="" group-title="央级",CCTV-11 戏曲 [300 秒解码]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV11.cn@SD" tvg-name="CCTV-11 戏曲" tvg-logo="https://i.imgur.com/CjOWx7L.png" group-title="央级",CCTV-11 戏曲 [60 秒解码]
-http://74.91.26.218:82/live/cctv11hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-11 戏曲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="央级",CCTV-11 戏曲 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-11 戏曲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="央级",CCTV-11 戏曲 [60 秒解码]
 http://198.204.228.26/live/cctv11hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-11 戏曲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="央级",CCTV-11 戏曲 [60 秒解码]
+http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-12 社会与法" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="央级",CCTV-12 社会与法 [300 秒解码]
 http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-12 社会与法" tvg-logo="" group-title="央级",CCTV-12 社会与法 [300 秒解码]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-12 社会与法" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="央级",CCTV-12 社会与法 [300 秒解码]
+http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-12 社会与法" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="央级",CCTV-12 社会与法 [300 秒解码]
+http://107.150.60.122/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-id="CCTV12.cn@SD" tvg-name="CCTV-12 社会与法" tvg-logo="https://i.imgur.com/3yTuiOM.png" group-title="央级",CCTV-12 社会与法 [60 秒解码]
 http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-12 社会与法" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="央级",CCTV-12 社会与法 [60 秒解码]
-http://107.150.60.122/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-12 社会与法" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="央级",CCTV-12 社会与法 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV13.cn@SD" tvg-name="CCTV-13 新闻" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="央级",CCTV-13 新闻 [300 秒解码]
+http://74.91.26.218:82/live/cctv13hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-13 新闻" tvg-logo="" group-title="央级",CCTV-13 新闻 [300 秒解码]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-13 新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="央级",CCTV-13 新闻 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-13 新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="央级",CCTV-13 新闻 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央级",CCTV-14 少儿 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="" group-title="央级",CCTV-14 少儿 [300 秒解码]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+#EXTINF:-1 tvg-id="CCTV14.cn@HD" tvg-name="CCTV-14 少儿" tvg-logo="https://i.imgur.com/c5SXW7i.png" group-title="央级",CCTV-14 少儿 [60 秒解码]
+http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央级",CCTV-14 少儿 [60 秒解码]
 http://198.204.228.26/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央级",CCTV-14 少儿 [60 秒解码]
-http://204.12.221.218:8181/3m1080p/cctv14.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-14 少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="央级",CCTV-14 少儿 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-15 音乐" tvg-logo="" group-title="央级",CCTV-15 音乐 [300 秒解码]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-#EXTINF:-1 tvg-id="CCTV15.cn@SD" tvg-name="CCTV-15 音乐" tvg-logo="https://i.imgur.com/CCV0eRG.png" group-title="央级",CCTV-15 音乐 [60 秒解码]
+#EXTINF:-1 tvg-id="CCTV15.cn@SD" tvg-name="CCTV-15 音乐" tvg-logo="https://i.imgur.com/CCV0eRG.png" group-title="央级",CCTV-15 音乐 [300 秒解码]
 http://74.91.26.218:82/live/cctv15hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-15 音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="央级",CCTV-15 音乐 [60 秒解码]
-http://204.12.221.218:8181/3m1080p/cctv15.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-15 音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="央级",CCTV-15 音乐 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-15 音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="央级",CCTV-15 音乐 [60 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-15 音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="央级",CCTV-15 音乐 [60 秒解码]
 http://198.204.228.26/live/cctv15hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-16 奥林匹克" tvg-logo="" group-title="央级",CCTV-16 奥林匹克 [300 秒解码]
-http://104.152.209.49:8181/720p/cctv16.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-16 奥林匹克" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-16.png" group-title="央级",CCTV-16 奥林匹克 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-16 奥林匹克" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-16.png" group-title="央级",CCTV-16 奥林匹克 [300 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-16 奥林匹克" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-16.png" group-title="央级",CCTV-16 奥林匹克 [60 秒解码]
+http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-16 奥林匹克" tvg-logo="" group-title="央级",CCTV-16 奥林匹克 [60 秒解码]
 http://173.208.212.130:8181/1080p/cctv16.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-17 农业农村" tvg-logo="" group-title="央级",CCTV-17 农业农村 [300 秒解码]
 http://116.237.170.51:7788/673168256
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-17 农业农村" tvg-logo="" group-title="央级",CCTV-17 农业农村 [300 秒解码]
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-17 农业农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-17.png" group-title="央级",CCTV-17 农业农村 [300 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-17 农业农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-17.png" group-title="央级",CCTV-17 农业农村 [300 秒解码]
 http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-17 农业农村" tvg-logo="" group-title="央级",CCTV-17 农业农村 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-17 农业农村" tvg-logo="" group-title="央级",CCTV-17 农业农村 [300 秒解码]
 http://107.150.60.122/live/cctv17hd.m3u8
+#EXTINF:-1 tvg-id="CCTV17.cn@HD" tvg-name="CCTV-17 农业农村" tvg-logo="https://i.imgur.com/jSQURxS.png" group-title="央级",CCTV-17 农业农村 [60 秒解码]
+http://74.91.26.218:82/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="央级",CCTV-1 综合 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="央级",CCTV-1 综合 [300 秒解码]
-http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="" group-title="央级",CCTV-1 综合 [300 秒解码]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="央级",CCTV-1 综合 [300 秒解码]
-http://204.12.221.218:8181/3m1080p/cctv1.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="央级",CCTV-1 综合 [300 秒解码]
-http://198.204.228.26/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-name="CCTV-1 综合" tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="央级",CCTV-1 综合 [60 秒解码]
 http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="央级",CCTV-1 综合 [60 秒解码]
+http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="央级",CCTV-1 综合 [60 秒解码]
+http://204.12.221.218:8181/3m1080p/cctv1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-1 综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="央级",CCTV-1 综合 [60 秒解码]
+http://198.204.228.26/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-2 财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="央级",CCTV-2 财经 [300 秒解码]
+http://204.12.221.218:8181/3m1080p/cctv2.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-2 财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="央级",CCTV-2 财经 [300 秒解码]
 http://192.151.150.154/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-2 财经" tvg-logo="" group-title="央级",CCTV-2 财经 [300 秒解码]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-2 财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="央级",CCTV-2 财经 [60 秒解码]
-http://204.12.221.218:8181/3m1080p/cctv2.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-2 财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="央级",CCTV-2 财经 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-2 财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="央级",CCTV-2 财经 [300 秒解码]
 http://198.204.228.26/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-3 综艺" tvg-logo="" group-title="央级",CCTV-3 综艺 [300 秒解码]
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 tvg-id="CCTV2.cn@SD" tvg-name="CCTV-2 财经" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="央级",CCTV-2 财经 [60 秒解码]
+http://74.91.26.218:82/live/cctv2hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-2 财经" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="央级",CCTV-2 财经 [60 秒解码]
+http://107.150.60.122/live/cctv2hd.m3u8
+#EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-name="CCTV-3 综艺" tvg-logo="https://i.imgur.com/iFlkIuw.png" group-title="央级",CCTV-3 综艺 [300 秒解码]
+http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-3 综艺" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="央级",CCTV-3 综艺 [300 秒解码]
 http://107.150.60.122/live/cctv3hd.m3u8
-#EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-name="CCTV-3 综艺" tvg-logo="https://i.imgur.com/iFlkIuw.png" group-title="央级",CCTV-3 综艺 [60 秒解码]
-http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-3 综艺" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="央级",CCTV-3 综艺 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-3 综艺" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="央级",CCTV-3 综艺 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-3 综艺" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="央级",CCTV-3 综艺 [60 秒解码]
 http://69.30.245.50/live/cctv3.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="央级",CCTV-5+ 体育赛事 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-3 综艺" tvg-logo="" group-title="央级",CCTV-3 综艺 [60 秒解码]
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="央级",CCTV-5+ 体育赛事 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-5+ 体育赛事" tvg-logo="" group-title="央级",CCTV-5+ 体育赛事 [60 秒解码]
+http://107.150.60.122/live/cctv5p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-5+ 体育赛事" tvg-logo="" group-title="央级",CCTV-5+ 体育赛事 [60 秒解码]
 http://110.72.84.47:808/hls/14/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-5 体育" tvg-logo="" group-title="央级",CCTV-5 体育 [300 秒解码]
@@ -557,6 +557,8 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-5 体育" tvg-logo="" group-title="央级",CCTV-5 体育 [300 秒解码]
 http://45.192.97.170:8880/play/1837.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-5 体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="央级",CCTV-5 体育 [60 秒解码]
+http://107.150.60.122/live/cctv5hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-5 体育" tvg-logo="" group-title="央级",CCTV-5 体育 [60 秒解码]
 http://122.136.195.178:8085/hls/5/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-name="CCTV-6 电影" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="央级",CCTV-6 电影 [300 秒解码]
@@ -564,9 +566,11 @@ http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-name="CCTV-6 电影" tvg-logo="" group-title="央级",CCTV-6 电影 [300 秒解码]
 http://198.204.240.250:82/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-6 电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="央级",CCTV-6 电影 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-6 电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="央级",CCTV-6 电影 [300 秒解码]
+http://74.91.26.218:82/live/cctv6hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-6 电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="央级",CCTV-6 电影 [60 秒解码]
 http://198.204.228.26/live/cctv6hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-6 电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="央级",CCTV-6 电影 [60 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-7 国防军事" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-7.png" group-title="央级",CCTV-7 国防军事 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
 #EXTINF:-1 tvg-id="CCTV7.cn@SD" tvg-name="CCTV-7 国防军事" tvg-logo="https://i.imgur.com/CKcPMQC.png" group-title="央级",CCTV-7 国防军事 [300 秒解码]
@@ -574,131 +578,143 @@ http://74.91.26.218:82/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-7 国防军事" tvg-logo="" group-title="央级",CCTV-7 国防军事 [300 秒解码]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-7 国防军事" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-7.png" group-title="央级",CCTV-7 国防军事 [300 秒解码]
-http://69.30.245.50/live/cctv7.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-7 国防军事" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-7.png" group-title="央级",CCTV-7 国防军事 [300 秒解码]
 http://107.150.60.122/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-7 国防军事" tvg-logo="" group-title="央级",CCTV-7 国防军事 [60 秒解码]
-http://192.151.150.154/live/cctv7hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-7 国防军事" tvg-logo="" group-title="央级",CCTV-7 国防军事 [60 秒解码]
 http://45.192.97.170:8880/play/1839.m3u8
-#EXTINF:-1 tvg-id="CCTV8K.cn@HD" tvg-name="CCTV-8K" tvg-logo="https://i.imgur.com/fxVPMJF.png" group-title="央级",CCTV-8K [300 秒解码]
+#EXTINF:-1 tvg-id="CCTV8K.cn@HD" tvg-name="CCTV-8K" tvg-logo="https://i.imgur.com/fxVPMJF.png" group-title="央级",CCTV-8K [60 秒解码]
 http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-8 电视剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="央级",CCTV-8 电视剧 [300 秒解码]
-http://69.30.245.50/live/cctv8.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+#EXTINF:-1 tvg-id="CCTV8.cn@SD" tvg-name="CCTV-8 电视剧" tvg-logo="https://i.imgur.com/GyHaZ8X.png" group-title="央级",CCTV-8 电视剧 [300 秒解码]
+http://74.91.26.218:82/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-8 电视剧" tvg-logo="" group-title="央级",CCTV-8 电视剧 [300 秒解码]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-8 电视剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="央级",CCTV-8 电视剧 [60 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+http://69.30.245.50/live/cctv8.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-8 电视剧" tvg-logo="" group-title="央级",CCTV-8 电视剧 [60 秒解码]
 http://198.204.228.26/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-9 纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="央级",CCTV-9 纪录 [300 秒解码]
-http://192.151.150.154/live/cctv9hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-9 纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="央级",CCTV-9 纪录 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 #EXTINF:-1 tvg-id="" tvg-name="CCTV-9 纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="央级",CCTV-9 纪录 [60 秒解码]
-http://107.150.60.122/live/cctv9hd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CCTV-9 纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="央级",CCTV-9 纪录 [60 秒解码]
 http://74.91.26.218:82/live/cctv9hd.m3u8
-#EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-name="CCTV-Billiards" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="央级",CCTV-Billiards [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-9 纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="央级",CCTV-9 纪录 [60 秒解码]
+http://192.151.150.154/live/cctv9hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CCTV-9 纪录" tvg-logo="" group-title="央级",CCTV-9 纪录 [60 秒解码]
+http://45.192.97.170:8880/play/1841.m3u8
+#EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-name="CCTV-Billiards" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="央级",CCTV-Billiards [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVCultureofQuality.cn@SD" tvg-name="CCTV-Culture of Quality SD" tvg-logo="https://i.imgur.com/Paig8gG.png" group-title="央级",CCTV-Culture of Quality SD [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-name="CCTV-Golf & Tennis" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="央级",CCTV-Golf & Tennis [60 秒解码]
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVHealth.cn@HD" tvg-name="CCTV-Health" tvg-logo="https://i.imgur.com/AzpRtCz.png" group-title="央级",CCTV-Health [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVNostalgiaTheater.cn@HD" tvg-name="CCTV-Nostalgia Theater" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="央级",CCTV-Nostalgia Theater [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-name="CCTV-Storm Football" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="央级",CCTV-Storm Football [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVStormTheater.cn@HD" tvg-name="CCTV-Storm Theater" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="央级",CCTV-Storm Theater [300 秒解码]
+#EXTINF:-1 tvg-id="CCTVStormMusic.cn@HD" tvg-name="CCTV-Storm Music" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="央级",CCTV-Storm Music [300 秒解码]
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVStormTheater.cn@HD" tvg-name="CCTV-Storm Theater" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="央级",CCTV-Storm Theater [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVTheFirstTheater.cn@HD" tvg-name="CCTV-The First Theater" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="央级",CCTV-The First Theater [300 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVWeaponTechnology.cn@HD" tvg-name="CCTV-Weapon & Technology" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="央级",CCTV-Weapon & Technology [300 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVWomensFashion.cn@SD" tvg-name="CCTV-Women's Fashion SD" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="央级",CCTV-Women's Fashion SD [300 秒解码]
+#EXTINF:-1 tvg-id="CCTVWomensFashion.cn@SD" tvg-name="CCTV-Women's Fashion SD" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="央级",CCTV-Women's Fashion SD [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-name="CCTV-World Geography SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="央级",CCTV-World Geography SD [300 秒解码]
+#EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-name="CCTV-World Geography SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="央级",CCTV-World Geography SD [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="CETV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-1.png" group-title="央级",CETV-1 [60 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd
+http://198.204.228.26/live/cetv1hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CETV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-1.png" group-title="央级",CETV-1 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="CETV-3" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-3.png" group-title="央级",CETV-3 [300 秒解码]
-http://198.204.228.26/live/cetv3.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="世界地理" tvg-logo="https://www.xn--rgv465a.top/tvlogo/世界地理.png" group-title="央级",世界地理 [60 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
-#EXTINF:-1 tvg-id="" tvg-name="兵器科技" tvg-logo="https://www.xn--rgv465a.top/tvlogo/兵器科技.png" group-title="央级",兵器科技 [300 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd
+#EXTINF:-1 tvg-id="" tvg-name="兵器科技" tvg-logo="https://www.xn--rgv465a.top/tvlogo/兵器科技.png" group-title="央级",兵器科技 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs
-#EXTINF:-1 tvg-id="" tvg-name="央视台球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/央视台球.png" group-title="央级",央视台球 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq
 #EXTINF:-1 tvg-id="" tvg-name="央视台球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/央视台球.png" group-title="央级",央视台球 [60 秒解码]
-http://107.150.60.122/live/ystq.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="女性时尚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/女性时尚.png" group-title="央级",女性时尚 [60 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq
+#EXTINF:-1 tvg-id="" tvg-name="电视指南" tvg-logo="https://www.xn--rgv465a.top/tvlogo/电视指南.png" group-title="央级",电视指南 [60 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dszn
 #EXTINF:-1 tvg-id="" tvg-name="第一剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/第一剧场.png" group-title="央级",第一剧场 [60 秒解码]
 http://107.150.60.122/live/dyjc.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="第一剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/第一剧场.png" group-title="央级",第一剧场 [60 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
-#EXTINF:-1 tvg-id="" tvg-name="风云剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云剧场.png" group-title="央级",风云剧场 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc
-#EXTINF:-1 tvg-id="" tvg-name="风云音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云音乐.png" group-title="央级",风云音乐 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="风云足球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云足球.png" group-title="央级",风云足球 [300 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq
+#EXTINF:-1 tvg-id="" tvg-name="风云音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云音乐.png" group-title="央级",风云音乐 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy
-#EXTINF:-1 tvg-id="" tvg-name="吉林市新闻综合" tvg-logo="" group-title="市级 · 吉林 · 吉林市",吉林市新闻综合 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="吉林市新闻综合" tvg-logo="" group-title="市级 · 吉林 · 吉林市",吉林市新闻综合 [60 秒解码]
 https://stream2.jlntv.cn/jilin1/sd/live.m3u8
-#EXTINF:-1 tvg-id="SipingTV.cn@SD" tvg-name="Siping TV" tvg-logo="https://www.tvchinese.net/uploads/tv/sptv1.jpg" group-title="市级 · 吉林 · 四平市",Siping TV [300 秒解码]
+#EXTINF:-1 tvg-id="SipingTV.cn@SD" tvg-name="Siping TV" tvg-logo="https://www.tvchinese.net/uploads/tv/sptv1.jpg" group-title="市级 · 吉林 · 四平市",Siping TV [60 秒解码]
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
-#EXTINF:-1 tvg-id="" tvg-name="四平新闻综合" tvg-logo="" group-title="市级 · 吉林 · 四平市",四平新闻综合 [300 秒解码]
-https://stream2.jlntv.cn/sptv/sd/live.m3u8
-#EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-name="Baicheng TV" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="市级 · 吉林 · 白城市",Baicheng TV [300 秒解码]
-https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="辽源新闻综合" tvg-logo="" group-title="市级 · 吉林 · 辽源市",辽源新闻综合 [300 秒解码]
-https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="松原新闻综合" tvg-logo="" group-title="市级 · 吉林 · 松原市",松原新闻综合 [300 秒解码]
+https://stream2.jlntv.cn/sytv/sd/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="白山公共" tvg-logo="https://tb.zbds.top/logo/白山公共.png" group-title="市级 · 吉林 · 白山市",白山公共 [300 秒解码]
+http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
 #EXTINF:-1 tvg-id="" tvg-name="长春综合" tvg-logo="" group-title="市级 · 吉林 · 长春市",长春综合 [300 秒解码]
 https://stream2.jlntv.cn/jlcc/sd/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="内江综合" tvg-logo="" group-title="市级 · 四川 · 内江市",内江综合 [60 秒解码]
-https://njzb.scnj.tv/hls_njtv_direct/1.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广安公共" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广安公共.png" group-title="市级 · 四川 · 广安市",广安公共 [300 秒解码]
 http://live1.gatv.com.cn:85/live/GGPD.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="泸州新闻综合" tvg-logo="" group-title="市级 · 四川 · 泸州市",泸州新闻综合 [60 秒解码]
+https://m3u8channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="泸州科教生活" tvg-logo="" group-title="市级 · 四川 · 泸州市",泸州科教生活 [300 秒解码]
+https://m3u8channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="甘孜州综合" tvg-logo="" group-title="市级 · 四川 · 甘孜藏族自治州",甘孜州综合 [60 秒解码]
+https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="亳州农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/亳州农村.png" group-title="市级 · 安徽 · 亳州市",亳州农村 [300 秒解码]
-http://zbbf2.ahbztv.com/live/418.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="亳州农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/亳州农村.png" group-title="市级 · 安徽 · 亳州市",亳州农村 [300 秒解码]
-https://zbbf2.ahbztv.com/live/418.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="威海海洋" tvg-logo="" group-title="市级 · 山东 · 威海市",威海海洋 [60 秒解码]
+https://zbbf2.ahbztv.com/live/418.m3u8?zanhd
+#EXTINF:-1 tvg-id="" tvg-name="亳州农村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/亳州农村.png" group-title="市级 · 安徽 · 亳州市",亳州农村 [60 秒解码]
+http://zbbf2.ahbztv.com/live/418.m3u8?zanhd
+#EXTINF:-1 tvg-id="" tvg-name="威海海洋" tvg-logo="" group-title="市级 · 山东 · 威海市",威海海洋 [300 秒解码]
 https://v.whnews.cn/hls1/y1Y8U3KWei.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="市级 · 广东 · 深圳市",深圳卫视 [300 秒解码]
-http://107.150.60.122/live/szwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="市级 · 广东 · 深圳市",深圳卫视 [300 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="威海综合" tvg-logo="" group-title="市级 · 山东 · 威海市",威海综合 [300 秒解码]
+https://v.whnews.cn/hls2/0k9ludd7N4.m3u8
+#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-name="Dongguan Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg" group-title="市级 · 广东 · 东莞市",Dongguan Comprehensive News Channel [300 秒解码]
+http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 #EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="市级 · 广东 · 深圳市",深圳卫视 [60 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
-#EXTINF:-1 tvg-id="" tvg-name="南京教科" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京教科.png" group-title="市级 · 江苏 · 南京市",南京教科 [60 秒解码]
+http://107.150.60.122/live/szwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="市级 · 广东 · 深圳市",深圳卫视 [60 秒解码]
+http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="南京十八生活频道" tvg-logo="" group-title="市级 · 江苏 · 南京市",南京十八生活频道 [60 秒解码]
+https://nklive.nbs.cn/hls/1173a815-bfdb-4c3c-9f73-89ec37ae7716/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="南京教科" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京教科.png" group-title="市级 · 江苏 · 南京市",南京教科 [300 秒解码]
 https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="南京教科" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京教科.png" group-title="市级 · 江苏 · 南京市",南京教科 [60 秒解码]
 http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="南京文旅纪录" tvg-logo="" group-title="市级 · 江苏 · 南京市",南京文旅纪录 [300 秒解码]
-https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="南京新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京新闻综合.png" group-title="市级 · 江苏 · 南京市",南京新闻综合 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="南京新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京新闻综合.png" group-title="市级 · 江苏 · 南京市",南京新闻综合 [300 秒解码]
 https://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="南京新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京新闻综合.png" group-title="市级 · 江苏 · 南京市",南京新闻综合 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="南京新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/南京新闻综合.png" group-title="市级 · 江苏 · 南京市",南京新闻综合 [300 秒解码]
 http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="无锡影视频道" tvg-logo="" group-title="市级 · 江苏 · 无锡市",无锡影视频道 [60 秒解码]
-https://iptv-search.com/live/fav/lVfDFVx4t0MJNauKIsUAQpFXzYynL4Gm/aa9afb49
-#EXTINF:-1 tvg-id="" tvg-name="杭州综合" tvg-logo="" group-title="市级 · 浙江 · 杭州市",杭州综合 [60 秒解码]
-https://ali-xwl.cztv.com/live/hangzhouds.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="邢台生活" tvg-logo="https://tb.zbds.top/logo/邢台生活.png" group-title="市级 · 河北 · 邢台市",邢台生活 [300 秒解码]
+https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="邢台综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/邢台综合.png" group-title="市级 · 河北 · 邢台市",邢台综合 [300 秒解码]
+https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="邯郸新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/邯郸新闻.png" group-title="市级 · 河北 · 邯郸市",邯郸新闻 [300 秒解码]
+https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="邯郸科技教育" tvg-logo="https://tb.zbds.top/logo/邯郸科技教育.png" group-title="市级 · 河北 · 邯郸市",邯郸科技教育 [300 秒解码]
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="郑州教育电视台" tvg-logo="" group-title="市级 · 河南 · 郑州市",郑州教育电视台 [60 秒解码]
+https://livezzutv.chinamcache.com/live/zb02.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="嘉兴新闻综合" tvg-logo="https://livecdn.zbds.org/logo/嘉兴新闻综合.png" group-title="市级 · 浙江 · 嘉兴市",嘉兴新闻综合 [300 秒解码]
+http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三沙卫视.png" group-title="市级 · 海南 · 三沙市",三沙卫视 [300 秒解码]
 http://107.150.60.122/live/ssws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三沙卫视.png" group-title="市级 · 海南 · 三沙市",三沙卫视 [300 秒解码]
-http://198.204.228.26/live/ssws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三沙卫视.png" group-title="市级 · 海南 · 三沙市",三沙卫视 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws
 #EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三沙卫视.png" group-title="市级 · 海南 · 三沙市",三沙卫视 [60 秒解码]
+http://198.204.228.26/live/ssws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="三沙卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三沙卫视.png" group-title="市级 · 海南 · 三沙市",三沙卫视 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" tvg-name="Lanzhou Comprehensive News Channel" tvg-logo="https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662" group-title="市级 · 甘肃 · 兰州市",Lanzhou Comprehensive News Channel [60 秒解码]
-https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="嘉峪关综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/嘉峪关综合.png" group-title="市级 · 甘肃 · 嘉峪关市",嘉峪关综合 [300 秒解码]
+http://play.kankanlive.com/live/1720583434627241.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="嘉峪关综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/嘉峪关综合.png" group-title="市级 · 甘肃 · 嘉峪关市",嘉峪关综合 [60 秒解码]
+https://play.kankanlive.com/live/1720583434627241.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="白银综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/白银综合.png" group-title="市级 · 甘肃 · 白银市",白银综合 [60 秒解码]
+https://play.kankanlive.com/live/1720408089419110.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="白银综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/白银综合.png" group-title="市级 · 甘肃 · 白银市",白银综合 [60 秒解码]
+http://play.kankanlive.com/live/1720408089419110.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="市级 · 福建 · 厦门市",厦门卫视 [300 秒解码]
-http://192.151.150.154/live/xmws.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws
 #EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="市级 · 福建 · 厦门市",厦门卫视 [300 秒解码]
 http://198.204.228.26/live/xmws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="市级 · 福建 · 厦门市",厦门卫视 [60 秒解码]
+http://192.151.150.154/live/xmws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="市级 · 福建 · 厦门市",厦门卫视 [60 秒解码]
+http://107.150.60.122/live/xmws.m3u8
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-name="Harbin Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="市级 · 黑龙江 · 哈尔滨市",Harbin Comprehensive News Channel [300 秒解码]
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-name="Harbin Movie Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="市级 · 黑龙江 · 哈尔滨市",Harbin Movie Channel [300 秒解码]
@@ -707,38 +723,52 @@ https://stream.hrbtv.net/yspd/playlist.m3u8
 https://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
 #EXTINF:-1 tvg-id="" tvg-name="哈尔滨影视" tvg-logo="https://tb.zbds.top/logo/哈尔滨影视.png" group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨影视 [300 秒解码]
 http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻" tvg-logo="" group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨新闻 [300 秒解码]
+https://iptv-search.com/live/fav/lVfDFVx4t0MJNauKIsUAQpFXzYynL4Gm/fb766a9a
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻综合" tvg-logo="https://tb.zbds.top/logo/哈尔滨新闻综合.png" group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨新闻综合 [300 秒解码]
+https://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
 #EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻综合" tvg-logo="" group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨新闻综合 [300 秒解码]
 https://stream.hrbtv.net/xwzh/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="https://tb.zbds.top/logo/哈尔滨生活.png" group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨生活 [300 秒解码]
-http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻综合" tvg-logo="https://tb.zbds.top/logo/哈尔滨新闻综合.png" group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨新闻综合 [300 秒解码]
+http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨新闻综合" tvg-logo="" group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨新闻综合 [300 秒解码]
+https://iptv-search.com/live/fav/lVfDFVx4t0MJNauKIsUAQpFXzYynL4Gm/bf2261af
 #EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="https://tb.zbds.top/logo/哈尔滨生活.png" group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨生活 [300 秒解码]
 https://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
-#EXTINF:-1 tvg-id="BreadTV.cn@SD" tvg-name="Bread TV" tvg-logo="https://bread-tv.com/uploads/allimg/241202/9_1836542371.png" group-title="归属待核",Bread TV [300 秒解码]
-https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="哈尔滨生活" tvg-logo="https://tb.zbds.top/logo/哈尔滨生活.png" group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨生活 [60 秒解码]
+http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
+#EXTINF:-1 tvg-id="" tvg-name="CHC动作电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC动作电影.png" group-title="归属待核",CHC动作电影 [300 秒解码]
+http://107.150.60.122/live/chcdz.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CHC动作电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC动作电影.png" group-title="归属待核",CHC动作电影 [60 秒解码]
 http://198.204.228.26/live/chcdz.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CHC动作电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC动作电影.png" group-title="归属待核",CHC动作电影 [60 秒解码]
-http://107.150.60.122/live/chcdz.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CHC家庭影院" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CHC家庭影院.png" group-title="归属待核",CHC家庭影院 [60 秒解码]
-http://107.150.60.122/live/chcjt.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
 #EXTINF:-1 tvg-id="CNDFilmDiscoveryChannel.cn@SD" tvg-name="CND Film Discovery Channel" tvg-logo="" group-title="归属待核",CND Film Discovery Channel [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn@SD" tvg-name="Guangxi Variety & Travel Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/gxzypd.jpg" group-title="归属待核",Guangxi Variety & Travel Channel [300 秒解码]
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn@SD" tvg-name="Lanzhou Culture & Tourism Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" group-title="归属待核",Lanzhou Culture & Tourism Channel [300 秒解码]
+https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 #EXTINF:-1 tvg-id="QianjiangChannel.cn@SD" tvg-name="Qianjiang Channel" tvg-logo="https://i.imgur.com/QWfoGbM.png" group-title="归属待核",Qianjiang Channel [300 秒解码]
 rtmp://splay-qukan.cztv.com/live/1792059352668052?auth_key=1886667371-a351173879224e5fbbb4412bf9f96eff-0-de13c2186941a507a27a3438213d2169
+#EXTINF:-1 tvg-id="ShuozhouNewsComprehensiveChannel.cn@SD" tvg-name="Shuozhou News Comprehensive Channel" tvg-logo="https://i.imgur.com/phBafNp.png" group-title="归属待核",Shuozhou News Comprehensive Channel [300 秒解码]
+rtmp://124.167.237.85:9935/live/xwzh2_sb
 #EXTINF:-1 tvg-id="TVBRICSChinese.cn@SD" tvg-name="TV BRICS Chinese" tvg-logo="https://i.imgur.com/896132Z.png" group-title="归属待核",TV BRICS Chinese [300 秒解码]
 https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="归属待核",TVBS亚洲 [300 秒解码]
+http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TVBS亚洲" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png" group-title="归属待核",TVBS亚洲 [60 秒解码]
+http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 #EXTINF:-1 tvg-id="VoATVChina.cn@SD" tvg-name="VoA TV China" tvg-logo="https://i.imgur.com/XCTZkoq.png" group-title="归属待核",VoA TV China [60 秒解码]
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
-#EXTINF:-1 tvg-id="XinjiangTV3.cn@SD" tvg-name="Xinjiang TV 3" tvg-logo="" group-title="归属待核",Xinjiang TV 3 [300 秒解码]
+#EXTINF:-1 tvg-id="XinjiangTV2.cn@SD" tvg-name="Xinjiang TV 2" tvg-logo="" group-title="归属待核",Xinjiang TV 2 [300 秒解码]
+https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
+#EXTINF:-1 tvg-id="XinjiangTV3.cn@SD" tvg-name="Xinjiang TV 3" tvg-logo="" group-title="归属待核",Xinjiang TV 3 [60 秒解码]
+http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
+#EXTINF:-1 tvg-id="XinjiangTV3.cn@SD" tvg-name="Xinjiang TV 3" tvg-logo="" group-title="归属待核",Xinjiang TV 3 [60 秒解码]
 http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="XinjiangTV8.cn@SD" tvg-name="Xinjiang TV 8" tvg-logo="https://i.imgur.com/JJw1Ndc.png" group-title="归属待核",Xinjiang TV 8 [300 秒解码]
-http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
-#EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn@SD" tvg-name="Yanbian Cinese Comprehensive Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg" group-title="归属待核",Yanbian Cinese Comprehensive Channel [60 秒解码]
-https://srs.iybtv.cn/video/YBTV11/index.m3u8
-#EXTINF:-1 tvg-id="ZhejiangChildrensChannel.cn@SD" tvg-name="Zhejiang Children's Channel" tvg-logo="https://i.imgur.com/MbJUmZS.png" group-title="归属待核",Zhejiang Children's Channel [300 秒解码]
-rtmp://splay-qukan.cztv.com/live/1792055184232041?auth_key=1886663369-8067bfcb3c684fe98dc7e8ab4b018582-0-3adb461e15e39f56e7a75b9b7f80377d
+#EXTINF:-1 tvg-id="YichangSanxiaTravelLifeChannel.cn@SD" tvg-name="Yichang Sanxia Travel & Life Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" group-title="归属待核",Yichang Sanxia Travel & Life Channel [300 秒解码]
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 #EXTINF:-1 tvg-id="ZhejiangEconomicChannel.cn@SD" tvg-name="Zhejiang Economic Channel" tvg-logo="https://i.imgur.com/pq9Aeeb.png" group-title="归属待核",Zhejiang Economic Channel [300 秒解码]
 rtmp://splay-qukan.cztv.com/live/1792060094123056?auth_key=1886668326-379148691825438db322fe5c1545be6b-0-ae4e25174445c06889d2da4cf99c48af
 #EXTINF:-1 tvg-id="ZhejiangEducationTechnologyChannel.cn@SD" tvg-name="Zhejiang Education Technology Channel" tvg-logo="https://i.imgur.com/MAa36aQ.png" group-title="归属待核",Zhejiang Education Technology Channel [300 秒解码]
@@ -747,40 +777,44 @@ rtmp://splay-qukan.cztv.com/live/1792059848292249?auth_key=1886667907-3d9b01248b
 rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790
 #EXTINF:-1 tvg-id="" tvg-name="东森超视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森超视.png" group-title="归属待核",东森超视 [300 秒解码]
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="中华小当家" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/中华小当家.png" group-title="归属待核",中华小当家 [60 秒解码]
-https://live.metshop.top/huya/11342413
 #EXTINF:-1 tvg-id="" tvg-name="人间卫视" tvg-logo="https://live.zbds.top/logo/人间卫视.png" group-title="归属待核",人间卫视 [300 秒解码]
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="公共新闻频道" tvg-logo="" group-title="归属待核",公共新闻频道 [300 秒解码]
-https://iptv-search.com/live/fav/lVfDFVx4t0MJNauKIsUAQpFXzYynL4Gm/ee89a7ca
-#EXTINF:-1 tvg-id="" tvg-name="刘德华电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",刘德华电影 [60 秒解码]
-https://live.metshop.top/huya/11342424
+#EXTINF:-1 tvg-id="" tvg-name="倚天屠龙记" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",倚天屠龙记 [60 秒解码]
+https://live.metshop.top/huya/23734246
+#EXTINF:-1 tvg-id="" tvg-name="刑事侦缉档案" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",刑事侦缉档案 [60 秒解码]
+https://live.metshop.top/huya/29465856
 #EXTINF:-1 tvg-id="" tvg-name="创世纪" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",创世纪 [60 秒解码]
 https://live.metshop.top/huya/29465852
 #EXTINF:-1 tvg-id="" tvg-name="功夫电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",功夫电影 [60 秒解码]
 https://live.metshop.top/huya/11352941
-#EXTINF:-1 tvg-id="" tvg-name="古天乐电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",古天乐电影 [60 秒解码]
-https://live.metshop.top/huya/29982675
+#EXTINF:-1 tvg-id="" tvg-name="双滦新闻频道" tvg-logo="" group-title="归属待核",双滦新闻频道 [300 秒解码]
+https://iptv-search.com/live/fav/lVfDFVx4t0MJNauKIsUAQpFXzYynL4Gm/95bd0906
+#EXTINF:-1 tvg-id="" tvg-name="周星驰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",周星驰电影 [60 秒解码]
+https://live.metshop.top/huya/11342412
 #EXTINF:-1 tvg-id="" tvg-name="哆啦A梦" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/哆啦A梦.png" group-title="归属待核",哆啦A梦 [60 秒解码]
 https://live.metshop.top/huya/11601963
+#EXTINF:-1 tvg-id="" tvg-name="大唐双龙传" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",大唐双龙传 [60 秒解码]
+https://live.metshop.top/huya/29465850
 #EXTINF:-1 tvg-id="" tvg-name="大时代" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",大时代 [60 秒解码]
 https://live.metshop.top/huya/23865161
-#EXTINF:-1 tvg-id="" tvg-name="延边卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="归属待核",延边卫视 [300 秒解码]
-https://srs.iyb983.cn:443/video/CYS/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="延边卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="归属待核",延边卫视 [300 秒解码]
-https://srs.iyb983.cn/video/CYS/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="妙手仁心" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",妙手仁心 [60 秒解码]
+https://live.metshop.top/huya/29465853
+#EXTINF:-1 tvg-id="" tvg-name="宇宙科幻合集" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",宇宙科幻合集 [60 秒解码]
+https://live.metshop.top/huya/11342428
+#EXTINF:-1 tvg-id="" tvg-name="寻秦记" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",寻秦记 [60 秒解码]
+https://live.metshop.top/huya/30080146
+#EXTINF:-1 tvg-id="" tvg-name="封神榜" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",封神榜 [60 秒解码]
+https://live.metshop.top/huya/29465849
+#EXTINF:-1 tvg-id="" tvg-name="射雕英雄传" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",射雕英雄传 [60 秒解码]
+https://live.metshop.top/huya/23824164
 #EXTINF:-1 tvg-id="" tvg-name="强森电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",强森电影 [60 秒解码]
 https://live.metshop.top/huya/21059581
-#EXTINF:-1 tvg-id="" tvg-name="怪兽电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",怪兽电影 [60 秒解码]
-https://live.metshop.top/huya/21059577
 #EXTINF:-1 tvg-id="" tvg-name="成龙电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",成龙电影 [60 秒解码]
 https://live.metshop.top/huya/11342386
-#EXTINF:-1 tvg-id="" tvg-name="战争电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",战争电影 [60 秒解码]
-https://live.metshop.top/huya/21059574
+#EXTINF:-1 tvg-id="" tvg-name="扫黄先锋" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",扫黄先锋 [60 秒解码]
+https://live.metshop.top/huya/29465855
 #EXTINF:-1 tvg-id="" tvg-name="文化精品" tvg-logo="https://www.xn--rgv465a.top/tvlogo/文化精品.png" group-title="归属待核",文化精品 [60 秒解码]
 http://107.150.60.122/live/ysjp.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="无心法师" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",无心法师 [60 秒解码]
-https://live.metshop.top/huya/30080233
 #EXTINF:-1 tvg-id="" tvg-name="李连杰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",李连杰电影 [60 秒解码]
 https://live.metshop.top/huya/11342390
 #EXTINF:-1 tvg-id="" tvg-name="林正英电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",林正英电影 [60 秒解码]
@@ -789,20 +823,22 @@ https://live.metshop.top/huya/11342421
 https://live.metshop.top/huya/21059579
 #EXTINF:-1 tvg-id="" tvg-name="楚汉骄雄" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",楚汉骄雄 [60 秒解码]
 https://live.metshop.top/huya/29465854
-#EXTINF:-1 tvg-id="" tvg-name="欢笑剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/欢笑剧场.png" group-title="归属待核",欢笑剧场 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="欢笑剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/欢笑剧场.png" group-title="归属待核",欢笑剧场 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/hxjchd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="武侠电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",武侠电影 [60 秒解码]
 https://live.metshop.top/huya/11342427
 #EXTINF:-1 tvg-id="" tvg-name="水浒传" tvg-logo="https://www.xn--rgv465a.top/tvlogo/水浒传.png" group-title="归属待核",水浒传 [300 秒解码]
 http://173.208.234.146/live/vlshz.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="洗冤录" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",洗冤录 [60 秒解码]
-https://live.metshop.top/huya/29465851
-#EXTINF:-1 tvg-id="" tvg-name="灌篮高手" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/灌篮高手.png" group-title="归属待核",灌篮高手 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="法政先锋" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",法政先锋 [60 秒解码]
+https://live.metshop.top/huya/23863804
+#EXTINF:-1 tvg-id="" tvg-name="海绵宝宝" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/海绵宝宝.png" group-title="归属待核",海绵宝宝 [300 秒解码]
+https://live.metshop.top/douyu/3949681
+#EXTINF:-1 tvg-id="" tvg-name="灌篮高手" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/灌篮高手.png" group-title="归属待核",灌篮高手 [300 秒解码]
 https://live.metshop.top/yy/1382735626
+#EXTINF:-1 tvg-id="" tvg-name="狄仁杰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",狄仁杰电影 [60 秒解码]
+https://live.metshop.top/huya/30080229
 #EXTINF:-1 tvg-id="" tvg-name="猫和老鼠" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/猫和老鼠.png" group-title="归属待核",猫和老鼠 [60 秒解码]
 https://live.metshop.top/huya/11352879
-#EXTINF:-1 tvg-id="" tvg-name="玄幻电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",玄幻电影 [60 秒解码]
-https://live.metshop.top/huya/11342414
 #EXTINF:-1 tvg-id="" tvg-name="王晶电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",王晶电影 [60 秒解码]
 https://live.metshop.top/huya/11602058
 #EXTINF:-1 tvg-id="" tvg-name="甄子丹电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",甄子丹电影 [60 秒解码]
@@ -811,48 +847,54 @@ https://live.metshop.top/huya/11352935
 https://live.metshop.top/huya/880261?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影八点档" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_八点档.png" group-title="归属待核",电影八点档 [60 秒解码]
 http://live.metshop.top/huya/880261?cdn=alicdn
+#EXTINF:-1 tvg-id="" tvg-name="电影刘德华" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_刘德华.png" group-title="归属待核",电影刘德华 [60 秒解码]
+https://live.metshop.top/huya/11342424?cdn=alicdn
+#EXTINF:-1 tvg-id="" tvg-name="电影刘德华" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_刘德华.png" group-title="归属待核",电影刘德华 [60 秒解码]
+http://live.metshop.top/huya/11342424?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影功夫片" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_功夫片.png" group-title="归属待核",电影功夫片 [60 秒解码]
 https://live.metshop.top/huya/11352941?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影功夫片" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_功夫片.png" group-title="归属待核",电影功夫片 [60 秒解码]
 http://live.metshop.top/huya/11352941?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_动作电影.png" group-title="归属待核",电影动作电影 [60 秒解码]
 https://live.metshop.top/huya/11602077?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="电影动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_动作电影.png" group-title="归属待核",电影动作电影 [60 秒解码]
-http://live.metshop.top/huya/11602077?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影周星星" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_周星星.png" group-title="归属待核",电影周星星 [60 秒解码]
 https://live.metshop.top/huya/11336587?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="电影周星星" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_周星星.png" group-title="归属待核",电影周星星 [60 秒解码]
-http://live.metshop.top/huya/11336587?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影喜剧专场" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_喜剧专场.png" group-title="归属待核",电影喜剧专场 [60 秒解码]
 https://live.metshop.top/huya/11602044?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影喜剧专场" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_喜剧专场.png" group-title="归属待核",电影喜剧专场 [60 秒解码]
 http://live.metshop.top/huya/11602044?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影嫣然影厅" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_嫣然影厅.png" group-title="归属待核",电影嫣然影厅 [60 秒解码]
 https://live.metshop.top/huya/11601977?cdn=alicdn
+#EXTINF:-1 tvg-id="" tvg-name="电影嫣然影厅" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_嫣然影厅.png" group-title="归属待核",电影嫣然影厅 [60 秒解码]
+http://live.metshop.top/huya/11601977?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影战争片" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_战争片.png" group-title="归属待核",电影战争片 [60 秒解码]
 https://live.metshop.top/huya/21059574?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影战争片" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_战争片.png" group-title="归属待核",电影战争片 [60 秒解码]
 http://live.metshop.top/huya/21059574?cdn=alicdn
+#EXTINF:-1 tvg-id="" tvg-name="电影搞笑喜剧" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_搞笑喜剧.png" group-title="归属待核",电影搞笑喜剧 [60 秒解码]
+https://live.metshop.top/huya/11342423?cdn=alicdn
+#EXTINF:-1 tvg-id="" tvg-name="电影梁家辉" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_梁家辉.png" group-title="归属待核",电影梁家辉 [60 秒解码]
+https://live.metshop.top/huya/11342429?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影梁家辉" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_梁家辉.png" group-title="归属待核",电影梁家辉 [60 秒解码]
 http://live.metshop.top/huya/11342429?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影犯罪片" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_犯罪片.png" group-title="归属待核",电影犯罪片 [60 秒解码]
 https://live.metshop.top/huya/11352974?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="电影犯罪片" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_犯罪片.png" group-title="归属待核",电影犯罪片 [60 秒解码]
-http://live.metshop.top/huya/11352974?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="电影谍战" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_谍战.png" group-title="归属待核",电影谍战 [60 秒解码]
-https://live.metshop.top/huya/21059585?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="电影谍战" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_谍战.png" group-title="归属待核",电影谍战 [60 秒解码]
-http://live.metshop.top/huya/21059585?cdn=alicdn
+#EXTINF:-1 tvg-id="" tvg-name="电影蜘蛛侠" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_蜘蛛侠.png" group-title="归属待核",电影蜘蛛侠 [60 秒解码]
+https://live.metshop.top/huya/21059599?cdn=alicdn
+#EXTINF:-1 tvg-id="" tvg-name="电影蜘蛛侠" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_蜘蛛侠.png" group-title="归属待核",电影蜘蛛侠 [60 秒解码]
+http://live.metshop.top/huya/21059599?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影谍战片" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_谍战片.png" group-title="归属待核",电影谍战片 [60 秒解码]
 https://live.metshop.top/huya/21059587?cdn=alicdn
-#EXTINF:-1 tvg-id="" tvg-name="电影谍战片" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_谍战片.png" group-title="归属待核",电影谍战片 [60 秒解码]
-http://live.metshop.top/huya/21059587?cdn=alicdn
+#EXTINF:-1 tvg-id="" tvg-name="电影贺岁" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_贺岁.png" group-title="归属待核",电影贺岁 [60 秒解码]
+http://live.metshop.top/huya/11601971?cdn=alicdn
 #EXTINF:-1 tvg-id="" tvg-name="电影高分动作" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_高分动作.png" group-title="归属待核",电影高分动作 [60 秒解码]
-https://live.metshop.top/huya/11352884?cdn=alicdn
+http://live.metshop.top/huya/11352884?cdn=alicdn
+#EXTINF:-1 tvg-id="" tvg-name="罪犯电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",罪犯电影 [60 秒解码]
+https://live.metshop.top/huya/11352962
 #EXTINF:-1 tvg-id="" tvg-name="西游记" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西游记.png" group-title="归属待核",西游记 [300 秒解码]
 http://173.208.234.146/live/vlxyj.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="谈判专家" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",谈判专家 [300 秒解码]
-https://live.metshop.top/yy/1382735560
+#EXTINF:-1 tvg-id="" tvg-name="谍战电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",谍战电影 [60 秒解码]
+https://live.metshop.top/huya/21059585
 #EXTINF:-1 tvg-id="" tvg-name="贺岁电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",贺岁电影 [60 秒解码]
 https://live.metshop.top/huya/11601986
 #EXTINF:-1 tvg-id="" tvg-name="通化新闻" tvg-logo="" group-title="归属待核",通化新闻 [300 秒解码]
@@ -867,33 +909,53 @@ https://live.metshop.top/huya/23903183
 http://173.208.234.146/live/lbchuangguandong.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="陀枪师姐" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",陀枪师姐 [60 秒解码]
 https://live.metshop.top/huya/29465857
+#EXTINF:-1 tvg-id="" tvg-name="韩国EBS少儿" tvg-logo="https://tb.zbds.top/logo/韩国EBS少儿.png" group-title="归属待核",韩国EBS少儿 [300 秒解码]
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="韩国EBS少儿" tvg-logo="https://tb.zbds.top/logo/韩国EBS少儿.png" group-title="归属待核",韩国EBS少儿 [60 秒解码]
+https://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="鹿鼎记" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="归属待核",鹿鼎记 [60 秒解码]
+https://live.metshop.top/huya/23650774
 #EXTINF:-1 tvg-id="" tvg-name="黄渤电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="归属待核",黄渤电影 [60 秒解码]
 https://live.metshop.top/huya/11352876
 #EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-name="Kangba TV" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg" group-title="归属待核 · 四川",Kangba TV [300 秒解码]
 http://110.185.237.164:8888/hls/30/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="归属待核 · 广东",大湾区卫视 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="归属待核 · 广东",大湾区卫视 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
+#EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="归属待核 · 广东",大湾区卫视 [60 秒解码]
+http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png" group-title="归属待核 · 广东",大湾区卫视 [60 秒解码]
 http://107.150.60.122/live/nfws.m3u8
 #EXTINF:-1 tvg-id="BeautifulLifeTV.tw@SD" tvg-name="Beautiful Life TV" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="港澳台 · 台湾",Beautiful Life TV [300 秒解码]
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="CGNTVChinese.tw@SD" tvg-name="CGNTV Chinese" tvg-logo="https://i.imgur.com/bPoPAbR.png" group-title="港澳台 · 台湾",CGNTV Chinese [60 秒解码]
+https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 tvg-id="DaliTV.tw@SD" tvg-name="Dali TV" tvg-logo="https://i.imgur.com/pFIMLsA.png" group-title="港澳台 · 台湾",Dali TV [300 秒解码]
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-name="Supreme Master TV" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="港澳台 · 台湾",Supreme Master TV [300 秒解码]
+#EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-name="Supreme Master TV" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="港澳台 · 台湾",Supreme Master TV [60 秒解码]
 https://lbs-us1.suprememastertv.com/720p.m3u8
+#EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw@SD" tvg-name="Taiwan Indigenous TV" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="港澳台 · 台湾",Taiwan Indigenous TV [60 秒解码]
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="TVBSAsia.tw@SD" tvg-name="TVBS-Asia" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="港澳台 · 台湾",TVBS-Asia [300 秒解码]
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-name="Pet Club TV" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="港澳台 · 香港",Pet Club TV [60 秒解码]
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视资讯台.png" group-title="港澳台 · 香港",凤凰资讯 [300 秒解码]
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
-#EXTINF:-1 tvg-id="" tvg-name="劲爆体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/劲爆体育.png" group-title="省级 · 上海",劲爆体育 [60 秒解码]
-http://t.061899.xyz/tl/tl.php?id=jbty
+#EXTINF:-1 tvg-id="" tvg-name="无线新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/无线新闻.png" group-title="港澳台 · 香港",无线新闻 [300 秒解码]
+https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="上海新闻综合" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/上海新闻综合.png" group-title="省级 · 上海",上海新闻综合 [60 秒解码]
+http://t.061899.xyz/tl/tl.php?id=shxwzh
+#EXTINF:-1 tvg-id="" tvg-name="都市剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/都市剧场.png" group-title="省级 · 上海",都市剧场 [60 秒解码]
+http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云南卫视.png" group-title="省级 · 云南",云南卫视 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
-#EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云南卫视.png" group-title="省级 · 云南",云南卫视 [60 秒解码]
 http://107.150.60.122/live/ynwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="云南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/云南卫视.png" group-title="省级 · 云南",云南卫视 [60 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
 #EXTINF:-1 tvg-id="NeiMonggolTV.cn@SD" tvg-name="内蒙古卫视" tvg-logo="https://i.imgur.com/WeugJBE.png" group-title="省级 · 内蒙古",内蒙古卫视 [300 秒解码]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="内蒙古卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="省级 · 内蒙古",内蒙古卫视 [300 秒解码]
+http://107.150.60.122/live/nmgws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="内蒙古卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="省级 · 内蒙古",内蒙古卫视 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
 #EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" tvg-name="北京卫视" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="省级 · 北京",北京卫视 [300 秒解码]
@@ -901,55 +963,59 @@ http://go.bkpcp.top/mg/bjws
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卫视.png" group-title="省级 · 北京",北京卫视 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
 #EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卫视.png" group-title="省级 · 北京",北京卫视 [60 秒解码]
+http://107.150.60.122/live/bjwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="北京卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卫视.png" group-title="省级 · 北京",北京卫视 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="省级 · 吉林",吉林卫视 [300 秒解码]
 http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="省级 · 吉林",吉林卫视 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="省级 · 吉林",吉林卫视 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd
-#EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="省级 · 四川",四川卫视 [300 秒解码]
-http://107.150.60.122/live/scwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="吉林卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="省级 · 吉林",吉林卫视 [60 秒解码]
+http://107.150.60.122/live/jlwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="四川卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="省级 · 四川",四川卫视 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
 #EXTINF:-1 tvg-id="" tvg-name="天津体育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津体育.png" group-title="省级 · 天津",天津体育 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
-#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="省级 · 天津",天津卫视 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="省级 · 天津",天津卫视 [300 秒解码]
 http://107.150.60.122/live/tjwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png" group-title="省级 · 宁夏",宁夏卫视 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="省级 · 天津",天津卫视 [60 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
+#EXTINF:-1 tvg-id="" tvg-name="天津卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="省级 · 天津",天津卫视 [60 秒解码]
+http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png" group-title="省级 · 宁夏",宁夏卫视 [300 秒解码]
 http://107.150.60.122/live/nxws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="宁夏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png" group-title="省级 · 宁夏",宁夏卫视 [60 秒解码]
 http://198.204.228.26/live/nxws.m3u8
-#EXTINF:-1 tvg-id="AnhuiTV.cn@SD" tvg-name="安徽卫视" tvg-logo="https://i.imgur.com/gDn101f.png" group-title="省级 · 安徽",安徽卫视 [60 秒解码]
-https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/安徽卫视.png" group-title="省级 · 安徽",安徽卫视 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/安徽卫视.png" group-title="省级 · 安徽",安徽卫视 [300 秒解码]
 http://107.150.60.122/live/ahwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/安徽卫视.png" group-title="省级 · 安徽",安徽卫视 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd
+#EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/安徽卫视.png" group-title="省级 · 安徽",安徽卫视 [60 秒解码]
+http://204.12.221.218:8181/3m1080p/ahws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="安徽卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/安徽卫视.png" group-title="省级 · 安徽",安徽卫视 [60 秒解码]
+http://198.204.228.26/live/ahwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="省级 · 山东",山东卫视 [300 秒解码]
 http://107.150.60.122/live/sdwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="省级 · 山东",山东卫视 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd
-#EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="省级 · 山西",山西卫视 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="山东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="省级 · 山东",山东卫视 [60 秒解码]
+http://198.204.228.26/live/sdwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="省级 · 山西",山西卫视 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
+#EXTINF:-1 tvg-id="" tvg-name="山西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="省级 · 山西",山西卫视 [60 秒解码]
+http://204.12.221.218:8181/3m1080p/sxws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="省级 · 广东",广东卫视 [300 秒解码]
 https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
-#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="省级 · 广东",广东卫视 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
-#EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="省级 · 广东",广东卫视 [60 秒解码]
-http://107.150.60.122/live/gdwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="省级 · 广东",广东卫视 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="广东新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东新闻.png" group-title="省级 · 广东",广东新闻 [300 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="广东新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东新闻.png" group-title="省级 · 广东",广东新闻 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="广东民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东民生.png" group-title="省级 · 广东",广东民生 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="广东珠江" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东珠江.png" group-title="省级 · 广东",广东珠江 [300 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="省级 · 广西",广西卫视 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
-#EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="省级 · 广西",广西卫视 [60 秒解码]
-http://198.204.228.26/live/gxwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="省级 · 广西",广西卫视 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="广西新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西新闻.png" group-title="省级 · 广西",广西新闻 [300 秒解码]
+http://192.151.150.154/live/gxxw.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西新闻.png" group-title="省级 · 广西",广西新闻 [60 秒解码]
 http://198.204.228.26/live/gxxw.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="广西新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西新闻.png" group-title="省级 · 广西",广西新闻 [60 秒解码]
@@ -957,96 +1023,80 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxxw
 #EXTINF:-1 tvg-id="" tvg-name="广西新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西新闻.png" group-title="省级 · 广西",广西新闻 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/gxxw.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="广西新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西新闻.png" group-title="省级 · 广西",广西新闻 [60 秒解码]
-http://192.151.150.154/live/gxxw.m3u8
+http://107.150.60.122/live/gxxw.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="省级 · 新疆",新疆卫视 [300 秒解码]
+http://107.150.60.122/live/xjws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="省级 · 新疆",新疆卫视 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws
-#EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="省级 · 新疆",新疆卫视 [60 秒解码]
-http://198.204.228.26/live/xjws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="新疆卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="省级 · 新疆",新疆卫视 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="省级 · 江苏",江苏卫视 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
-#EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="省级 · 江苏",江苏卫视 [300 秒解码]
-http://107.150.60.122/live/jswshd.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="省级 · 江苏",江苏卫视 [300 秒解码]
 http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="省级 · 江苏",江苏卫视 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="江苏影视频道" tvg-logo="" group-title="省级 · 江苏",江苏影视频道 [300 秒解码]
-https://iptv-search.com/live/fav/lVfDFVx4t0MJNauKIsUAQpFXzYynL4Gm/cb40d823
-#EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="省级 · 江西",江西卫视 [300 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
+#EXTINF:-1 tvg-id="" tvg-name="江苏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="省级 · 江苏",江苏卫视 [60 秒解码]
+http://107.150.60.122/live/jswshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="省级 · 江西",江西卫视 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd
-#EXTINF:-1 tvg-id="" tvg-name="江西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="省级 · 江西",江西卫视 [60 秒解码]
-http://107.150.60.122/live/jxwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="河北农民" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北农民.png" group-title="省级 · 河北",河北农民 [300 秒解码]
-https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
 #EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北卫视.png" group-title="省级 · 河北",河北卫视 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
-#EXTINF:-1 tvg-id="" tvg-name="河北卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北卫视.png" group-title="省级 · 河北",河北卫视 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="省级 · 河南",河南卫视 [300 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
+#EXTINF:-1 tvg-id="" tvg-name="河南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="省级 · 河南",河南卫视 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="省级 · 浙江",浙江卫视 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
-#EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="" group-title="省级 · 浙江",浙江卫视 [300 秒解码]
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="省级 · 浙江",浙江卫视 [60 秒解码]
-http://107.150.60.122/live/zjwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="省级 · 浙江",浙江卫视 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="浙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="省级 · 浙江",浙江卫视 [60 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
 #EXTINF:-1 tvg-id="" tvg-name="浙江钱江都市" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江钱江都市.png" group-title="省级 · 浙江",浙江钱江都市 [60 秒解码]
 https://ali-xwl.cztv.com/live/channel02720Plxw.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="浙江钱江都市" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江钱江都市.png" group-title="省级 · 浙江",浙江钱江都市 [60 秒解码]
-http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖北卫视.png" group-title="省级 · 湖北",湖北卫视 [60 秒解码]
-http://107.150.60.122/live/hbwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖北卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖北卫视.png" group-title="省级 · 湖北",湖北卫视 [60 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
 #EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-name="Hunan Economy Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="省级 · 湖南",Hunan Economy Channel [60 秒解码]
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
-#EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn@SD" tvg-name="Hunan Entertainment Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg" group-title="省级 · 湖南",Hunan Entertainment Channel [60 秒解码]
-http://192.151.150.154/live/hnyl.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="省级 · 湖南",湖南卫视 [300 秒解码]
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="省级 · 湖南",湖南卫视 [60 秒解码]
-http://107.150.60.122/live/hnwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="省级 · 湖南",湖南卫视 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="省级 · 湖南",湖南卫视 [300 秒解码]
+http://74.91.26.218:82/live/hnwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="省级 · 湖南",湖南卫视 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd
 #EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png" group-title="省级 · 甘肃",甘肃卫视 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="甘肃卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png" group-title="省级 · 甘肃",甘肃卫视 [60 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="省级 · 福建",东南卫视 [300 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
-#EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="省级 · 福建",东南卫视 [60 秒解码]
 http://107.150.60.122/live/dnwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="东南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="省级 · 福建",东南卫视 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="省级 · 西藏",西藏卫视 [60 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
+#EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="省级 · 西藏",西藏卫视 [300 秒解码]
 http://107.150.60.122/live/xzws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="西藏卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="省级 · 西藏",西藏卫视 [60 秒解码]
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
 #EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="省级 · 贵州",贵州卫视 [60 秒解码]
 http://204.12.221.218:8181/3m1080p/gzws.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="贵州卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="省级 · 贵州",贵州卫视 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="省级 · 辽宁",辽宁卫视 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="省级 · 辽宁",辽宁卫视 [300 秒解码]
+http://107.150.60.122/live/lnwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="省级 · 辽宁",辽宁卫视 [300 秒解码]
+http://198.204.228.26/live/lnwshd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="省级 · 辽宁",辽宁卫视 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd
 #EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="省级 · 辽宁",辽宁卫视 [60 秒解码]
+http://204.12.221.218:8181/3m1080p/lnws.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="辽宁卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="省级 · 辽宁",辽宁卫视 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/重庆卫视.png" group-title="省级 · 重庆",重庆卫视 [60 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
-#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/重庆卫视.png" group-title="省级 · 重庆",重庆卫视 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="重庆卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/重庆卫视.png" group-title="省级 · 重庆",重庆卫视 [300 秒解码]
 http://107.150.60.122/live/cqwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="重庆新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/重庆新闻.png" group-title="省级 · 重庆",重庆新闻 [60 秒解码]
 http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视.png" group-title="省级 · 陕西",陕西卫视 [300 秒解码]
 http://192.151.150.154/live/snwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视.png" group-title="省级 · 陕西",陕西卫视 [60 秒解码]
+#EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视.png" group-title="省级 · 陕西",陕西卫视 [300 秒解码]
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
+#EXTINF:-1 tvg-id="" tvg-name="陕西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视.png" group-title="省级 · 陕西",陕西卫视 [300 秒解码]
+http://107.150.60.122/live/snwshd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="青海卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/青海卫视.png" group-title="省级 · 青海",青海卫视 [60 秒解码]
 http://107.150.60.122/live/qhws.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="青海卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/青海卫视.png" group-title="省级 · 青海",青海卫视 [60 秒解码]
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
-#EXTINF:-1 tvg-id="" tvg-name="黑龙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/黑龙江卫视.png" group-title="省级 · 黑龙江",黑龙江卫视 [60 秒解码]
-http://107.150.60.122/live/hljwshd.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="黑龙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/黑龙江卫视.png" group-title="省级 · 黑龙江",黑龙江卫视 [60 秒解码]
-http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="" tvg-name="黑龙江卫视" tvg-logo="" group-title="省级 · 黑龙江",黑龙江卫视 [300 秒解码]
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708854.m3u8

@@ -262,7 +262,7 @@
 | 国外频道 · 智利 | — | Nublevision | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Nueva Region TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Nuevo Tiempo TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Odisea TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Odisea TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Oli TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Onda Radio | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Opinionsur | iptv-org | 线路待核 |
@@ -302,6 +302,7 @@
 | 国外频道 · 智利 | — | Quillayino TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Quinta Vision | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Qultura | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | RADIO REBUENA | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | RCK TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | RDO Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | RTC Television | iptv-org | 线路待核 |
@@ -445,7 +446,7 @@
 | 国外频道 · 智利 | — | Tres Puntos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tu Canal Colina | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Turf Movil | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Turismo Travel TV | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | Turismo Travel TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Turno | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | U Los Lagos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | UATV | iptv-org | 线路待核 |

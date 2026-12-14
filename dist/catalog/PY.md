@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 巴拉圭 | — | 4Dmas Noticias TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | 5Dias TV | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | A24 Paraguay | iptv-org | 300 秒解码 |
+| 国外频道 · 巴拉圭 | — | A24 Paraguay | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | ABC-TV Paraguay | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | AGR FM TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | AlberdiNET TV | iptv-org | 线路待核 |
@@ -167,7 +167,7 @@
 | 国外频道 · 巴拉圭 | — | Union TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Urbana TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Urbano Radio TV 96.5 | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | Venus Media | iptv-org | 线路待核 |
+| 国外频道 · 巴拉圭 | — | Venus Media | iptv-org | 300 秒解码 |
 | 国外频道 · 巴拉圭 | — | Villa Elisa Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Xpress TV Paraguari | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Yaguaron Radio TV | iptv-org | 线路待核 |

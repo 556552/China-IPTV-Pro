@@ -64,7 +64,7 @@
 | 国外频道 · 多米尼加共和国 | — | Canela TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Caoba TV Radio | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Caribbean Traveling Network | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Carivision | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Carivision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Cascara TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Celestial TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Cenovision HD | iptv-org | 线路待核 |
@@ -208,8 +208,8 @@
 | 国外频道 · 多米尼加共和国 | — | Punto TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Punto TV Digital 40 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | R Television | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | R&amp;E TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | RDN | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | R&amp;E TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | RDN | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | RNN | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | RVida TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Radio Tele Milenaire | iptv-org | 线路待核 |

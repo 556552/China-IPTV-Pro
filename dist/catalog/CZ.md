@@ -8,7 +8,7 @@
 | 国外频道 · 捷克 | — | ABC TV | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Ballcasterz | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Barrandov Krimi | iptv-org | 300 秒解码 |
+| 国外频道 · 捷克 | — | Barrandov Krimi | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | CMS TV | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | CNN Prima News | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | CS Film | iptv-org | 线路待核 |
@@ -148,7 +148,7 @@
 | 国外频道 · 捷克 | — | TV DAKR | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Morava | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Natura | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | TV Noe | iptv-org | 300 秒解码 |
+| 国外频道 · 捷克 | — | TV Noe | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Noe+ | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Nova | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Paprika | iptv-org | 线路待核 |

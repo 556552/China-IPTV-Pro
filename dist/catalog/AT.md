@@ -9,7 +9,7 @@
 | 国外频道 · 奥地利 | — | ATV Aichfeld | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | ATV2 | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | Abimago TV | iptv-org | 线路待核 |
-| 国外频道 · 奥地利 | — | Antenne Kaernten | iptv-org | 300 秒解码 |
+| 国外频道 · 奥地利 | — | Antenne Kaernten | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | Antenne Steiermark | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | Antenne Vorarlberg | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | Arcadia World HD | iptv-org | 线路待核 |

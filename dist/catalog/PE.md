@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 秘鲁 | — | 36 TV Huacho | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ABC Teleshow | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | ABTelevision | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | ABTelevision | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATL Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATM Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATV | iptv-org | 线路待核 |

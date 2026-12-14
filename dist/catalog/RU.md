@@ -18,9 +18,9 @@
 | 国外频道 · 俄罗斯 | — | 360° | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 360° News | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 365 days TV | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | 3ABN Russia | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | 3ABN Russia | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 41 region | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | 5 minut tishiny | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | 5 minut tishiny | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 555 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 6 TV Gorlovka | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | 78 | iptv-org | 线路待核 |
@@ -31,7 +31,7 @@
 | 国外频道 · 俄罗斯 | — | A3 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | AIST TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | AIVA TV | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | ANTENNA 2000s Movies | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | ANTENNA 2000s Movies | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA 70s Movies | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA 80s Movies | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Action Comedy | iptv-org | 线路待核 |
@@ -487,7 +487,7 @@
 | 国外频道 · 俄罗斯 | — | NTV Vitrina | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NTV-Hit | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NVK Sakha | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Nano | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Nano | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Nash Dom | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nash Kinopokaz | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nasha Sibir | iptv-org | 线路待核 |

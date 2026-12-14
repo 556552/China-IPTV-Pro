@@ -51,12 +51,12 @@
 | 国外频道 · 印度 | — | Punjabi Shorts | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Punjabi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Punjabi Zindabad TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Puthiya Thalaimurai | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Puthiya Thalaimurai Express | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Puthiya Thalaimurai | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | Puthiya Thalaimurai Express | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Puthuyugam TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Q TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Q TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | R Hindustan Tv News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | R Plus | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | R Plus | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | R Plus Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R TV Bhakthi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R9 TV | iptv-org | 线路待核 |
@@ -139,7 +139,7 @@
 | 国外频道 · 印度 | — | Sahana News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sahara One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sai Leela | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sai TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Sai TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sai TV Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sairam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sakshi TV | iptv-org | 线路待核 |
@@ -471,12 +471,12 @@
 | 国外频道 · 印度 | — | Travelxp | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Travelxp Tamil | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tulja Bhavani | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Tunes 6 | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Tunes 6 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Twenty Four News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | U Bangla | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | U Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | UP NOW | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | UTV HD 24x7 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | UTV Palakkad | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | UTV Palakkad | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ultimate TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Unique TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Unite8 Sports 1 | iptv-org | 线路待核 |

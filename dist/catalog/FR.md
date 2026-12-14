@@ -12,7 +12,7 @@
 | 国外频道 · 法国 | — | 4 Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | 4 Sports | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | 4 Turk | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | 4Kurd | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | 4Kurd | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | 6ter | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | 7ALimoges | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | A la une | iptv-org | 线路待核 |
@@ -259,7 +259,7 @@
 | 国外频道 · 法国 | — | Generations TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Geneve Region Television | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Golf + | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Gong | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Gong | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Gong Max | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Grand Geneve TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gulli | iptv-org | 线路待核 |
@@ -371,9 +371,9 @@
 | 国外频道 · 法国 | — | Persiana China | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Cinema | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Comedy | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Docs | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Persiana Docs | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Persiana Emirates | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Family | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Persiana Family | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Persiana Fight | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Folk | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana HD | iptv-org | 线路待核 |
@@ -448,7 +448,7 @@
 | 国外频道 · 法国 | — | Sikka TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Blacklist | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Favoris | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Sony One Hits Action | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | Sony One Hits Action | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Hits Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Thriller | iptv-org | 线路待核 |
@@ -488,7 +488,7 @@
 | 国外频道 · 法国 | — | TV5MONDE Chefs | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Asia | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TV5Monde Europe | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | TV5Monde Europe | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 法国 | — | TV5Monde France Belgium Switzerland Monaco | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Info | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Latin America | iptv-org | 线路待核 |

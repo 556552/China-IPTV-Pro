@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 以色列 | — | 5Gold | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Live | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | 5Max | iptv-org | 300 秒解码 |
+| 国外频道 · 以色列 | — | 5Max | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Plus | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Sport | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Sport 4K | iptv-org | 线路待核 |
@@ -33,9 +33,11 @@
 | 国外频道 · 以色列 | — | E! | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Economy Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Ego Total | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Eretz Nehederet | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FOMO | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Food Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Foody | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Movies 10 Stars | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Feel Good | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | GTV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Good Life | iptv-org | 线路待核 |
@@ -83,7 +85,7 @@
 | 国外频道 · 以色列 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Now 14 | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | One 2 | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | One 2 | iptv-org | 短时快检 |
 | 国外频道 · 以色列 | — | One Doco | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | One Edge | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Or Hachaim | iptv-org | 线路待核 |
@@ -92,6 +94,7 @@
 | 国外频道 · 以色列 | — | Ran TV Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Reality Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Relevant TV | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Savri Maranan | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Shelanu.TV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Sport 1 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Sport 2 | iptv-org | 线路待核 |
@@ -109,6 +112,7 @@
 | 国外频道 · 以色列 | — | Turkish Dramas 2 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Turkish Dramas 3 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Vacation Channel | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Vamos | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Viva | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Viva Istanbul | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Viva Plus | iptv-org | 线路待核 |

@@ -228,7 +228,7 @@
 | 国外频道 · 美国 | — | Revenue Frontier | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revival TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revolt | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Revry | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 美国 | — | Revry | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry Brasil | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry Her | iptv-org | 线路待核 |

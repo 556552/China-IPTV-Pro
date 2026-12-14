@@ -7,7 +7,7 @@
 | 国外频道 · 尼日利亚 | — | A1 Kids | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | ABN TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | ABS TV | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | ACNN | iptv-org | 300 秒解码 |
+| 国外频道 · 尼日利亚 | — | ACNN | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | AIT International | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | AIT Lagos | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | AIT National | iptv-org | 线路待核 |
@@ -46,7 +46,7 @@
 | 国外频道 · 尼日利亚 | — | Aso Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Awa TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | BCOS TV | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | BCS StarCross TV | iptv-org | 300 秒解码 |
+| 国外频道 · 尼日利亚 | — | BCS StarCross TV | iptv-org | 60 秒解码 |
 | 国外频道 · 尼日利亚 | — | BRTV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Baba Ijebu 1 | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Baba Ijebu 2 | iptv-org | 线路待核 |

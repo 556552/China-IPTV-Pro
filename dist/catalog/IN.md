@@ -26,10 +26,10 @@
 | 国外频道 · 印度 | — | 7X Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 9 Plus News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 99TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | 9X Jalwa | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | 9X Jhakaas | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | 9X Jalwa | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | 9X Jhakaas | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | 9X Tashan | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | 9XM | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | 9XM | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | A1 TV Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | A2Z News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | AB News | iptv-org | 线路待核 |

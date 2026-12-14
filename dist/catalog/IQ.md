@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 伊拉克 | — | 7 Sky | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | ABNsat | iptv-org | 60 秒解码 |
+| 国外频道 · 伊拉克 | — | ABNsat | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | AVA Media | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Afaq TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Afarin Baxcha | iptv-org | 线路待核 |

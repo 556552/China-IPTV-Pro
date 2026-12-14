@@ -18,7 +18,7 @@
 | 国外频道 · 德国 | — | 90210 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ANIMAL KINGDOM | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ARD Event 1 | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | ARD-alpha | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | ARD-alpha | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | AXN Black | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | AXN White | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Adria Music Television | iptv-org | 线路待核 |
@@ -336,11 +336,11 @@
 | 国外频道 · 德国 | — | Pluto TV Comedies Cultes | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Comedy Therapie | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Conspiracy | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Crime | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Crime | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cucina | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cuisine | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cult Films | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Dating | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Dating | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Deutsche Comedy | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Diseno | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Dive Italiane | iptv-org | 线路待核 |
@@ -396,7 +396,7 @@
 | 国外频道 · 德国 | — | Pluto TV Polar | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Polizeiserien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Psycho | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Real Life | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Real Life | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Reportagen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Retro Toons | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Sanfte Beruhrungen | iptv-org | 线路待核 |

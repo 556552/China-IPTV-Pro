@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 乌克兰 | — | 1+1 | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 1+1 International | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | 1+1 Marafon | iptv-org | 300 秒解码 |
+| 国外频道 · 乌克兰 | — | 1+1 Marafon | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 1+1 Ukraina | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 100% NEWS | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 2+2 | iptv-org | 线路待核 |
@@ -222,7 +222,7 @@
 | 国外频道 · 乌克兰 | — | Milady Television | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Misto+ | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | MostVideo.TV | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | Muzvar | iptv-org | 线路待核 |
+| 国外频道 · 乌克兰 | — | Muzvar | iptv-org | 短时快检 |
 | 国外频道 · 乌克兰 | — | My Ukraina+ | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | My-Ukraina TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | NASHE Music | iptv-org | 线路待核 |
@@ -349,7 +349,7 @@
 | 国外频道 · 乌克兰 | — | TV7+ | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | TVA | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | TVIQ | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | Telekanal RAI | iptv-org | 短时快检 |
+| 国外频道 · 乌克兰 | — | Telekanal RAI | iptv-org | 300 秒解码 |
 | 国外频道 · 乌克兰 | — | Televsesvit | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Ternopil 1 | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Terra | iptv-org | 线路待核 |

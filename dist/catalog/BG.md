@@ -7,7 +7,7 @@
 | 国外频道 · 保加利亚 | — | 100% Auto Moto TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | 359TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | 7/8 TV | iptv-org | 线路待核 |
-| 国外频道 · 保加利亚 | — | Agro TV | iptv-org | 60 秒解码 |
+| 国外频道 · 保加利亚 | — | Agro TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Alfa TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | B1B Sport | iptv-org | 线路待核 |

@@ -35,7 +35,7 @@
 | 国外频道 · 科特迪瓦 | — | Grace TV + | iptv-org | 线路待核 |
 | 国外频道 · 科特迪瓦 | — | Guide Love TV | iptv-org | 线路待核 |
 | 国外频道 · 科特迪瓦 | — | Habacuc TV | iptv-org | 线路待核 |
-| 国外频道 · 科特迪瓦 | — | Ivoire Channel | iptv-org | 线路待核 |
+| 国外频道 · 科特迪瓦 | — | Ivoire Channel | iptv-org | 短时快检 |
 | 国外频道 · 科特迪瓦 | — | Ivoire TV Music | iptv-org | 线路待核 |
 | 国外频道 · 科特迪瓦 | — | LM TV French | iptv-org | 线路待核 |
 | 国外频道 · 科特迪瓦 | — | Life TV | iptv-org | 线路待核 |

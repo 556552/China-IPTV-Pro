@@ -245,17 +245,17 @@
 | 国外频道 · 美国 | — | PVS TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PW Kids | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PWCS-TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pac-12 Insider | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pac-12 Insider | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Pacific Blue | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pacific Island Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pacific Island Network | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Pacvia TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Padel Time TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Palm Beaches TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Palm Beaches TV | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Palmetto Sports &amp; Entertainment | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Palomar College TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Panarmenian TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paradis Entertainment Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Paramount Movie Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Paramount Movie Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Paramount Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paramount Network Asia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paramount Network de Pluto | iptv-org | 线路待核 |

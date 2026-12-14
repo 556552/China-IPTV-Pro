@@ -37,7 +37,7 @@
 | 国外频道 · 法国 | — | Trace Mziki | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Naija | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Ngoma | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Trace Sport Stars | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | Trace Sport Stars | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Toca | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Urban | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Vanilla Islands | iptv-org | 线路待核 |

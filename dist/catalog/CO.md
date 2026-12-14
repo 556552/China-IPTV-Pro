@@ -28,13 +28,13 @@
 | 国外频道 · 哥伦比亚 | — | Atalaya TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Aupabe TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Aupan TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Aupur Television | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Aupur Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Avivamiento TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Azufral Canal Regional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | BUM Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Baraji Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Barak TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Bendicion Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Bendicion Channel | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Bethel Colombia | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Big TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Blu Radio | iptv-org | 线路待核 |

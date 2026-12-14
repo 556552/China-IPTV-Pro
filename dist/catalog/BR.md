@@ -19,7 +19,7 @@
 | 国外频道 · 巴西 | — | All Sports | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Allegro WebTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Alpha Channel | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Amazon Sat | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Amazon Sat | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Anime TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Animestation | iptv-org | 线路待核 |
@@ -77,7 +77,7 @@
 | 国外频道 · 巴西 | — | Canal 38 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Educacao | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal FDR | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Canal FDR | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Futura | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Gov | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Libras | iptv-org | 线路待核 |
@@ -344,12 +344,12 @@
 | 国外频道 · 巴西 | — | Rede CNT Manaus | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede CNT Porto Alegre | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede CNT Rio Branco | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Rede CNT Rio de Janeiro | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Rede CNT Rio de Janeiro | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Rede CNT Salvador | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede CNT Sao Paulo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Caxias | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Clube | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Rede Familia | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Rede Familia | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Rede Genesis | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Globo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Gospel | iptv-org | 线路待核 |
@@ -393,7 +393,7 @@
 | 国外频道 · 巴西 | — | SBT Internacional America | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Kids | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT MS | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | SBT News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Nova Mutum | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Para | iptv-org | 线路待核 |
@@ -473,7 +473,7 @@
 | 国外频道 · 巴西 | — | TV Assembleia RN | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Atalaia | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV BNO | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV BRICS Portuguese | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TV BRICS Portuguese | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | TV Bahia | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Barriga Verde | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Beltrao | iptv-org | 线路待核 |
