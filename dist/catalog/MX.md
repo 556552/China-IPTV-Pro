@@ -398,7 +398,7 @@
 | 国外频道 · 墨西哥 | — | Tele UV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Tele Yucatan | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TeleFormula | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | TeleHit | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | TeleHit | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Telebachillerato | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Teleclasica | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Telehit Musica | iptv-org | 线路待核 |

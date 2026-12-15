@@ -371,7 +371,7 @@
 | 国外频道 · 智利 | — | SUR TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Sabor TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Salesianos TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | San Nicolas TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | San Nicolas TV | iptv-org | 60 秒解码 |
 | 国外频道 · 智利 | — | Santa Maria Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Sello de Raza | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Senal 21 | iptv-org | 线路待核 |

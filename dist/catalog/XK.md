@@ -62,7 +62,7 @@
 | 国外频道 · 科索沃 | — | TV Arberia Arshi i Allahut | iptv-org | 线路待核 |
 | 国外频道 · 科索沃 | — | TV Arberia Retro Hits | iptv-org | 线路待核 |
 | 国外频道 · 科索沃 | — | TV Arberia Shpresa e Perendise | iptv-org | 线路待核 |
-| 国外频道 · 科索沃 | — | TV Arta | iptv-org | 300 秒解码 |
+| 国外频道 · 科索沃 | — | TV Arta | iptv-org | 线路待核 |
 | 国外频道 · 科索沃 | — | TV Dielli | iptv-org | 线路待核 |
 | 国外频道 · 科索沃 | — | TV Festina | iptv-org | 线路待核 |
 | 国外频道 · 科索沃 | — | TV Llapi | iptv-org | 线路待核 |

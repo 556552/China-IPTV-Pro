@@ -177,7 +177,7 @@
 | 国外频道 · 哥伦比亚 | — | Caracol Internacional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Mix | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Movil | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Carare TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Cayavision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Chamorro Television | iptv-org | 线路待核 |
@@ -373,7 +373,7 @@
 | 国外频道 · 哥伦比亚 | — | San Pedro TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | San Rafael TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | San Vicente TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Santel TV | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Santel TV | iptv-org | 短时快检 |
 | 国外频道 · 哥伦比亚 | — | Santoto Stereo | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Satel Canal 4 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Segovision | iptv-org | 线路待核 |

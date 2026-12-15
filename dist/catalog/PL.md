@@ -226,7 +226,7 @@
 | 国外频道 · 波兰 | — | TBN Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TLC | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TNA Wrestling Channel | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | TOP Barca | iptv-org | 60 秒解码 |
+| 国外频道 · 波兰 | — | TOP Barca | iptv-org | 短时快检 |
 | 国外频道 · 波兰 | — | TTV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TV ASTA | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TV Dami | iptv-org | 线路待核 |

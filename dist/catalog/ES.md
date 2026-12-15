@@ -382,7 +382,7 @@
 | 国外频道 · 西班牙 | — | Liga de Campeones 9 por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Liga de Campeones UHD por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Liga de Campeones por Movistar Plus+ | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | LiraTV | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | LiraTV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Lleida Televisio | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV Estudio | iptv-org | 线路待核 |
@@ -464,7 +464,7 @@
 | 国外频道 · 西班牙 | — | Popular TV Murcia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Punt 3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | RTV El Vendrell | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Eume | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Manilva | iptv-org | 线路待核 |

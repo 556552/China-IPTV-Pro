@@ -83,7 +83,7 @@
 | 国外频道 · 玻利维亚 | — | Coral TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Cotes TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | DT Play | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Delta TV | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | Delta TV | iptv-org | 60 秒解码 |
 | 国外频道 · 玻利维亚 | — | Dialogo La Red Educativa | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Dmoda Channel | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | EL DEBER | iptv-org | 线路待核 |

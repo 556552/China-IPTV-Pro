@@ -238,7 +238,7 @@
 | 国外频道 · 秘鲁 | — | ONDA DIGITAL | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Oasis RTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Omega TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Onda TV | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Onda TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Oriental TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Ovacion TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Ozono TV | iptv-org | 线路待核 |
@@ -403,7 +403,7 @@
 | 国外频道 · 秘鲁 | — | Universitaria TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Universitario TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Uranio TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | VNP | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | VNP | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | VR Canal 21 Nasca | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VZ TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VamisaTV | iptv-org | 线路待核 |

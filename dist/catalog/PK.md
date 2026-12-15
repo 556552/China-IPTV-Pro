@@ -132,7 +132,7 @@
 | 国外频道 · 巴基斯坦 | — | M Sports | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | M World | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Madani Channel English | iptv-org | 线路待核 |
-| 国外频道 · 巴基斯坦 | — | Madani Channel Urdu | iptv-org | 60 秒解码 |
+| 国外频道 · 巴基斯坦 | — | Madani Channel Urdu | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Masala TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Mashriq TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Mehran TV | iptv-org | 线路待核 |

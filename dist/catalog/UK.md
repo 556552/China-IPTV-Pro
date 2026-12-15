@@ -242,7 +242,7 @@
 | 国外频道 · 英国 | — | European Racing Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Eurovision Sport | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Exotic 4K | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | FIFA+ | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | FIFA+ | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | FIFA+ Women | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | FMTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Fadak TV | iptv-org | 线路待核 |
@@ -372,7 +372,7 @@
 | 国外频道 · 英国 | — | Most Haunted | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 + | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Mr Bean Live Action | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Music &amp; Memories | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Must Have Ideas | iptv-org | 线路待核 |
@@ -403,7 +403,7 @@
 | 国外频道 · 英国 | — | Omega TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | PBC | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | PBS America | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Panjab TV | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Panjab TV | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | Party's | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Pet &amp; Pal | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Planet Eat TV | iptv-org | 线路待核 |

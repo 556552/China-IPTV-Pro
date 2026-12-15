@@ -489,15 +489,15 @@
 | 国外频道 · 美国 | — | Contra Costa TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cooking Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cooking Panda | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Cops | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Cops | iptv-org | 300 秒解码、60 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Coral Gables TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CoralVision TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Corner Store TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Cornerstone TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Cornerstone TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Corona TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cortez City Council | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | County Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Court TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Court TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Court TV Legendary Trials | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cowboy Way | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cox Enfield Public Access | iptv-org | 线路待核 |

@@ -19,7 +19,7 @@
 | 国外频道 · 以色列 | — | Bollyshow | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Bollywood | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Channel 13 | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Channel 16 | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Channel 16 | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | Channel 2 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Channel 24 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Channel 9 | iptv-org | 线路待核 |
@@ -85,7 +85,7 @@
 | 国外频道 · 以色列 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Now 14 | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | One 2 | iptv-org | 短时快检 |
+| 国外频道 · 以色列 | — | One 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | One Doco | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | One Edge | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Or Hachaim | iptv-org | 线路待核 |

@@ -327,7 +327,7 @@
 | 国外频道 · 加拿大 | — | Players TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Playmen TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Plymouth Rock TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Prime Asia TV | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Prime Asia TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Prime Canada TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Prise 2 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Probashi TV News | iptv-org | 线路待核 |

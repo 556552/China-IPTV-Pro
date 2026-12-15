@@ -54,7 +54,7 @@
 | 国外频道 · 罗马尼亚 | — | Cinethronix | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Columna TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Comedy Central | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Comedy Play | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Comedy Play | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Cornea TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Credo TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Crime + Investigation | iptv-org | 线路待核 |
@@ -145,7 +145,7 @@
 | 国外频道 · 罗马尼亚 | — | Mooz Love | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Mooz Retro | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Mooz Ro! | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Muscel TV | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Muscel TV | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Music Channel | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | NBA AntenaPlay | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | NCN | iptv-org | 线路待核 |
@@ -197,7 +197,7 @@
 | 国外频道 · 罗马尼亚 | — | Radio Romania Resita | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Radio Romania Targu Mures | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Radio Televizunea Diasporei | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Radio ZU | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Radio ZU | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Rapsodia TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Realitatea Plus | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Realitatea Sportiva | iptv-org | 线路待核 |
@@ -244,7 +244,7 @@
 | 国外频道 · 罗马尼亚 | — | TVR Targu-Mures | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Timisoara | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVSat | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Taraf TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Taraf TV | iptv-org | 60 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Tele7ABC HD | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Tele7music | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TeleM Botosani | iptv-org | 线路待核 |

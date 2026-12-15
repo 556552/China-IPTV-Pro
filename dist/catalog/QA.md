@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 卡塔尔 | — | Al Araby TV | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Araby TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 卡塔尔 | — | Al Jazeera | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | Al Jazeera | iptv-org | 短时快检 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera 2 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera Documentary | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera Mubasher | iptv-org | 线路待核 |

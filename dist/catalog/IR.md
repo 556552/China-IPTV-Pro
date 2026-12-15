@@ -98,7 +98,7 @@
 | 国外频道 · 伊朗 | — | Khabarbin TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khalij TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khalij-e Fars TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Khavaran TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Khavaran TV | iptv-org | 短时快检 |
 | 国外频道 · 伊朗 | — | Khorasan Razavi TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khozestan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Kish TV | iptv-org | 线路待核 |
@@ -120,7 +120,7 @@
 | 国外频道 · 伊朗 | — | NewFlix | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Noor TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Novin TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | OXIR TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | OXIR TV | iptv-org | 300 秒解码 |
 | 国外频道 · 伊朗 | — | Ofogh TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | PLTV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Palestinetv | iptv-org | 线路待核 |

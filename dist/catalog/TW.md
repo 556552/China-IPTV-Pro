@@ -63,7 +63,7 @@
 | 港澳台 · 台湾 | — | SJTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Sinda TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Sportcast Golf 2 | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | Supreme Master TV | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | Supreme Master TV | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | TLC | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TTV Finance | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TTV News | iptv-org | 线路待核 |

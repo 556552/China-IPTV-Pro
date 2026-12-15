@@ -345,7 +345,7 @@
 | 国外频道 · 阿根廷 | — | Power Max Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | PowerHD | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Primired | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Quantica TV | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Quantica TV | iptv-org | 短时快检 |
 | 国外频道 · 阿根廷 | — | Quatro TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Quiero Musica en mi Idioma | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | RBD Radio Multimedia | iptv-org | 线路待核 |
@@ -452,7 +452,7 @@
 | 国外频道 · 阿根廷 | — | Unife TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Unirio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Uniteve | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 60 秒解码 |
 | 国外频道 · 阿根廷 | — | Urbana Play 104.3 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Urbana TeVe | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | VIVE TV | iptv-org | 线路待核 |

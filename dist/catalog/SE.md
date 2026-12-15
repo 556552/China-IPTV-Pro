@@ -44,7 +44,7 @@
 | 国外频道 · 瑞典 | — | Crazy Ex-Girlfriend | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Dalavision | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Dallas Cowboys Cheerleaders | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Dating Naked UK | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Dating Naked UK | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | De unge modre | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Den gule sofa med Allan Sindberg | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Det sene show med Christian Fuhlendorff | iptv-org | 线路待核 |
@@ -158,7 +158,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorikerho | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Kauhu | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Klassiske tegnefilm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Klassiske tegnefilmer | iptv-org | 线路待核 |
@@ -166,7 +166,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Komedia | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Komedie | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kultfilm | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Kultfilmer | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Kultfilmer | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Pluto TV Kulttileffat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Leffat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Maailmansodat | iptv-org | 线路待核 |
@@ -181,7 +181,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Snooker 900 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Space | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Sport | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknade klassiker | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tegnefilm | iptv-org | 线路待核 |

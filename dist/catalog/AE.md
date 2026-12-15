@@ -117,7 +117,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Radio Quran | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Sports | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah TV | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | Sky News Arabia | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Sky News Arabia | iptv-org | 300 秒解码 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sky News Arabia Vertical | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sony Max UAE | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Spacetoon Arabic | iptv-org | 线路待核 |

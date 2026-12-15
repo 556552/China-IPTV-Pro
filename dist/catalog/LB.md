@@ -10,7 +10,7 @@
 | 国外频道 · 黎巴嫩 | — | Al Ittihad TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Al Jadeed | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Al Mayadeen TV | iptv-org | 线路待核 |
-| 国外频道 · 黎巴嫩 | — | Al-Iman TV | iptv-org | 60 秒解码 |
+| 国外频道 · 黎巴嫩 | — | Al-Iman TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Al-Manar | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Al-waad TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Arabica TV | iptv-org | 线路待核 |

@@ -92,7 +92,7 @@
 | 国外频道 · 巴西 | — | Canal UOL | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Viva | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal da Juventude Crista | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Canal do Cliente | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Criador | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Inter | iptv-org | 线路待核 |
@@ -158,7 +158,7 @@
 | 国外频道 · 巴西 | — | EPTV Sao Carlos e Araraquara | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | EPTV Sul de Minas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ESPN | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | ESPN 3 | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | ESPN 3 | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | ESPN 4 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ESPN Extra | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | EUTV | iptv-org | 线路待核 |
@@ -344,7 +344,7 @@
 | 国外频道 · 巴西 | — | Rede CNT Manaus | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede CNT Porto Alegre | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede CNT Rio Branco | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Rede CNT Rio de Janeiro | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Rede CNT Rio de Janeiro | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede CNT Salvador | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede CNT Sao Paulo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Caxias | iptv-org | 线路待核 |
@@ -473,7 +473,7 @@
 | 国外频道 · 巴西 | — | TV Assembleia RN | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Atalaia | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV BNO | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV BRICS Portuguese | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | TV BRICS Portuguese | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Bahia | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Barriga Verde | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Beltrao | iptv-org | 线路待核 |

@@ -195,7 +195,7 @@
 | 国外频道 · 法国 | — | Euronews Greek | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Hungarian | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Italian | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews Portuguese | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Euronews Portuguese | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Euronews Russian | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Spanish | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Europe 1 TV | iptv-org | 线路待核 |
@@ -259,7 +259,7 @@
 | 国外频道 · 法国 | — | Generations TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Geneve Region Television | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Golf + | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Gong | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | Gong | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Gong Max | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Grand Geneve TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gulli | iptv-org | 线路待核 |
@@ -373,7 +373,7 @@
 | 国外频道 · 法国 | — | Persiana Comedy | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Docs | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Persiana Emirates | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Family | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Persiana Family | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Fight | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Folk | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana HD | iptv-org | 线路待核 |
@@ -417,8 +417,8 @@
 | 国外频道 · 法国 | — | Qwest TV Mix | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RFM TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC After Foot TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Decouverte | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Life | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | RMC Decouverte | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | RMC Life | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | RMC Mecanic | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Mystere | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Sport 1 | iptv-org | 线路待核 |

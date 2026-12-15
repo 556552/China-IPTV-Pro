@@ -32,7 +32,7 @@
 | 国外频道 · 西班牙 | — | TPA7 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TPA8 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TPA9 HD | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | TV Almassora | iptv-org | 60 秒解码 |
+| 国外频道 · 西班牙 | — | TV Almassora | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV BRICS Spanish | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV Benavente | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV Bergueda | iptv-org | 线路待核 |
@@ -119,7 +119,7 @@
 | 国外频道 · 西班牙 | — | Torrevision Alhaurin de la Torre | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Trailers | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Trebujena TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Trece | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Trece | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Tuya La Janda Television | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | UDTV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ubeat | iptv-org | 线路待核 |
@@ -131,13 +131,13 @@
 | 国外频道 · 西班牙 | — | Valles Visio | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vamos Bar por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vamos por Movistar Plus+ | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Ventdelnord TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Ventdelnord TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Veo7 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Verbena TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viaggi &amp; Sapori | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viajes &amp; Sabores | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | VinTV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Vinx TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Vinx TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Vision 6 TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viva Murcia TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viva TV | iptv-org | 线路待核 |

@@ -139,7 +139,7 @@
 | 国外频道 · 意大利 | — | Giornale Radio News TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Giornale Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Giovanni Paolo TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Gold TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Gold TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Gold TV Sat | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | GoldBet League | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | GoldBet Racing | iptv-org | 线路待核 |
@@ -309,7 +309,7 @@
 | 国外频道 · 意大利 | — | Radiolina TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 1 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 2 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai 3 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Rai 3 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4K | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 5 | iptv-org | 线路待核 |
@@ -471,7 +471,7 @@
 | 国外频道 · 意大利 | — | TG Norba 24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TGCom24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TLN Tele Lazio Nord | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TLT Molise | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | TLT Molise | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TR Sport | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TRC Bologna | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TRC Modena | iptv-org | 线路待核 |

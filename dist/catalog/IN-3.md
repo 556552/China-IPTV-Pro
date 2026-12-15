@@ -56,7 +56,7 @@
 | 国外频道 · 印度 | — | Puthuyugam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Q TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | R Hindustan Tv News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | R Plus | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | R Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R Plus Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R TV Bhakthi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R9 TV | iptv-org | 线路待核 |
@@ -100,7 +100,7 @@
 | 国外频道 · 印度 | — | Republic Bharat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Business | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Kannada | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Republic TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Republic TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Roja Movies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Roja TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Romedy Now | iptv-org | 线路待核 |
@@ -477,7 +477,7 @@
 | 国外频道 · 印度 | — | UP NOW | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | UTV HD 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | UTV Palakkad | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Ultimate TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Ultimate TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Unique TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Unite8 Sports 1 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Unite8 Sports 2 | iptv-org | 线路待核 |
