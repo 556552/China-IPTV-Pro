@@ -31,6 +31,6 @@
 | 国外频道 · 摩洛哥 | — | Medi1TV Maghreb | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | Sloog | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | Sorec TV | iptv-org | 线路待核 |
-| 国外频道 · 摩洛哥 | — | StoryChannel TV | iptv-org | 线路待核 |
+| 国外频道 · 摩洛哥 | — | StoryChannel TV | iptv-org | 短时快检 |
 | 国外频道 · 摩洛哥 | — | Tamazight TV | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | Tele Maroc | iptv-org | 线路待核 |

@@ -92,7 +92,7 @@
 | 国外频道 · 巴西 | — | Canal UOL | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Viva | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal da Juventude Crista | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Cliente | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Criador | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Inter | iptv-org | 线路待核 |
@@ -158,7 +158,7 @@
 | 国外频道 · 巴西 | — | EPTV Sao Carlos e Araraquara | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | EPTV Sul de Minas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ESPN | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | ESPN 3 | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | ESPN 3 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ESPN 4 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ESPN Extra | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | EUTV | iptv-org | 线路待核 |
@@ -349,11 +349,11 @@
 | 国外频道 · 巴西 | — | Rede CNT Sao Paulo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Caxias | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Clube | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Rede Familia | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Rede Familia | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Genesis | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Globo | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Rede Gospel | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Rede Impacto Gospel TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Rede Gospel | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Rede Impacto Gospel TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Rede Internacional de TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Mais | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Mao Amiga | iptv-org | 线路待核 |

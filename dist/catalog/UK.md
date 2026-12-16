@@ -328,7 +328,7 @@
 | 国外频道 · 英国 | — | Kalemeh TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kalsan TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kanal Hayat International | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Kanal Jadid | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Kanal Jadid | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Kanshi TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kick | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kids Series | iptv-org | 线路待核 |
@@ -338,7 +338,7 @@
 | 国外频道 · 英国 | — | LCBN TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | LFCTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Lady Series | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Latest TV | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Latest TV | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Legend | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Liberty Erotika FHD | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Lolly Kids | iptv-org | 线路待核 |
@@ -403,7 +403,7 @@
 | 国外频道 · 英国 | — | Omega TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | PBC | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | PBS America | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Panjab TV | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | Panjab TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Party's | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Pet &amp; Pal | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Planet Eat TV | iptv-org | 线路待核 |

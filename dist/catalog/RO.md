@@ -54,7 +54,7 @@
 | 国外频道 · 罗马尼亚 | — | Cinethronix | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Columna TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Comedy Central | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Comedy Play | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Comedy Play | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Cornea TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Credo TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Crime + Investigation | iptv-org | 线路待核 |
@@ -244,7 +244,7 @@
 | 国外频道 · 罗马尼亚 | — | TVR Targu-Mures | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Timisoara | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVSat | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Taraf TV | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Taraf TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Tele7ABC HD | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Tele7music | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TeleM Botosani | iptv-org | 线路待核 |

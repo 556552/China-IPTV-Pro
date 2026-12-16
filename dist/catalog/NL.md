@@ -126,7 +126,7 @@
 | 国外频道 · 荷兰 | — | ML5 TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | MLA TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | MTV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | MaLive | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | MaLive | iptv-org | 300 秒解码 |
 | 国外频道 · 荷兰 | — | Magic PowerRadio | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Meer TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Meiden van Holland Hard | iptv-org | 线路待核 |
@@ -193,7 +193,7 @@
 | 国外频道 · 荷兰 | — | Private TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Proximus TV RegInfo | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Qmusic | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | RN7 | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | RN7 | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | ROS TV-Krant | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RPL Woerden | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RTL 4 | iptv-org | 线路待核 |
@@ -335,7 +335,7 @@
 | 国外频道 · 荷兰 | — | Viaplay TV+ | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Visit-X TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | WEEFF TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | WOS | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | WOS | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | WeertFM TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | X-MO | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | XITE | iptv-org | 线路待核 |

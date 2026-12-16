@@ -251,7 +251,7 @@
 | 国外频道 · 巴西 | — | TVNBN | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TVT | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TVideoNews | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TVitape | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TVitape | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | TVunisat | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Tabela Conmebol TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Tela Brasil TV | iptv-org | 线路待核 |

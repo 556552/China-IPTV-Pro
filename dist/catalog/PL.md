@@ -291,7 +291,7 @@
 | 国外频道 · 波兰 | — | TVP Seriale | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP Sport | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP Wilno | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | TVP World | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | TVP World | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | TVP1 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP2 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVPM | iptv-org | 线路待核 |

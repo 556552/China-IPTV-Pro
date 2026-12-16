@@ -247,7 +247,7 @@
 | 国外频道 · 西班牙 | — | Fisica o Quimica | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Fitel TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Flooxer | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Fuengirola TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Fuengirola TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Fuerteventura TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Futbol Replay | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | GCM TV | iptv-org | 线路待核 |

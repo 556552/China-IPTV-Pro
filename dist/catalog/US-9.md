@@ -9,9 +9,9 @@
 | 国外频道 · 美国 | — | Simsalabim Sabrina | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sin tetas no hay paraiso | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sino TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sitcom Legends | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Sitcom Legends | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skagit21 Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sketchy AF | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Sketchy AF | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skills + Thrills | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
@@ -207,6 +207,7 @@
 | 国外频道 · 美国 | — | TBS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TCM | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TCM Latin America | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | TCM Middle East | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TCT | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TCT Kids | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TCTV Channel 22 | iptv-org | 线路待核 |
@@ -442,9 +443,9 @@
 | 国外频道 · 美国 | — | The Peninsula Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Pet Collective | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Pink Panther | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Preview Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Price Is Right | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Price Is Right | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Price Is Right: The Barker Era | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Q India | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Rifleman | iptv-org | 线路待核 |
@@ -457,17 +458,17 @@
 | 国外频道 · 美国 | — | The Tim Conway Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Titanic Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Ultimate Music Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Walk TV | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Walk TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Walking Dead en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wall Street Journal Live | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Way TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Weather Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Word Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Young Turks | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Young Turks | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TheGrio TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | This Old House | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | This TV Network | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | Town Meeting TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Town of Florence Channel 11 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Township of Marlboro | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Trailer Park Boys: The SwearNet Show | iptv-org | 线路待核 |

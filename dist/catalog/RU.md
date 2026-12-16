@@ -299,7 +299,7 @@
 | 国外频道 · 俄罗斯 | — | IPTVPLAY MultSkazki | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Illusion+ | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | India | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Indiyskoye Kino | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Indiyskoye Kino | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Infokanal Dom.ru Gid | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Infokanal Telekarta | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ingushetia | iptv-org | 线路待核 |
@@ -471,7 +471,7 @@
 | 国外频道 · 俄罗斯 | — | NSC | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NSC Plus | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NSK 49 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | NST | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | NST | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NTK 21 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NTM | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NTS | iptv-org | 线路待核 |
@@ -487,7 +487,7 @@
 | 国外频道 · 俄罗斯 | — | NTV Vitrina | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NTV-Hit | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NVK Sakha | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Nano | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Nano | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nash Dom | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nash Kinopokaz | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nasha Sibir | iptv-org | 线路待核 |

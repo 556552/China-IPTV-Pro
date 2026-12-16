@@ -37,7 +37,7 @@
 | 国外频道 · 希腊 | — | Body in Balance | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Canali TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Center TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Channel 8 | iptv-org | 短时快检 |
+| 国外频道 · 希腊 | — | Channel 8 | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | Choice | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Corfu Channel | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Cosmote Cinema 1 | iptv-org | 线路待核 |
@@ -86,7 +86,7 @@
 | 国外频道 · 希腊 | — | Egnatia TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Ellada TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Ellas TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Ellinikos FM | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Ellinikos FM | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | Epiloges TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Epirus TV1 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Epsilon TV | iptv-org | 线路待核 |
@@ -201,9 +201,10 @@
 | 国外频道 · 希腊 | — | Start TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Super B | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Syros TV1 | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | TCM Ellada | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TOP Music TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TRT | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | TV 100 | iptv-org | 300 秒解码 |
+| 国外频道 · 希腊 | — | TV 100 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV Creta | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV Filopoli | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV Kosmos | iptv-org | 线路待核 |

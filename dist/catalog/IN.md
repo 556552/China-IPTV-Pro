@@ -106,7 +106,7 @@
 | 国外频道 · 印度 | — | Anandpur Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anbu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Andy Haryana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Angel TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Angel TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjan TV | iptv-org | 线路待核 |
@@ -317,12 +317,12 @@
 | 国外频道 · 印度 | — | DD Odia | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Puducherry | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Punjabi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD Rajasthan | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | DD Rajasthan | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | DD Retro | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Sahyadri | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | DD Saptagiri | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | DD Saptagiri | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | DD Sikkim | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD Sports | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | DD Sports | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Tamil | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Tripura | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Urdu | iptv-org | 线路待核 |
@@ -419,9 +419,9 @@
 | 国外频道 · 印度 | — | ETV Beats | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Comedy | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ETV Josh | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ETV Life | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ETV Music | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | ETV Josh | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | ETV Life | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | ETV Music | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | ETV News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Telangana | iptv-org | 线路待核 |

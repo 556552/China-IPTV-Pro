@@ -19,7 +19,7 @@
 | 国外频道 · 保加利亚 | — | BNT 1 | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | BNT 2 | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | BNT 3 | iptv-org | 线路待核 |
-| 国外频道 · 保加利亚 | — | BNT 4 | iptv-org | 短时快检 |
+| 国外频道 · 保加利亚 | — | BNT 4 | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | BOX TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | BSTV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Balkanika TV | iptv-org | 线路待核 |

@@ -146,7 +146,7 @@
 | 国外频道 · 以色列 | — | Zoom Toon | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | i24NEWS Arabic | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | i24NEWS English USA | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | i24NEWS English World | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | i24NEWS English World | iptv-org | 短时快检 |
 | 国外频道 · 以色列 | — | i24NEWS French | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | i24NEWS Hebrew | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | i24NEWS Updates | iptv-org | 线路待核 |

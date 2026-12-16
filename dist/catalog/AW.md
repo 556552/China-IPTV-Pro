@@ -20,4 +20,4 @@
 | 国外频道 · 阿鲁巴 | — | Telearuba | iptv-org | 线路待核 |
 | 国外频道 · 阿鲁巴 | — | VIP TV | iptv-org | 线路待核 |
 | 国外频道 · 阿鲁巴 | — | Wavez FM | iptv-org | 线路待核 |
-| 国外频道 · 阿鲁巴 | — | X 102.7 FM | iptv-org | 线路待核 |
+| 国外频道 · 阿鲁巴 | — | X 102.7 FM | iptv-org | 300 秒解码 |

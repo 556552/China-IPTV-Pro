@@ -124,20 +124,20 @@
 | 国外频道 · 西班牙 | — | UDTV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ubeat | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Une Vinalopo | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Univers TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Univers TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Urola Telebista | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Uvitel TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | VOTV Valles Oriental | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Valles Visio | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vamos Bar por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vamos por Movistar Plus+ | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Ventdelnord TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Ventdelnord TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Veo7 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Verbena TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viaggi &amp; Sapori | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viajes &amp; Sabores | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | VinTV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Vinx TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Vinx TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vision 6 TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viva Murcia TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viva TV | iptv-org | 线路待核 |

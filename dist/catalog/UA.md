@@ -216,7 +216,7 @@
 | 国外频道 · 乌克兰 | — | Maincast Cybersport | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Maincast Sport | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Mason TV | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | Mega | iptv-org | 线路待核 |
+| 国外频道 · 乌克兰 | — | Mega | iptv-org | 300 秒解码 |
 | 国外频道 · 乌克兰 | — | Megogo Gong | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Megogo Music | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Milady Television | iptv-org | 线路待核 |
@@ -349,7 +349,7 @@
 | 国外频道 · 乌克兰 | — | TV7+ | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | TVA | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | TVIQ | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | Telekanal RAI | iptv-org | 300 秒解码 |
+| 国外频道 · 乌克兰 | — | Telekanal RAI | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Televsesvit | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Ternopil 1 | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Terra | iptv-org | 线路待核 |

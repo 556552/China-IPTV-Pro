@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 多米尼加共和国 | — | 002 Radio TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | A7 TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | A7 TV | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | ADOCCO TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | AION TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | ARROZ TV | iptv-org | 线路待核 |
@@ -173,7 +173,7 @@
 | 国外频道 · 多米尼加共和国 | — | MegaVision TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Mi Pueblo Tv | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | MiTV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Miavision TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Miavision TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Microvision 10 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Mision ELTV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Moca Vision Canal 48 | iptv-org | 线路待核 |

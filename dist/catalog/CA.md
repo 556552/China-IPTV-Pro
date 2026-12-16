@@ -194,7 +194,7 @@
 | 国外频道 · 加拿大 | — | GTN Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Game TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Game+ | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Gaunda Punjab TV | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Gaunda Punjab TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global News | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global News: BC1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global Television Network | iptv-org | 线路待核 |
@@ -228,7 +228,7 @@
 | 国外频道 · 加拿大 | — | Hyder TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ICI Television | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ICnet 1 | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | ICnet 2 | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | ICnet 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | IIPC TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ITC TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ici ARTV | iptv-org | 线路待核 |
@@ -261,7 +261,7 @@
 | 国外频道 · 加拿大 | — | Love Nature | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Love Pets | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MAtv | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | MHZ | iptv-org | 短时快检 |
+| 国外频道 · 加拿大 | — | MHZ | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Magnolia Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Makeful | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Maleflixxx Television | iptv-org | 线路待核 |

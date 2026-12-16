@@ -39,7 +39,7 @@
 | 国外频道 · 泰国 | — | DLTV 11 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 12 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 13 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | DLTV 14 | iptv-org | 线路待核 |
+| 国外频道 · 泰国 | — | DLTV 14 | iptv-org | 60 秒解码 |
 | 国外频道 · 泰国 | — | DLTV 15 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 2 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 3 | iptv-org | 线路待核 |
@@ -182,7 +182,7 @@
 | 国外频道 · 泰国 | — | Thai Chaiyo | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Thai Channel 2 142 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Thai Lite TV 135 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | Thai PBS | iptv-org | 60 秒解码 |
+| 国外频道 · 泰国 | — | Thai PBS | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Thai Parliament Television | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Thai TV Global Network | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Thai Variety Channel | iptv-org | 线路待核 |

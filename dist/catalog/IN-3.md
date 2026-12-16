@@ -51,10 +51,10 @@
 | 国外频道 · 印度 | — | Punjabi Shorts | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Punjabi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Punjabi Zindabad TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Puthiya Thalaimurai | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 印度 | — | Puthiya Thalaimurai Express | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Puthiya Thalaimurai | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Puthiya Thalaimurai Express | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Puthuyugam TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Q TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Q TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R Hindustan Tv News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R Plus Gold | iptv-org | 线路待核 |

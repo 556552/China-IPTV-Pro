@@ -193,7 +193,7 @@
 | 国外频道 · 秘鲁 | — | Latina Clasicos | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Latina Noticias 24/7 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Latina Podcast | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Lider TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Lider TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Like TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | LimaLive | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | LotPlus TV | iptv-org | 线路待核 |

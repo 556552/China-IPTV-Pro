@@ -296,7 +296,7 @@
 | 国外频道 · 印度 | — | Media One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Media Today News HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Media Vision Live TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Media9 | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Media9 | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Mediavision TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mega 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mega Musiq | iptv-org | 线路待核 |
@@ -426,7 +426,7 @@
 | 国外频道 · 印度 | — | News State Punjab Haryana Himachal | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News State UP &amp; UK | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News TV India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News Tamil 24x7 | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | News Tamil 24x7 | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | News World | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News World India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News World Odisha | iptv-org | 线路待核 |
@@ -448,14 +448,14 @@
 | 国外频道 · 印度 | — | News18 Uttar Pradesh Uttarakhand | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News9Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NewsTime Bangla | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NewsX | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | NewsX | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NewsX World | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Newz Room Gujarat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Next TV Malabar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nick HD+ | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nickelodeon | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nijam TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Nijam TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Nimbark TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nireekshana TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Nistha | iptv-org | 线路待核 |

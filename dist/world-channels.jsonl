@@ -13190,7 +13190,7 @@
 {"id":"LBFDRTV.cd","name":"LBFD RTV","aliases":["LBFD RTV"],"country":"cd","level":"foreign","group":"国外频道 · 刚果（金）"}
 {"id":"LBMTV.cd","name":"LBM TV","aliases":["LBM TV","La Borne Matadi Télévision"],"country":"cd","level":"foreign","group":"国外频道 · 刚果（金）"}
 {"id":"LBTV.us","name":"LBTV","aliases":["LBTV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"LCA.bf","name":"LCA","aliases":["LCA"],"country":"bf","level":"foreign","group":"国外频道 · 布基纳法索"}
+{"id":"LCA.bf","name":"LCA","aliases":["LCA","La Chaîne Africaine de Télévision"],"country":"bf","level":"foreign","group":"国外频道 · 布基纳法索"}
 {"id":"LCAT.us","name":"LCAT","aliases":["LCAT","Lawrence Community Access Television"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"LCBNTV.uk","name":"LCBN TV","aliases":["LCBN TV"],"country":"uk","level":"foreign","group":"国外频道 · 英国"}
 {"id":"LCCTV.us","name":"LCC TV","aliases":["LCC TV","LCC TV The Link"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -24212,7 +24212,9 @@
 {"id":"TCM.us","name":"TCM","aliases":["TCM","Turner Classic Movies East"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"TCM10HD.br","name":"TCM 10 HD","aliases":["TCM 10 HD"],"country":"br","level":"foreign","group":"国外频道 · 巴西"}
 {"id":"TCMCinema.fr","name":"TCM Cinema","aliases":["TCM Cinema","TCM Cinéma"],"country":"fr","level":"foreign","group":"国外频道 · 法国"}
+{"id":"TCMEllada.gr","name":"TCM Ellada","aliases":["TCM Ellada"],"country":"gr","level":"foreign","group":"国外频道 · 希腊"}
 {"id":"TCMLatinAmerica.us","name":"TCM Latin America","aliases":["TCM Latin America"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"TCMMiddleEast.us","name":"TCM Middle East","aliases":["TCM Middle East"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"TCNN47.th","name":"TCNN 47","aliases":["TCNN 47"],"country":"th","level":"foreign","group":"国外频道 · 泰国"}
 {"id":"TCSMTV.cv","name":"TCSM TV","aliases":["TCSM TV","Televisão Cidade de Santa Maria"],"country":"cv","level":"foreign","group":"国外频道 · 佛得角"}
 {"id":"TCT.us","name":"TCT","aliases":["TCT"],"country":"us","level":"foreign","group":"国外频道 · 美国"}

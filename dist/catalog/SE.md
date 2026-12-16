@@ -44,7 +44,7 @@
 | 国外频道 · 瑞典 | — | Crazy Ex-Girlfriend | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Dalavision | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Dallas Cowboys Cheerleaders | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Dating Naked UK | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Dating Naked UK | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | De unge modre | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Den gule sofa med Allan Sindberg | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Det sene show med Christian Fuhlendorff | iptv-org | 线路待核 |
@@ -62,7 +62,7 @@
 | 国外频道 · 瑞典 | — | Eventyrlig Oppussing | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Everybody Hates Chris | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Expressen TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | FBoy Island | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | FBoy Island | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | FCK Lovinderne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Familien fra Bryggen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | For laekker til love | iptv-org | 线路待核 |
@@ -137,7 +137,7 @@
 | 国外频道 · 瑞典 | — | Paavo Pesusieni | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise Hotel | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Paradise Hotel: Under lagnerne | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Paradise Hotel: Under lagnerne | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Paramount+ Movies | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paramount+ Series | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Perhe on paras | iptv-org | 线路待核 |
@@ -158,7 +158,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorikerho | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Kauhu | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Klassiske tegnefilm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Klassiske tegnefilmer | iptv-org | 线路待核 |
@@ -181,7 +181,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Snooker 900 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Space | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Sport | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknade klassiker | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tegnefilm | iptv-org | 线路待核 |
@@ -256,9 +256,9 @@
 | 国外频道 · 瑞典 | — | TV8 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The Daily Show | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The L Word | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | The Millers | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | The Millers | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The Twilight Zone | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Til Middag Hos | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Til Middag Hos | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Til julefrokost hos r8Dio | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | True crime fran Viaplay | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Tvins | iptv-org | 线路待核 |

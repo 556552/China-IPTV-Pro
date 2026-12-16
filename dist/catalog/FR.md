@@ -259,7 +259,7 @@
 | 国外频道 · 法国 | — | Generations TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Geneve Region Television | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Golf + | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Gong | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Gong | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gong Max | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Grand Geneve TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gulli | iptv-org | 线路待核 |
@@ -371,7 +371,7 @@
 | 国外频道 · 法国 | — | Persiana China | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Cinema | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Comedy | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Docs | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | Persiana Docs | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Persiana Emirates | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Family | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Fight | iptv-org | 线路待核 |
@@ -418,7 +418,7 @@
 | 国外频道 · 法国 | — | RFM TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC After Foot TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Decouverte | iptv-org | 300 秒解码 |
-| 国外频道 · 法国 | — | RMC Life | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | RMC Life | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Mecanic | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Mystere | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Sport 1 | iptv-org | 线路待核 |
@@ -488,7 +488,7 @@
 | 国外频道 · 法国 | — | TV5MONDE Chefs | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Asia | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TV5Monde Europe | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 法国 | — | TV5Monde Europe | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde France Belgium Switzerland Monaco | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Info | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Latin America | iptv-org | 线路待核 |

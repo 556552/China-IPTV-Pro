@@ -475,15 +475,15 @@
 | 国外频道 · 美国 | — | Fort Worth ISD EdTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fort Worth TV Community Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fort Worth TV Municipal Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fox | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fox | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Fox Business Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fox Deportes | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fox Deportes | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Fox News Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fox News International | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fox News Radio | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fox Soccer Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fox Soccer Plus Alternate | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fox Soul | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fox Soul | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Fox Sports 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fox Sports 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fox Sports 3 Latin America | iptv-org | 线路待核 |

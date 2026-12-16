@@ -473,7 +473,7 @@
 | 国外频道 · 美国 | — | Seattle Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Secret Dealers | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Semillitas TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sensing Murder | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Sensing Murder | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sent TV Global Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Septimo arte | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Serie Teen | iptv-org | 线路待核 |
@@ -481,8 +481,8 @@
 | 国外频道 · 美国 | — | Shabakeh 7 | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Shakopee Government TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shalom America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Shalom World | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 美国 | — | Shalom World Prayer | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Shalom World | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Shalom World Prayer | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sharon TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shaun the Sheep | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shekinah FM | iptv-org | 线路待核 |
@@ -491,7 +491,7 @@
 | 国外频道 · 美国 | — | Shin-chan | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sho x Bet | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shop Bulldog TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Shop LC | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Shop LC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ShopHQ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ShopHQ Health | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shout! Cult | iptv-org | 线路待核 |
