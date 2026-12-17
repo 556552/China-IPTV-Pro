@@ -47,6 +47,6 @@
 | 国外频道 · 柬埔寨 | — | TV9 | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | TVK | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | TVK 2 | iptv-org | 线路待核 |
-| 国外频道 · 柬埔寨 | — | Town TV | iptv-org | 300 秒解码 |
+| 国外频道 · 柬埔寨 | — | Town TV | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | Wiki TV | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | iTV HD | iptv-org | 线路待核 |

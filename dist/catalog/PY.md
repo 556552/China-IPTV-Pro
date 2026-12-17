@@ -16,7 +16,7 @@
 | 国外频道 · 巴拉圭 | — | Alto Parana TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | America Paraguay | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Artigas TV Online | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | Bruno Masi TV | iptv-org | 线路待核 |
+| 国外频道 · 巴拉圭 | — | Bruno Masi TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴拉圭 | — | C9N | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | CAD TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | CBC Canal 8 | iptv-org | 线路待核 |

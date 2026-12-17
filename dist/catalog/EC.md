@@ -90,7 +90,7 @@
 | 国外频道 · 厄瓜多尔 | — | La Redonda TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | La Tele | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | La Victoria TV | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | LatacungaTV | iptv-org | 线路待核 |
+| 国外频道 · 厄瓜多尔 | — | LatacungaTV | iptv-org | 300 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | Latina Mix Radio Tv | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Loja Television | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Loreto TV | iptv-org | 线路待核 |

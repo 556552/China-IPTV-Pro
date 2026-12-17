@@ -123,18 +123,18 @@
 | 国外频道 · 美国 | — | MasterChef | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Matlock | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Maverick Black Cinema | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Maxcine | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Maxcine | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Maxcine 2 | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Maxcine Comedy | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Maxcine Family | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Maxcine Comedy | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Maxcine Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Maxcine Kids | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | McKinney TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | McLeod's Daughters | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MeTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MeTV Toons | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | MeTV Toons | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MeTV+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mega Extreno HD | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Mega TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Mega TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Meraj TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Merced Educational TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Merit Street | iptv-org | 线路待核 |

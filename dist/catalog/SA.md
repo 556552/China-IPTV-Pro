@@ -21,8 +21,8 @@
 | 国外频道 · 沙特阿拉伯 | — | Al Alam Al Yawm | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Amaken TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Arabiya English | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Al Ekhbariya | iptv-org | 60 秒解码 |
-| 国外频道 · 沙特阿拉伯 | — | Al Hadath | iptv-org | 线路待核 |
+| 国外频道 · 沙特阿拉伯 | — | Al Ekhbariya | iptv-org | 300 秒解码 |
+| 国外频道 · 沙特阿拉伯 | — | Al Hadath | iptv-org | 300 秒解码 |
 | 国外频道 · 沙特阿拉伯 | — | Al Hokair Group TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Khalij TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Mergab TV | iptv-org | 线路待核 |

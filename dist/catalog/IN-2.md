@@ -161,11 +161,11 @@
 | 国外频道 · 印度 | — | Kairali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kairali We | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kalaignar TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Kalaignar TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Kalika TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalinga Bharat | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kalinga TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kalinga TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Kalvi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kanak News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kannada Cinema | iptv-org | 线路待核 |
@@ -457,7 +457,7 @@
 | 国外频道 · 印度 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nijam TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Nimbark TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nireekshana TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Nireekshana TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nistha | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Non Stop Bharat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Northeast Live | iptv-org | 线路待核 |

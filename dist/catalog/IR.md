@@ -98,7 +98,7 @@
 | 国外频道 · 伊朗 | — | Khabarbin TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khalij TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khalij-e Fars TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Khavaran TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Khavaran TV | iptv-org | 短时快检 |
 | 国外频道 · 伊朗 | — | Khorasan Razavi TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khozestan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Kish TV | iptv-org | 线路待核 |
@@ -191,7 +191,7 @@
 | 国外频道 · 伊朗 | — | YourTime TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Zagros TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Zanjan TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Zed TV | iptv-org | 短时快检 |
+| 国外频道 · 伊朗 | — | Zed TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | iFilm 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | iFilm Arabic | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | iFilm English | iptv-org | 线路待核 |

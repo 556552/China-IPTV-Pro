@@ -51,7 +51,7 @@
 | 国外频道 · 秘鲁 | — | Best Cable Sports Peru | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bethel Plus | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bethel TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Bicolor+ | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Bicolor+ | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bicolor+ Premium | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bicolor+ Premium 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Bicolor+ Premium 3 | iptv-org | 线路待核 |
@@ -67,7 +67,7 @@
 | 国外频道 · 秘鲁 | — | CTV Qollasuyo | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CUTERVO TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CVM TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | CVN TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | CVN TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Cable Andino Canal 3 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cadena TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cajamarca TV | iptv-org | 线路待核 |
@@ -193,7 +193,7 @@
 | 国外频道 · 秘鲁 | — | Latina Clasicos | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Latina Noticias 24/7 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Latina Podcast | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Lider TV | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | Lider TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Like TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | LimaLive | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | LotPlus TV | iptv-org | 线路待核 |
@@ -203,7 +203,7 @@
 | 国外频道 · 秘鲁 | — | Machupicchu Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Master TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | MaticesTV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Media TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Media TV | iptv-org | 短时快检 |
 | 国外频道 · 秘鲁 | — | Mega TV Arequipa | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Mega TV Jaen | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Mega TV Tarapoto | iptv-org | 线路待核 |

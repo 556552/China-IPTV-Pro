@@ -99,7 +99,7 @@
 | 国外频道 · 荷兰 | — | Hype Visual Radio | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INFAST | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INPLUS | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | INTRAVEL | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | INTRAVEL | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INULTRA | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INWILD | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Ideaal TV | iptv-org | 线路待核 |

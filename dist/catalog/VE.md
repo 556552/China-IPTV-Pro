@@ -39,7 +39,7 @@
 | 国外频道 · 委内瑞拉 | — | Canal Once | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Canal V | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Cantina TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Catatumbo TV | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | Catatumbo TV | iptv-org | 300 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Chivacoa TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Colombeia | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Colonesa Television | iptv-org | 线路待核 |

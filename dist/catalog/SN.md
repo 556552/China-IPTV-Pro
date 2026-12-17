@@ -37,7 +37,7 @@
 | 国外频道 · 塞内加尔 | — | EcoMedia TV | iptv-org | 线路待核 |
 | 国外频道 · 塞内加尔 | — | FOLLY TV | iptv-org | 线路待核 |
 | 国外频道 · 塞内加尔 | — | Fashion Africa TV | iptv-org | 线路待核 |
-| 国外频道 · 塞内加尔 | — | GMS TV | iptv-org | 线路待核 |
+| 国外频道 · 塞内加尔 | — | GMS TV | iptv-org | 60 秒解码 |
 | 国外频道 · 塞内加尔 | — | GTV | iptv-org | 线路待核 |
 | 国外频道 · 塞内加尔 | — | Galsen 24 TV | iptv-org | 线路待核 |
 | 国外频道 · 塞内加尔 | — | Gelongal Channel | iptv-org | 线路待核 |

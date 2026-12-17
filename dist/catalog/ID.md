@@ -152,7 +152,7 @@
 | 国外频道 · 印度尼西亚 | — | JTV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jak TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jakarta Globe News Channel | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | Jambi TV | iptv-org | 线路待核 |
+| 国外频道 · 印度尼西亚 | — | Jambi TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度尼西亚 | — | Jawa Pos TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jaya TV Jayapura | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jek TV | iptv-org | 线路待核 |
@@ -308,7 +308,7 @@
 | 国外频道 · 印度尼西亚 | — | Surabaya TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Surau TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TATV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | TV 9 Nusantara | iptv-org | 线路待核 |
+| 国外频道 · 印度尼西亚 | — | TV 9 Nusantara | iptv-org | 60 秒解码 |
 | 国外频道 · 印度尼西亚 | — | TV Desa | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TV Edukasi | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TV Kesehatan | iptv-org | 线路待核 |
@@ -319,7 +319,7 @@
 | 国外频道 · 印度尼西亚 | — | TVKU | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVM | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVR Parlemen | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | TVRI | iptv-org | 300 秒解码 |
+| 国外频道 · 印度尼西亚 | — | TVRI | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVRI Sport | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVRI World | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Tanjungpinang TV | iptv-org | 线路待核 |

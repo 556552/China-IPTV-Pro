@@ -19,17 +19,17 @@
 | 国外频道 · 瑞典 | — | BET | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Beavis and Butt-Head | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Becker | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Best of MTV | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 瑞典 | — | Best of MTV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Finalveckan | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Kyssar &amp; karlek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Pandoras Ask | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Best of Paradise Hotel: Skolveckan | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Best of Paradise Hotel: Skolveckan | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Boligjakten | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Boligkjop i blinde | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Boligkob i blinde | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Breinholts | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Brhan TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Britain's Next Top Model | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Britain's Next Top Model | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Broad City | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Bull | iptv-org | 线路待核 |
@@ -112,7 +112,7 @@
 | 国外频道 · 瑞典 | — | MasterChef Danmarks storste madtalenter | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | McLeods dotre &amp; Grantchester | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Med kniven for struben | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Medium | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Medium | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Merry Christmas from Viafree | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Miracle Channel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 线路待核 |
@@ -258,7 +258,7 @@
 | 国外频道 · 瑞典 | — | The L Word | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The Millers | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The Twilight Zone | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Til Middag Hos | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Til Middag Hos | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Til julefrokost hos r8Dio | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | True crime fran Viaplay | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Tvins | iptv-org | 线路待核 |

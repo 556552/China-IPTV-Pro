@@ -38,7 +38,7 @@
 | 国外频道 · 罗马尼亚 | — | Banat TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Beauty ON | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Bihor TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Bollywood Classic | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Bollywood Classic | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Bollywood Film | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Bollywood HD | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Bollywood TV | iptv-org | 线路待核 |
@@ -126,7 +126,7 @@
 | 国外频道 · 罗马尼亚 | — | Kanal D | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Kanal D2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Kapital TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Kiss TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Kiss TV | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Light Channel | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | M9TV Romania | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | MISA TV | iptv-org | 线路待核 |

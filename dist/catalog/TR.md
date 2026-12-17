@@ -374,7 +374,7 @@
 | 国外频道 · 土耳其 | — | Tivibu Spor 4 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Ton TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Toprak TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Trabzon Buyuksehir Belediyesi TV | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | Trabzon Buyuksehir Belediyesi TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Trakya Turk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TurkHaber TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Turksat Saat | iptv-org | 线路待核 |

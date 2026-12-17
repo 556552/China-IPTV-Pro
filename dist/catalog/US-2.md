@@ -7,7 +7,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 美国 | — | Best of BATV Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Best of Dr Phil | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Best of Dr Phil | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Best of The Drew Barrymore Show | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Better Health TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Better Life Nature Channel | iptv-org | 线路待核 |
@@ -50,32 +50,32 @@
 | 国外频道 · 美国 | — | Bloomberg Quicktake | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bloomberg TV | iptv-org | 300 秒解码、60 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Bloomington TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Blue Bloods | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Blue Bloods | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Blue Hawk Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blue Mountain Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blue's Clues | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BlueHighways TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bluegrass Music 4U | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blues Television Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bob Esponja Calca Quadrada | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bob Esponja Pantalones Cuadrados | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bob l'eponge | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Bob Esponja Calca Quadrada | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Bob Esponja Pantalones Cuadrados | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Bob l'eponge | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Bob l'eponge+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BogBlag TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Boise State Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bolton Access TV Channel 8 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bolton Access TV Channel 99 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bonanza | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bondi Rescue | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Bonanza | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Bondi Rescue | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Bonpounou Gospel TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Boomerang | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Boonie Cubs TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Boston 25 Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Boston City TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Botflix Kids | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Botflix News Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Botflix Radioo | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Botflix TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Botflix Kids | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Botflix News Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Botflix Radioo | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Botflix TV | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Bounce | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bounce XL | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bowie State University TV | iptv-org | 线路待核 |
@@ -489,7 +489,7 @@
 | 国外频道 · 美国 | — | Contra Costa TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cooking Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cooking Panda | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Cops | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Cops | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Coral Gables TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CoralVision TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Corner Store TV | iptv-org | 线路待核 |
@@ -497,7 +497,7 @@
 | 国外频道 · 美国 | — | Corona TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cortez City Council | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | County Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Court TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Court TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Court TV Legendary Trials | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cowboy Way | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cox Enfield Public Access | iptv-org | 线路待核 |

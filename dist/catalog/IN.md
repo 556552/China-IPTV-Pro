@@ -106,7 +106,7 @@
 | 国外频道 · 印度 | — | Anandpur Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anbu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Andy Haryana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Angel TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Angel TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjan TV | iptv-org | 线路待核 |
@@ -115,9 +115,9 @@
 | 国外频道 · 印度 | — | Anmol TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Apna Punjab TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aradana TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Argus News | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | Argus News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Arihant TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Arputhar Yesu TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Arputhar Yesu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Artist Aloud | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aruljothi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aryan TV National | iptv-org | 线路待核 |
@@ -141,9 +141,9 @@
 | 国外频道 · 印度 | — | Atmadarshan TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Awaaz India TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Awakening TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Ayush Next Communication Network | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Ayush Next Communication Network | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Ayush TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | B4U Bhojpuri | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | B4U Bhojpuri | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | B4U Bhojpuri Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | B4U Hitz | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | B4U Kadak | iptv-org | 线路待核 |

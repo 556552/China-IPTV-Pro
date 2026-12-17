@@ -86,7 +86,7 @@
 | 国外频道 · 波兰 | — | Eska Rock TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eska TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eska TV Extra | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Euronews | iptv-org | 300 秒解码 |
+| 国外频道 · 波兰 | — | Euronews | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eurosport 1 Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eurosport 2 Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eurosport 3 Polska | iptv-org | 线路待核 |
@@ -95,7 +95,7 @@
 | 国外频道 · 波兰 | — | FILMBOX+ Action | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | FILMBOX+ Comedy | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | FILMBOX+ Emotion | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | FILMBOX+ Festival | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | FILMBOX+ Festival | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | FILMBOX+ Hits | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | FILMBOX+ Love &amp; Crime | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | FILMBOX+ One | iptv-org | 线路待核 |
@@ -200,7 +200,7 @@
 | 国外频道 · 波兰 | — | Poradnik Zdrowie TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Porucznik Kabura TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Power TV | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Puls 2 | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | Puls 2 | iptv-org | 短时快检 |
 | 国外频道 · 波兰 | — | RACER International | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | RADIO CLUB DJ TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | RTVP | iptv-org | 线路待核 |
@@ -293,7 +293,7 @@
 | 国外频道 · 波兰 | — | TVP Seriale | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP Sport | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP Wilno | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | TVP World | iptv-org | 300 秒解码 |
+| 国外频道 · 波兰 | — | TVP World | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP1 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP2 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVPM | iptv-org | 线路待核 |

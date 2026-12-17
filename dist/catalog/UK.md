@@ -128,7 +128,7 @@
 | 国外频道 · 英国 | — | CBeebies Asia | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CBeebies Middle East | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CGTN Europe | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | CNBC Europe | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | CNBC Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CNBC UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Canaf54 TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cars &amp; Stars TV | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 英国 | — | Cartoonito Western Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Celeb TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Challenge | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Channel 4 | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Channel 4 | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Channel 5 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Channel 7 TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Channel Europe | iptv-org | 线路待核 |
@@ -242,7 +242,7 @@
 | 国外频道 · 英国 | — | European Racing Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Eurovision Sport | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Exotic 4K | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | FIFA+ | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | FIFA+ | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | FIFA+ Women | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | FMTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Fadak TV | iptv-org | 线路待核 |
@@ -338,7 +338,7 @@
 | 国外频道 · 英国 | — | LCBN TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | LFCTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Lady Series | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Latest TV | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Latest TV | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Legend | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Liberty Erotika FHD | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Lolly Kids | iptv-org | 线路待核 |

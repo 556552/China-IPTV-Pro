@@ -80,7 +80,7 @@
 | 国外频道 · 法国 | — | Bostra TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Box Office Thriller | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Brionnais TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | C Star | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | C Star | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | CDirect | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | CNEWS PRIME | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | CNews | iptv-org | 线路待核 |
@@ -154,7 +154,7 @@
 | 国外频道 · 法国 | — | Central TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Chasse &amp; Peche | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Chretiens TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Cine Nanar | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Cine Nanar | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Cine Western | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cine+ Classic | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cine+ Emotion | iptv-org | 线路待核 |
@@ -195,7 +195,7 @@
 | 国外频道 · 法国 | — | Euronews Greek | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Hungarian | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Italian | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews Portuguese | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Euronews Portuguese | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Russian | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Spanish | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Europe 1 TV | iptv-org | 线路待核 |
@@ -245,7 +245,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |

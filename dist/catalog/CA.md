@@ -166,7 +166,7 @@
 | 国外频道 · 加拿大 | — | Disney Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Documentary Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Dorcel TV Canada | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Doyel TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Doyel TV | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Dukh Nivaran | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | E! | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | EET TV | iptv-org | 线路待核 |
@@ -228,7 +228,7 @@
 | 国外频道 · 加拿大 | — | Hyder TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ICI Television | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ICnet 1 | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | ICnet 2 | iptv-org | 60 秒解码 |
+| 国外频道 · 加拿大 | — | ICnet 2 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | IIPC TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ITC TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ici ARTV | iptv-org | 线路待核 |

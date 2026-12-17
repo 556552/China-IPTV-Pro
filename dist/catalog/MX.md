@@ -145,7 +145,7 @@
 | 国外频道 · 墨西哥 | — | Comunique Channel | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Conecta TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | CorTV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | CreaLaTV | iptv-org | 60 秒解码 |
+| 国外频道 · 墨西哥 | — | CreaLaTV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Cuatro Television | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | D99 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | De Pelicula Clasico | iptv-org | 线路待核 |
@@ -155,7 +155,7 @@
 | 国外频道 · 墨西哥 | — | Despierta TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | DiezTV Encarnacion | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Discovery Home &amp; Health Latin America | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Distrito Comedia | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Distrito Comedia | iptv-org | 300 秒解码 |
 | 国外频道 · 墨西哥 | — | Eclipse TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Ecovision 27 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Efekto TV | iptv-org | 线路待核 |
@@ -349,7 +349,7 @@
 | 国外频道 · 墨西哥 | — | TRC TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TUDN | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV BUAP | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | TV Cuatro 4.1 | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | TV Cuatro 4.1 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Cuatro 4.2 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Cuatro 4.3 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Cuatro 4.4 | iptv-org | 线路待核 |

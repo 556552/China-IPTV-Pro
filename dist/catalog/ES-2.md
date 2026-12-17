@@ -125,7 +125,7 @@
 | 国外频道 · 西班牙 | — | UDTV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ubeat | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Une Vinalopo | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Univers TV | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Univers TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Urola Telebista | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Uvitel TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | VOTV Valles Oriental | iptv-org | 线路待核 |

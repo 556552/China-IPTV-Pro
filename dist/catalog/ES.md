@@ -46,13 +46,13 @@
 | 国外频道 · 西班牙 | — | Accion por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Action Movies | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Activa TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Actualidad 360 | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Actualidad 360 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Afortunadas TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ahora TV Tenerife | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Alacanti TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Alcarria TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | All Flamenco | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Almeria 24h TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Almeria 24h TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Alquiler 1 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Alquiler HD | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Altoaragon TV | iptv-org | 线路待核 |
@@ -62,11 +62,11 @@
 | 国外频道 · 西班牙 | — | Antena 3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Antena 3 Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aqui No Hay Quien Viva | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Arabi TV Yecla | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Arabi TV Yecla | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Aragon TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aragon TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AstroShow | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Atrescine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 线路待核 |
@@ -252,7 +252,7 @@
 | 国外频道 · 西班牙 | — | Futbol Replay | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | GCM TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Galicia TV America | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Galicia TV Europa | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Galicia TV Europa | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | Garage TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Goiena Eus | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Goierri Irrati Telebista | iptv-org | 线路待核 |
@@ -465,7 +465,7 @@
 | 国外频道 · 西班牙 | — | Popular TV Murcia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Punt 3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | RTV El Vendrell | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Eume | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Manilva | iptv-org | 线路待核 |
