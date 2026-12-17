@@ -6,6 +6,8 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Pluto TV Paranormal | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Peleas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Pets | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Policial | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Pranks | iptv-org | 线路待核 |
@@ -223,7 +225,7 @@
 | 国外频道 · 美国 | — | Retro TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RetroCrush | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RetroPlex | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Reuters TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Reuters TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rev and Roll | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revenue Frontier | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revival TV | iptv-org | 线路待核 |
@@ -478,10 +480,10 @@
 | 国外频道 · 美国 | — | Septimo arte | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Serie Teen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Series con N | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Shabakeh 7 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Shabakeh 7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shakopee Government TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shalom America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Shalom World | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Shalom World | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shalom World Prayer | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sharon TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shaun the Sheep | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 美国 | — | Showtime Selects | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Showtime Showcase | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Showtime Women | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime at the Apollo | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | SilverSpur TV | iptv-org | 线路待核 |

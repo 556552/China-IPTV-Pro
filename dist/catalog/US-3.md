@@ -126,6 +126,7 @@
 | 国外频道 · 美国 | — | Discovery Familia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Family Africa | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Discovery Family Middle East | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Kids Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Life | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Science | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | Front Royal Channel 16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Front Royal Channel 7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Froot TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fubo Sports Network | iptv-org | 线路待核 |

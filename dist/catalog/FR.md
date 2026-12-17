@@ -80,7 +80,7 @@
 | 国外频道 · 法国 | — | Bostra TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Box Office Thriller | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Brionnais TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | C Star | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | C Star | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | CDirect | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | CNEWS PRIME | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | CNews | iptv-org | 线路待核 |
@@ -165,7 +165,7 @@
 | 国外频道 · 法国 | — | Clique TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Colmax TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Comedie+ | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Comedy Central | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Comedy Central | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Crime District | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cuisines | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | D5Music | iptv-org | 线路待核 |
@@ -371,7 +371,7 @@
 | 国外频道 · 法国 | — | Persiana China | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Cinema | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Comedy | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Docs | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Persiana Docs | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Emirates | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Family | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Fight | iptv-org | 线路待核 |
@@ -417,7 +417,7 @@
 | 国外频道 · 法国 | — | Qwest TV Mix | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RFM TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC After Foot TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | RMC Decouverte | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | RMC Decouverte | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Life | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Mecanic | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RMC Mystere | iptv-org | 线路待核 |

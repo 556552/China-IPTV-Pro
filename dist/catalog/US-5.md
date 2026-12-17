@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | KFMS-LD 47.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFMS-LD 47.5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFOL-CD 30.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFON TV | iptv-org | 线路待核 |
@@ -219,6 +220,7 @@
 | 国外频道 · 美国 | — | Kaloopy TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kartoon Channel! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kartoon Circus | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Kaybo Classics | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kenan &amp; Kel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kentucky Educational Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kern County TV | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 美国 | — | MLB Extra Innings 744 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 745 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 746 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 747 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 748 | iptv-org | 线路待核 |

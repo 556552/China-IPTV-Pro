@@ -6,6 +6,8 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | MLB Extra Innings 747 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 748 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 749 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 8 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 9 | iptv-org | 线路待核 |
@@ -121,18 +123,18 @@
 | 国外频道 · 美国 | — | MasterChef | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Matlock | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Maverick Black Cinema | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Maxcine | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Maxcine 2 | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Maxcine Comedy | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Maxcine Family | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Maxcine | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Maxcine 2 | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Maxcine Comedy | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Maxcine Family | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Maxcine Kids | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | McKinney TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | McLeod's Daughters | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MeTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MeTV Toons | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | MeTV Toons | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | MeTV+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mega Extreno HD | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Mega TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Mega TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Meraj TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Merced Educational TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Merit Street | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 美国 | — | NNPS-TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NNTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NNTV2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NOST | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |

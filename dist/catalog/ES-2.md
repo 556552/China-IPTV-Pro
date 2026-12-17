@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 西班牙 | — | STZ Telebista | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | SX3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Sal Television Cadiz | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Selekt | iptv-org | 线路待核 |
@@ -58,7 +59,7 @@
 | 国外频道 · 西班牙 | — | TVE Internacional America | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVE Internacional Asia-Oceania | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVE Internacional Europe | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | TVE Star | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | TVE Star | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVG Cativos | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVG Cultural | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVG Evento 1 | iptv-org | 线路待核 |
@@ -124,7 +125,7 @@
 | 国外频道 · 西班牙 | — | UDTV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ubeat | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Une Vinalopo | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Univers TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Univers TV | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Urola Telebista | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Uvitel TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | VOTV Valles Oriental | iptv-org | 线路待核 |

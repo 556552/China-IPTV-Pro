@@ -22,7 +22,7 @@
 | 国外频道 · 伊朗 | — | Al Zahra TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al-Ahvaz TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al-Kawthar TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Alborz TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Alborz TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Alwilayah TV Hausa | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Amouzesh TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Ara TV | iptv-org | 线路待核 |
@@ -120,7 +120,7 @@
 | 国外频道 · 伊朗 | — | NewFlix | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Noor TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Novin TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | OXIR TV | iptv-org | 300 秒解码 |
+| 国外频道 · 伊朗 | — | OXIR TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Ofogh TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | PLTV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Palestinetv | iptv-org | 线路待核 |

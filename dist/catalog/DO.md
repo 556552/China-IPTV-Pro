@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 多米尼加共和国 | — | 002 Radio TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | A7 TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | A7 TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | ADOCCO TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | AION TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | ARROZ TV | iptv-org | 线路待核 |
@@ -55,7 +55,7 @@
 | 国外频道 · 多米尼加共和国 | — | Canal 70 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Canal America TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Canal Catorce | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Canal DTV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Canal DTV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Canal Multivision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Canal X 2 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Canal del Sol | iptv-org | 线路待核 |
@@ -101,7 +101,7 @@
 | 国外频道 · 多米尼加共和国 | — | Edu+ TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | El Nuevo Diario TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | El Pituco TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | El Puerto TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | El Puerto TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | El Seis 6 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Elias Pina TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Enntivision | iptv-org | 线路待核 |

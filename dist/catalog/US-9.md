@@ -6,6 +6,8 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Showtime at the Apollo | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | SilverSpur TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Simsalabim Sabrina | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sin tetas no hay paraiso | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sino TV | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 美国 | — | Totally Turtles OV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tough Jobs | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Town Meeting TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Town of Florence Channel 11 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Township of Marlboro | iptv-org | 线路待核 |

@@ -156,7 +156,7 @@
 | 国外频道 · 俄罗斯 | — | Channel 8 International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Channel 8 Krasnoyarsk | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Channel 8 Novosibirsk | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Channel One | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Channel One | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 俄罗斯 | — | Channel One CIS | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Channel-16 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Che! | iptv-org | 线路待核 |
@@ -369,7 +369,7 @@
 | 国外频道 · 俄罗斯 | — | Kinozal 8 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kinozal 9 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kluch | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Klukva TV | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Klukva TV | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Knopka TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kolyma Plus | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Komedia | iptv-org | 线路待核 |

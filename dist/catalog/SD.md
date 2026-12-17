@@ -20,6 +20,7 @@
 | 国外频道 · 苏丹 | — | Karari TV | iptv-org | 线路待核 |
 | 国外频道 · 苏丹 | — | Kassala TV | iptv-org | 线路待核 |
 | 国外频道 · 苏丹 | — | Khartoum TV | iptv-org | 线路待核 |
+| 国外频道 · 苏丹 | — | Kunooz Al-Hilal TV | iptv-org | 线路待核 |
 | 国外频道 · 苏丹 | — | ML TV | iptv-org | 线路待核 |
 | 国外频道 · 苏丹 | — | Nile River TV Channel | iptv-org | 线路待核 |
 | 国外频道 · 苏丹 | — | Red Sea Channel | iptv-org | 线路待核 |

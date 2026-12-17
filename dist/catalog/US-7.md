@@ -6,6 +6,8 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | NOST | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
@@ -245,7 +247,7 @@
 | 国外频道 · 美国 | — | PVS TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PW Kids | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PWCS-TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pac-12 Insider | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Pac-12 Insider | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pacific Blue | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pacific Island Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pacvia TV | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 美国 | — | Pluto TV Nuestro Cine | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Oh My Pet | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Paisagens por Stingray | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Paranormal | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Peleas | iptv-org | 线路待核 |

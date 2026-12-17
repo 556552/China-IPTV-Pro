@@ -479,19 +479,19 @@
 | 国外频道 · 美国 | — | Bang U | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bangla Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Banning CityTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bar Rescue | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Bar Rescue | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Barely Legal TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bark TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Bark TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Barkat TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Battery Pop XUMO | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Battlestar Galactica | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Battlestar Galactica | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Bay Voice TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Baywatch | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Baywatch | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Beach TV CSULB | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Beach TV Florida &amp; Alabama | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Beach TV Key West &amp; Florida Keys | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Beach TV Myrtle Beach &amp; The Grand Strand | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Beach TV Panama City | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Beach TV Florida &amp; Alabama | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Beach TV Key West &amp; Florida Keys | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Beach TV Myrtle Beach &amp; The Grand Strand | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Beach TV Panama City | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | BeachTV Talking Points | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Beat Club | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Beats TV | iptv-org | 线路待核 |

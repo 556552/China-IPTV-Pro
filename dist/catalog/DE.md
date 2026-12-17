@@ -60,17 +60,18 @@
 | 国外频道 · 德国 | — | Bob Esponja | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BonGusto | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | CC Pluto TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | CNBC DACH | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | CSI: Crime Scene Investigation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cagney &amp; Lacey | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Channel 21 | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Cin Cin | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Cin Cin | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Cine 666 by Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Cine Action by Pluto TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Cine Action by Pluto TV | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Cine Catastrophe by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine Horreur by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine Retro by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine Romance by Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Cine Sci-Fi by Pluto TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Cine Sci-Fi by Pluto TV | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Cine Thrillers by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine Western by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine by Pluto TV | iptv-org | 线路待核 |
@@ -89,6 +90,7 @@
 | 国外频道 · 德国 | — | DAZN Handball x Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DAZN Heldinnen x Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DF1 | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | DFB.TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMF | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DW | iptv-org | 线路待核 |
@@ -340,7 +342,7 @@
 | 国外频道 · 德国 | — | Pluto TV Cucina | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cuisine | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cult Films | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Dating | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Dating | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Deutsche Comedy | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Diseno | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Dive Italiane | iptv-org | 线路待核 |
@@ -446,7 +448,7 @@
 | 国外频道 · 德国 | — | RNF | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RON TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RT DE | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | RTL | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | RTL | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RTL Bayern | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RTL Crime | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RTL Hessen | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 德国 | — | Schlager Deluxe | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Schlagerparadies.TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | SchwarzRotGoldTV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Scooore | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Scorpion | iptv-org | 线路待核 |

@@ -13,7 +13,7 @@
 | 国外频道 · 加拿大 | — | TCFTV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TCM | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TFO | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | TLN | iptv-org | 60 秒解码 |
+| 国外频道 · 加拿大 | — | TLN | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TLN en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TQ5 TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TSC | iptv-org | 线路待核 |

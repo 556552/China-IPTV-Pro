@@ -20,7 +20,7 @@
 | 国外频道 · 印度 | — | Vasanth TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Vedant Ras | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Vedic | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Velicham TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Velicham TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Venad News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Vendhar TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Vii MEDIA | iptv-org | 短时快检 |

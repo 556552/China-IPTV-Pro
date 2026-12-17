@@ -7,8 +7,8 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 美国 | — | Best of BATV Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Best of Dr Phil | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Best of The Drew Barrymore Show | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Best of Dr Phil | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Best of The Drew Barrymore Show | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Better Health TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Better Life Nature Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Better Life TV | iptv-org | 线路待核 |
@@ -48,7 +48,7 @@
 | 国外频道 · 美国 | — | Bloody Disgusting | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bloomberg Originals | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bloomberg Quicktake | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bloomberg TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Bloomberg TV | iptv-org | 300 秒解码、60 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Bloomington TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blue Bloods | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blue Hawk Media | iptv-org | 线路待核 |

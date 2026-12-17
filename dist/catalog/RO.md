@@ -33,7 +33,7 @@
 | 国外频道 · 罗马尼亚 | — | Atlas TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Atomic Academy TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Atomic TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | B1 | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | B1 | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Balcan Music TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Banat TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Beauty ON | iptv-org | 线路待核 |
@@ -145,7 +145,7 @@
 | 国外频道 · 罗马尼亚 | — | Mooz Love | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Mooz Retro | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Mooz Ro! | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Muscel TV | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | Muscel TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Music Channel | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | NBA AntenaPlay | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | NCN | iptv-org | 线路待核 |

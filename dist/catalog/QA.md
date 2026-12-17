@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 卡塔尔 | — | Al Araby TV | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Araby TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 卡塔尔 | — | Al Jazeera | iptv-org | 短时快检 |
+| 国外频道 · 卡塔尔 | — | Al Jazeera | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera 2 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera Documentary | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera Mubasher | iptv-org | 线路待核 |
@@ -24,6 +24,7 @@
 | 国外频道 · 卡塔尔 | — | Alkass One | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass SHOOF | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass SHOOF 2 | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | Alkass SHOOF 3 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass Seven | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass Six | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass Ten | iptv-org | 线路待核 |
@@ -90,4 +91,11 @@
 | 国外频道 · 卡塔尔 | — | beIN Sports Premium 3 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | beIN Sports Xtra 1 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | beIN Sports Xtra 2 | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | beIN Sports Xtra 3 | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | beIN Sports Xtra 4 | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | beIN Sports Xtra 5 | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | beIN Sports Xtra 6 | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | beIN Sports Xtra 7 | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | beIN Sports Xtra 8 | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | beIN Sports Xtra 9 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | beIN Sports en Espanol | iptv-org | 线路待核 |

@@ -191,6 +191,9 @@
 | 国外频道 · 哥伦比亚 | — | CiudadelaTV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Civica TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Claro Musica TV | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Claro Sports 1 | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Claro Sports 2 | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Cliente Claro | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Colombia Extremo Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Comuna 13 Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Conecta El Retiro | iptv-org | 线路待核 |
@@ -377,7 +380,7 @@
 | 国外频道 · 哥伦比亚 | — | Santoto Stereo | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Satel Canal 4 | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Segovision | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Senal Colombia | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Senal Colombia | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Senal Pacande | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Senal Villeta Dulce | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Sentimiento Vallenato | iptv-org | 线路待核 |
@@ -503,6 +506,3 @@
 | 国外频道 · 哥伦比亚 | — | Vocero Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Voz del Cielo TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Win Sports | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Win+ Futbol | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Yarumal TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Yubarta Television | iptv-org | 线路待核 |

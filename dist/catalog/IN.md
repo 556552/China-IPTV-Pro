@@ -106,7 +106,7 @@
 | 国外频道 · 印度 | — | Anandpur Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anbu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Andy Haryana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Angel TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Angel TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjan TV | iptv-org | 线路待核 |
@@ -115,16 +115,16 @@
 | 国外频道 · 印度 | — | Anmol TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Apna Punjab TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aradana TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Argus News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Argus News | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Arihant TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Arputhar Yesu TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Arputhar Yesu TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Artist Aloud | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aruljothi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aryan TV National | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ashrafi Channel | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ashwaveega News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Asian News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Asianet | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Asianet | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Asianet Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Asianet Middle East | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Asianet Movies | iptv-org | 线路待核 |
@@ -165,10 +165,10 @@
 | 国外频道 · 印度 | — | BVG | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | BVTV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bada Khabar | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Balle Balle | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Balle Balle | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Bangla Bhakti | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bangla Hunt | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Bangla Jago | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Bangla Jago | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Bangla Talkies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bansal News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Best Deal TV | iptv-org | 线路待核 |

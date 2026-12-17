@@ -14,7 +14,7 @@
 | 港澳台 · 台湾 | — | Congress Channel 2 | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | DaAi 2 | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | DaAi World | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | Dali TV | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | Dali TV | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | Discovery Asia Taiwan | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | EBC Drama | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | EBC Financial News | iptv-org | 线路待核 |
@@ -84,7 +84,7 @@
 | 港澳台 · 台湾 | — | Videoland Movie | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Videoland ONTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Videoland Sports | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | WXTV | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | WXTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Wei Xin TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Wolves Valley TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | World TV | iptv-org | 线路待核 |

@@ -33,7 +33,7 @@
 | 国外频道 · 土耳其 | — | Al-Rafidain TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Al-Zahra TV Turkic | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Alanya Posta TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Almahriah TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Almahriah TV | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | Altas TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Anadolu Agency | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Anadolu Dernek TV | iptv-org | 线路待核 |

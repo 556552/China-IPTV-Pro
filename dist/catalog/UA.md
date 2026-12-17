@@ -51,7 +51,7 @@
 | 国外频道 · 乌克兰 | — | Comedy Central | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Continent E | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | DIM | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | Dacha | iptv-org | 线路待核 |
+| 国外频道 · 乌克兰 | — | Dacha | iptv-org | 300 秒解码 |
 | 国外频道 · 乌克兰 | — | DiviSport | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Dnipro TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Donbass Online | iptv-org | 线路待核 |
@@ -216,13 +216,13 @@
 | 国外频道 · 乌克兰 | — | Maincast Cybersport | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Maincast Sport | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Mason TV | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | Mega | iptv-org | 300 秒解码 |
+| 国外频道 · 乌克兰 | — | Mega | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Megogo Gong | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Megogo Music | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Milady Television | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Misto+ | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | MostVideo.TV | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | Muzvar | iptv-org | 短时快检 |
+| 国外频道 · 乌克兰 | — | Muzvar | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | My Ukraina+ | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | My-Ukraina TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | NASHE Music | iptv-org | 线路待核 |

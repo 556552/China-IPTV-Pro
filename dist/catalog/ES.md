@@ -46,13 +46,13 @@
 | 国外频道 · 西班牙 | — | Accion por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Action Movies | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Activa TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Actualidad 360 | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Actualidad 360 | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Afortunadas TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ahora TV Tenerife | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Alacanti TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Alcarria TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | All Flamenco | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Almeria 24h TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Almeria 24h TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Alquiler 1 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Alquiler HD | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Altoaragon TV | iptv-org | 线路待核 |
@@ -393,6 +393,7 @@
 | 国外频道 · 西班牙 | — | Love The Planet | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Love Wine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | M95 Television Marbella | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | MIXIA TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | MTV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Maestrat TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Malaga 24h | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 西班牙 | — | Runtime Romance | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Runtime Series | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Runtime Thriller | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | STZ Telebista | iptv-org | 线路待核 |

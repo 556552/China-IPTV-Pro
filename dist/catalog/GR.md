@@ -28,8 +28,8 @@
 | 国外频道 · 希腊 | — | Attica TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | BCI 24 News | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Banana TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Baraza TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Baraza TV Deep House | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Baraza TV | iptv-org | 60 秒解码 |
+| 国外频道 · 希腊 | — | Baraza TV Deep House | iptv-org | 60 秒解码 |
 | 国外频道 · 希腊 | — | Baraza TV Greek Music Hits | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Baraza TV Relaxing | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Best TV | iptv-org | 线路待核 |
@@ -37,7 +37,7 @@
 | 国外频道 · 希腊 | — | Body in Balance | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Canali TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Center TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Channel 8 | iptv-org | 300 秒解码 |
+| 国外频道 · 希腊 | — | Channel 8 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Choice | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Corfu Channel | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Cosmote Cinema 1 | iptv-org | 线路待核 |
@@ -86,7 +86,7 @@
 | 国外频道 · 希腊 | — | Egnatia TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Ellada TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Ellas TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Ellinikos FM | iptv-org | 300 秒解码 |
+| 国外频道 · 希腊 | — | Ellinikos FM | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Epiloges TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Epirus TV1 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Epsilon TV | iptv-org | 线路待核 |

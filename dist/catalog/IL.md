@@ -12,6 +12,8 @@
 | 国外频道 · 以色列 | — | 5Sport 4K | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Stars | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | A+ Kids | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Arutz HaKochavim | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Arutz HaTeva | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Arutz HaYeladim | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Baby | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Beautyz | iptv-org | 线路待核 |
@@ -37,8 +39,24 @@
 | 国外频道 · 以色列 | — | FOMO | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Food Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Foody | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Comedy | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Comedy 2 | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Doco | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Drama | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Food | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Lifestyle | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies 10 Stars | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Movies Action | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Movies Comedy | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Movies Drama | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Movies Family | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Feel Good | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Movies Horror | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Movies Israeli | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Movies Romantic | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Movies Thriller | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Music | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Series Global | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | GTV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Good Life | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | HOT Buzz | iptv-org | 线路待核 |

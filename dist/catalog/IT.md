@@ -96,11 +96,11 @@
 | 国外频道 · 意大利 | — | Class CNBC | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Class TV Moda | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Comedy Central | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Company TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Company TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Corallo Sat | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Cusano Italia TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | DI.TV 80 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | DMAX | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | DMAX | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | DeA Junior | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | DeA Kids | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Deejay TV | iptv-org | 线路待核 |
@@ -139,7 +139,7 @@
 | 国外频道 · 意大利 | — | Giornale Radio News TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Giornale Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Giovanni Paolo TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Gold TV | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Gold TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Gold TV Sat | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | GoldBet League | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | GoldBet Racing | iptv-org | 线路待核 |
@@ -217,7 +217,7 @@
 | 国外频道 · 意大利 | — | NOVAHOT22 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | NSL | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | NTN | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Nautical Channel | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 意大利 | — | Nautical Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | NewSignal | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Nickelodeon | iptv-org | 线路待核 |
@@ -256,7 +256,7 @@
 | 国外频道 · 意大利 | — | Quarto Canale Flegreo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | R101 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RDS Relax | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | RDS Social TV | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | RDS Social TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RMK TV Sciacca | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTC Quarta Rete | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTC Telecalabria | iptv-org | 线路待核 |

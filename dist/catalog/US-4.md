@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Fubo Sports Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fubo Sports Network 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fubo Sports Network 3 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fubo Sports Network 4 | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | KFAA 29.5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFDA-TV 10.2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFKZ-LD 35.6 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFMS-LD 47.1 | iptv-org | 线路待核 |

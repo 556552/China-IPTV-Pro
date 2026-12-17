@@ -6,6 +6,9 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 哥伦比亚 | — | Win+ Futbol | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Yarumal TV | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Yubarta Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Zona Joven TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Zoom | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Zuldemayda Canal 13 | iptv-org | 线路待核 |

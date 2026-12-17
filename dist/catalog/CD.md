@@ -6,6 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 刚果（金） | — | 10'eme Rue TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | ABBA TV | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | ABSY TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | ACTU NGOLO TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | APIC-TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | AUBS TV | iptv-org | 线路待核 |
@@ -23,6 +24,7 @@
 | 国外频道 · 刚果（金） | — | Biso TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Bosolo Television | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Boss Brothers TV | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | Bravo Television | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Business Life TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | C'Possible TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | CAB-TV | iptv-org | 线路待核 |
@@ -35,6 +37,7 @@
 | 国外频道 · 刚果（金） | — | CML13 TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | CNTV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | CODIR TV | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | CREP TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Ca Marche TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Canal CVV International | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Canal Futur TV | iptv-org | 线路待核 |
@@ -65,7 +68,9 @@
 | 国外频道 · 刚果（金） | — | ECOFIN TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | EGG PRO TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | EMCI TV Afrique | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | ERB TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | EVI TV | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | Ecopolis TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Eden City TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Educ TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Egradi TV | iptv-org | 线路待核 |
@@ -81,6 +86,7 @@
 | 国外频道 · 刚果（金） | — | GM RTV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Geopolis TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | HK6 TV | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | HV Television | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Heritage TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Heros TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Hope Channel TV | iptv-org | 线路待核 |
@@ -92,6 +98,7 @@
 | 国外频道 · 刚果（金） | — | Justicia TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | KMC | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Kilartus Monde TV | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | Kin Actu TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Kin Direct TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Kin24 | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | King TV | iptv-org | 线路待核 |
@@ -102,6 +109,7 @@
 | 国外频道 · 刚果（金） | — | La JOIE TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Le Monde en 24h | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Le Phare TV | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | Lifa TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Life HD TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Lollywood HD TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | MEG TV | iptv-org | 线路待核 |
@@ -148,12 +156,14 @@
 | 国外频道 · 刚果（金） | — | RTGA World | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTIV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTK | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | RTK Monde | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTLJ | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTM TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTMA Manika | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTNC | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTNC 2 | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTNC 3 | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | RTNC 4 | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTNK | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTPA | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTUS TV | iptv-org | 线路待核 |
@@ -176,13 +186,16 @@
 | 国外频道 · 刚果（金） | — | Sensation TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Shalom Television | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Six TV | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | Social Television | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Sport 7 TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Star TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Tele 50 | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Tele 7 | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Tele Bula Matadi | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | Terre Jaune TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Tokomi Wapi TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Tosungana TV | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | USN TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Univers TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | VOICI L'HOMME TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | VUVAMU TV | iptv-org | 线路待核 |

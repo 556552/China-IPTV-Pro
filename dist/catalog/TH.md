@@ -39,7 +39,7 @@
 | 国外频道 · 泰国 | — | DLTV 11 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 12 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 13 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | DLTV 14 | iptv-org | 60 秒解码 |
+| 国外频道 · 泰国 | — | DLTV 14 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 15 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 2 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 3 | iptv-org | 线路待核 |
@@ -157,7 +157,7 @@
 | 国外频道 · 泰国 | — | T Variety | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TCNN 47 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TNN 2 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | TNN16 | iptv-org | 300 秒解码 |
+| 国外频道 · 泰国 | — | TNN16 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TTD 2 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TTD 3 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TTD 4 | iptv-org | 线路待核 |

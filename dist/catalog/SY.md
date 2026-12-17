@@ -10,7 +10,6 @@
 | 国外频道 · 叙利亚 | — | Alalam News Channel Syria | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Alikhbaria Syria | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Almahaliya TV | iptv-org | 线路待核 |
-| 国外频道 · 叙利亚 | — | Althania | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Alyaum Channel | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Damascus Radio | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Halab Today TV | iptv-org | 线路待核 |

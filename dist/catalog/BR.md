@@ -393,7 +393,7 @@
 | 国外频道 · 巴西 | — | SBT Internacional America | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Kids | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT MS | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | SBT News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Nova Mutum | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Para | iptv-org | 线路待核 |

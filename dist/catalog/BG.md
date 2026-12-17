@@ -123,6 +123,7 @@
 | 国外频道 · 保加利亚 | — | TV Zagora | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | TV+ | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | TV1000 | iptv-org | 线路待核 |
+| 国外频道 · 保加利亚 | — | TV21 | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | TVN-Bulgaria | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | TVT | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | TVart | iptv-org | 线路待核 |

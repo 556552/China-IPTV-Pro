@@ -16,6 +16,7 @@
 | 国外频道 · 匈牙利 | — | BTV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Bajai TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Balaton TV | iptv-org | 线路待核 |
+| 国外频道 · 匈牙利 | — | Bartok Radio | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Berente TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Budapest Europa Televizio | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Cegledi Varosi Televizio | iptv-org | 线路待核 |
@@ -28,6 +29,7 @@
 | 国外频道 · 匈牙利 | — | DSTV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | DTV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Da Vinci | iptv-org | 线路待核 |
+| 国外频道 · 匈牙利 | — | Danko Radio | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Daru TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Dikh TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Discovery Channel | iptv-org | 线路待核 |
@@ -77,6 +79,7 @@
 | 国外频道 · 匈牙利 | — | Kolyokklub | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Komaromi Televizio | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Komlos TV | iptv-org | 线路待核 |
+| 国外频道 · 匈牙利 | — | Kossuth Radio | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Ladany TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Liceum TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Life TV | iptv-org | 线路待核 |
@@ -102,6 +105,7 @@
 | 国外频道 · 匈牙利 | — | Mozi+ | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Moziklub | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Moziverzum | iptv-org | 线路待核 |
+| 国外频道 · 匈牙利 | — | MusicPlus TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Muzsika TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | NYTV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | National Geographic | iptv-org | 线路待核 |
@@ -119,6 +123,7 @@
 | 国外频道 · 匈牙利 | — | PVTV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Paramount Network | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Pax TV | iptv-org | 线路待核 |
+| 国外频道 · 匈牙利 | — | Petofi Radio | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | PilisTV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Prime | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | RTL | iptv-org | 线路待核 |
@@ -127,6 +132,7 @@
 | 国外频道 · 匈牙利 | — | RTL Ketto | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | RTL Otthon | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Rabakozi Televizio | iptv-org | 线路待核 |
+| 国外频道 · 匈牙利 | — | Radio 1 | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Rakosmente TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | RegioPlusz TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | RemenyTV | iptv-org | 线路待核 |

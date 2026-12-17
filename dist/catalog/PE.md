@@ -51,9 +51,9 @@
 | 国外频道 · 秘鲁 | — | Best Cable Sports Peru | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bethel Plus | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bethel TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Bicolor+ | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Bicolor+ | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Bicolor+ Premium | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Bicolor+ Premium 2 | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Bicolor+ Premium 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Bicolor+ Premium 3 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bitt Channel | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CANAL M Television | iptv-org | 线路待核 |
@@ -193,7 +193,7 @@
 | 国外频道 · 秘鲁 | — | Latina Clasicos | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Latina Noticias 24/7 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Latina Podcast | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Lider TV | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Lider TV | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | Like TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | LimaLive | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | LotPlus TV | iptv-org | 线路待核 |
@@ -403,7 +403,7 @@
 | 国外频道 · 秘鲁 | — | Universitaria TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Universitario TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Uranio TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | VNP | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | VNP | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VR Canal 21 Nasca | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VZ TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VamisaTV | iptv-org | 线路待核 |

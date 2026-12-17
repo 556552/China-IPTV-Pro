@@ -24,6 +24,7 @@
 | 国外频道 · 刚果（布） | — | Obosso TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（布） | — | RTA-OPH Monde | iptv-org | 线路待核 |
 | 国外频道 · 刚果（布） | — | RTAS | iptv-org | 线路待核 |
+| 国外频道 · 刚果（布） | — | RTBC | iptv-org | 线路待核 |
 | 国外频道 · 刚果（布） | — | SYNTY TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（布） | — | TPT+ | iptv-org | 线路待核 |
 | 国外频道 · 刚果（布） | — | Tele Congo | iptv-org | 线路待核 |

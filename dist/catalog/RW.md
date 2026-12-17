@@ -10,6 +10,7 @@
 | 国外频道 · 卢旺达 | — | BCN TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | BTN TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | BTV | iptv-org | 线路待核 |
+| 国外频道 · 卢旺达 | — | Brik TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | Contact TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | EAMG TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | ETV Rwanda | iptv-org | 线路待核 |

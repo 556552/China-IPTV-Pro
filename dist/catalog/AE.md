@@ -68,7 +68,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC Action | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC Bollywood | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC Drama | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | MBC FM | iptv-org | 60 秒解码 |
+| 国外频道 · 阿拉伯联合酋长国 | — | MBC FM | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC Persia | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC+ Power | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC+ Variety | iptv-org | 线路待核 |
@@ -98,6 +98,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Pop Up | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Series Prime | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Showcase | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | OSN Showcase Classics | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN W | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Yahala | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Yahala Aflam | iptv-org | 线路待核 |
@@ -117,7 +118,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Radio Quran | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Sports | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah TV | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | Sky News Arabia | iptv-org | 300 秒解码 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Sky News Arabia | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sky News Arabia Vertical | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sony Max UAE | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Spacetoon Arabic | iptv-org | 线路待核 |
@@ -139,3 +140,6 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Zee Alwan | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Zee TV Middle East | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Zorins TV | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | eClutch Access | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | eClutch Arabic | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | eClutch Live 1 | iptv-org | 线路待核 |

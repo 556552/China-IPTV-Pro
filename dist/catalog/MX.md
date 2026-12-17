@@ -145,7 +145,7 @@
 | 国外频道 · 墨西哥 | — | Comunique Channel | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Conecta TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | CorTV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | CreaLaTV | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | CreaLaTV | iptv-org | 60 秒解码 |
 | 国外频道 · 墨西哥 | — | Cuatro Television | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | D99 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | De Pelicula Clasico | iptv-org | 线路待核 |

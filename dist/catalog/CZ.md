@@ -55,7 +55,7 @@
 | 国外频道 · 捷克 | — | Hope Channel Ceska | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Info TV Brno a Jizni Morava | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Investigation Discovery | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | JC1 | iptv-org | 线路待核 |
+| 国外频道 · 捷克 | — | JC1 | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | JHTV | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Jihoceska televize | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | KLADNo.1 TV | iptv-org | 线路待核 |

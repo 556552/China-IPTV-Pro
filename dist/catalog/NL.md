@@ -69,7 +69,7 @@
 | 国外频道 · 荷兰 | — | Fast&amp;FunBox | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Faststream | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Feel Good TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | FightBox | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | FightBox | iptv-org | 300 秒解码 |
 | 国外频道 · 荷兰 | — | Fightstream | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Film1 Action | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Film1 Drama | iptv-org | 线路待核 |
@@ -126,7 +126,7 @@
 | 国外频道 · 荷兰 | — | ML5 TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | MLA TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | MTV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | MaLive | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | MaLive | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Magic PowerRadio | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Meer TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Meiden van Holland Hard | iptv-org | 线路待核 |

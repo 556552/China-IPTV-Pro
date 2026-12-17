@@ -141,7 +141,7 @@
 | 国外频道 · 加拿大 | — | CityNews Calgary | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Edmonton | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Toronto | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | CityNews Vancouver | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | CityNews Vancouver | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | CityNews Winnipeg | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Citytv | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Citytv Saskatchewan | iptv-org | 线路待核 |
@@ -228,7 +228,7 @@
 | 国外频道 · 加拿大 | — | Hyder TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ICI Television | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ICnet 1 | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | ICnet 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | ICnet 2 | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | IIPC TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ITC TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ici ARTV | iptv-org | 线路待核 |

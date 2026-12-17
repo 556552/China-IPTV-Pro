@@ -71,7 +71,7 @@
 | 国外频道 · 南非 | — | Kruiskyk TV | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | KykNet | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | KykNet Lekker! | iptv-org | 线路待核 |
-| 国外频道 · 南非 | — | LN24SA | iptv-org | 300 秒解码 |
+| 国外频道 · 南非 | — | LN24SA | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | LOL Africa | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Liberty Learn | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Life TV | iptv-org | 线路待核 |

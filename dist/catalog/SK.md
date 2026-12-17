@@ -115,7 +115,7 @@
 | 国外频道 · 斯洛伐克 | — | TV7 | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | TV8 | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | TV9 | iptv-org | 线路待核 |
-| 国外频道 · 斯洛伐克 | — | TVT | iptv-org | 60 秒解码 |
+| 国外频道 · 斯洛伐克 | — | TVT | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | Televizia Mocenok | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | Televizia Pohoda | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | Televizia Trencianske Teplice | iptv-org | 线路待核 |

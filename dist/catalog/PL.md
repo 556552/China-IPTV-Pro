@@ -86,7 +86,7 @@
 | 国外频道 · 波兰 | — | Eska Rock TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eska TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eska TV Extra | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Euronews | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | Euronews | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | Eurosport 1 Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eurosport 2 Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eurosport 3 Polska | iptv-org | 线路待核 |
@@ -141,6 +141,8 @@
 | 国外频道 · 波兰 | — | Motowizja | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Murator TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Music Box Polska | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | Music Gold | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | Music TV PL | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Nat Geo People | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | National Geographic Wild | iptv-org | 线路待核 |
@@ -226,7 +228,7 @@
 | 国外频道 · 波兰 | — | TBN Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TLC | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TNA Wrestling Channel | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | TOP Barca | iptv-org | 短时快检 |
+| 国外频道 · 波兰 | — | TOP Barca | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TTV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TV ASTA | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TV Dami | iptv-org | 线路待核 |

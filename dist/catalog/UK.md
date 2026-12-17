@@ -128,7 +128,7 @@
 | 国外频道 · 英国 | — | CBeebies Asia | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CBeebies Middle East | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CGTN Europe | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | CNBC Europe | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | CNBC Europe | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | CNBC UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Canaf54 TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cars &amp; Stars TV | iptv-org | 线路待核 |
@@ -187,7 +187,7 @@
 | 国外频道 · 英国 | — | DAZN 4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN 5 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN 6 | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | DAZN Combat | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | DAZN Combat | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | DAZN F1 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN LaLiga | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN LaLiga 2 | iptv-org | 线路待核 |
@@ -242,7 +242,7 @@
 | 国外频道 · 英国 | — | European Racing Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Eurovision Sport | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Exotic 4K | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | FIFA+ | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | FIFA+ | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | FIFA+ Women | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | FMTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Fadak TV | iptv-org | 线路待核 |
@@ -328,7 +328,7 @@
 | 国外频道 · 英国 | — | Kalemeh TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kalsan TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kanal Hayat International | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Kanal Jadid | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Kanal Jadid | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kanshi TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kick | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kids Series | iptv-org | 线路待核 |
@@ -338,7 +338,7 @@
 | 国外频道 · 英国 | — | LCBN TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | LFCTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Lady Series | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Latest TV | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Latest TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Legend | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Liberty Erotika FHD | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Lolly Kids | iptv-org | 线路待核 |
@@ -372,7 +372,7 @@
 | 国外频道 · 英国 | — | Most Haunted | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 + | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Mr Bean Live Action | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Music &amp; Memories | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Must Have Ideas | iptv-org | 线路待核 |

@@ -74,7 +74,7 @@
 | 国外频道 · 厄瓜多尔 | — | Hatv Gonzanama | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Hechos Ecuador | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | INNTV Canal 3 | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | IeanJesus Ecuador | iptv-org | 线路待核 |
+| 国外频道 · 厄瓜多尔 | — | IeanJesus Ecuador | iptv-org | 60 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | Imperio TV Canal 6 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Infinita TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Intercom TV | iptv-org | 线路待核 |
