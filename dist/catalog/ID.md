@@ -40,7 +40,7 @@
 | 国外频道 · 印度尼西亚 | — | Bali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Bali United TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Balikpapan TV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | Bandung TV | iptv-org | 线路待核 |
+| 国外频道 · 印度尼西亚 | — | Bandung TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度尼西亚 | — | Banjar TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Banten TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Batam TV | iptv-org | 线路待核 |
@@ -152,7 +152,7 @@
 | 国外频道 · 印度尼西亚 | — | JTV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jak TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jakarta Globe News Channel | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | Jambi TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度尼西亚 | — | Jambi TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度尼西亚 | — | Jawa Pos TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jaya TV Jayapura | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jek TV | iptv-org | 线路待核 |
@@ -308,7 +308,7 @@
 | 国外频道 · 印度尼西亚 | — | Surabaya TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Surau TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TATV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | TV 9 Nusantara | iptv-org | 60 秒解码 |
+| 国外频道 · 印度尼西亚 | — | TV 9 Nusantara | iptv-org | 短时快检 |
 | 国外频道 · 印度尼西亚 | — | TV Desa | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TV Edukasi | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TV Kesehatan | iptv-org | 线路待核 |

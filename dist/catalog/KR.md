@@ -80,7 +80,7 @@
 | 国外频道 · 韩国 | — | ETV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Edaily TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Edge TV | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | FGTV | iptv-org | 线路待核 |
+| 国外频道 · 韩国 | — | FGTV | iptv-org | 短时快检 |
 | 国外频道 · 韩国 | — | FTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Fashion N | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Fishing TV | iptv-org | 线路待核 |

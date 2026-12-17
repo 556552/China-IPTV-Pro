@@ -385,7 +385,7 @@
 | 国外频道 · 秘鲁 | — | Tevesur | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Top Latino TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Top TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Trivu | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Trivu | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | Tropical TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TuSami by Bitel | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Tumpis TV | iptv-org | 线路待核 |

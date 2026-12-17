@@ -131,10 +131,10 @@
 | 国外频道 · 美国 | — | QCTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QCTV Andover | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QCTV+ | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | QVC | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | QVC | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | QVC 365 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | QVC2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | QVC3 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | QVC2 | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | QVC3 | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Quahz TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Queens United TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Quest | iptv-org | 线路待核 |
@@ -149,7 +149,7 @@
 | 国外频道 · 美国 | — | RCTV Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RCTV Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RCTV Public Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | RCTV3 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | RCTV3 | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | REV'N Action | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RFD-TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RICH | iptv-org | 线路待核 |
@@ -157,14 +157,14 @@
 | 国外频道 · 美国 | — | RK Prime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RK TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ROXi | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | RTH-TV1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | RTH-TV2 Gospel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | RTH-TV1 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | RTH-TV2 Gospel | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | RTN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RTN 11 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RTN Chicago | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RTN+ | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | RTVi US | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | RVTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | RTVi US | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | RVTV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | RVTV Civic | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RVTV Grants Pass | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RVTV Prime | iptv-org | 线路待核 |

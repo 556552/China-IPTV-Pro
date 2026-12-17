@@ -221,7 +221,7 @@
 | 国外频道 · 加拿大 | — | Hollywood Suite 70s Movies | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hollywood Suite 80s &amp; 90s | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Home Network | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Homeful | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Homeful | iptv-org | 短时快检 |
 | 国外频道 · 加拿大 | — | Hope Channel Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | House Assembly of Newfoundland and Labrador | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hulchul TV Canada | iptv-org | 线路待核 |

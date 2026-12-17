@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 港澳台 · 台湾 | — | Beautiful Life TV | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | Buddha Compassion TV Station | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | CGN中文台 | iptv-org | 线路待核 |
+| 港澳台 · 台湾 | — | CGN中文台 | iptv-org | 60 秒解码 |
 | 港澳台 · 台湾 | — | CTS | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | CTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | CTV Bravo | iptv-org | 线路待核 |
@@ -14,7 +14,7 @@
 | 港澳台 · 台湾 | — | Congress Channel 2 | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | DaAi 2 | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | DaAi World | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | Dali TV | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | Dali TV | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | Discovery Asia Taiwan | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | EBC Drama | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | EBC Financial News | iptv-org | 线路待核 |
@@ -63,7 +63,7 @@
 | 港澳台 · 台湾 | — | SJTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Sinda TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Sportcast Golf 2 | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | Supreme Master TV | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | Supreme Master TV | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | TLC | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TTV Finance | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TTV News | iptv-org | 线路待核 |

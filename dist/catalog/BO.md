@@ -83,7 +83,7 @@
 | 国外频道 · 玻利维亚 | — | Coral TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Cotes TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | DT Play | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Delta TV | iptv-org | 300 秒解码 |
+| 国外频道 · 玻利维亚 | — | Delta TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Dialogo La Red Educativa | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Dmoda Channel | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | EL DEBER | iptv-org | 线路待核 |
@@ -156,7 +156,7 @@
 | 国外频道 · 玻利维亚 | — | Radio Uno PST | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio y Television San Ignacio | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red America TV | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Red CCTV | iptv-org | 短时快检 |
+| 国外频道 · 玻利维亚 | — | Red CCTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red DTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red Rubi | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red Sudamericana TV | iptv-org | 线路待核 |

@@ -74,7 +74,7 @@
 | 国外频道 · 厄瓜多尔 | — | Hatv Gonzanama | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Hechos Ecuador | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | INNTV Canal 3 | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | IeanJesus Ecuador | iptv-org | 60 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | IeanJesus Ecuador | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Imperio TV Canal 6 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Infinita TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Intercom TV | iptv-org | 线路待核 |
@@ -90,7 +90,7 @@
 | 国外频道 · 厄瓜多尔 | — | La Redonda TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | La Tele | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | La Victoria TV | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | LatacungaTV | iptv-org | 300 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | LatacungaTV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Latina Mix Radio Tv | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Loja Television | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Loreto TV | iptv-org | 线路待核 |
@@ -98,7 +98,7 @@
 | 国外频道 · 厄瓜多尔 | — | Macara TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Magica Tv | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Majestad Television | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | MakroDigital Television | iptv-org | 线路待核 |
+| 国外频道 · 厄瓜多尔 | — | MakroDigital Television | iptv-org | 300 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | Manavision | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Manglar TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Marca TV | iptv-org | 线路待核 |

@@ -154,7 +154,7 @@
 | 国外频道 · 法国 | — | Central TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Chasse &amp; Peche | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Chretiens TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Cine Nanar | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Cine Nanar | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | Cine Western | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cine+ Classic | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cine+ Emotion | iptv-org | 线路待核 |
@@ -165,7 +165,7 @@
 | 国外频道 · 法国 | — | Clique TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Colmax TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Comedie+ | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Comedy Central | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Comedy Central | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | Crime District | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cuisines | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | D5Music | iptv-org | 线路待核 |
@@ -384,7 +384,7 @@
 | 国外频道 · 法国 | — | Persiana Medical | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Nostalgia | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Plus | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Persiana Plus | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Persiana Reality | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Series | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Sonnati | iptv-org | 线路待核 |

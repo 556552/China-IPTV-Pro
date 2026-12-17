@@ -107,7 +107,7 @@
 | 国外频道 · 波兰 | — | Gramy Dalej | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Grjngo | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | HBO | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | HBO 2 | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | HBO 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | HGTV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | HTS Slubice | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Hard Knocks Fighting Championship | iptv-org | 线路待核 |

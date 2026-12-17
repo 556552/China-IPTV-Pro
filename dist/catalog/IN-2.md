@@ -291,12 +291,12 @@
 | 国外频道 · 印度 | — | Max Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Maya TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mayyazhi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Mazhavil Manorama | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Mazhavil Manorama | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | MediBizTV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Media One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Media Today News HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Media Vision Live TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Media9 | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Media9 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mediavision TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mega 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mega Musiq | iptv-org | 线路待核 |
@@ -393,10 +393,10 @@
 | 国外频道 · 印度 | — | NewStar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 1 India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 11 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News 1st | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | News 1st | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | News 21 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News 24 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News 24 MP &amp; Chhattisgarh | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | News 24 | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | News 24 MP &amp; Chhattisgarh | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | News 24 Tass | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 360 | iptv-org | 线路待核 |
@@ -455,7 +455,7 @@
 | 国外频道 · 印度 | — | Nick HD+ | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nickelodeon | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nijam TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Nijam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nimbark TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nireekshana TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nistha | iptv-org | 线路待核 |

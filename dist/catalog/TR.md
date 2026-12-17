@@ -33,7 +33,7 @@
 | 国外频道 · 土耳其 | — | Al-Rafidain TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Al-Zahra TV Turkic | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Alanya Posta TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Almahriah TV | iptv-org | 60 秒解码 |
+| 国外频道 · 土耳其 | — | Almahriah TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Altas TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Anadolu Agency | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Anadolu Dernek TV | iptv-org | 线路待核 |
@@ -87,7 +87,7 @@
 | 国外频道 · 土耳其 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Disney Jr. | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Diyanet TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Diyar TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Diyar TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | DiziSmart Max | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Dost TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Dream Turk | iptv-org | 线路待核 |
@@ -116,7 +116,7 @@
 | 国外频道 · 土耳其 | — | Finans Turk TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Flash Haber TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Flash TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Fortuna TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Fortuna TV | iptv-org | 短时快检 |
 | 国外频道 · 土耳其 | — | GEM 24B | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | GEM AZ | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | GEM Academy | iptv-org | 线路待核 |
@@ -270,7 +270,7 @@
 | 国外频道 · 土耳其 | — | Power Dance | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Power Love | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Power Plus | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Power TV | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | Power TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk Akustik | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk En Iyiler | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk Slow | iptv-org | 线路待核 |
@@ -345,7 +345,7 @@
 | 国外频道 · 土耳其 | — | TV 264 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 35 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 38 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TV 4 | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | TV 4 | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | TV 41 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 42 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 5 | iptv-org | 线路待核 |

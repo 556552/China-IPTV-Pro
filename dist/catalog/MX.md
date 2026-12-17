@@ -155,7 +155,7 @@
 | 国外频道 · 墨西哥 | — | Despierta TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | DiezTV Encarnacion | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Discovery Home &amp; Health Latin America | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Distrito Comedia | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | Distrito Comedia | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Eclipse TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Ecovision 27 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Efekto TV | iptv-org | 线路待核 |

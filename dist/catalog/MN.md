@@ -65,7 +65,7 @@
 | 国外频道 · 蒙古 | — | MBC TV | iptv-org | 线路待核 |
 | 国外频道 · 蒙古 | — | MIJI TV | iptv-org | 线路待核 |
 | 国外频道 · 蒙古 | — | MN+ | iptv-org | 线路待核 |
-| 国外频道 · 蒙古 | — | MNB | iptv-org | 60 秒解码 |
+| 国外频道 · 蒙古 | — | MNB | iptv-org | 线路待核 |
 | 国外频道 · 蒙古 | — | MNB Family | iptv-org | 线路待核 |
 | 国外频道 · 蒙古 | — | MNB Mongoliin Medee | iptv-org | 线路待核 |
 | 国外频道 · 蒙古 | — | MNB Sport | iptv-org | 线路待核 |

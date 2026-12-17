@@ -62,7 +62,7 @@
 | 国外频道 · 西班牙 | — | Antena 3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Antena 3 Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aqui No Hay Quien Viva | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Arabi TV Yecla | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Arabi TV Yecla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aragon TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aragon TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AstroShow | iptv-org | 线路待核 |
@@ -185,7 +185,7 @@
 | 国外频道 · 西班牙 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Dark | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Dark Red | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Dejate de Historias TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Dejate de Historias TV | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Deportes 2 por Movistar+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Deportes 3 por Movistar+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Deportes 4 por Movistar+ | iptv-org | 线路待核 |
@@ -247,12 +247,12 @@
 | 国外频道 · 西班牙 | — | Fisica o Quimica | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Fitel TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Flooxer | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Fuengirola TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Fuengirola TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Fuerteventura TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Futbol Replay | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | GCM TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Galicia TV America | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Galicia TV Europa | iptv-org | 60 秒解码 |
+| 国外频道 · 西班牙 | — | Galicia TV Europa | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Garage TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Goiena Eus | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Goierri Irrati Telebista | iptv-org | 线路待核 |
@@ -465,7 +465,7 @@
 | 国外频道 · 西班牙 | — | Popular TV Murcia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Punt 3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV El Vendrell | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Eume | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Manilva | iptv-org | 线路待核 |

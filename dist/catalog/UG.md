@@ -9,7 +9,7 @@
 | 国外频道 · 乌干达 | — | Akaboozi 87.9 FM | iptv-org | 线路待核 |
 | 国外频道 · 乌干达 | — | Alpha Digital | iptv-org | 线路待核 |
 | 国外频道 · 乌干达 | — | Ark TV | iptv-org | 线路待核 |
-| 国外频道 · 乌干达 | — | BBS TV | iptv-org | 300 秒解码 |
+| 国外频道 · 乌干达 | — | BBS TV | iptv-org | 线路待核 |
 | 国外频道 · 乌干达 | — | BM TV Africa | iptv-org | 线路待核 |
 | 国外频道 · 乌干达 | — | BTM TV | iptv-org | 线路待核 |
 | 国外频道 · 乌干达 | — | BTV | iptv-org | 线路待核 |

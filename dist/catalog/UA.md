@@ -51,7 +51,7 @@
 | 国外频道 · 乌克兰 | — | Comedy Central | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Continent E | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | DIM | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | Dacha | iptv-org | 300 秒解码 |
+| 国外频道 · 乌克兰 | — | Dacha | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | DiviSport | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Dnipro TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Donbass Online | iptv-org | 线路待核 |

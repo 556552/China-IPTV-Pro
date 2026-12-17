@@ -108,7 +108,7 @@
 | 国外频道 · 荷兰 | — | InWonder | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jenz TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Jin TV | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | Jin TV | iptv-org | 短时快检 |
 | 国外频道 · 荷兰 | — | KempenTV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Kontakt TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | L1 TV | iptv-org | 线路待核 |

@@ -338,7 +338,7 @@
 | 国外频道 · 英国 | — | LCBN TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | LFCTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Lady Series | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Latest TV | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Latest TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Legend | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Liberty Erotika FHD | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Lolly Kids | iptv-org | 线路待核 |

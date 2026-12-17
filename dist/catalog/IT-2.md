@@ -26,7 +26,7 @@
 | 国外频道 · 意大利 | — | TelePordenone | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TeleRama | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TeleReggio | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TeleSanDomenico | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | TeleSanDomenico | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | TeleTerni | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TeleTusciaSabina 2000 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TeleVenezia | iptv-org | 线路待核 |

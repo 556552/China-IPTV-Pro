@@ -156,7 +156,7 @@
 | 国外频道 · 俄罗斯 | — | Channel 8 International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Channel 8 Krasnoyarsk | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Channel 8 Novosibirsk | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Channel One | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 俄罗斯 | — | Channel One | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | Channel One CIS | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Channel-16 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Che! | iptv-org | 线路待核 |
@@ -194,7 +194,7 @@
 | 国外频道 · 俄罗斯 | — | DTR Zona 2 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Da Vinci | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Dagestan | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | DanceHits80 | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | DanceHits80 | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Den Pobedy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | DetectiveJam | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Detski mir | iptv-org | 线路待核 |
@@ -369,7 +369,7 @@
 | 国外频道 · 俄罗斯 | — | Kinozal 8 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kinozal 9 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kluch | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Klukva TV | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Klukva TV | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | Knopka TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kolyma Plus | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Komedia | iptv-org | 线路待核 |
@@ -407,13 +407,13 @@
 | 国外频道 · 俄罗斯 | — | Lyubimoe Indijskoe Kino | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Lyubimoe.TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MCM Top | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | MMA-TV.com | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | MMA-TV.com | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MTV Volgograd | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MTVmix | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MY | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Magas | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Magnat | iptv-org | 300 秒解码 |
-| 国外频道 · 俄罗斯 | — | Maidan | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Magnat | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Maidan | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Malder Megahit | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mama | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mamont | iptv-org | 线路待核 |

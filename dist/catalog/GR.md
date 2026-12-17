@@ -28,7 +28,7 @@
 | 国外频道 · 希腊 | — | Attica TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | BCI 24 News | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Banana TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Baraza TV | iptv-org | 短时快检 |
+| 国外频道 · 希腊 | — | Baraza TV | iptv-org | 60 秒解码 |
 | 国外频道 · 希腊 | — | Baraza TV Deep House | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Baraza TV Greek Music Hits | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Baraza TV Relaxing | iptv-org | 线路待核 |

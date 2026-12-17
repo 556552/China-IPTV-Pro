@@ -490,8 +490,8 @@
 | 国外频道 · 美国 | — | Beach TV CSULB | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Beach TV Florida &amp; Alabama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Beach TV Key West &amp; Florida Keys | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Beach TV Myrtle Beach &amp; The Grand Strand | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Beach TV Panama City | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Beach TV Myrtle Beach &amp; The Grand Strand | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Beach TV Panama City | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BeachTV Talking Points | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Beat Club | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Beats TV | iptv-org | 线路待核 |

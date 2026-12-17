@@ -124,7 +124,7 @@
 | 国外频道 · 美国 | — | Matlock | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Maverick Black Cinema | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Maxcine | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Maxcine 2 | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Maxcine 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Maxcine Comedy | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Maxcine Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Maxcine Kids | iptv-org | 短时快检 |

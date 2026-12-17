@@ -6,14 +6,14 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 巴西 | — | +MaisUm | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | +MaisUm | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | +SBT Novelas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | 1001 Noites | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | AWTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | AXN | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Adesso TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | AgroBrasil TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | AgroCanal | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | AgroCanal | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | AgroMais | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Aish TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | All Sports | iptv-org | 线路待核 |
@@ -112,7 +112,7 @@
 | 国外频道 · 巴西 | — | CineBrasil TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Cinemax | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Cinturao Verde | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Classique TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Classique TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Classique TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Classique TV Western | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Climatempo | iptv-org | 线路待核 |
@@ -352,8 +352,8 @@
 | 国外频道 · 巴西 | — | Rede Familia | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Genesis | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Globo | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Rede Gospel | iptv-org | 300 秒解码 |
-| 国外频道 · 巴西 | — | Rede Impacto Gospel TV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Rede Gospel | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Rede Impacto Gospel TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Internacional de TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Mais | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Mao Amiga | iptv-org | 线路待核 |
@@ -393,7 +393,7 @@
 | 国外频道 · 巴西 | — | SBT Internacional America | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Kids | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT MS | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Nova Mutum | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Para | iptv-org | 线路待核 |

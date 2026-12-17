@@ -79,7 +79,7 @@
 | 国外频道 · 瑞典 | — | Hogspanning | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | House of Lies | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Investigation Discovery | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Jersey Shore Family Vacation | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Jersey Shore Family Vacation | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Jonkopings Lokal-TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Judge Judy | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kanal 10 | iptv-org | 线路待核 |
@@ -137,7 +137,7 @@
 | 国外频道 · 瑞典 | — | Paavo Pesusieni | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise Hotel | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Paradise Hotel: Under lagnerne | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Paradise Hotel: Under lagnerne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paramount+ Movies | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paramount+ Series | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Perhe on paras | iptv-org | 线路待核 |
@@ -153,7 +153,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Fishing | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |

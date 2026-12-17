@@ -348,7 +348,7 @@
 | 国外频道 · 美国 | — | Family Movie Classics | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Family Strokes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Family Swap | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Family Ties | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Family Ties | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | FamilyTime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Racing | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network | iptv-org | 线路待核 |
@@ -412,14 +412,14 @@
 | 国外频道 · 美国 | — | FanDuel TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Faribault Community Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Farmers Branch TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Farscape | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Farscape | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Farsi TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fashion Finds | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fast TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fashion Finds | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Fast TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Fauquier County Public Schools | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fawesome | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FayTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fear Factor | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fear Factor | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Feel Good Drama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fernandina Beach Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fidele TV | iptv-org | 线路待核 |
@@ -476,7 +476,7 @@
 | 国外频道 · 美国 | — | Fort Worth ISD EdTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fort Worth TV Community Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fort Worth TV Municipal Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fox | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Fox | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fox Business Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fox Deportes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fox News Channel | iptv-org | 线路待核 |
