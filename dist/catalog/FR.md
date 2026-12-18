@@ -165,7 +165,7 @@
 | 国外频道 · 法国 | — | Clique TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Colmax TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Comedie+ | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Comedy Central | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Comedy Central | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Crime District | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cuisines | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | D5Music | iptv-org | 线路待核 |
@@ -192,8 +192,8 @@
 | 国外频道 · 法国 | — | Euronews English | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews French | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews German | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews Greek | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews Hungarian | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Euronews Greek | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Euronews Hungarian | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Euronews Italian | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Portuguese | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Russian | iptv-org | 线路待核 |
@@ -245,7 +245,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -291,7 +291,7 @@
 | 国外频道 · 法国 | — | L'Esprit Sorcier TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | L'intelligent TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LCI | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | LCP | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | LCP | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | LCP – AN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LM TV Sarthe | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine 32 | iptv-org | 线路待核 |
@@ -336,7 +336,7 @@
 | 国外频道 · 法国 | — | My Gospel TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MyComedy | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MyZen Nature | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MyZen TV | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | MyZen TV | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | MyZen TV 4K | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | N31 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | NA TV | iptv-org | 线路待核 |

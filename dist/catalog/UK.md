@@ -144,7 +144,7 @@
 | 国外频道 · 英国 | — | Cartoonito Western Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Celeb TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Challenge | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Channel 4 | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Channel 4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Channel 5 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Channel 7 TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Channel Europe | iptv-org | 线路待核 |
@@ -311,7 +311,7 @@
 | 国外频道 · 英国 | — | Iqra Bangla | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Iqra TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Iran International | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | IraneFarda TV | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | IraneFarda TV | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Islam Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Islam Channel Urdu | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Islam TV | iptv-org | 线路待核 |

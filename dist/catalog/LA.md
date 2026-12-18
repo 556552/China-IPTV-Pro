@@ -16,7 +16,7 @@
 | 国外频道 · 老挝 | — | Lao Champa TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | Lao Champa TV 3 | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | Lao ESTV | iptv-org | 线路待核 |
-| 国外频道 · 老挝 | — | Lao Net TV | iptv-org | 线路待核 |
+| 国外频道 · 老挝 | — | Lao Net TV | iptv-org | 短时快检 |
 | 国外频道 · 老挝 | — | Lao Public Security TV | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | Lao Star TV | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | Laos Planet TV | iptv-org | 线路待核 |

@@ -95,7 +95,7 @@
 | 国外频道 · 尼加拉瓜 | — | Radio Voz Cristiana 104.1 FM | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | Sabro TV | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | Segoviano Canal 21 | iptv-org | 线路待核 |
-| 国外频道 · 尼加拉瓜 | — | TN8 | iptv-org | 线路待核 |
+| 国外频道 · 尼加拉瓜 | — | TN8 | iptv-org | 300 秒解码 |
 | 国外频道 · 尼加拉瓜 | — | TV 45 | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | TV Cable Acoyapa APOLO 11 | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | TV Centro Canal Regional | iptv-org | 线路待核 |

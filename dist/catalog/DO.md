@@ -169,7 +169,7 @@
 | 国外频道 · 多米尼加共和国 | — | Maniel TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Marka TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Marla Vision | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Mega Cine TV | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Mega Cine TV | iptv-org | 短时快检 |
 | 国外频道 · 多米尼加共和国 | — | MegaVision TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Mi Pueblo Tv | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | MiTV | iptv-org | 线路待核 |
@@ -184,7 +184,7 @@
 | 国外频道 · 多米尼加共和国 | — | Musavision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Naranja TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Navarrete Television | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Nexxo TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Nexxo TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Nicol Studio RD | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Nisibon TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Nitida TV | iptv-org | 线路待核 |

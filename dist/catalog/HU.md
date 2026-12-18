@@ -38,7 +38,7 @@
 | 国外频道 · 匈牙利 | — | Duna | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Duna World | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | ESTV | iptv-org | 线路待核 |
-| 国外频道 · 匈牙利 | — | EWTN/Bonum TV | iptv-org | 线路待核 |
+| 国外频道 · 匈牙利 | — | EWTN/Bonum TV | iptv-org | 300 秒解码 |
 | 国外频道 · 匈牙利 | — | Egyker TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | FEM3 | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | FIX TV | iptv-org | 线路待核 |

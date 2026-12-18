@@ -6,6 +6,8 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | KFDA-TV 10.2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KFKZ-LD 35.6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFMS-LD 47.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFMS-LD 47.5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFOL-CD 30.1 | iptv-org | 线路待核 |
@@ -100,6 +102,7 @@
 | 国外频道 · 美国 | — | KODF-LD 26.3 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KODF-LD 26.6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KOHC-CD 45.2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KONG 16.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KPAS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KPAX-TV 8.2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KPDF-CD 41.1 | iptv-org | 线路待核 |
@@ -356,6 +359,7 @@
 | 国外频道 · 美国 | — | LifevisionTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Lincoln County TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Lindell TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Lionsgate Collection | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Little Baby Bum | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Little Guyana TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Little Saigon TV | iptv-org | 线路待核 |
@@ -502,7 +506,3 @@
 | 国外频道 · 美国 | — | MLB Extra Innings 740 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 741 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 742 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 743 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 744 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 745 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 746 | iptv-org | 线路待核 |

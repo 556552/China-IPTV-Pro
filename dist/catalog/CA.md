@@ -141,7 +141,7 @@
 | 国外频道 · 加拿大 | — | CityNews Calgary | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Edmonton | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Toronto | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | CityNews Vancouver | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | CityNews Vancouver | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Winnipeg | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Citytv | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Citytv Saskatchewan | iptv-org | 线路待核 |
@@ -297,7 +297,7 @@
 | 国外频道 · 加拿大 | — | Nandan TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 短时快检 |
+| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Natyf TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Neepawa Access TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Newfoundland TV | iptv-org | 线路待核 |

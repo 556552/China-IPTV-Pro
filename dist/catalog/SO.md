@@ -14,7 +14,7 @@
 | 国外频道 · 索马里 | — | Goobjoog TV | iptv-org | 线路待核 |
 | 国外频道 · 索马里 | — | Hirshabelle TV | iptv-org | 线路待核 |
 | 国外频道 · 索马里 | — | Iftiin TV | iptv-org | 线路待核 |
-| 国外频道 · 索马里 | — | Jubbaland TV | iptv-org | 线路待核 |
+| 国外频道 · 索马里 | — | Jubbaland TV | iptv-org | 300 秒解码 |
 | 国外频道 · 索马里 | — | KGS TV | iptv-org | 线路待核 |
 | 国外频道 · 索马里 | — | Maan TV | iptv-org | 线路待核 |
 | 国外频道 · 索马里 | — | Puntland TV | iptv-org | 线路待核 |

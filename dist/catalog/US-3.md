@@ -6,6 +6,10 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Cozi TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Crackle | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | CreaTV Channel 15 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | CreaTV Channel 27 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CreaTV Channel 28 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CreaTV Channel 30 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Create | iptv-org | 线路待核 |
@@ -63,6 +67,7 @@
 | 国外频道 · 美国 | — | Dallas TV 16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dallas TV 96 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dalsan TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Danbi Christian TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | DanceStar TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dancing Bear | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dane Jones | iptv-org | 线路待核 |
@@ -129,7 +134,6 @@
 | 国外频道 · 美国 | — | Discovery Family Middle East | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Kids Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Life | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Discovery Science | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Science Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Theater Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Turbo | iptv-org | 线路待核 |
@@ -316,7 +320,6 @@
 | 国外频道 · 美国 | — | FGTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FGTV-5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FINTECH.TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FITE 24/7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FLTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FLTV Web Channel 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FM | iptv-org | 线路待核 |
@@ -410,6 +413,7 @@
 | 国外频道 · 美国 | — | FanDuel Sports Network Wisconsin | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Wisconsin Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fanatiz 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Faribault Community Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Farmers Branch TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Farscape | iptv-org | 线路待核 |
@@ -502,7 +506,3 @@
 | 国外频道 · 美国 | — | Fridley Public Access Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Friendswood TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FrightFlix | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Frisco Television Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Front Royal Channel 16 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Front Royal Channel 7 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Froot TV | iptv-org | 线路待核 |

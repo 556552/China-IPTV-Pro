@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Best TV Ever | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Best of BATV Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Best of Dr Phil | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Best of The Drew Barrymore Show | iptv-org | 线路待核 |
@@ -48,8 +49,9 @@
 | 国外频道 · 美国 | — | Bloody Disgusting | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bloomberg Originals | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bloomberg Quicktake | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bloomberg TV | iptv-org | 300 秒解码、60 秒解码、短时快检 |
+| 国外频道 · 美国 | — | Bloomberg TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bloomington TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Blossom TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blue Bloods | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blue Hawk Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blue Mountain Television | iptv-org | 线路待核 |
@@ -84,6 +86,7 @@
 | 国外频道 · 美国 | — | Brand New Amateurs | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Brat TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bratty Sis | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | BravesVision | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bravo | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Brazi TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Brazzers TV Europe | iptv-org | 线路待核 |
@@ -461,16 +464,16 @@
 | 国外频道 · 美国 | — | Columbia Heights Channel 16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Combate World | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comedia Made in Spain | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Comedy Central | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Comedy Central | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Comedy Central Africa | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Comedy Central Animation | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Comedy Central Animation | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Comedy Central Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comedy Central Made in Germany | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Comedy Central Pluto TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Comedy Central Pluto TV | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Comedy Central South Park | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comedy Central en Espanol | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Comedy Dynamics | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Comedy.TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Comedy Dynamics | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Comedy.TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Comercio TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comet | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comfy TV | iptv-org | 线路待核 |
@@ -483,6 +486,7 @@
 | 国外频道 · 美国 | — | Concert Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Concho Sports Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Concord TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Confess by Nosey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Consolidated Channel 18 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Constance Meyer: Jueza en practicas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Consulenze Illegali | iptv-org | 线路待核 |
@@ -502,7 +506,3 @@
 | 国外频道 · 美国 | — | Cowboy Way | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cox Enfield Public Access | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Coyote Radio | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Cozi TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Crackle | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | CreaTV Channel 15 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | CreaTV Channel 27 | iptv-org | 线路待核 |

@@ -165,10 +165,10 @@
 | 国外频道 · 印度 | — | BVG | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | BVTV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bada Khabar | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Balle Balle | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Balle Balle | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bangla Bhakti | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bangla Hunt | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Bangla Jago | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Bangla Jago | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bangla Talkies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bansal News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Best Deal TV | iptv-org | 线路待核 |
@@ -239,10 +239,10 @@
 | 国外频道 · 印度 | — | Channel 100 Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Channel 100 Platinum | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Channel Dinraat | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Channel Divya | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Channel Divya | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Channel Vision | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Channel WIN | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Chardikla Gurbaani TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Channel WIN | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | Chardikla Gurbaani TV | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Chardikla Time TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chardikla Time TV North America | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chaukas TV | iptv-org | 线路待核 |
@@ -317,10 +317,10 @@
 | 国外频道 · 印度 | — | DD Odia | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Puducherry | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Punjabi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD Rajasthan | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | DD Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Retro | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD Sahyadri | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | DD Saptagiri | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | DD Sahyadri | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | DD Saptagiri | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Sikkim | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Sports | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Tamil | iptv-org | 线路待核 |
@@ -419,7 +419,7 @@
 | 国外频道 · 印度 | — | ETV Beats | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Comedy | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ETV Josh | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | ETV Josh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Life | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV News | iptv-org | 线路待核 |
@@ -487,7 +487,7 @@
 | 国外频道 · 印度 | — | Globe TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Goa365 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Godlywood Studios | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Goldmines | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Goldmines | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Goldmines 2 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Goldmines Action | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Goldmines Bollywood | iptv-org | 线路待核 |

@@ -22,7 +22,7 @@
 | 国外频道 · 伊朗 | — | Al Zahra TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al-Ahvaz TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al-Kawthar TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Alborz TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Alborz TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Alwilayah TV Hausa | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Amouzesh TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Ara TV | iptv-org | 线路待核 |
@@ -114,7 +114,7 @@
 | 国外频道 · 伊朗 | — | Nahal TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nama TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Namaquran TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Namayesh TV | iptv-org | 短时快检 |
+| 国外频道 · 伊朗 | — | Namayesh TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nasim | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Negah TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | NewFlix | iptv-org | 线路待核 |

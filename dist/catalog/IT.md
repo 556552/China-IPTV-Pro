@@ -96,11 +96,11 @@
 | 国外频道 · 意大利 | — | Class CNBC | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Class TV Moda | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Comedy Central | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Company TV | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | Company TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Corallo Sat | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Cusano Italia TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | DI.TV 80 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | DMAX | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | DeA Junior | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | DeA Kids | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Deejay TV | iptv-org | 线路待核 |
@@ -148,7 +148,7 @@
 | 国外频道 · 意大利 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | History Lab | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | HopeMedia Italia | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Horse TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Horse TV | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 意大利 | — | Icaro TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Il13 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Info Media News | iptv-org | 线路待核 |
@@ -273,7 +273,7 @@
 | 国外频道 · 意大利 | — | RTTR Trento | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTV Ilirida | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTV Ilirida Music | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | RTV38 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | RTV38 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio 105 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio 51 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Adige TV | iptv-org | 线路待核 |
@@ -305,7 +305,7 @@
 | 国外频道 · 意大利 | — | Radio Ticino Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Zeta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RadioMusica TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Radiolina TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 1 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 2 | iptv-org | 线路待核 |

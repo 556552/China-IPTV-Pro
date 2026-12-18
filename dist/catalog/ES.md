@@ -66,7 +66,7 @@
 | 国外频道 · 西班牙 | — | Aragon TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aragon TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AstroShow | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atrescine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 线路待核 |
@@ -138,7 +138,7 @@
 | 国外频道 · 西班牙 | — | Canal Sur 2 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Sur Andalucia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Sur Noticias | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Canal Taronja Anoia | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Canal Taronja Anoia | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Canal Taronja Comarques Centrals | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Taronja Osona i Moianes | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Terrassa | iptv-org | 线路待核 |
@@ -185,7 +185,7 @@
 | 国外频道 · 西班牙 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Dark | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Dark Red | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Dejate de Historias TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Dejate de Historias TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Deportes 2 por Movistar+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Deportes 3 por Movistar+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Deportes 4 por Movistar+ | iptv-org | 线路待核 |
@@ -247,7 +247,7 @@
 | 国外频道 · 西班牙 | — | Fisica o Quimica | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Fitel TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Flooxer | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Fuengirola TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Fuengirola TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Fuerteventura TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Futbol Replay | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | GCM TV | iptv-org | 线路待核 |
@@ -419,7 +419,7 @@
 | 国外频道 · 西班牙 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Navarra TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Navarra TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Negocios TV | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Negocios TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Neox | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nesting TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nick Jr. | iptv-org | 线路待核 |

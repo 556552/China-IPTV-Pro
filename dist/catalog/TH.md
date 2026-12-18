@@ -46,7 +46,7 @@
 | 国外频道 · 泰国 | — | DLTV 4 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 5 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 6 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | DLTV 7 | iptv-org | 线路待核 |
+| 国外频道 · 泰国 | — | DLTV 7 | iptv-org | 60 秒解码 |
 | 国外频道 · 泰国 | — | DLTV 8 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 9 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Dharma TV | iptv-org | 线路待核 |

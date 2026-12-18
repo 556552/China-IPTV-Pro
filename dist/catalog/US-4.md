@@ -6,6 +6,10 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Frisco Television Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Front Royal Channel 16 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Front Royal Channel 7 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Froot TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fubo Sports Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fubo Sports Network 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fubo Sports Network 3 | iptv-org | 线路待核 |
@@ -86,6 +90,7 @@
 | 国外频道 · 美国 | — | Genesis Science Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Genesis Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Georgetown TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | German Kino Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Get.factual | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ghion TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ghost Dimension | iptv-org | 线路待核 |
@@ -223,10 +228,8 @@
 | 国外频道 · 美国 | — | Hagerie TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Haiti News Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hallmark Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Hallmark Drama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hallmark Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hallmark Movies &amp; More | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Hallmark Movies &amp; Mysteries | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hallmark Mystery | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hampton Channel 22 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hampton TV | iptv-org | 线路待核 |
@@ -341,7 +344,6 @@
 | 国外频道 · 美国 | — | IFC Films Picks | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | IGN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | IGN1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | IMPACT Wrestling | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | INSP | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ION Mystery | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ION Plus | iptv-org | 线路待核 |
@@ -358,21 +360,21 @@
 | 国外频道 · 美国 | — | Impact TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Impossible Quiz Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | In Country TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | In the Kitchen | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | In the Kitchen | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | InTouch+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inazuma Eleven | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ind TV USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | IndiMusic TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | IndiePlex | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Ink Master | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Inside Crime | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Ink Master | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Inside Crime | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Inside Edition | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Insomniac TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inspector Gadget | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inspiration TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Instant Saga | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Instant Saga | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Intrigue TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Investiga | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Investiga | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Investigation Discovery Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Investigation Discovery Europe | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 美国 | — | KETD 53.3 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFAA 29.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFAA 29.5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFDA-TV 10.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFKZ-LD 35.6 | iptv-org | 线路待核 |

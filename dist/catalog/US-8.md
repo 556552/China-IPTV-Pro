@@ -6,6 +6,10 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Pluto TV Novelas de Venezuela | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Nuestro Cine | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Oh My Pet | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Paisagens por Stingray | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Paranormal | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Peleas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Pets | iptv-org | 线路待核 |
@@ -131,7 +135,7 @@
 | 国外频道 · 美国 | — | QCTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QCTV Andover | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QCTV+ | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | QVC | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | QVC | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | QVC 365 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QVC2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QVC3 | iptv-org | 线路待核 |
@@ -496,13 +500,9 @@
 | 国外频道 · 美国 | — | Shop LC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ShopHQ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ShopHQ Health | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ShortsTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shout! Cult | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Shout! Factory TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Showtime 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Showtime Extreme | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Showtime Family Zone | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime Next | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime Selects | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime Showcase | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime Women | iptv-org | 线路待核 |

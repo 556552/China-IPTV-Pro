@@ -127,7 +127,7 @@
 | 国外频道 · 智利 | — | Cooperativa | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Corcubio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Cosmos TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Coyhaique TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Coyhaique TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Cronicas del Sur TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Cultura Online | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Curanilahue Television | iptv-org | 线路待核 |

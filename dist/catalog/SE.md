@@ -34,7 +34,7 @@
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Bull | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Buying Blind Denmark | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Caroline in the City | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Catfish: OMG! | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Chappelle's Show | iptv-org | 线路待核 |
@@ -149,14 +149,14 @@
 | 国外频道 · 瑞典 | — | Pluto TV Danske klassikere | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokkarit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokumentar | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Fishing | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorikerho | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kauhu | iptv-org | 线路待核 |

@@ -149,7 +149,7 @@
 | 国外频道 · 西班牙 | — | XPTV1 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | XPTV2 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | XTRM | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Xaloa Telebista | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Xaloa Telebista | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Xtra TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | ZFtv | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Zafra TV | iptv-org | 线路待核 |

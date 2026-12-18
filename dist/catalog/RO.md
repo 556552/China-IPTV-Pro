@@ -33,7 +33,7 @@
 | 国外频道 · 罗马尼亚 | — | Atlas TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Atomic Academy TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Atomic TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | B1 | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | B1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Balcan Music TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Banat TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Beauty ON | iptv-org | 线路待核 |
@@ -162,7 +162,7 @@
 | 国外频道 · 罗马尼亚 | — | Nostalgia Radio | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Nostalgia TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Nova TV Brasov | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Observator News | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Observator News | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Orange Info | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Orizont TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | PRO TV | iptv-org | 线路待核 |

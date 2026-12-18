@@ -73,7 +73,7 @@
 | 国外频道 · 德国 | — | Cine Romance by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine Sci-Fi by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine Thrillers by Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Cine Western by Pluto TV | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Cine Western by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine d'Asie by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cira TV | iptv-org | 线路待核 |
@@ -107,7 +107,7 @@
 | 国外频道 · 德国 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Disney Channel | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Disney TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Dokusat | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Dokusat | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Drake &amp; Josh | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ERF 1 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ERF Web-TV | iptv-org | 线路待核 |
@@ -225,7 +225,7 @@
 | 国外频道 · 德国 | — | Meydan TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Mission Erweckung der Welt | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Mittel Erzgebirgs Fernsehen | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | More TV Crime | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | More TV Crime | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | More TV Sci-fi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | More Than Sports TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Motorvision | iptv-org | 线路待核 |
@@ -306,8 +306,8 @@
 | 国外频道 · 德国 | — | Pirna TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV 2010's Classics | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV 90's Classics | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV ANIME GO! | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Adult Animation | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV ANIME GO! | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Adult Animation | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Alberto Sordi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Alien Invasion | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV American True Crime | iptv-org | 线路待核 |
@@ -380,7 +380,7 @@
 | 国外频道 · 德国 | — | Pluto TV Investigation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV K-Drama | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kids Classics | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Kult Comedies | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Kult Comedies | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Kultfilme | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Laughs in Spanish | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Legami Letali | iptv-org | 线路待核 |

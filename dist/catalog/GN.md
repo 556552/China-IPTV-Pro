@@ -10,7 +10,7 @@
 | 国外频道 · 几内亚 | — | BTA TV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | Bauxite TV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | CIS TV | iptv-org | 线路待核 |
-| 国外频道 · 几内亚 | — | Cavi TV | iptv-org | 线路待核 |
+| 国外频道 · 几内亚 | — | Cavi TV | iptv-org | 300 秒解码 |
 | 国外频道 · 几内亚 | — | Djoma TV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | Evasion TV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | FIM 24 | iptv-org | 线路待核 |

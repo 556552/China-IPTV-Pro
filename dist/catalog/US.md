@@ -332,6 +332,7 @@
 | 国外频道 · 美国 | — | Andromeda | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Aneflix Live | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Angela Anaconda | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Angels Broadcast Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Anger Management Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Animal Planet Latin America | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | Bellingham Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BensenvilleTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Berks Community TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Best TV Ever | iptv-org | 线路待核 |

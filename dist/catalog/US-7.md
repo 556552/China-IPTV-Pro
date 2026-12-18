@@ -6,6 +6,9 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | NNPS-TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NNTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NNTV2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NOST | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
@@ -109,7 +112,7 @@
 | 国外频道 · 美国 | — | North Star Sports &amp; Entertainment Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Northwest Access TV Channel 1079 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Northwest Access TV Channel 1089 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nosey | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Nosey | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Nosey Casos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nosey Divorce Court | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nosey Escandalos | iptv-org | 线路待核 |
@@ -124,7 +127,7 @@
 | 国外频道 · 美国 | — | NowMedia Television | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | NuDu TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nuestra Vision | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Numbers | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Numbers | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Numeros | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | O Encantador de Caes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | O Reino Infantil | iptv-org | 线路待核 |
@@ -262,6 +265,7 @@
 | 国外频道 · 美国 | — | Paramount Network Asia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paramount Network de Pluto | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paramount+ Picks | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Paramount+ with Showtime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paranormal State | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paranormal TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Park City Television | iptv-org | 线路待核 |
@@ -502,7 +506,3 @@
 | 国外频道 · 美国 | — | Pluto TV Novelas Thriller | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Novelas de Mexico | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Novelas de Otros Continentes | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Novelas de Venezuela | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Nuestro Cine | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Oh My Pet | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Paisagens por Stingray | iptv-org | 线路待核 |

@@ -49,7 +49,7 @@
 | 国外频道 · 莫桑比克 | — | TV Sucesso | iptv-org | 线路待核 |
 | 国外频道 · 莫桑比克 | — | TV Vitoria | iptv-org | 线路待核 |
 | 国外频道 · 莫桑比克 | — | TV Zambezia 24h | iptv-org | 线路待核 |
-| 国外频道 · 莫桑比克 | — | TVM | iptv-org | 线路待核 |
+| 国外频道 · 莫桑比克 | — | TVM | iptv-org | 短时快检 |
 | 国外频道 · 莫桑比克 | — | TVM Internacional | iptv-org | 线路待核 |
 | 国外频道 · 莫桑比克 | — | TVM Telescola | iptv-org | 线路待核 |
 | 国外频道 · 莫桑比克 | — | Televisao Academica | iptv-org | 线路待核 |

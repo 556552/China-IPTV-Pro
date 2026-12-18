@@ -6,7 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 巴西 | — | +MaisUm | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | +MaisUm | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | +SBT Novelas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | 1001 Noites | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | AWTV | iptv-org | 线路待核 |
@@ -271,7 +271,7 @@
 | 国外频道 · 巴西 | — | Petlovers TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Play TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Playboy TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Plena TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Plena TV | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | Plenitude TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Polishop | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Polishop 2 | iptv-org | 线路待核 |

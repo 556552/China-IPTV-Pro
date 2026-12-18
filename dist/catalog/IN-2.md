@@ -139,10 +139,10 @@
 | 国外频道 · 印度 | — | Jk Samachar News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jonack | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jothi TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Joy TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Joy TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Jyotish Duniya | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | K News India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | K7 Keralam Channel | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | K7 Keralam Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | KBC News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | KBP Times | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | KCL TV | iptv-org | 线路待核 |
@@ -340,14 +340,14 @@
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | NE Bharat24 | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | NE News | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | NE News | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | NH BollyFlix | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyGold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyRaga | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH Tamil Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NK TV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NK TV Bangla | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NKR TV Kannada | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | NKR TV Kannada | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | NM Media Channel HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NSC9 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NT 1 | iptv-org | 线路待核 |
@@ -396,11 +396,11 @@
 | 国外频道 · 印度 | — | News 1st | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 21 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24 | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | News 24 MP &amp; Chhattisgarh | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | News 24 MP &amp; Chhattisgarh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24 Tass | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 360 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News 7 Tamil | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | News 7 Tamil | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News Adda | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News Bartaman 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News Capital Gujarat | iptv-org | 线路待核 |
@@ -476,7 +476,7 @@
 | 国外频道 · 印度 | — | P News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | P18 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PEACE MUSIC | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | PMC Telugu | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | PMC Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PR News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Chakde | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Dhol TV | iptv-org | 线路待核 |

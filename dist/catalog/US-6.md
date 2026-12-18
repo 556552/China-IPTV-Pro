@@ -6,6 +6,10 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | MLB Extra Innings 743 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 744 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 745 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 746 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 747 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 748 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 749 | iptv-org | 线路待核 |
@@ -190,6 +194,7 @@
 | 国外频道 · 美国 | — | Milbury Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Milbury Public Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Military History | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Military Makeover | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Millennium TV 24 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Millennium TV USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Milton Education Channel | iptv-org | 线路待核 |
@@ -217,6 +222,8 @@
 | 国外频道 · 美国 | — | Montana PBS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Montgomery Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Montgomery College Television | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Monumental Sports Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Monumental Sports Network 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Moose Lake Public Access Television Channel 7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | More Pluto TV Comedy | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | More Star Trek | iptv-org | 线路待核 |
@@ -370,21 +377,17 @@
 | 国外频道 · 美国 | — | NBA TV Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC American Crimes | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Comedy Vault | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | NBC LX Home | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | NBC News NOW | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | NBC Comedy Vault | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC LX Home | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | NBC News NOW | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Boston | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Sports Chicago | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Sports Chicago Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Sports Chicago Plus 2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC Sports California Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Sports Washington | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Sports Washington Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC True CRMZ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Universo | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBCSN | iptv-org | 线路待核 |
@@ -503,6 +506,3 @@
 | 国外频道 · 美国 | — | NLTV 55 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NMBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NMTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NNPS-TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NNTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NNTV2 | iptv-org | 线路待核 |

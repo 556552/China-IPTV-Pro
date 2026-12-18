@@ -137,7 +137,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal Nortevision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Nova TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Nuestra Esencia TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal Oracion Con Son | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Canal Oracion Con Son | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Puerto Cable | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal PyC | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal RCN | iptv-org | 线路待核 |
@@ -280,7 +280,7 @@
 | 国外频道 · 哥伦比亚 | — | Maguare Estereo TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Marina Stereo | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Mariquita Stereo | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Marsella TV | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Marsella TV | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Mas 104 Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Mas Norte TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Mas TV Sincelejo | iptv-org | 线路待核 |

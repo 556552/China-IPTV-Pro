@@ -132,7 +132,7 @@
 | 国外频道 · 阿根廷 | — | Canal 4 Mar de Ajo | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 4 Pergamino | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 4 Posadas | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 4 San Juan | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Canal 4 San Juan | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Canal 4 Tartagal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 4 Teleaire | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 4 Villa Constitucion | iptv-org | 线路待核 |
@@ -452,7 +452,7 @@
 | 国外频道 · 阿根廷 | — | Unife TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Unirio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Uniteve | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 60 秒解码 |
 | 国外频道 · 阿根廷 | — | Urbana Play 104.3 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Urbana TeVe | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | VIVE TV | iptv-org | 线路待核 |
