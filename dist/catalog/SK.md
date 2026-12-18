@@ -113,7 +113,7 @@
 | 国外频道 · 斯洛伐克 | — | TV Vita | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | TV Vychod | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | TV7 | iptv-org | 线路待核 |
-| 国外频道 · 斯洛伐克 | — | TV8 | iptv-org | 线路待核 |
+| 国外频道 · 斯洛伐克 | — | TV8 | iptv-org | 300 秒解码 |
 | 国外频道 · 斯洛伐克 | — | TV9 | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | TVT | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | Televizia Mocenok | iptv-org | 线路待核 |

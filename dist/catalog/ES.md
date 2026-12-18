@@ -185,7 +185,7 @@
 | 国外频道 · 西班牙 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Dark | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Dark Red | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Dejate de Historias TV | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Dejate de Historias TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Deportes 2 por Movistar+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Deportes 3 por Movistar+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Deportes 4 por Movistar+ | iptv-org | 线路待核 |
@@ -419,7 +419,7 @@
 | 国外频道 · 西班牙 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Navarra TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Navarra TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Negocios TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Negocios TV | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Neox | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nesting TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nick Jr. | iptv-org | 线路待核 |

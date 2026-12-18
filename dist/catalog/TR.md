@@ -255,7 +255,7 @@
 | 国外频道 · 土耳其 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Nora TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 Ask | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Number 1 Damar | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | Number 1 Damar | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Number 1 Dance | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 Turk | iptv-org | 线路待核 |
@@ -345,7 +345,7 @@
 | 国外频道 · 土耳其 | — | TV 264 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 35 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 38 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TV 4 | iptv-org | 60 秒解码 |
+| 国外频道 · 土耳其 | — | TV 4 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 41 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 42 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 5 | iptv-org | 线路待核 |
@@ -392,7 +392,7 @@
 | 国外频道 · 土耳其 | — | V TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Van 65 TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Vatan TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Vav TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Vav TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Viasat Explore | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Viasat History | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Vizyon 58 TV | iptv-org | 线路待核 |

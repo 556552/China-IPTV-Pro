@@ -261,7 +261,7 @@
 | 国外频道 · 阿根廷 | — | El 10 TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | El Destape | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | El Doce | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | El Gourmet | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | El Gourmet | iptv-org | 短时快检 |
 | 国外频道 · 阿根廷 | — | El Histonauta TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | El Nueve | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | El Ocho | iptv-org | 线路待核 |
@@ -452,7 +452,7 @@
 | 国外频道 · 阿根廷 | — | Unife TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Unirio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Uniteve | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Urbana Play 104.3 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Urbana TeVe | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | VIVE TV | iptv-org | 线路待核 |

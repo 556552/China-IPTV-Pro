@@ -154,7 +154,7 @@
 | 国外频道 · 法国 | — | Central TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Chasse &amp; Peche | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Chretiens TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Cine Nanar | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | Cine Nanar | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cine Western | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cine+ Classic | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cine+ Emotion | iptv-org | 线路待核 |
@@ -165,7 +165,7 @@
 | 国外频道 · 法国 | — | Clique TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Colmax TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Comedie+ | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Comedy Central | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | Comedy Central | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Crime District | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cuisines | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | D5Music | iptv-org | 线路待核 |
@@ -291,7 +291,7 @@
 | 国外频道 · 法国 | — | L'Esprit Sorcier TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | L'intelligent TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LCI | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | LCP | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | LCP | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | LCP – AN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LM TV Sarthe | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine 32 | iptv-org | 线路待核 |
@@ -336,7 +336,7 @@
 | 国外频道 · 法国 | — | My Gospel TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MyComedy | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MyZen Nature | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MyZen TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | MyZen TV | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | MyZen TV 4K | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | N31 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | NA TV | iptv-org | 线路待核 |
@@ -384,7 +384,7 @@
 | 国外频道 · 法国 | — | Persiana Medical | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Nostalgia | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Plus | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Persiana Plus | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Reality | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Series | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Sonnati | iptv-org | 线路待核 |
@@ -438,8 +438,8 @@
 | 国外频道 · 法国 | — | Reveil TV SAT | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RugbyZone.TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | SQOOL TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | SciFi | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Science &amp; Vie TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | SciFi | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Science &amp; Vie TV | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | ScreamIN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Seasons | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Senat Direct | iptv-org | 线路待核 |
@@ -496,7 +496,7 @@
 | 国外频道 · 法国 | — | TV5Monde Pacific | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Style | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV7 Bordeaux | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TV7 Colmar | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | TV7 Colmar | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV78 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV8 Mont-Blanc | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV8 Moselle-Est | iptv-org | 线路待核 |

@@ -109,7 +109,7 @@
 | 国外频道 · 危地马拉 | — | Nuevo Mundo TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | PMCS TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Paisaje TV | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | Peniel K&amp;Y | iptv-org | 60 秒解码 |
+| 国外频道 · 危地马拉 | — | Peniel K&amp;Y | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Peniel Musical | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Peniel TV Biblia Abierta | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Pinula TV Canal 42 | iptv-org | 线路待核 |

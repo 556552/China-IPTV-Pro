@@ -63,19 +63,19 @@
 | 国外频道 · 美国 | — | South Park: Colecao Kyle | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Colecao Stan | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Coleccion Cartman | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | South Park: Coleccion Kenny | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | South Park: Coleccion Kyle | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | South Park: Coleccion Stan | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | South Park: Coleccion Kenny | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | South Park: Coleccion Kyle | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | South Park: Coleccion Stan | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | South Park: Kenny Collection | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | South Park: Kyle Collection | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | South Park: Stan Collection | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | South Park: Kyle Collection | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | South Park: Stan Collection | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | South Park: Welcome to Canada! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Southwick Channel 15 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Space Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Space Coast Government Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Space Science Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Spanish Fork 17 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Spark TV Light &amp; Love | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Spark TV Light &amp; Love | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Sparkle Power | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Spectrum Bay News 9 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Spectrum News 13 | iptv-org | 线路待核 |
@@ -86,14 +86,14 @@
 | 国外频道 · 美国 | — | Spike !extremo! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Spike Aventura | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Spike Outdoors | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Spike Pluto TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Spike Pluto TV | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Spirit TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | SpongeBob SquarePants | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | SportStak | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sports Channel Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sports First TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sports First TV | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Sports TV Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | SportsGrid | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | SportsGrid | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | SportsNet New York | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sportskool | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sportsman Channel | iptv-org | 线路待核 |

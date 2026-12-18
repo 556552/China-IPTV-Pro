@@ -23,7 +23,7 @@
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Finalveckan | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Kyssar &amp; karlek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Pandoras Ask | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Best of Paradise Hotel: Skolveckan | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Best of Paradise Hotel: Skolveckan | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Boligjakten | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Boligkjop i blinde | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Boligkob i blinde | iptv-org | 线路待核 |
@@ -79,7 +79,7 @@
 | 国外频道 · 瑞典 | — | Hogspanning | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | House of Lies | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Investigation Discovery | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Jersey Shore Family Vacation | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Jersey Shore Family Vacation | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Jonkopings Lokal-TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Judge Judy | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kanal 10 | iptv-org | 线路待核 |
@@ -149,22 +149,22 @@
 | 国外频道 · 瑞典 | — | Pluto TV Danske klassikere | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokkarit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokumentar | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Fishing | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorikerho | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kauhu | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Klassiske tegnefilm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Klassiske tegnefilmer | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Komedi | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Komedi | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Komedia | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Komedie | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Komedie | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Kultfilm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kultfilmer | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kulttileffat | iptv-org | 线路待核 |
@@ -184,10 +184,10 @@
 | 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknade klassiker | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknat | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Tegnefilm | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Tegnefilm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Toiminta | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Toimintasankarit | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Ungdomsserier | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Ungdomsserier | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Varldskrigen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Verdenskrigene | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Vintage | iptv-org | 线路待核 |

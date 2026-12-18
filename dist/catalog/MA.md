@@ -27,7 +27,7 @@
 | 国外频道 · 摩洛哥 | — | Laayoune TV | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | M24 TV | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | Medi1TV Afrique | iptv-org | 线路待核 |
-| 国外频道 · 摩洛哥 | — | Medi1TV Arabic | iptv-org | 线路待核 |
+| 国外频道 · 摩洛哥 | — | Medi1TV Arabic | iptv-org | 300 秒解码 |
 | 国外频道 · 摩洛哥 | — | Medi1TV Maghreb | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | Sloog | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | Sorec TV | iptv-org | 线路待核 |

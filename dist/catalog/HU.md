@@ -62,7 +62,7 @@
 | 国外频道 · 匈牙利 | — | Hegyvidek TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Heti TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Hevizi TV | iptv-org | 线路待核 |
-| 国外频道 · 匈牙利 | — | Hir TV | iptv-org | 短时快检 |
+| 国外频道 · 匈牙利 | — | Hir TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Izaura TV | iptv-org | 线路待核 |

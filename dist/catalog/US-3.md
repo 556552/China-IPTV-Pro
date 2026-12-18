@@ -348,7 +348,7 @@
 | 国外频道 · 美国 | — | Family Movie Classics | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Family Strokes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Family Swap | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Family Ties | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Family Ties | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FamilyTime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Racing | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network | iptv-org | 线路待核 |
@@ -412,7 +412,7 @@
 | 国外频道 · 美国 | — | FanDuel TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Faribault Community Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Farmers Branch TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Farscape | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Farscape | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Farsi TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fashion Finds | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fast TV | iptv-org | 线路待核 |

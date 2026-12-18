@@ -114,7 +114,7 @@
 | 国外频道 · 伊朗 | — | Nahal TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nama TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Namaquran TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Namayesh TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Namayesh TV | iptv-org | 短时快检 |
 | 国外频道 · 伊朗 | — | Nasim | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Negah TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | NewFlix | iptv-org | 线路待核 |
@@ -142,7 +142,7 @@
 | 国外频道 · 伊朗 | — | SL 1 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | SL 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | SNN TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Sabalan TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Sabalan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sabz TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sahand TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sahar Afghanistan | iptv-org | 线路待核 |

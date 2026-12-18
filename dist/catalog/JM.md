@@ -25,7 +25,7 @@
 | 国外频道 · 牙买加 | — | JUICE TV | iptv-org | 线路待核 |
 | 国外频道 · 牙买加 | — | JamVision TV | iptv-org | 线路待核 |
 | 国外频道 · 牙买加 | — | Jamaica Online TV | iptv-org | 线路待核 |
-| 国外频道 · 牙买加 | — | Jamaica Travel Channel | iptv-org | 线路待核 |
+| 国外频道 · 牙买加 | — | Jamaica Travel Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 牙买加 | — | Love TV | iptv-org | 线路待核 |
 | 国外频道 · 牙买加 | — | Lucky Play TV | iptv-org | 线路待核 |
 | 国外频道 · 牙买加 | — | Mello TV | iptv-org | 线路待核 |

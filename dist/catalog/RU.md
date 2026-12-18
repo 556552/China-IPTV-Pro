@@ -194,7 +194,7 @@
 | 国外频道 · 俄罗斯 | — | DTR Zona 2 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Da Vinci | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Dagestan | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | DanceHits80 | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | DanceHits80 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Den Pobedy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | DetectiveJam | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Detski mir | iptv-org | 线路待核 |
@@ -369,7 +369,7 @@
 | 国外频道 · 俄罗斯 | — | Kinozal 8 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kinozal 9 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kluch | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Klukva TV | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Klukva TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Knopka TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Kolyma Plus | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Komedia | iptv-org | 线路待核 |

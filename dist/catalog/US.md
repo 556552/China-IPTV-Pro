@@ -83,7 +83,7 @@
 | 国外频道 · 美国 | — | ABN Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Banghali | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Bible Movies Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABN China | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | ABN China | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | ABN TV India | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Turkey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Urdu | iptv-org | 线路待核 |

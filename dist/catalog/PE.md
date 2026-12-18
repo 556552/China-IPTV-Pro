@@ -260,7 +260,7 @@
 | 国外频道 · 秘鲁 | — | Pucallpa Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | PymeTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | QT Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Qollasuyo TV | iptv-org | 短时快检 |
+| 国外频道 · 秘鲁 | — | Qollasuyo TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Qosqo Times | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Quassar TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Quatro TV | iptv-org | 线路待核 |

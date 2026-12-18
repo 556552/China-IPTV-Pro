@@ -139,7 +139,7 @@
 | 国外频道 · 英国 | — | Cartoon Network Western Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito CEE | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Cartoonito MENA | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Cartoonito MENA | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Cartoonito Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito Western Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Celeb TV UK | iptv-org | 线路待核 |
@@ -397,7 +397,7 @@
 | 国外频道 · 英国 | — | Nolly Africa | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Noor TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | North Africa TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Now 70s | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Now 70s | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | Now 80s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Now 90s00s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Ocean News Network | iptv-org | 线路待核 |

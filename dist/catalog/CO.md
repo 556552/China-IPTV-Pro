@@ -177,7 +177,7 @@
 | 国外频道 · 哥伦比亚 | — | Caracol Internacional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Mix | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Movil | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 60 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Carare TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Cayavision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Chamorro Television | iptv-org | 线路待核 |

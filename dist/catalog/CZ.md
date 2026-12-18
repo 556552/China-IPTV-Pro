@@ -77,7 +77,7 @@
 | 国外频道 · 捷克 | — | Music Box Classic | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Music Box Dance | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Music Box Hits | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Music Box Sexy | iptv-org | 60 秒解码 |
+| 国外频道 · 捷克 | — | Music Box Sexy | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Nick Jr. | iptv-org | 线路待核 |

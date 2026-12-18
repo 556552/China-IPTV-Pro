@@ -28,7 +28,7 @@
 | 国外频道 · 希腊 | — | Attica TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | BCI 24 News | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Banana TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Baraza TV | iptv-org | 短时快检 |
+| 国外频道 · 希腊 | — | Baraza TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Baraza TV Deep House | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Baraza TV Greek Music Hits | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Baraza TV Relaxing | iptv-org | 线路待核 |
@@ -58,7 +58,7 @@
 | 国外频道 · 希腊 | — | Cosmote Sport Highlights | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Cosmote TV Promo Channel | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Crete TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | DELTA TV | iptv-org | 60 秒解码 |
+| 国外频道 · 希腊 | — | DELTA TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Da Vinci | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Diavata TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Diktyo TV | iptv-org | 线路待核 |
@@ -129,7 +129,7 @@
 | 国外频道 · 希腊 | — | Makedonia TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Maroussiotika TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Mega Channel | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Mega News | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Mega News | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | Mesogeios TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Messatida TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | My Radio TV | iptv-org | 线路待核 |
@@ -204,7 +204,7 @@
 | 国外频道 · 希腊 | — | TCM Ellada | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TOP Music TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TRT | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | TV 100 | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | TV 100 | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | TV Creta | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV Filopoli | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV Kosmos | iptv-org | 线路待核 |

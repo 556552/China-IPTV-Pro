@@ -258,7 +258,7 @@
 | 国外频道 · 加拿大 | — | Ligue Nationale de Hockey 1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ligue Nationale de Hockey 2 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Living Springs TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Love Nature | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Love Nature | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Love Pets | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MAtv | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MHZ | iptv-org | 线路待核 |
@@ -297,7 +297,7 @@
 | 国外频道 · 加拿大 | — | Nandan TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 短时快检 |
 | 国外频道 · 加拿大 | — | Natyf TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Neepawa Access TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Newfoundland TV | iptv-org | 线路待核 |

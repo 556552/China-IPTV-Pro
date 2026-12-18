@@ -168,7 +168,7 @@
 | 国外频道 · 印度 | — | Balle Balle | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Bangla Bhakti | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bangla Hunt | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Bangla Jago | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Bangla Jago | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Bangla Talkies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bansal News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Best Deal TV | iptv-org | 线路待核 |

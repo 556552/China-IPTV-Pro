@@ -29,12 +29,12 @@
 | 国外频道 · 波多黎各 | — | PRI TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Paraiso TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Pura Palabra | iptv-org | 线路待核 |
-| 国外频道 · 波多黎各 | — | Radio Isla TV | iptv-org | 300 秒解码 |
+| 国外频道 · 波多黎各 | — | Radio Isla TV | iptv-org | 60 秒解码 |
 | 国外频道 · 波多黎各 | — | Radio Sol 98.3 FM | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Radio Yaucana TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Salvacion TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | TeleOnce | iptv-org | 线路待核 |
-| 国外频道 · 波多黎各 | — | Telenorte | iptv-org | 300 秒解码 |
+| 国外频道 · 波多黎各 | — | Telenorte | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | The Retro Channel | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Triunfo 96.9 FM | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | WAPA-TV 4.1 | iptv-org | 线路待核 |

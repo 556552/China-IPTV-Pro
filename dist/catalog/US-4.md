@@ -431,7 +431,7 @@
 | 国外频道 · 美国 | — | Jus One | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Jus Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Just for Laughs | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Just for Laughs Gags | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Just for Laughs Gags | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Juste pour Rire | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Justice Central.TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Juventud Renovada en el Espiritu Santo | iptv-org | 线路待核 |

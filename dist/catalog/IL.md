@@ -83,7 +83,7 @@
 | 国外频道 · 以色列 | — | Indian Drama 1 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Indian Drama 2 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Israel Pars TV | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Junior | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Junior | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | Kabbalah for the People Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Kan 11 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Kan Educational | iptv-org | 线路待核 |
@@ -103,7 +103,7 @@
 | 国外频道 · 以色列 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Now 14 | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | One 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 以色列 | — | One 2 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | One Doco | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | One Edge | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Or Hachaim | iptv-org | 线路待核 |

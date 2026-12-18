@@ -25,7 +25,7 @@
 | 国外频道 · 爱沙尼亚 | — | Duo 6 | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | ETV | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | ETV 2 | iptv-org | 线路待核 |
-| 国外频道 · 爱沙尼亚 | — | ETV+ | iptv-org | 线路待核 |
+| 国外频道 · 爱沙尼亚 | — | ETV+ | iptv-org | 短时快检 |
 | 国外频道 · 爱沙尼亚 | — | Eesti Kanal | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | Entusiast TV | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | FX | iptv-org | 线路待核 |

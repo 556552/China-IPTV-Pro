@@ -13,7 +13,7 @@
 | 国外频道 · 巴西 | — | AXN | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Adesso TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | AgroBrasil TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | AgroCanal | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | AgroCanal | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | AgroMais | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Aish TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | All Sports | iptv-org | 线路待核 |
@@ -87,12 +87,12 @@
 | 国外频道 · 巴西 | — | Canal Rural | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal START | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Saude | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal Sete | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Canal Sete | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | Canal TV Rio | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal UOL | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Viva | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal da Juventude Crista | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | Canal do Cliente | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Criador | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Inter | iptv-org | 线路待核 |
@@ -404,7 +404,7 @@
 | 国外频道 · 巴西 | — | SESC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SIC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SOS Espiritual | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SOU TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | SOU TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | SRTV PB | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | STZ TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Santa Cecilia TV | iptv-org | 线路待核 |

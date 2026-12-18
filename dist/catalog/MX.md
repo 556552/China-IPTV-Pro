@@ -186,7 +186,7 @@
 | 国外频道 · 墨西哥 | — | Global Media TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Gobierno de la Republica | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Golden | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Golden Edge | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Golden Edge | iptv-org | 300 秒解码 |
 | 国外频道 · 墨西哥 | — | Golden Multiplex | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Golden Plus | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Golden Premier | iptv-org | 线路待核 |

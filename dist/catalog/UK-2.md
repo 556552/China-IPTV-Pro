@@ -129,5 +129,5 @@
 | 国外频道 · 英国 | — | Zee One | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Zee TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Zing! | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | iHypnosis TV | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | iHypnosis TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | talkSPORT | iptv-org | 线路待核 |
