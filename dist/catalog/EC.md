@@ -98,7 +98,7 @@
 | 国外频道 · 厄瓜多尔 | — | Macara TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Magica Tv | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Majestad Television | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | MakroDigital Television | iptv-org | 300 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | MakroDigital Television | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Manavision | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Manglar TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Marca TV | iptv-org | 线路待核 |
@@ -190,7 +190,7 @@
 | 国外频道 · 厄瓜多尔 | — | TVS Canal 13 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TeleAndina Canal 23 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TeleMilagro | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Teleamazonas | iptv-org | 线路待核 |
+| 国外频道 · 厄瓜多尔 | — | Teleamazonas | iptv-org | 300 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | Telecom TV Canal 2 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Telecosta | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Teledigital | iptv-org | 线路待核 |

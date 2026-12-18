@@ -16,7 +16,7 @@
 | 国外频道 · 阿塞拜疆 | — | Az TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | Azad TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | Aznews TV | iptv-org | 线路待核 |
-| 国外频道 · 阿塞拜疆 | — | Baku.TV | iptv-org | 300 秒解码 |
+| 国外频道 · 阿塞拜疆 | — | Baku.TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | CBC | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | CBC Sport | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | Dunya TV | iptv-org | 线路待核 |

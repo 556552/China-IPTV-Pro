@@ -69,7 +69,7 @@
 | 国外频道 · 荷兰 | — | Fast&amp;FunBox | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Faststream | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Feel Good TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | FightBox | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | FightBox | iptv-org | 短时快检 |
 | 国外频道 · 荷兰 | — | Fightstream | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Film1 Action | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Film1 Drama | iptv-org | 线路待核 |
@@ -108,7 +108,7 @@
 | 国外频道 · 荷兰 | — | InWonder | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jenz TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Jin TV | iptv-org | 短时快检 |
+| 国外频道 · 荷兰 | — | Jin TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | KempenTV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Kontakt TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | L1 TV | iptv-org | 线路待核 |
@@ -266,7 +266,7 @@
 | 国外频道 · 荷兰 | — | SLOGO TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | SLOS TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | SOL2 | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | SRC TV | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | SRC TV | iptv-org | 60 秒解码 |
 | 国外频道 · 荷兰 | — | STAR Channel | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Salto 1 | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Salto 2 | iptv-org | 线路待核 |

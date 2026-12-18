@@ -133,7 +133,7 @@
 | 国外频道 · 德国 | — | Telebom | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Telebom &amp; Teledom | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Teledom | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Terra Mater WILD | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Terra Mater WILD | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Tesas TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | The L Word – Wenn Frauen lieben | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | The Yellow Couch with Jeremy Lynch | iptv-org | 线路待核 |

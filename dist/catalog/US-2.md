@@ -50,15 +50,15 @@
 | 国外频道 · 美国 | — | Bloomberg Quicktake | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bloomberg TV | iptv-org | 300 秒解码、60 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Bloomington TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Blue Bloods | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Blue Bloods | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blue Hawk Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blue Mountain Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blue's Clues | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BlueHighways TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bluegrass Music 4U | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Blues Television Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bob Esponja Calca Quadrada | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Bob Esponja Pantalones Cuadrados | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Bob Esponja Calca Quadrada | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Bob Esponja Pantalones Cuadrados | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bob l'eponge | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bob l'eponge+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BogBlag TV | iptv-org | 线路待核 |

@@ -414,12 +414,12 @@
 | 国外频道 · 美国 | — | Farmers Branch TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Farscape | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Farsi TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fashion Finds | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Fast TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Fashion Finds | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fast TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fauquier County Public Schools | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fawesome | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FayTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fear Factor | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Fear Factor | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Feel Good Drama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fernandina Beach Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fidele TV | iptv-org | 线路待核 |

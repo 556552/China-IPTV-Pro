@@ -37,7 +37,7 @@
 | 国外频道 · 摩尔多瓦 | — | NTS TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | New TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Next TV | iptv-org | 线路待核 |
-| 国外频道 · 摩尔多瓦 | — | Noroc TV | iptv-org | 300 秒解码 |
+| 国外频道 · 摩尔多瓦 | — | Noroc TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | ONE TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Orizont TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | PRO TV Chisinau | iptv-org | 线路待核 |

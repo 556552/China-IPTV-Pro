@@ -161,8 +161,8 @@
 | 国外频道 · 印度 | — | Kairali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kairali We | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Kalaignar TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kalaignar TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalika TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalinga Bharat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalinga TV | iptv-org | 短时快检 |
@@ -338,16 +338,16 @@
 | 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NE Bharat24 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NE News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | NE Bharat24 | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | NE News | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | NH BollyFlix | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyGold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyRaga | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH Tamil Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NK TV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NK TV Bangla | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NKR TV Kannada | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | NKR TV Kannada | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | NM Media Channel HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NSC9 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NT 1 | iptv-org | 线路待核 |
@@ -395,8 +395,8 @@
 | 国外频道 · 印度 | — | News 11 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 1st | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | News 21 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News 24 | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 印度 | — | News 24 MP &amp; Chhattisgarh | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | News 24 | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | News 24 MP &amp; Chhattisgarh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24 Tass | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 360 | iptv-org | 线路待核 |

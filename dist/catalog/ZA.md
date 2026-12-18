@@ -55,7 +55,7 @@
 | 国外频道 · 南非 | — | Glow TV | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | HGTV South Africa | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Hilaal TV | iptv-org | 线路待核 |
-| 国外频道 · 南非 | — | Homebase TV | iptv-org | 短时快检 |
+| 国外频道 · 南非 | — | Homebase TV | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Hope Channel Africa | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | INX Prime | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | ITV Networks | iptv-org | 线路待核 |

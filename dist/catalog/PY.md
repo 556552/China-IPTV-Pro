@@ -130,7 +130,7 @@
 | 国外频道 · 巴拉圭 | — | Red Activa Paraguay TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Red Digital | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Red Informativa TV | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | Red Interior TV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴拉圭 | — | Red Interior TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Regional TV Yaguaron | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Republica TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | SNT | iptv-org | 线路待核 |

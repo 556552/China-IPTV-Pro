@@ -156,7 +156,6 @@
 | 国外频道 · 波兰 | — | Novelas+ | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Nowa TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Nuta Gold | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Nuta TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | PanerexTV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Paramount Network | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | PinoTV | iptv-org | 线路待核 |
@@ -200,7 +199,7 @@
 | 国外频道 · 波兰 | — | Poradnik Zdrowie TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Porucznik Kabura TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Power TV | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Puls 2 | iptv-org | 短时快检 |
+| 国外频道 · 波兰 | — | Puls 2 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | RACER International | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | RADIO CLUB DJ TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | RTVP | iptv-org | 线路待核 |

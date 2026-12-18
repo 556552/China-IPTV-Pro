@@ -1,54 +1,58 @@
 #EXTM3U
-#EXTINF:-1 group-title="中国国际 · 央级",CCTV-4 America
-https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN Documentary
 https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8
-#EXTINF:-1 group-title="中国国际 · 央级",CGTN French
-https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8
-#EXTINF:-1 group-title="中国国际 · 央级",CGTN French
-https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",CCTV-4 America
+https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN Russian
 https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",CGTN French
+https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",中国国际电视台
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
-#EXTINF:-1 group-title="中国国际 · 央级",CGTN 纪录频道
-https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN
 https://english-livebkali.cgtn.com/live/encgtn.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN Documentary
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",CGTN 纪录频道
+https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN English
 https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
-#EXTINF:-1 group-title="中国国际 · 央级",CCTV-4 中文国际
-https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-#EXTINF:-1 group-title="中国国际 · 央级",中国国际电视台
-https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1 group-title="中国国际 · 央级",CCTV-4 中文国际欧洲
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="中国国际 · 央级",CGTN Documentary
-https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN Arabic
 https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",CGTN Documentary
+https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",CCTV-4 中文国际欧洲
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",CCTV-4 中文国际
+https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN Spanish
 https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
-#EXTINF:-1 group-title="中国国际 · 央级",CGTN Spanish
-https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN西语
 https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",CGTN法语
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",CGTN阿语
+https://0472.org/hls/cgtna.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",中国国际电视台
+https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",中国国际电视台
+https://cdn-6.nxplay.com.br/CGTN/index.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",中国国际电视台
+https://0472.org/hls/cgtn.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN Spanish
 https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CCTV-4 中文国际美洲
 https://cdnbarinas.tvzamora.com/cctv/index.m3u8
-#EXTINF:-1 group-title="中国国际 · 央级",CGTN纪录
-https://0472.org/hls/cgtnd.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",CGTN Russian
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#EXTINF:-1 group-title="中国国际 · 央级",CGTN 纪录频道
-https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",CGTN Spanish
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 #EXTINF:-1 group-title="中国国际 · 央级",中国国际电视台
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+#EXTINF:-1 group-title="中国国际 · 央级",CGTN 纪录频道
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 group-title="县级 · 吉林 · 通化市 · 集安市",集安综合
 https://stream2.jlntv.cn/ja/sd/live.m3u8
 #EXTINF:-1 group-title="县级 · 吉林 · 长春市 · 农安县",农安新闻综合
@@ -57,224 +61,202 @@ https://stream2.jlntv.cn/naxw/sd/live.m3u8
 https://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 #EXTINF:-1 group-title="县级 · 四川 · 广元市 · 青川县",青川综合
 https://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
+#EXTINF:-1 group-title="县级 · 四川 · 雅安市 · 名山区",名山综合
+https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
+#EXTINF:-1 group-title="县级 · 四川 · 雅安市 · 荥经县",荥经综合
+https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+#EXTINF:-1 group-title="县级 · 安徽 · 宣城市 · 广德市",广德生活
+https://live.gdtv.ah.cn/live/newsTV.m3u8
 #EXTINF:-1 group-title="县级 · 安徽 · 黄山市 · 祁门县",祁门综合
 https://zbbf2.ahbztv.com/live/416.m3u8?zanhd
-#EXTINF:-1 group-title="县级 · 山东 · 临沂市 · 罗庄区",罗庄影视
-https://iptv-search.com/live/fav/m7Ec15Afw0fF34u6jmT4YytC5QcwJvpO/05249759
-#EXTINF:-1 group-title="县级 · 山东 · 淄博市 · 桓台县",桓台影视
-https://iptv-search.com/live/fav/m7Ec15Afw0fF34u6jmT4YytC5QcwJvpO/018f3b4c
+#EXTINF:-1 group-title="县级 · 山东 · 德州市 · 武城县",武城综艺影视
+https://iptv-search.com/live/fav/m7Ec15Afw0fF34u6jmT4YytC5QcwJvpO/1290f437
+#EXTINF:-1 group-title="县级 · 山东 · 济南市 · 商河县",商河影视
+https://iptv-search.com/live/fav/m7Ec15Afw0fF34u6jmT4YytC5QcwJvpO/17df8c6f
+#EXTINF:-1 group-title="县级 · 江苏 · 苏州市 · 吴江区",苏州吴江新闻综合
+https://ctlive2.wjdaily.com/wjtv/ch1.m3u8
 #EXTINF:-1 group-title="县级 · 河北 · 承德市 · 兴隆县",兴隆综合
 https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="县级 · 河北 · 秦皇岛市 · 昌黎县",昌黎综合
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="县级 · 河北 · 邢台市 · 清河县",清河经济综艺
-https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
-#EXTINF:-1 group-title="县级 · 浙江 · 丽水市 · 青田县",青田电视台
-https://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
-#EXTINF:-1 group-title="县级 · 浙江 · 宁波市 · 象山县",象山综合
-https://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
-#EXTINF:-1 group-title="县级 · 浙江 · 宁波市 · 象山县",象山综合
-https://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
 #EXTINF:-1 group-title="县级 · 浙江 · 绍兴市 · 柯桥区",柯桥新闻
 https://play-a2.quklive.com/live/1640945211435051.m3u8
-#EXTINF:-1 group-title="县级 · 海南 · 省直辖 · 东方市",东方卫视4K
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+#EXTINF:-1 group-title="县级 · 福建 · 漳州市 · 云霄县",云霄综合
+https://live.zzyxxw.com:2443/live/xwzh.m3u8
 #EXTINF:-1 group-title="国外频道 · 以色列",Channel 16
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 伊拉克",Al Iraqia Kurdish
-https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
+#EXTINF:-1 group-title="国外频道 · 以色列",One 2
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 伊朗",Sabalan TV
+https://ncdn.telewebion.ir/sabalan/live/playlist.m3u8
 #EXTINF:-1 group-title="国外频道 · 伊朗",Alborz TV
 https://ncdn.telewebion.ir/alborz/live/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 伊朗",Khavaran TV
+https://ncdn.telewebion.ir/khavaran/live/playlist.m3u8
 #EXTINF:-1 group-title="国外频道 · 俄罗斯",Klukva TV
 https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 利比亚",Al Masar TV
-https://starmenajo.com/hls/almasar/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 加拿大",CityNews Vancouver
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
 #EXTINF:-1 group-title="国外频道 · 加拿大",Doyel TV
 https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
-#EXTINF:-1 group-title="国外频道 · 卡塔尔",Al Jazeera
-https://live-hls-web-aja-fa.thehlive.com/AJA/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 卢森堡",eldo.TV
-https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8
 #EXTINF:-1 group-title="国外频道 · 印度",ETV Josh
 https://cc-uyh1ow5zouoio.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uyh1ow5zouoio/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 印度",ETV Music · HD
-https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 group-title="国外频道 · 印度",Bangla Jago
 https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
 #EXTINF:-1 group-title="国外频道 · 印度",News 24
 https://mumt01.tangotv.in/O5aw8Zn3NEWS24/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 印度",News 24 MP & Chhattisgarh
-https://mumt04.tangotv.in/m18aqlK4NEWS24MPCG/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 印度",DD Sahyadri
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/66dcc3ebe182447ba42837e746cf0c7c/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 印度",DD Rajasthan
-https://d2lk5u59tns74c.cloudfront.net/out/v1/5b6bbbf682b741ecbe279f75a4a9a3e6/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 印度",DD Saptagiri
 https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 印度",ETV Life
-https://d15mjojxgag4el.cloudfront.net/b149e4ea70324b9d9c1fbc11e09e6459/index.m3u8
+#EXTINF:-1 group-title="国外频道 · 印度",DD Rajasthan
+https://d2lk5u59tns74c.cloudfront.net/out/v1/5b6bbbf682b741ecbe279f75a4a9a3e6/index.m3u8
+#EXTINF:-1 group-title="国外频道 · 印度",NKR TV Kannada
+https://mumt05.tangotv.in/87NeALx2NKRTV/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 印度",News 1st
 https://samitaorigin.tangotv.in/NEWS1STKANNADA/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 印度",News 24
-https://streams.tangotv.in/NEWS24/ORIGIN/index.m3u8
+#EXTINF:-1 group-title="国外频道 · 印度",Raj Musix Malayalam
+https://mumt04.tangotv.in/m18aqlK4RAJMUSIXMALAYALAM/index.m3u8
+#EXTINF:-1 group-title="国外频道 · 印度",Raj News Malayalam
+https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8
+#EXTINF:-1 group-title="国外频道 · 印度",NE News
+https://mumt05.tangotv.in/87NeALx2NENEWS/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 印度尼西亚",Jambi TV
 https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
+#EXTINF:-1 group-title="国外频道 · 危地马拉",MAS TV
+https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8
 #EXTINF:-1 group-title="国外频道 · 危地马拉",Peniel K&Y
 https://s.emisoras.tv:8081/penielkids/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 哥伦比亚",Canal Oracion Con Son
 https://canal.mediaserver.com.co/live/oracionconson.m3u8
-#EXTINF:-1 group-title="国外频道 · 土耳其",Almahriah TV
-https://starmenajo.com/hls/almahriah/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 土耳其",TV 4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
-#EXTINF:-1 group-title="国外频道 · 塞尔维亚",Novosadska TV
-https://live.novosadska.tv/hls/mystream.m3u8
-#EXTINF:-1 group-title="国外频道 · 多米尼加共和国",Canal DTV
-https://s.emisoras.tv:8081/dtv/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 奥地利",TV 1 Oberosterreich
-https://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269_adaptive.m3u8
-#EXTINF:-1 group-title="国外频道 · 尼日利亚",Superscreen TV
-https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 巴拉圭",Red Interior TV
-https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8
 #EXTINF:-1 group-title="国外频道 · 巴西",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
-#EXTINF:-1 group-title="国外频道 · 希腊",Baraza TV
-https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="国外频道 · 库拉索",Hype Radio TV
-https://stream.hyperadio.nl/tv/master.m3u8
 #EXTINF:-1 group-title="国外频道 · 德国",Cine Western by Pluto TV
 https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
-#EXTINF:-1 group-title="国外频道 · 德国",Pluto TV Toto
-https://jmp2.uk/plu-65253f9881f942000833ccd5.m3u8
-#EXTINF:-1 group-title="国外频道 · 德国",Cine Sci-Fi by Pluto TV
-https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8
-#EXTINF:-1 group-title="国外频道 · 德国",More TV Crime
-https://jmp2.uk/plu-639b558c73423d00071ce624.m3u8
-#EXTINF:-1 group-title="国外频道 · 德国",Pluto TV Tough Jobs
-https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
 #EXTINF:-1 group-title="国外频道 · 德国",Pluto TV Viaggi
 https://jmp2.uk/plu-63c923944207be0007fd0887.m3u8
+#EXTINF:-1 group-title="国外频道 · 德国",Cine Sci-Fi by Pluto TV
+https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8
+#EXTINF:-1 group-title="国外频道 · 德国",Pluto TV Tough Jobs
+https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
+#EXTINF:-1 group-title="国外频道 · 德国",Terra Mater WILD
+https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 意大利",Company TV
+https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
+#EXTINF:-1 group-title="国外频道 · 意大利",RTV38
+https://streamcdne1-845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net/rtv38/rtv38_live_main/mainabr/rtv38_live_main/main_576/chunks_dvr.m3u8
 #EXTINF:-1 group-title="国外频道 · 意大利",TeleSanDomenico
 https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 捷克",JC1
-https://stream.jc1.cz/hls/jc1.m3u8
-#EXTINF:-1 group-title="国外频道 · 摩尔多瓦",Noroc TV
-https://media.noroc.tv/noroc/bitrate_1080p.m3u8
-#EXTINF:-1 group-title="国外频道 · 智利",Frecuencia 7 TV
-https://v2.tustreaming.cl/frecuencia7/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 沙特阿拉伯",Al Ekhbariya
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 法国",Persiana Plus
 https://euhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 group-title="国外频道 · 法国",Comedy Central · HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="国外频道 · 法国",Cine Nanar
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 法国",TV7 Colmar
+https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
 #EXTINF:-1 group-title="国外频道 · 波兰",FILMBOX+ Festival · HD
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
+#EXTINF:-1 group-title="国外频道 · 波多黎各",Telenorte
+https://627bb251f23c7.streamlock.net:444/TopRadioTV/TopRadioTV/playlist.m3u8
 #EXTINF:-1 group-title="国外频道 · 波多黎各",Radio Isla TV
 https://panel2.videocontentstreaming.com/live/4fd37e086394ac7e11a87acbc55e8f91.m3u8
-#EXTINF:-1 group-title="国外频道 · 洪都拉斯",Dios Te Ve
-https://s.emisoras.tv:8081/diostevetv/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 澳大利亚",ABC Entertains
 https://c.mjh.nz/abc-me.m3u8
-#EXTINF:-1 group-title="国外频道 · 玻利维亚",Cinerama Television
-https://tv.cineramatvbo.com/hls/stream.m3u8
-#EXTINF:-1 group-title="国外频道 · 瑞典",Best of Paradise Hotel: Skolveckan
-https://jmp2.uk/plu-65e97cd118036500082ed0ce.m3u8
+#EXTINF:-1 group-title="国外频道 · 澳大利亚",ABC TV · TAS
+https://c.mjh.nz/abc-tas.m3u8
+#EXTINF:-1 group-title="国外频道 · 瑞典",Pluto TV Ungdomsserier · DK
+https://jmp2.uk/plu-67f3fb1cdea1c5e0d588ac1b.m3u8
 #EXTINF:-1 group-title="国外频道 · 瑞典",Pluto TV Handboll Highlights
 https://jmp2.uk/plu-68dfa3e2cc3c6cd904052c41.m3u8
+#EXTINF:-1 group-title="国外频道 · 瑞典",Pluto TV Tegnefilm · NO
+https://jmp2.uk/plu-61c1e914bf8c520007a93ff1.m3u8
+#EXTINF:-1 group-title="国外频道 · 瑞典",Best of Paradise Hotel: Skolveckan
+https://jmp2.uk/plu-65e97cd118036500082ed0ce.m3u8
+#EXTINF:-1 group-title="国外频道 · 瑞士",wedotv Amor
+https://a-cdn.klowdtv.com/live3/amor_720p/playlist.m3u8
 #EXTINF:-1 group-title="国外频道 · 秘鲁",Bicolor+ Premium 2
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 秘鲁",CVN TV
-https://7.innovatestream.pe:19360/cvntumbes/cvntumbes.m3u8
-#EXTINF:-1 group-title="国外频道 · 秘鲁",Trivu
-https://live-evg11.tv360.bitel.com.pe/bitel/trivutv/playlist.m3u8
 #EXTINF:-1 group-title="国外频道 · 罗马尼亚",B1 · HD
 https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 罗马尼亚",TVR Cultural
 https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",ABN China
-https://mediaserver.abnvideos.com/streams/abnchina.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV · Politics Live Event
-https://bloomberg.com/media-manifest/streams/politics.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV
-https://bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV · +
-https://jmp2.uk/plu-61de8d4b8acf6c0007f1c2f3.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV · Plus-Poland
-https://86ebec83.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ1RWUGx1c19ITFM/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",RTH-TV1
-https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4203440/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",RTH-TV2 Gospel
-https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4202592/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",QVC
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",QVC3
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",RVTV
-https://rvtv-orka.b-cdn.net/RVTV-ORKA/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",QVC
-https://jmp2.uk/plu-5bdcdf1e851dd5632e2c11d1.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",RVTV
-https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 美国",NTD TV Asia-Pacific
 https://live.ntdtv.com/aplive200/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",Bob Esponja Pantalones Cuadrados
-https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV · +
-https://jmp2.uk/plu-61de8fa251cca800076dde41.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV
+https://bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV · Plus-Poland
+https://86ebec83.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ1RWUGx1c19ITFM/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV · Politics Live Event
+https://bloomberg.com/media-manifest/streams/politics.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",RTH-TV2 Gospel
+https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4202592/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",RTH-TV1
+https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4203440/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",QVC3
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
 #EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV · +
 https://jmp2.uk/plu-61de991729cd4a00079f812b.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",Bob Esponja Calca Quadrada
-https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV · +
+https://jmp2.uk/plu-61de8fa251cca800076dde41.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",RVTV
+https://rvtv-orka.b-cdn.net/RVTV-ORKA/index.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",UN Web TV
+https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",Unbeaten
+https://unbeaten-tcl.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",Unbeaten
+https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",USA TODAY
+https://amg00457-amg00457c1-stirr-us-8143.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",True Crime Now
+https://jmp2.uk/plu-69dd5d9dceddf13a1a7e39c2.m3u8
 #EXTINF:-1 group-title="国外频道 · 美国",QVC2
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",QVC
-https://653db23c.wurl.com/v1/qvc_samsung/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 group-title="国外频道 · 美国",Blue Bloods
-https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8
 #EXTINF:-1 group-title="国外频道 · 美国",RTVi US
 https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",ABN China
+https://mediaserver.abnvideos.com/streams/abnchina.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",QVC
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",RVTV
+https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",Uncion TV
+https://edge.enhdtv.com/unciontv/index.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",USA TODAY
+https://a-cdn.klowdtv.com/live3/usatoday_720p/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",QVC
+https://653db23c.wurl.com/v1/qvc_samsung/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",Turma da Monica
+https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",True History
+https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="国外频道 · 美国",Bloomberg TV
 https://tvsen6.aynaott.com/bloombergtv/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 芬兰",MTV Ava · SD
-https://live-fi.tvkaista.net/ava/live.m3u8
+#EXTINF:-1 group-title="国外频道 · 美国",USA Network Latin America
+https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 英国",Channel 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="国外频道 · 英国",iHypnosis TV
 https://tv.ihypnosis.org.uk/live/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 荷兰",FightBox · HD
-https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTINF:-1 group-title="国外频道 · 西班牙",Atlantico Television
 https://live.atlanticotelevision.com/hls/hi/index.m3u8
-#EXTINF:-1 group-title="国外频道 · 阿塞拜疆",Baku.TV
-https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
-#EXTINF:-1 group-title="国外频道 · 阿尔巴尼亚",Tropoja Televizion
-https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 西班牙",Negocios TV
+https://streaming013.gestec-video.com/hls/negociostv.m3u8
+#EXTINF:-1 group-title="国外频道 · 越南",VTV7 · HD
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
 #EXTINF:-1 group-title="国外频道 · 阿鲁巴",X 102.7 FM
 https://live2.tensila.com/onair-v-1.xfm1027/hls/master.m3u8
-#EXTINF:-1 group-title="国外频道 · 黎巴嫩",Al Mayadeen TV
-https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
+#EXTINF:-1 group-title="国外频道 · 阿鲁巴",Heart Radio Aruba
+https://live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8
 #EXTINF:-1 group-title="市级 · 吉林 · 吉林市",吉林市新闻综合
 https://stream2.jlntv.cn/jilin1/sd/live.m3u8
 #EXTINF:-1 group-title="市级 · 吉林 · 四平市",四平新闻综合
 https://stream2.jlntv.cn/sptv/sd/live.m3u8
-#EXTINF:-1 group-title="市级 · 吉林 · 松原市",松原新闻综合
-https://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 group-title="市级 · 吉林 · 白城市",Baicheng TV
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
-#EXTINF:-1 group-title="市级 · 吉林 · 白山市",白山新闻综合
-https://stream2.jlntv.cn/baishan1/sd/live.m3u8
-#EXTINF:-1 group-title="市级 · 吉林 · 辽源市",辽源新闻综合
-https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
-#EXTINF:-1 group-title="市级 · 吉林 · 长春市",长春综合
-https://stream2.jlntv.cn/jlcc/sd/live.m3u8
-#EXTINF:-1 group-title="市级 · 四川 · 内江市",内江综合
-https://njzb.scnj.tv/hls_njtv_direct/1.m3u8
+#EXTINF:-1 group-title="市级 · 四川 · 甘孜藏族自治州",甘孜州综合
+https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
 #EXTINF:-1 group-title="市级 · 安徽 · 亳州市",亳州农村
 https://zbbf2.ahbztv.com/live/418.m3u8
 #EXTINF:-1 group-title="市级 · 安徽 · 淮北市",淮北新闻综合
@@ -283,16 +265,20 @@ https://vms-x.hbnews.net/video/xwzh/index.m3u8
 https://v.whnews.cn/hls1/y1Y8U3KWei.m3u8
 #EXTINF:-1 group-title="市级 · 山东 · 威海市",威海综合
 https://v.whnews.cn/hls2/0k9ludd7N4.m3u8
+#EXTINF:-1 group-title="市级 · 广东 · 肇庆市",肇庆综合频道
+https://zqvlivestream.xjrb.com/zqLiveSlow/209.m3u8
+#EXTINF:-1 group-title="市级 · 江苏 · 南京市",南京新闻综合
+https://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
+#EXTINF:-1 group-title="市级 · 江苏 · 南京市",南京十八生活频道
+https://nklive.nbs.cn/hls/1173a815-bfdb-4c3c-9f73-89ec37ae7716/index.m3u8
 #EXTINF:-1 group-title="市级 · 江苏 · 南京市",南京教科
 https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
 #EXTINF:-1 group-title="市级 · 江苏 · 南京市",南京文旅纪录
 https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
-#EXTINF:-1 group-title="市级 · 江苏 · 南京市",南京十八生活频道
-https://nklive.nbs.cn/hls/1173a815-bfdb-4c3c-9f73-89ec37ae7716/index.m3u8
-#EXTINF:-1 group-title="市级 · 江苏 · 苏州市",苏州4k
-https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 #EXTINF:-1 group-title="市级 · 江苏 · 苏州市",苏州社会经济
 https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+#EXTINF:-1 group-title="市级 · 河北 · 邢台市",邢台生活
+https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="市级 · 河北 · 邢台市",邢台综合
 https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="市级 · 河北 · 邯郸市",邯郸新闻
@@ -301,51 +287,53 @@ https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 #EXTINF:-1 group-title="市级 · 河北 · 邯郸市",邯郸公共频道
 https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="市级 · 河南 · 郑州市",郑州教育电视台
+https://livezzutv.chinamcache.com/live/zb02.m3u8
 #EXTINF:-1 group-title="市级 · 浙江 · 杭州市",杭州综合
 https://ali-xwl.cztv.com/live/hangzhouds.m3u8
+#EXTINF:-1 group-title="市级 · 湖北 · 荆门市",荆门新闻综合
+https://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 group-title="市级 · 甘肃 · 白银市",白银综合
 https://play.kankanlive.com/live/1720408089419110.m3u8
 #EXTINF:-1 group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨影视
 https://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
-#EXTINF:-1 group-title="市级 · 黑龙江 · 哈尔滨市",Harbin Comprehensive News Channel
-https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 group-title="市级 · 黑龙江 · 哈尔滨市",Harbin Movie Channel
 https://stream.hrbtv.net/yspd/playlist.m3u8
+#EXTINF:-1 group-title="市级 · 黑龙江 · 哈尔滨市",Harbin Comprehensive News Channel
+https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+#EXTINF:-1 group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨新闻综合
+https://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
 #EXTINF:-1 group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨新闻综合
 https://stream.hrbtv.net/xwzh/playlist.m3u8
 #EXTINF:-1 group-title="市级 · 黑龙江 · 哈尔滨市",哈尔滨生活
 https://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
 #EXTINF:-1 group-title="归属待核",通化新闻
 https://stream2.jlntv.cn/tonghua1/sd/live.m3u8
-#EXTINF:-1 group-title="归属待核",人间卫视
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 #EXTINF:-1 group-title="归属待核",TV BRICS Chinese
 https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
-#EXTINF:-1 group-title="归属待核",Yichang Sanxia General Channel
-https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
-#EXTINF:-1 group-title="归属待核",Lanzhou Culture & Tourism Channel
-https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+#EXTINF:-1 group-title="归属待核",人间卫视
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 #EXTINF:-1 group-title="归属待核",VoA TV China
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
-#EXTINF:-1 group-title="归属待核",延边卫视
-https://srs.iyb983.cn/video/CYS/index.m3u8
+#EXTINF:-1 group-title="归属待核",Lanzhou Culture & Tourism Channel
+https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 #EXTINF:-1 group-title="归属待核",延边卫视
 https://srs.iyb983.cn:443/video/CYS/index.m3u8
 #EXTINF:-1 group-title="归属待核",延边卫视
 https://iptv-search.com/live/fav/m7Ec15Afw0fF34u6jmT4YytC5QcwJvpO/89a392e8
+#EXTINF:-1 group-title="归属待核",韩国EBS少儿
+https://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
 #EXTINF:-1 group-title="港澳台 · 台湾",Beautiful Life TV
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 #EXTINF:-1 group-title="港澳台 · 台湾",Supreme Master TV
 https://lbs-us1.suprememastertv.com/720p.m3u8
-#EXTINF:-1 group-title="港澳台 · 台湾",CGNTV Chinese
-https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 group-title="港澳台 · 香港",Pet Club TV
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="省级 · 江苏",Jiangsu Public & News Channel
-https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8
 #EXTINF:-1 group-title="省级 · 河北",河北农民
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
 #EXTINF:-1 group-title="省级 · 浙江",浙江卫视
 https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 group-title="省级 · 湖南",湖南卫视
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+#EXTINF:-1 group-title="省级 · 湖南",Hunan Economy Channel
+https://p8.vzan.com/slowlive/415983998730568937/live.m3u8

@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-17T23:38:00.608971+00:00",
+  "checked_at_utc": "2026-12-18T06:49:31.880953+00:00",
   "check_runs": [
-    "50168616976"
+    "50231581568"
   ],
   "summary": {
-    "lines": 166,
-    "channels": 128,
-    "featured_channels": 27,
+    "lines": 153,
+    "channels": 122,
+    "featured_channels": 30,
     "featured_cn_manifest_checked": 0,
     "regions": {
       "河北": {
@@ -25,14 +25,14 @@
         "related": 0
       },
       "辽宁": {
-        "provincial": 1,
+        "provincial": 0,
         "capital": 0,
         "related": 0
       },
       "吉林": {
         "provincial": 0,
         "capital": 0,
-        "related": 1
+        "related": 2
       },
       "黑龙江": {
         "provincial": 0,
@@ -41,16 +41,16 @@
       },
       "江苏": {
         "provincial": 0,
-        "capital": 0,
-        "related": 3
+        "capital": 1,
+        "related": 2
       },
       "浙江": {
         "provincial": 1,
-        "capital": 1,
+        "capital": 0,
         "related": 0
       },
       "安徽": {
-        "provincial": 1,
+        "provincial": 0,
         "capital": 0,
         "related": 0
       },
@@ -65,17 +65,17 @@
         "related": 0
       },
       "山东": {
-        "provincial": 0,
+        "provincial": 1,
         "capital": 0,
         "related": 0
       },
       "河南": {
-        "provincial": 1,
+        "provincial": 0,
         "capital": 0,
         "related": 0
       },
       "湖北": {
-        "provincial": 1,
+        "provincial": 0,
         "capital": 0,
         "related": 0
       },
@@ -95,7 +95,7 @@
         "related": 1
       },
       "海南": {
-        "provincial": 0,
+        "provincial": 1,
         "capital": 0,
         "related": 0
       },
@@ -105,22 +105,22 @@
         "related": 0
       },
       "贵州": {
-        "provincial": 0,
+        "provincial": 1,
         "capital": 0,
         "related": 0
       },
       "云南": {
-        "provincial": 0,
+        "provincial": 1,
         "capital": 0,
         "related": 0
       },
       "西藏": {
-        "provincial": 0,
+        "provincial": 1,
         "capital": 0,
         "related": 0
       },
       "陕西": {
-        "provincial": 0,
+        "provincial": 1,
         "capital": 0,
         "related": 0
       },
@@ -135,22 +135,22 @@
         "related": 0
       },
       "宁夏": {
-        "provincial": 0,
-        "capital": 0,
-        "related": 0
-      },
-      "新疆": {
-        "provincial": 0,
-        "capital": 0,
-        "related": 0
-      },
-      "北京": {
         "provincial": 1,
         "capital": 0,
         "related": 0
       },
-      "天津": {
+      "新疆": {
+        "provincial": 1,
+        "capital": 0,
+        "related": 0
+      },
+      "北京": {
         "provincial": 0,
+        "capital": 0,
+        "related": 0
+      },
+      "天津": {
+        "provincial": 1,
         "capital": 0,
         "related": 0
       },
@@ -165,18 +165,18 @@
         "related": 0
       }
     },
-    "regional_channels": 21,
-    "regional_lines": 28,
-    "verified_regions": 16,
+    "regional_channels": 25,
+    "regional_lines": 31,
+    "verified_regions": 20,
     "capitals_with_city_channels": 2,
-    "regions_with_provincial_channels": 12,
+    "regions_with_provincial_channels": 16,
     "missing_capitals": [
       "石家庄",
       "太原",
       "呼和浩特",
       "沈阳",
       "长春",
-      "南京",
+      "杭州",
       "合肥",
       "福州",
       "南昌",
@@ -204,42 +204,42 @@
     "missing_provincial": [
       "河北",
       "内蒙古",
+      "辽宁",
       "吉林",
       "黑龙江",
       "江苏",
+      "安徽",
       "福建",
-      "山东",
-      "海南",
+      "河南",
+      "湖北",
       "四川",
-      "贵州",
-      "云南",
-      "西藏",
-      "陕西",
       "甘肃",
-      "宁夏",
-      "新疆",
-      "天津",
+      "北京",
       "上海",
       "重庆"
     ]
   },
   "regional_group_names": [
     "山西 · 太原",
-    "辽宁 · 沈阳",
     "吉林 · 长春",
     "黑龙江 · 哈尔滨",
     "江苏 · 南京",
     "浙江 · 杭州",
-    "安徽 · 合肥",
     "福建 · 福州",
     "江西 · 南昌",
-    "河南 · 郑州",
-    "湖北 · 武汉",
+    "山东 · 济南",
     "湖南 · 长沙",
     "广东 · 广州",
     "广西 · 南宁",
+    "海南 · 海口",
+    "贵州 · 贵阳",
+    "云南 · 昆明",
+    "西藏 · 拉萨",
+    "陕西 · 西安",
     "青海 · 西宁",
-    "北京"
+    "宁夏 · 银川",
+    "新疆 · 乌鲁木齐",
+    "天津"
   ],
   "lines": [
     {
@@ -248,26 +248,26 @@
       "url": "http://107.150.60.122/live/sxwshd.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
-      "province": "辽宁",
-      "name": "辽宁卫视",
-      "url": "http://198.204.228.26/live/lnwshd.m3u8",
+      "province": "山西",
+      "name": "山西卫视",
+      "url": "http://204.12.221.218:8181/3m1080p/sxws.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
-      "province": "辽宁",
-      "name": "辽宁卫视",
-      "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
+      "province": "吉林",
+      "name": "吉林市新闻综合",
+      "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8",
       "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "max_progress_gap_seconds": 3.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "吉林",
@@ -275,44 +275,35 @@
       "url": "https://stream2.jlntv.cn/sptv/sd/live.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "黑龙江",
       "name": "哈尔滨影视",
       "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
       "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 2.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "黑龙江",
       "name": "哈尔滨新闻综合",
       "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8",
       "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "max_progress_gap_seconds": 2.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "江苏",
-      "name": "苏州4k",
-      "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
+      "name": "苏州吴江新闻综合",
+      "url": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
       "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
-    },
-    {
-      "province": "浙江",
-      "name": "杭州综合",
-      "url": "https://ali-xwl.cztv.com/live/hangzhouds.m3u8",
-      "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 2.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "max_progress_gap_seconds": 4.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "浙江",
@@ -320,35 +311,8 @@
       "url": "http://107.150.60.122/live/zjwshd.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
-    },
-    {
-      "province": "浙江",
-      "name": "浙江卫视",
-      "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-      "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 2.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
-    },
-    {
-      "province": "安徽",
-      "name": "安徽卫视",
-      "url": "http://107.150.60.122/live/ahwshd.m3u8",
-      "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
-    },
-    {
-      "province": "安徽",
-      "name": "安徽卫视",
-      "url": "http://204.12.221.218:8181/3m1080p/ahws.m3u8",
-      "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "福建",
@@ -356,8 +320,17 @@
       "url": "http://192.151.150.154/live/xmws.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "福建",
+      "name": "厦门卫视",
+      "url": "http://107.150.60.122/live/xmws.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "江西",
@@ -365,26 +338,26 @@
       "url": "http://107.150.60.122/live/jxwshd.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
-      "province": "河南",
-      "name": "河南卫视",
-      "url": "http://173.208.212.130:8181/720p/haws.m3u8",
+      "province": "山东",
+      "name": "山东卫视",
+      "url": "http://198.204.228.26/live/sdwshd.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
-      "province": "湖北",
-      "name": "湖北卫视",
-      "url": "http://107.150.60.122/live/hbwshd.m3u8",
+      "province": "山东",
+      "name": "山东卫视",
+      "url": "http://107.150.60.122/live/sdwshd.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "湖南",
@@ -392,19 +365,10 @@
       "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976",
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568",
       "mainland_city": "Beijing",
       "mainland_measurement_id": "2NwlMX7U5hroKg10u00021fBh"
-    },
-    {
-      "province": "湖南",
-      "name": "湖南卫视",
-      "url": "http://107.150.60.122/live/hnwshd.m3u8",
-      "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
     },
     {
       "province": "广东",
@@ -412,44 +376,17 @@
       "url": "http://198.204.228.26/live/nfws.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "广西",
       "name": "广西国际",
-      "url": "http://198.204.228.26/live/gxgj.m3u8",
+      "url": "http://107.150.60.122/live/gxgj.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
-    },
-    {
-      "province": "广西",
-      "name": "广西国际",
-      "url": "http://192.151.150.154/live/gxgj.m3u8",
-      "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
-    },
-    {
-      "province": "广西",
-      "name": "广西新闻",
-      "url": "http://192.151.150.154/live/gxxw.m3u8",
-      "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
-    },
-    {
-      "province": "广西",
-      "name": "广西新闻",
-      "url": "http://198.204.228.26/live/gxxw.m3u8",
-      "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "广西",
@@ -457,8 +394,71 @@
       "url": "http://107.150.60.122/live/gxxw.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "广西",
+      "name": "广西新闻",
+      "url": "http://192.151.150.154/live/gxxw.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "海南",
+      "name": "三沙卫视",
+      "url": "http://107.150.60.122/live/ssws.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "贵州",
+      "name": "贵州卫视",
+      "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "云南",
+      "name": "云南卫视",
+      "url": "http://192.151.150.154/live/ynwshd.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "云南",
+      "name": "云南卫视",
+      "url": "http://107.150.60.122/live/ynwshd.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "西藏",
+      "name": "西藏卫视",
+      "url": "http://107.150.60.122/live/xzws.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "陕西",
+      "name": "陕西卫视",
+      "url": "http://192.151.150.154/live/snwshd.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
       "province": "青海",
@@ -466,729 +466,71 @@
       "url": "http://107.150.60.122/live/qhws.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     },
     {
-      "province": "北京",
-      "name": "北京卫视",
-      "url": "http://107.150.60.122/live/bjwshd.m3u8",
+      "province": "宁夏",
+      "name": "宁夏卫视",
+      "url": "http://198.204.228.26/live/nxws.m3u8",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "新疆",
+      "name": "新疆卫视",
+      "url": "http://107.150.60.122/live/xjws.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "新疆",
+      "name": "新疆卫视",
+      "url": "http://198.204.228.26/live/xjws.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
+    },
+    {
+      "province": "天津",
+      "name": "天津卫视",
+      "url": "http://107.150.60.122/live/tjwshd.m3u8",
+      "decoded_seconds": 300.0,
+      "max_progress_gap_seconds": 1.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568"
     }
   ],
   "legacy_lines": [
     {
       "province": "江苏",
-      "name": "南京教科",
+      "name": "南京十八生活频道",
       "decoded_seconds": 300.0,
-      "max_progress_gap_seconds": 1.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976",
-      "url_sha256": "ce8297ee845a55720a0bf2171dd8ee95eb9cf414b6ccdf0452a5177437e47185"
+      "max_progress_gap_seconds": 3.0,
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568",
+      "url_sha256": "c4a0190e01030898bf01a9034924d7162caa9387f7d5f320444cb229544641d7"
     },
     {
       "province": "江苏",
-      "name": "南京文旅纪录",
+      "name": "南京新闻综合",
       "decoded_seconds": 300.0,
       "max_progress_gap_seconds": 2.0,
-      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00",
-      "run_id": "50168616976",
-      "url_sha256": "06cad5f7e355e8256ef28ccaed6b7597086e97860202b4d67032ab361ab98c30"
+      "tested_at_utc": "2026-12-18T06:49:31.880953+00:00",
+      "run_id": "50231581568",
+      "url_sha256": "378145fb809fc5e8c7bed01d382f0713325b5d6928353db2871a9b6df75dd979"
     }
   ],
   "pending_candidates": [
     {
-      "name": "石家庄都市",
-      "url": "http://pluslive1.sjzntv.cn/dushi/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "石家庄生活",
-      "url": "http://pluslive1.sjzntv.cn/shenghuo/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "石家庄新闻综合",
-      "url": "http://pluslive1.sjzntv.cn/xmzh/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "石家庄娱乐",
-      "url": "http://pluslive1.sjzntv.cn/yule/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "呼和浩特新闻综合",
-      "url": "https://livestream-bt.nmtv.cn/nmtv/2331general.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "呼和浩特都市生活",
-      "url": "http://cdnpull.0471tv.org.cn/live/test2.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "长春综合",
-      "url": "http://play-bj.quklive.com/live/1609216214058927.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "黑龙江卫视",
-      "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "黑龙江卫视",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "黑龙江卫视HD",
-      "url": "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000293903.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "杭州综合",
-      "url": "http://112.17.40.247/PLTV/88888888/224/3221229307/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "杭州生活",
-      "url": "http://112.17.40.247/PLTV/88888888/224/3221229313/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "杭州明珠",
-      "url": "http://112.17.40.247/PLTV/88888888/224/3221229310/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "杭州影视",
-      "url": "http://112.17.40.247/PLTV/88888888/224/3221229377/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "合肥生活",
-      "url": "https://hylive.hfbtv.com/lsdream/5osSo9R/1000/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "合肥新闻",
-      "url": "https://hylive.hfbtv.com/lsdream/pdq062k/1000/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "合肥财经",
-      "url": "https://hylive.hfbtv.com/lsdream/FRTSshY/1000/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "福州影视",
-      "url": "http://live.zohi.tv/video/s10001-yspd-2/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "海峡卫视",
-      "url": "https://cdn.qd.je/163189/hxws2",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "海峡卫视",
-      "url": "https://cdn.qd.je/163189/hxws",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南昌新闻综合频道",
-      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南昌新闻综合频道",
-      "url": "https://live.nctv.net.cn/live/nctv1.flv",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南昌综合",
-      "url": "http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221226223/2/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南昌都市",
-      "url": "http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221226226/2/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南昌都市",
-      "url": "http://[2409:8087:3869:8021:1000::aa]:6610/PLTV/88888910/224/3221226226/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南昌文旅",
-      "url": "http://live.cooltv.top/tv/nctv.php",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "济南科教",
-      "url": "https://quehuamtyoutlive.ijntv.cn/j8pukt/aomlrc.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "济南教育",
-      "url": "http://livejnedu.chinamcache.com/live/jneduzb01.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "济南少儿",
-      "url": "http://39.136.48.8:8089/PLTV/88888888/224/3221225979/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "郑州都市生活",
-      "url": "http://live.zztv.tv/zztv6/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "郑州教育频道",
-      "url": "https://livezzutv.chinamcache.com/live/zb01.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "武汉新闻综合",
-      "url": "http://live.hannews.com.cn/video/s10001-wuhannews/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "武汉生活",
-      "url": "http://stream.appwuhan.com/3tzb/sd/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "武汉文体",
-      "url": "http://www.hiliu.myds.me:18088/rtp/239.69.1.147:10518",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "武汉经济",
-      "url": "http://stream.appwuhan.com/4tzb/sd/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "武汉新闻",
-      "url": "http://stream.appwuhan.com/1tzb/sd/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "武汉教育",
-      "url": "http://stream.appwuhan.com/jyzb/sd/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "湖北卫视HD",
-      "url": "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000294503.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "长沙新闻频道",
-      "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "长沙新闻综合",
-      "url": "http://ls.qingting.fm/live/4877.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "长沙政法频道",
-      "url": "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "广州综合",
-      "url": "https://aplay.gztv.com/sec/zhonghe.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "广州电视台",
-      "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "广州新闻",
-      "url": "https://cdn.qd.je/163189/gzxw",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "广州影视",
-      "url": "https://aplay.gztv.com/sec/yingshi.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "广州法治",
-      "url": "https://aplay.gztv.com/sec/fazhi.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "广州新闻",
-      "url": "https://tencentplay.gztv.com/live/xinwen.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南宁都市生活",
-      "url": "https://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南宁新闻综合",
-      "url": "http://hls.nntv.cn/nnlive/NNTV_NEWS_A.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南宁都市生活",
-      "url": "http://hls.nntv.cn/nnlive/NNTV_METRO_A.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "贵州卫视HD",
-      "url": "http://tlivectfree-cdn.ysp.cctv.cn/ysp/2000293303.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "昆明新闻综合",
-      "url": "http://wshls.live.migucloud.com/live/01YCQY7M_C0/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "昆明新闻综合",
-      "url": "http://devlivepull.migucloud.com/live/01YCQY7M_C0.flv",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "昆明经济生活",
-      "url": "http://wshls.live.migucloud.com/live/JT9JEQ54_C0_2/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "昆明经济生活",
-      "url": "http://devlivepull.migucloud.com/live/JT9JEQ54_C0_2.flv",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "昆明教育",
-      "url": "https://pili-live-hdl-kmjy.tianma3600.com/kmjy/kmjy.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "拉萨文旅",
-      "url": "https://live.lasatv.cn/lasatv-whly/whly720x576.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "西藏卫视",
-      "url": "https://tv.vtibet.cn/live/h701F9MpxzPDyE.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "西安新闻综合",
-      "url": "http://stream2.xiancity.cn/xatv1/sd/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "西安都市",
-      "url": "http://112.46.105.20:8009/hls/29/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "西安新闻",
-      "url": "http://112.46.105.20:8009/hls/28/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "西安新闻",
-      "url": "http://39.134.67.226/PLTV/88888888/224/3221225993/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "兰州文旅频道",
-      "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "兰州新闻",
-      "url": "http://39.134.32.102:6610/270000001111/1110000328/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "兰州文旅",
-      "url": "http://39.134.32.102:6610/270000001111/1110000330/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "兰州经济",
-      "url": "http://39.134.32.102:6610/270000001111/1110000329/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "甘肃卫视",
-      "url": "https://hls.gstv.com.cn/49048r/6e1sy2.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "甘肃都市",
-      "url": "https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "甘肃公共",
-      "url": "https://hls.gstv.com.cn/49048r/3t5xyc.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "甘肃都市",
-      "url": "https://hls.gstv.com.cn/49048r/l54391.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "甘肃经济",
-      "url": "https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "西宁生活服务",
-      "url": "http://dtrmlive.qhdtrm.cn/xnds/sd/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "青海卫视",
-      "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "银川生活",
-      "url": "http://live-gitv-nxll-yh.189smarthome.com/live/hd2.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "银川公共",
-      "url": "http://live-gitv-nxll-yh.189smarthome.com/live/hd1.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "银川文体",
-      "url": "http://live-gitv-nxll-yh.189smarthome.com/live/hd3.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "宁夏公共",
-      "url": "https://hls.ningxiahuangheyun.com/live/nxgg1M.flv",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "宁夏公共",
-      "url": "https://livepgc.cmc.ningxiahuangheyun.com/tv/nxgg.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "乌鲁木齐影视",
-      "url": "http://202.107.188.139:5002/utv3_hdgq.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "乌鲁木齐文体娱乐",
-      "url": "http://202.107.188.139:5002/utv5_hdgq.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "北京新闻",
-      "url": "https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "东方卫视",
-      "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "东方卫视",
-      "url": "https://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "上海第一财经",
-      "url": "https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "沈阳新闻综合",
-      "url": "http://lms.csytv.com/Live/122/live/livestream.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "沈阳新闻综合",
-      "url": "http://113.233.139.173:3168/tsfile/live/1022_1.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "沈阳新闻综合",
-      "url": "http://39.134.52.153/huaweicdn.ln.chinaUnicom.com/PLTV/88888888/224/3221226593/1.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "沈阳新闻综合",
-      "url": "http://[2001:da8:c000:1201:f816:3eff:fe09:940e]/hls/hls142.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "沈阳经济",
-      "url": "http://lms.csytv.com/Live/123/live/livestream.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "沈阳公共",
-      "url": "http://lms.csytv.com/Live/124/live/livestream.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "海口新闻综合",
-      "url": "http://p2.weizan.cn/11763520/218605596729758130/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "海口新闻综合",
-      "url": "https://p2.weizan.cn/11763520/218605596729758130/live.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "贵阳新闻综合",
-      "url": "http://cdnrrs.gz.chinamobile.com/PLTV/88888888/224/3221225743/1/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "贵阳法制",
-      "url": "http://39.135.10.66/gz.ucdn.10086.cn/PLTV/88888888/224/3221225725/1/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "贵阳都市",
-      "url": "http://39.135.10.66/gz.ucdn.10086.cn/PLTV/88888888/224/3221225705/1/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "贵阳生活",
-      "url": "http://39.135.10.66/gz.ucdn.10086.cn/PLTV/88888888/224/3221225715/1/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "呼和浩特新闻综合",
-      "url": "http://cdnpull.0471tv.org.cn/live/test1.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "郑州新闻综合",
-      "url": "http://live.zztv.tv/gbds/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "黑龙江少儿",
-      "url": "https://ls.qingting.fm/live/4972/64k.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "杭州综合",
-      "url": "https://l.cztvcloud.com/channels/lantian/sxchannel01/1080p.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "福州生活",
-      "url": "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "福州综合",
-      "url": "http://live.zohi.tv/video/s10001-FZTV-1/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "湖北卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqca/hbwshd.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南宁新闻综合",
-      "url": "http://live.xmcdn.com/live/305/64.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "南宁都市生活",
-      "url": "http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "贵州卫视",
-      "url": "https://live.264788.xyz/channel/guizhouweishi",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "贵州卫视",
-      "url": "https://9bwaz8y2.gzstv.com/live/CH01_lo.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "昆明公共频道",
-      "url": "http://wshls.live.migucloud.com/live/UD0YLY2G_C0_3/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "西藏卫视",
-      "url": "https://live.264788.xyz/channel/xizangweishi",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "西安影视",
-      "url": "http://stream2.xiancity.cn/xatv4/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "甘肃少儿",
-      "url": "https://live.gstv.com.cn/live/456r6be.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "宁夏卫视",
-      "url": "https://live.264788.xyz/channel/ningxiaweishi",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "宁夏经济",
-      "url": "https://hls.ningxiahuangheyun.com/live/nxjj1M.flv",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "宁夏少儿",
-      "url": "https://livepgc.cmc.ningxiahuangheyun.com/tv/nxse.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "东方卫视",
-      "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5219953535631090825_hlsb.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "上海新闻综合",
-      "url": "https://t.061899.xyz/tl/tl.php",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "重庆卫视",
-      "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476918.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "重庆卫视",
-      "url": "http://38.75.136.137:98/gslb/dsdqca/cqwshd.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "陕西卫视",
-      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225729/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "浙江民生",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "浙江教育",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "陕西卫视",
-      "url": "http://223.110.245.139/PLTV/4/224/3221227022/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "浙江民生",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "浙江民生",
-      "url": "https://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "福建经济",
-      "url": "http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "北京科教",
-      "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "都市剧场",
-      "url": "https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "福建经济",
-      "url": "https://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "陕西卫视",
-      "url": "http://112.25.48.68/live/program/live/sxws/1300000/mnf.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "湖北卫视",
-      "url": "http://120.76.248.139/live/bfgd/4200000102.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "黑龙江文体",
-      "url": "https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "第一财经",
-      "url": "http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "青海卫视",
-      "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
-      "name": "山西卫视",
-      "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
-      "tested_at_utc": "2026-12-11T03:37:39.070850+00:00"
-    },
-    {
-      "name": "康巴卫视",
-      "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
-      "tested_at_utc": "2026-12-11T03:39:42.911787+00:00"
-    },
-    {
-      "name": "广西卫视",
-      "url": "http://198.204.228.26/live/gxwshd.m3u8",
-      "tested_at_utc": "2026-12-11T05:09:06.170752+00:00"
-    },
-    {
       "name": "广西卫视",
       "url": "http://107.150.60.122/live/gxwshd.m3u8",
       "tested_at_utc": "2026-12-12T05:50:19.792260+00:00"
-    },
-    {
-      "name": "山西卫视",
-      "url": "http://204.12.221.218:8181/3m1080p/sxws.m3u8",
-      "tested_at_utc": "2026-12-12T11:07:12.248926+00:00"
     },
     {
       "name": "福州广播电视台都市生活频道 (FZTV-3)",
@@ -1231,11 +573,6 @@
       "tested_at_utc": "2026-12-14T15:18:18.770352+00:00"
     },
     {
-      "name": "西藏卫视",
-      "url": "http://107.150.60.122/live/xzws.m3u8",
-      "tested_at_utc": "2026-12-14T15:18:18.770352+00:00"
-    },
-    {
       "name": "陕西卫视",
       "url": "http://107.150.60.122/live/snwshd.m3u8",
       "tested_at_utc": "2026-12-14T15:18:18.770352+00:00"
@@ -1251,18 +588,8 @@
       "tested_at_utc": "2026-12-15T15:09:33.312032+00:00"
     },
     {
-      "name": "贵州卫视",
-      "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8",
-      "tested_at_utc": "2026-12-15T15:09:33.312032+00:00"
-    },
-    {
       "name": "宁夏卫视",
       "url": "http://107.150.60.122/live/nxws.m3u8",
-      "tested_at_utc": "2026-12-15T15:09:33.312032+00:00"
-    },
-    {
-      "name": "天津卫视",
-      "url": "http://107.150.60.122/live/tjwshd.m3u8",
       "tested_at_utc": "2026-12-15T15:09:33.312032+00:00"
     },
     {
@@ -1281,38 +608,13 @@
       "tested_at_utc": "2026-12-16T10:06:29.898991+00:00"
     },
     {
-      "name": "山东卫视",
-      "url": "http://198.204.228.26/live/sdwshd.m3u8",
-      "tested_at_utc": "2026-12-16T10:06:29.898991+00:00"
-    },
-    {
       "name": "广东卫视",
       "url": "http://107.150.60.122/live/gdwshd.m3u8",
       "tested_at_utc": "2026-12-16T10:06:29.898991+00:00"
     },
     {
-      "name": "广西国际",
-      "url": "http://107.150.60.122/live/gxgj.m3u8",
-      "tested_at_utc": "2026-12-16T10:06:29.898991+00:00"
-    },
-    {
-      "name": "宁夏卫视",
-      "url": "http://198.204.228.26/live/nxws.m3u8",
-      "tested_at_utc": "2026-12-16T10:06:29.898991+00:00"
-    },
-    {
-      "name": "新疆卫视",
-      "url": "http://198.204.228.26/live/xjws.m3u8",
-      "tested_at_utc": "2026-12-16T10:06:29.898991+00:00"
-    },
-    {
       "name": "江苏卫视",
       "url": "http://107.150.60.122/live/jswshd.m3u8",
-      "tested_at_utc": "2026-12-17T07:19:24.918650+00:00"
-    },
-    {
-      "name": "苏州吴江新闻综合",
-      "url": "https://ctlive2.wjdaily.com/wjtv/ch1.m3u8",
       "tested_at_utc": "2026-12-17T07:19:24.918650+00:00"
     },
     {
@@ -1322,17 +624,7 @@
     },
     {
       "name": "厦门卫视",
-      "url": "http://107.150.60.122/live/xmws.m3u8",
-      "tested_at_utc": "2026-12-17T07:19:24.918650+00:00"
-    },
-    {
-      "name": "厦门卫视",
       "url": "http://198.204.228.26/live/xmws.m3u8",
-      "tested_at_utc": "2026-12-17T07:19:24.918650+00:00"
-    },
-    {
-      "name": "山东卫视",
-      "url": "http://107.150.60.122/live/sdwshd.m3u8",
       "tested_at_utc": "2026-12-17T07:19:24.918650+00:00"
     },
     {
@@ -1346,18 +638,8 @@
       "tested_at_utc": "2026-12-17T07:19:24.918650+00:00"
     },
     {
-      "name": "云南卫视",
-      "url": "http://107.150.60.122/live/ynwshd.m3u8",
-      "tested_at_utc": "2026-12-17T07:19:24.918650+00:00"
-    },
-    {
       "name": "兰州新闻综合",
       "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
-      "tested_at_utc": "2026-12-17T07:19:24.918650+00:00"
-    },
-    {
-      "name": "新疆卫视",
-      "url": "http://107.150.60.122/live/xjws.m3u8",
       "tested_at_utc": "2026-12-17T07:19:24.918650+00:00"
     },
     {
@@ -1368,11 +650,6 @@
     {
       "name": "吉林卫视",
       "url": "http://107.150.60.122/live/jlwshd.m3u8",
-      "tested_at_utc": "2026-12-17T14:31:10.713520+00:00"
-    },
-    {
-      "name": "吉林市新闻综合",
-      "url": "https://stream2.jlntv.cn/jilin1/sd/live.m3u8",
       "tested_at_utc": "2026-12-17T14:31:10.713520+00:00"
     },
     {
@@ -1401,29 +678,84 @@
       "tested_at_utc": "2026-12-17T14:31:10.713520+00:00"
     },
     {
-      "name": "三沙卫视",
-      "url": "http://107.150.60.122/live/ssws.m3u8",
-      "tested_at_utc": "2026-12-17T14:31:10.713520+00:00"
-    },
-    {
       "name": "四川卫视",
       "url": "http://107.150.60.122/live/scwshd.m3u8",
-      "tested_at_utc": "2026-12-17T14:31:10.713520+00:00"
-    },
-    {
-      "name": "云南卫视",
-      "url": "http://192.151.150.154/live/ynwshd.m3u8",
-      "tested_at_utc": "2026-12-17T14:31:10.713520+00:00"
-    },
-    {
-      "name": "陕西卫视",
-      "url": "http://192.151.150.154/live/snwshd.m3u8",
       "tested_at_utc": "2026-12-17T14:31:10.713520+00:00"
     },
     {
       "name": "白银综合",
       "url": "http://play.kankanlive.com/live/1720408089419110.m3u8",
       "tested_at_utc": "2026-12-17T14:31:10.713520+00:00"
+    },
+    {
+      "name": "辽宁卫视",
+      "url": "http://198.204.228.26/live/lnwshd.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "辽宁卫视",
+      "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "苏州4k",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "杭州综合",
+      "url": "https://ali-xwl.cztv.com/live/hangzhouds.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "安徽卫视",
+      "url": "http://107.150.60.122/live/ahwshd.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "安徽卫视",
+      "url": "http://204.12.221.218:8181/3m1080p/ahws.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "河南卫视",
+      "url": "http://173.208.212.130:8181/720p/haws.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "湖北卫视",
+      "url": "http://107.150.60.122/live/hbwshd.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "湖南卫视",
+      "url": "http://107.150.60.122/live/hnwshd.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "广西国际",
+      "url": "http://198.204.228.26/live/gxgj.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "广西国际",
+      "url": "http://192.151.150.154/live/gxgj.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "广西新闻",
+      "url": "http://198.204.228.26/live/gxxw.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
+    },
+    {
+      "name": "北京卫视",
+      "url": "http://107.150.60.122/live/bjwshd.m3u8",
+      "tested_at_utc": "2026-12-17T23:38:00.608971+00:00"
     }
   ]
 }

@@ -40,7 +40,7 @@
 | 国外频道 · 印度尼西亚 | — | Bali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Bali United TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Balikpapan TV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | Bandung TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度尼西亚 | — | Bandung TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度尼西亚 | — | Banjar TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Banten TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Batam TV | iptv-org | 线路待核 |
@@ -319,7 +319,7 @@
 | 国外频道 · 印度尼西亚 | — | TVKU | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVM | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVR Parlemen | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | TVRI | iptv-org | 线路待核 |
+| 国外频道 · 印度尼西亚 | — | TVRI | iptv-org | 短时快检 |
 | 国外频道 · 印度尼西亚 | — | TVRI Sport | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVRI World | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Tanjungpinang TV | iptv-org | 线路待核 |

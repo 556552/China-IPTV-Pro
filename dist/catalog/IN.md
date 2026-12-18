@@ -420,8 +420,8 @@
 | 国外频道 · 印度 | — | ETV Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Comedy | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Josh | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | ETV Life | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | ETV Music | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | ETV Life | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | ETV Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Telangana | iptv-org | 线路待核 |
@@ -488,7 +488,7 @@
 | 国外频道 · 印度 | — | Goa365 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Godlywood Studios | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Goldmines | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Goldmines 2 | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Goldmines 2 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Goldmines Action | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Goldmines Bollywood | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Goldmines Movies | iptv-org | 线路待核 |

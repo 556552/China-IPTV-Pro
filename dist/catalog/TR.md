@@ -33,7 +33,7 @@
 | 国外频道 · 土耳其 | — | Al-Rafidain TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Al-Zahra TV Turkic | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Alanya Posta TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Almahriah TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Almahriah TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Altas TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Anadolu Agency | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Anadolu Dernek TV | iptv-org | 线路待核 |
@@ -116,7 +116,7 @@
 | 国外频道 · 土耳其 | — | Finans Turk TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Flash Haber TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Flash TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Fortuna TV | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | Fortuna TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | GEM 24B | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | GEM AZ | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | GEM Academy | iptv-org | 线路待核 |
@@ -255,7 +255,7 @@
 | 国外频道 · 土耳其 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Nora TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 Ask | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Number 1 Damar | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Number 1 Damar | iptv-org | 短时快检 |
 | 国外频道 · 土耳其 | — | Number 1 Dance | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 Turk | iptv-org | 线路待核 |

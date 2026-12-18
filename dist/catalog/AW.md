@@ -12,7 +12,7 @@
 | 国外频道 · 阿鲁巴 | — | Cool FM 98.9 | iptv-org | 线路待核 |
 | 国外频道 · 阿鲁巴 | — | Diario TV | iptv-org | 线路待核 |
 | 国外频道 · 阿鲁巴 | — | Dushi TV | iptv-org | 线路待核 |
-| 国外频道 · 阿鲁巴 | — | Heart Radio Aruba | iptv-org | 线路待核 |
+| 国外频道 · 阿鲁巴 | — | Heart Radio Aruba | iptv-org | 300 秒解码 |
 | 国外频道 · 阿鲁巴 | — | Hit 94 FM | iptv-org | 线路待核 |
 | 国外频道 · 阿鲁巴 | — | Nos Isla TV | iptv-org | 线路待核 |
 | 国外频道 · 阿鲁巴 | — | Parlamento TV | iptv-org | 线路待核 |

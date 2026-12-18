@@ -73,13 +73,13 @@
 | 国外频道 · 印度 | — | Raj Asia | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Raj Digital Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Raj Musix Kannada | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Raj Musix Malayalam | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Raj Musix Malayalam | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Raj Musix Tamil | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Raj Musix Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Raj News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Raj News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Raj News Kannada | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Raj News Malayalam | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Raj News Malayalam | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Raj News Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Raj Pariwar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Raj TV | iptv-org | 线路待核 |

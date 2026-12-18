@@ -160,7 +160,7 @@
 | 国外频道 · 瑞士 | — | WaterBear | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | kabel eins Schweiz | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | rrotv | iptv-org | 线路待核 |
-| 国外频道 · 瑞士 | — | wedotv Amor | iptv-org | 线路待核 |
+| 国外频道 · 瑞士 | — | wedotv Amor | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞士 | — | wedotv Auta | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | wedotv Big Stories | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | wedotv Cars | iptv-org | 线路待核 |

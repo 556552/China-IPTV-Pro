@@ -221,7 +221,7 @@
 | 国外频道 · 加拿大 | — | Hollywood Suite 70s Movies | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hollywood Suite 80s &amp; 90s | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Home Network | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Homeful | iptv-org | 短时快检 |
+| 国外频道 · 加拿大 | — | Homeful | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hope Channel Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | House Assembly of Newfoundland and Labrador | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hulchul TV Canada | iptv-org | 线路待核 |
@@ -258,7 +258,7 @@
 | 国外频道 · 加拿大 | — | Ligue Nationale de Hockey 1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ligue Nationale de Hockey 2 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Living Springs TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Love Nature | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Love Nature | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Love Pets | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MAtv | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MHZ | iptv-org | 线路待核 |

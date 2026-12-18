@@ -71,7 +71,7 @@
 | 国外频道 · 德国 | — | Cine Horreur by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine Retro by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine Romance by Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Cine Sci-Fi by Pluto TV | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Cine Sci-Fi by Pluto TV | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Cine Thrillers by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cine Western by Pluto TV | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Cine by Pluto TV | iptv-org | 线路待核 |
@@ -225,7 +225,7 @@
 | 国外频道 · 德国 | — | Meydan TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Mission Erweckung der Welt | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Mittel Erzgebirgs Fernsehen | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | More TV Crime | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | More TV Crime | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | More TV Sci-fi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | More Than Sports TV | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Motorvision | iptv-org | 线路待核 |
@@ -311,7 +311,7 @@
 | 国外频道 · 德国 | — | Pluto TV Alberto Sordi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Alien Invasion | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV American True Crime | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Animales | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Animales | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animals | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Animation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animaux | iptv-org | 线路待核 |
@@ -361,7 +361,7 @@
 | 国外频道 · 德国 | — | Pluto TV Film Romantici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Storici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Thriller | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Footanim' | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Forever Kids | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Fran: Beste Mama-Momente | iptv-org | 线路待核 |
@@ -424,9 +424,9 @@
 | 国外频道 · 德国 | — | Pluto TV Telenovelas Clasicas | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Telerealite France | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Toons | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Toto | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Toto | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Tough Jobs | iptv-org | 60 秒解码 |
-| 国外频道 · 德国 | — | Pluto TV Viaggi | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Viaggi | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Weihnachten im Sommer | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Western | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Western Serien | iptv-org | 线路待核 |

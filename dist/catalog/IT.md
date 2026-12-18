@@ -96,7 +96,7 @@
 | 国外频道 · 意大利 | — | Class CNBC | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Class TV Moda | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Comedy Central | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Company TV | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | Company TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Corallo Sat | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Cusano Italia TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | DI.TV 80 | iptv-org | 线路待核 |
@@ -107,7 +107,7 @@
 | 国外频道 · 意大利 | — | DellaTV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Deluxe 139 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Di.TV 92 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Discovery Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Discovery Turbo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Donna Shopping | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Donna TV | iptv-org | 线路待核 |
@@ -178,7 +178,7 @@
 | 国外频道 · 意大利 | — | La4 Italia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | La5 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | La7 Cinema | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | LaC News 24 | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | LaC News 24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | LaC On Air | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Lab TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Lazio Style Channel | iptv-org | 线路待核 |
@@ -241,7 +241,7 @@
 | 国外频道 · 意大利 | — | Peer TV Alto Adige | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Peer TV South Tyrol | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Peer TV Sudtirol | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Pesca e Caccia | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Pesca e Caccia | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Pink'O TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Pop Economy | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | PrimAntenna TV | iptv-org | 线路待核 |
@@ -273,7 +273,7 @@
 | 国外频道 · 意大利 | — | RTTR Trento | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTV Ilirida | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTV Ilirida Music | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | RTV38 | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | RTV38 | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Radio 105 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio 51 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Adige TV | iptv-org | 线路待核 |

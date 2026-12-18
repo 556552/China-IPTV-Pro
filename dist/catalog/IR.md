@@ -98,7 +98,7 @@
 | 国外频道 · 伊朗 | — | Khabarbin TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khalij TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khalij-e Fars TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Khavaran TV | iptv-org | 短时快检 |
+| 国外频道 · 伊朗 | — | Khavaran TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Khorasan Razavi TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khozestan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Kish TV | iptv-org | 线路待核 |
@@ -142,7 +142,7 @@
 | 国外频道 · 伊朗 | — | SL 1 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | SL 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | SNN TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Sabalan TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Sabalan TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Sabz TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sahand TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sahar Afghanistan | iptv-org | 线路待核 |

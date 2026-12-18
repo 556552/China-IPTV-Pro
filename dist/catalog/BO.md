@@ -74,7 +74,7 @@
 | 国外频道 · 玻利维亚 | — | Canal Trece UTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Catolica TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Chapaca de Television | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Cinerama Television | iptv-org | 300 秒解码 |
+| 国外频道 · 玻利维亚 | — | Cinerama Television | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Clitel HD | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Coloso TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Conectatel TV | iptv-org | 线路待核 |

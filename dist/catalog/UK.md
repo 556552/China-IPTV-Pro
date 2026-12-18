@@ -187,7 +187,7 @@
 | 国外频道 · 英国 | — | DAZN 4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN 5 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN 6 | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | DAZN Combat | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | DAZN Combat | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN F1 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN LaLiga | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN LaLiga 2 | iptv-org | 线路待核 |
@@ -389,6 +389,7 @@
 | 国外频道 · 英国 | — | New Vision | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Nicely | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Nick Jr. | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Nick Jr. Global | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Nick Jr. Too | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Nickelodeon Global | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 英国 | — | Smilie TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Smithsonian Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | SomNews TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Somali Cable TV | iptv-org | 线路待核 |

@@ -164,7 +164,7 @@
 | 国外频道 · 委内瑞拉 | — | Teleguarico | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Teleplus Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Telesol TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Telesur | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | Telesur | iptv-org | 300 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Televen | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Televisa Canal 7 del Zulia | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Televisora Falcon | iptv-org | 线路待核 |

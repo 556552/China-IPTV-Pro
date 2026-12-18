@@ -9,7 +9,7 @@
 | 国外频道 · 黎巴嫩 | — | Aghani Aghani TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Al Ittihad TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Al Jadeed | iptv-org | 线路待核 |
-| 国外频道 · 黎巴嫩 | — | Al Mayadeen TV | iptv-org | 300 秒解码 |
+| 国外频道 · 黎巴嫩 | — | Al Mayadeen TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Al-Iman TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Al-Manar | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Al-waad TV | iptv-org | 线路待核 |

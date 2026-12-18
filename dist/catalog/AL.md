@@ -137,7 +137,7 @@
 | 国外频道 · 阿尔巴尼亚 | — | Tring Super | iptv-org | 线路待核 |
 | 国外频道 · 阿尔巴尼亚 | — | Tring Tring | iptv-org | 线路待核 |
 | 国外频道 · 阿尔巴尼亚 | — | Tring World | iptv-org | 线路待核 |
-| 国外频道 · 阿尔巴尼亚 | — | Tropoja Televizion | iptv-org | 60 秒解码 |
+| 国外频道 · 阿尔巴尼亚 | — | Tropoja Televizion | iptv-org | 线路待核 |
 | 国外频道 · 阿尔巴尼亚 | — | Vizion Plus | iptv-org | 线路待核 |
 | 国外频道 · 阿尔巴尼亚 | — | X1 | iptv-org | 线路待核 |
 | 国外频道 · 阿尔巴尼亚 | — | Zjarr TV | iptv-org | 线路待核 |

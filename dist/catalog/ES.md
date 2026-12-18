@@ -252,7 +252,7 @@
 | 国外频道 · 西班牙 | — | Futbol Replay | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | GCM TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Galicia TV America | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Galicia TV Europa | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Galicia TV Europa | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Garage TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Goiena Eus | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Goierri Irrati Telebista | iptv-org | 线路待核 |
@@ -419,7 +419,7 @@
 | 国外频道 · 西班牙 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Navarra TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Navarra TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Negocios TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Negocios TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Neox | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nesting TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nick Jr. | iptv-org | 线路待核 |

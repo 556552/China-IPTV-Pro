@@ -39,7 +39,7 @@
 | 国外频道 · 泰国 | — | DLTV 11 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 12 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 13 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | DLTV 14 | iptv-org | 短时快检 |
+| 国外频道 · 泰国 | — | DLTV 14 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 15 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 2 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 3 | iptv-org | 线路待核 |

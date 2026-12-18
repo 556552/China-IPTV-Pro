@@ -16953,6 +16953,7 @@
 {"id":"NickJrClub.au","name":"Nick Jr Club","aliases":["Nick Jr Club","Nickelodeon Nick Jr Club"],"country":"au","level":"foreign","group":"国外频道 · 澳大利亚"}
 {"id":"NickJrClub.de","name":"Nick Jr. Club","aliases":["Nick Jr. Club","Nickelodeon Nick Jr. Club"],"country":"de","level":"foreign","group":"国外频道 · 德国"}
 {"id":"NickJrClub.us","name":"Nick Jr. Club","aliases":["Nick Jr. Club","Nickelodeon Nick Jr. Club"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"NickJrGlobal.uk","name":"Nick Jr. Global","aliases":["Nick Jr. Global"],"country":"uk","level":"foreign","group":"国外频道 · 英国"}
 {"id":"NickJrIndonesia.id","name":"Nick Jr. Indonesia","aliases":["Nick Jr. Indonesia"],"country":"id","level":"foreign","group":"国外频道 · 印度尼西亚"}
 {"id":"NickJrLatinAmerica.us","name":"Nick Jr. Latin America","aliases":["Nick Jr. Latin America"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"NickJrPlutoTV.us","name":"Nick Jr. Pluto TV","aliases":["Nick Jr. Pluto TV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -17337,7 +17338,6 @@
 {"id":"NusaTV.id","name":"Nusa TV","aliases":["Nusa TV"],"country":"id","level":"foreign","group":"国外频道 · 印度尼西亚"}
 {"id":"NusantaraTV.id","name":"Nusantara TV","aliases":["Nusantara TV"],"country":"id","level":"foreign","group":"国外频道 · 印度尼西亚"}
 {"id":"NutaGold.pl","name":"Nuta Gold","aliases":["Nuta Gold","Nuta Gold TV"],"country":"pl","level":"foreign","group":"国外频道 · 波兰"}
-{"id":"NutaTV.pl","name":"Nuta TV","aliases":["Nuta TV"],"country":"pl","level":"foreign","group":"国外频道 · 波兰"}
 {"id":"NuurTV.et","name":"Nuur TV","aliases":["Nuur TV"],"country":"et","level":"foreign","group":"国外频道 · 埃塞俄比亚"}
 {"id":"NuuralhudaaTV.et","name":"Nuuralhudaa TV","aliases":["Nuuralhudaa TV"],"country":"et","level":"foreign","group":"国外频道 · 埃塞俄比亚"}
 {"id":"NyceTV.ug","name":"Nyce TV","aliases":["Nyce TV"],"country":"ug","level":"foreign","group":"国外频道 · 乌干达"}
@@ -20371,6 +20371,7 @@
 {"id":"RadioElPueblo.pe","name":"Radio El Pueblo","aliases":["Radio El Pueblo"],"country":"pe","level":"foreign","group":"国外频道 · 秘鲁"}
 {"id":"RadioElSembrador.cl","name":"Radio El Sembrador","aliases":["Radio El Sembrador"],"country":"cl","level":"foreign","group":"国外频道 · 智利"}
 {"id":"RadioEpistrofi.gr","name":"Radio Epistrofi","aliases":["Radio Epistrofi"],"country":"gr","level":"foreign","group":"国外频道 · 希腊"}
+{"id":"RadioEuropeNetwork.ee","name":"Radio Europe Network","aliases":["Radio Europe Network","Radio Europe"],"country":"ee","level":"foreign","group":"国外频道 · 爱沙尼亚"}
 {"id":"RadioExtremixTV.be","name":"Radio Extremix TV","aliases":["Radio Extremix TV"],"country":"be","level":"foreign","group":"国外频道 · 比利时"}
 {"id":"RadioFMDance.cl","name":"Radio FM Dance","aliases":["Radio FM Dance"],"country":"cl","level":"foreign","group":"国外频道 · 智利"}
 {"id":"RadioFMMundoQuito.ec","name":"Radio FM Mundo Quito","aliases":["Radio FM Mundo Quito","FM Mundo"],"country":"ec","level":"foreign","group":"国外频道 · 厄瓜多尔"}

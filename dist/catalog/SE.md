@@ -112,7 +112,7 @@
 | 国外频道 · 瑞典 | — | MasterChef Danmarks storste madtalenter | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | McLeods dotre &amp; Grantchester | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Med kniven for struben | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Medium | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Medium | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Merry Christmas from Viafree | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Miracle Channel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 线路待核 |
@@ -149,11 +149,11 @@
 | 国外频道 · 瑞典 | — | Pluto TV Danske klassikere | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokkarit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokumentar | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Pluto TV Fishing | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |
@@ -184,10 +184,10 @@
 | 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknade klassiker | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknat | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Tegnefilm | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Tegnefilm | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Toiminta | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Toimintasankarit | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Ungdomsserier | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Ungdomsserier | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Varldskrigen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Verdenskrigene | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Vintage | iptv-org | 线路待核 |

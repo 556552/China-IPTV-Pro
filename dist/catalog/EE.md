@@ -52,6 +52,7 @@
 | 国外频道 · 爱沙尼亚 | — | Orsent TV | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | Pingviin | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | REN TV Estonia | iptv-org | 线路待核 |
+| 国外频道 · 爱沙尼亚 | — | Radio Europe Network | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | Riigikogu | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | Semejka | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | Smartzone | iptv-org | 线路待核 |

@@ -7,7 +7,7 @@
 | 国外频道 · 利比亚 | — | 218 News | iptv-org | 线路待核 |
 | 国外频道 · 利比亚 | — | 218TV | iptv-org | 线路待核 |
 | 国外频道 · 利比亚 | — | Abu Surra TV | iptv-org | 线路待核 |
-| 国外频道 · 利比亚 | — | Al Masar TV | iptv-org | 300 秒解码 |
+| 国外频道 · 利比亚 | — | Al Masar TV | iptv-org | 线路待核 |
 | 国外频道 · 利比亚 | — | Ali Gate TV | iptv-org | 线路待核 |
 | 国外频道 · 利比亚 | — | Allibiya TV | iptv-org | 线路待核 |
 | 国外频道 · 利比亚 | — | February Channel | iptv-org | 线路待核 |

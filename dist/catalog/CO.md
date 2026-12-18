@@ -177,7 +177,7 @@
 | 国外频道 · 哥伦比亚 | — | Caracol Internacional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Mix | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Movil | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Carare TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Cayavision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Chamorro Television | iptv-org | 线路待核 |
@@ -218,7 +218,7 @@
 | 国外频道 · 哥伦比亚 | — | Edupol 2 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Edupol 3 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Edupol 4 | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Eduvision | iptv-org | 短时快检 |
+| 国外频道 · 哥伦比亚 | — | Eduvision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Gen Caribe | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Kanal Tunja Oficial | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Mundo del Campo | iptv-org | 线路待核 |
@@ -309,7 +309,7 @@
 | 国外频道 · 哥伦比亚 | — | Multivision Canal 8 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Mundo Mas | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | NSTV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | NTN24 | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | NTN24 | iptv-org | 短时快检 |
 | 国外频道 · 哥伦比亚 | — | Nacion TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Necocli TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Negocios Ditu | iptv-org | 线路待核 |

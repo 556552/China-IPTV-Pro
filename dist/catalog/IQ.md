@@ -16,7 +16,7 @@
 | 国外频道 · 伊拉克 | — | Al Fallujah TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Forat TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Iraqia | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Al Iraqia Kurdish | iptv-org | 60 秒解码 |
+| 国外频道 · 伊拉克 | — | Al Iraqia Kurdish | iptv-org | 短时快检 |
 | 国外频道 · 伊拉克 | — | Al Iraqia News | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Iraqia Sport | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Janoub TV | iptv-org | 线路待核 |
