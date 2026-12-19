@@ -53,7 +53,7 @@
 | 国外频道 · 德国 | — | Becker | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Bergblick | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Bibel TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Bibel TV Impuls | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Bibel TV Impuls | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Bibel TV Musik | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Bild | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Bjgtjme Free Movies | iptv-org | 线路待核 |
@@ -107,7 +107,7 @@
 | 国外频道 · 德国 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Disney Channel | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Disney TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Dokusat | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Dokusat | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Drake &amp; Josh | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ERF 1 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ERF Web-TV | iptv-org | 线路待核 |
@@ -306,11 +306,11 @@
 | 国外频道 · 德国 | — | Pirna TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV 2010's Classics | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV 90's Classics | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV ANIME GO! | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV ANIME GO! | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Adult Animation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Alberto Sordi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Alien Invasion | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV American True Crime | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV American True Crime | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Animales | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animals | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animation | iptv-org | 线路待核 |
@@ -361,7 +361,7 @@
 | 国外频道 · 德国 | — | Pluto TV Film Romantici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Storici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Thriller | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Footanim' | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Forever Kids | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Fran: Beste Mama-Momente | iptv-org | 线路待核 |
@@ -380,7 +380,7 @@
 | 国外频道 · 德国 | — | Pluto TV Investigation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV K-Drama | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kids Classics | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Kult Comedies | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Kult Comedies | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kultfilme | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Laughs in Spanish | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Legami Letali | iptv-org | 线路待核 |

@@ -34,7 +34,7 @@
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Bull | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Buying Blind Denmark | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Caroline in the City | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Catfish: OMG! | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Chappelle's Show | iptv-org | 线路待核 |
@@ -88,7 +88,7 @@
 | 国外频道 · 瑞典 | — | Kanal 5 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kanal 9 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Key &amp; Peele | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Klovn | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Klovn | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Koch'en pa toppen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Komala TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kunnian miehet | iptv-org | 线路待核 |
@@ -187,7 +187,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Tegnefilm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Toiminta | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Toimintasankarit | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Ungdomsserier | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Ungdomsserier | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Varldskrigen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Verdenskrigene | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Vintage | iptv-org | 线路待核 |
@@ -206,7 +206,7 @@
 | 国外频道 · 瑞典 | — | SVT2 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SVT24 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Sabrina the Teenage Witch | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Scorpion | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Scorpion | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Sjuan | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Skjonnhetsfellen Danmark | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Skonhetsfallan Danmark | iptv-org | 线路待核 |

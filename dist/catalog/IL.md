@@ -40,7 +40,7 @@
 | 国外频道 · 以色列 | — | Food Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Foody | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Comedy | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | FreeTV Comedy 2 | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Comedy 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | FreeTV Doco | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Drama | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Food | iptv-org | 线路待核 |
@@ -83,7 +83,7 @@
 | 国外频道 · 以色列 | — | Indian Drama 1 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Indian Drama 2 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Israel Pars TV | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Junior | iptv-org | 60 秒解码 |
+| 国外频道 · 以色列 | — | Junior | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | Kabbalah for the People Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Kan 11 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Kan Educational | iptv-org | 线路待核 |

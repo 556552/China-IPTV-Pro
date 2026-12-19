@@ -63,7 +63,7 @@
 | 国外频道 · 英国 | — | BBC Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC One | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Parliament | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Persian | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | BBC Persian | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Pie | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Red Button 1 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Red Button 10 | iptv-org | 线路待核 |
@@ -395,7 +395,7 @@
 | 国外频道 · 英国 | — | Nolly Africa | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Noor TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | North Africa TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Now 70s | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Now 70s | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 英国 | — | Now 80s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Now 90s00s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Ocean News Network | iptv-org | 线路待核 |

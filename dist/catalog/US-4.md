@@ -372,7 +372,7 @@
 | 国外频道 · 美国 | — | Insomniac TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inspector Gadget | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inspiration TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Instant Saga | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Instant Saga | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Intrigue TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Investiga | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Investigation Discovery | iptv-org | 线路待核 |

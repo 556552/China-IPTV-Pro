@@ -44,7 +44,7 @@
 | 国外频道 · 荷兰 | — | Den Haag TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Disney Channel | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Dit is Helmond | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | Dit is Helmond | iptv-org | 短时快检 |
 | 国外频道 · 荷兰 | — | DocuBox | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Docustream | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Dorcel TV | iptv-org | 线路待核 |
@@ -109,7 +109,7 @@
 | 国外频道 · 荷兰 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jenz TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jin TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | KempenTV | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | KempenTV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Kontakt TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | L1 TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | LEO Middelse TV | iptv-org | 线路待核 |
@@ -251,7 +251,7 @@
 | 国外频道 · 荷兰 | — | Radio Stad den Haag | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Radio Veronica | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RadioNL TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | RadioToppers | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | RadioToppers | iptv-org | 300 秒解码 |
 | 国外频道 · 荷兰 | — | Rararadio | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Redlight HD | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Regio TV De Bilt | iptv-org | 线路待核 |

@@ -83,7 +83,7 @@
 | 国外频道 · 美国 | — | ABN Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Banghali | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Bible Movies Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABN China | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ABN China | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | ABN TV India | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Turkey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Urdu | iptv-org | 线路待核 |
@@ -385,9 +385,9 @@
 | 国外频道 · 美国 | — | Austin Public 10 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Austin Public 11 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Austin Public 16 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Avang TV | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Avatar: A lenda de Aang | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Avatar: La Leyenda de Aang | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Avang TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Avatar: A lenda de Aang | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Avatar: La Leyenda de Aang | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Awesomeness TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Axumawian Media Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ayeneh TV | iptv-org | 线路待核 |
@@ -396,16 +396,16 @@
 | 国外频道 · 美国 | — | BATV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BATV Batavia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BATV Education TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | BATV Educational Channel | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | BATV Government Channel | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | BATV Educational Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | BATV Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BATV Government TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | BATV Public Channel | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | BATV Public Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BB&amp;T | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BBC America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | BBC Food | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | BBC Home &amp; Garden | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | BBC Food | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | BBC Home &amp; Garden | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | BBC Kids | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | BBC Travel | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | BBC Travel | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | BBQ Pitmasters | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BCAMtv Government Access | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BCAMtv Public Access | iptv-org | 线路待核 |

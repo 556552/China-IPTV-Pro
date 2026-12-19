@@ -112,7 +112,7 @@
 | 国外频道 · 美国 | — | North Star Sports &amp; Entertainment Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Northwest Access TV Channel 1079 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Northwest Access TV Channel 1089 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nosey | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Nosey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nosey Casos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nosey Divorce Court | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nosey Escandalos | iptv-org | 线路待核 |

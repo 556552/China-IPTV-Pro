@@ -115,7 +115,7 @@
 | 国外频道 · 印度 | — | Anmol TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Apna Punjab TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aradana TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Argus News | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Argus News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Arihant TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Arputhar Yesu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Artist Aloud | iptv-org | 线路待核 |
@@ -123,9 +123,9 @@
 | 国外频道 · 印度 | — | Aryan TV National | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ashrafi Channel | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ashwaveega News 24x7 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Asian News | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Asianet | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | Asianet Cinema | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Asian News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Asianet | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Asianet Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Asianet Middle East | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Asianet Movies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Asianet News | iptv-org | 线路待核 |
@@ -239,10 +239,10 @@
 | 国外频道 · 印度 | — | Channel 100 Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Channel 100 Platinum | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Channel Dinraat | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Channel Divya | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Channel Divya | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Channel Vision | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Channel WIN | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Chardikla Gurbaani TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Channel WIN | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Chardikla Gurbaani TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chardikla Time TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chardikla Time TV North America | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chaukas TV | iptv-org | 线路待核 |

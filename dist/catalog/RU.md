@@ -84,7 +84,7 @@
 | 国外频道 · 俄罗斯 | — | ART | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Abaza TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Adriana+Kristian | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Afontovo | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | Afontovo | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Akudji TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Alba XXX HD 1 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Alba XXX HD 2 | iptv-org | 线路待核 |
@@ -97,7 +97,7 @@
 | 国外频道 · 俄罗斯 | — | Appetitniy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Arig Us | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Aris 24 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Arkhyz 24 | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Arkhyz 24 | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | Arktika 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Arsenal | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Astrahan 24 | iptv-org | 线路待核 |
@@ -487,14 +487,14 @@
 | 国外频道 · 俄罗斯 | — | NTV Vitrina | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NTV-Hit | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | NVK Sakha | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Nano | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Nano | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | Nash Dom | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nash Kinopokaz | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nasha Sibir | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nasha Tema | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nashe | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nashe Lubimoe Kino | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Nashe Novoe Kino | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Nashe Novoe Kino | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nashe TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nashe detstvo | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nashe muzhskoe | iptv-org | 线路待核 |

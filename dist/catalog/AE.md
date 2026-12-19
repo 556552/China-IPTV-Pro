@@ -105,7 +105,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Yahala Aflam | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Yahala Bil Arabi | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSNtv iQIYI | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | PMC | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | PMC | iptv-org | 300 秒解码 |
 | 国外频道 · 阿拉伯联合酋长国 | — | PMC Royale | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Peace TV Bangla | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Peace TV Chinese | iptv-org | 线路待核 |

@@ -379,13 +379,13 @@
 | 国外频道 · 美国 | — | NBC American Crimes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Comedy Vault | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC LX Home | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | NBC News NOW | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | NBC News NOW | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Boston | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC True CRMZ | iptv-org | 线路待核 |

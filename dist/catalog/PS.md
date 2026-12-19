@@ -26,7 +26,7 @@
 | 国外频道 · 巴勒斯坦领土 | — | Musawa Channel | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Nablus TV | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Nativity TV | iptv-org | 线路待核 |
-| 国外频道 · 巴勒斯坦领土 | — | Palestine Edu | iptv-org | 短时快检 |
+| 国外频道 · 巴勒斯坦领土 | — | Palestine Edu | iptv-org | 60 秒解码 |
 | 国外频道 · 巴勒斯坦领土 | — | Palestine Mubasher | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Palestine News Network | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Palestine Satellite Channel | iptv-org | 线路待核 |

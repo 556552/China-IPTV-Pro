@@ -21,7 +21,7 @@
 | 国外频道 · 洪都拉斯 | — | CTV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | CVA TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Campus TV | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | Canal 11 | iptv-org | 60 秒解码 |
+| 国外频道 · 洪都拉斯 | — | Canal 11 | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Canal 12 Guaimaca | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Canal 12 TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Canal 15 DTP | iptv-org | 线路待核 |

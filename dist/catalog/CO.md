@@ -409,7 +409,7 @@
 | 国外频道 · 哥伦比亚 | — | TV Choachi | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TV Frontera | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TV Golfo Uraba | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | TV Ipiales | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | TV Ipiales | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | TV Laboyana | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TV Mojana Canal 4 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TV Norte Noticias | iptv-org | 线路待核 |
@@ -429,7 +429,7 @@
 | 国外频道 · 哥伦比亚 | — | TVC Regueton | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TVC Vallenato | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TVGracia | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | TVN Global | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | TVN Global | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | TVomas | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TameVision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Tamesis TeVe | iptv-org | 线路待核 |

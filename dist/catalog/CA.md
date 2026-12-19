@@ -176,7 +176,7 @@
 | 国外频道 · 加拿大 | — | Disney Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Documentary Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Dorcel TV Canada | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Doyel TV | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Doyel TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Dukh Nivaran | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | E! | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | EET TV | iptv-org | 线路待核 |
@@ -284,7 +284,7 @@
 | 国外频道 · 加拿大 | — | Miracle Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Momo Kids | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Montreal Greek TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Movie Music by Stingray | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Movie Music by Stingray | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | MovieTime | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Much | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | NACTV | iptv-org | 线路待核 |

@@ -60,7 +60,7 @@
 | 国外频道 · 意大利 | — | ByoBlu | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | CG Entertainment | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Caccia e Pesca | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | CafeTV24 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | CafeTV24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Calabria TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | CalabriaUno TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Cam Tele3 | iptv-org | 线路待核 |
@@ -148,7 +148,7 @@
 | 国外频道 · 意大利 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | History Lab | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | HopeMedia Italia | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Horse TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Horse TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Icaro TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Il13 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Info Media News | iptv-org | 线路待核 |
@@ -287,11 +287,11 @@
 | 国外频道 · 意大利 | — | Radio Iglesias Sardegna | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Italia Anni 60 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Italia TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Italia Trend TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Radio Italia Trend TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Radio Marte TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Millenium TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Monte Carlo TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Norba TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Radio Norba TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Radio Number One | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Parsifal Radio Visione | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Piter Pan TV | iptv-org | 线路待核 |
@@ -305,14 +305,14 @@
 | 国外频道 · 意大利 | — | Radio Ticino Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Zeta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RadioMusica TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Radiolina TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 1 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 2 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 3 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4K | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai 5 | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Rai 5 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Alto Adige | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Gulp | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Italia | iptv-org | 线路待核 |
@@ -471,7 +471,7 @@
 | 国外频道 · 意大利 | — | TG Norba 24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TGCom24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TLN Tele Lazio Nord | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TLT Molise | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | TLT Molise | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | TR Sport | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TRC Bologna | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TRC Modena | iptv-org | 线路待核 |

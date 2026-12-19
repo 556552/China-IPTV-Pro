@@ -138,7 +138,7 @@
 | 国外频道 · 西班牙 | — | Canal Sur 2 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Sur Andalucia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Sur Noticias | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Canal Taronja Anoia | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Canal Taronja Anoia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Taronja Comarques Centrals | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Taronja Osona i Moianes | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Terrassa | iptv-org | 线路待核 |
@@ -247,7 +247,7 @@
 | 国外频道 · 西班牙 | — | Fisica o Quimica | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Fitel TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Flooxer | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Fuengirola TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Fuengirola TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Fuerteventura TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Futbol Replay | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | GCM TV | iptv-org | 线路待核 |
@@ -419,7 +419,7 @@
 | 国外频道 · 西班牙 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Navarra TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Navarra TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Negocios TV | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Negocios TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Neox | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nesting TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nick Jr. | iptv-org | 线路待核 |
@@ -429,7 +429,7 @@
 | 国外频道 · 西班牙 | — | Nos Television | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nova | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nuestra Comarca TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | OcioNews TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | OcioNews TV | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | Odisea | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Oizmendi Telebista | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Olot TV | iptv-org | 线路待核 |
@@ -496,7 +496,7 @@
 | 国外频道 · 西班牙 | — | Rakuten TV Spotlight | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Rakuten TV Top Movies | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Real Madrid TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Real Madrid TV English | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Real Madrid TV English | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ribera TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Runtime Accion | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Runtime Cine Series | iptv-org | 线路待核 |

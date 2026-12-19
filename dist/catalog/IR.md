@@ -24,7 +24,7 @@
 | 国外频道 · 伊朗 | — | Al-Kawthar TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Alborz TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Alwilayah TV Hausa | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Amouzesh TV | iptv-org | 短时快检 |
+| 国外频道 · 伊朗 | — | Amouzesh TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Ara TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Arax TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Arko TV | iptv-org | 线路待核 |
@@ -67,7 +67,7 @@
 | 国外频道 · 伊朗 | — | HodHod Farsi TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | HomePlus | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | IMAMHUSSEINTV1 | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | IRIB 1 | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | IRIB 1 | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | IRIB 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | IRIB 3 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | IRIB 4 | iptv-org | 线路待核 |

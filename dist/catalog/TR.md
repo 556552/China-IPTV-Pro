@@ -95,7 +95,7 @@
 | 国外频道 · 土耳其 | — | ERTV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | ES TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | ETV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | ETV Kayseri | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | ETV Kayseri | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | ETV Manisa | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Edessa TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Ege Turk TV | iptv-org | 线路待核 |
@@ -254,8 +254,8 @@
 | 国外频道 · 土耳其 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Nora TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Number 1 Ask | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Number 1 Damar | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | Number 1 Ask | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Number 1 Damar | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Number 1 Dance | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 Turk | iptv-org | 线路待核 |
@@ -419,7 +419,7 @@
 | 国外频道 · 土耳其 | — | beIN Series Drama | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Series Sci-Fi | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Series Vice | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | beIN Sports 1 Turk | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | beIN Sports 1 Turk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Sports 2 Turk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Sports 3 Turk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Sports 4 Turk | iptv-org | 线路待核 |

@@ -272,7 +272,7 @@
 | 国外频道 · 乌克兰 | — | RAZ 1 | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | RAZ 2 | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | RAZ 3 | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | RAZ 3 International | iptv-org | 线路待核 |
+| 国外频道 · 乌克兰 | — | RAZ 3 International | iptv-org | 300 秒解码 |
 | 国外频道 · 乌克兰 | — | Rada TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Renome TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Reporter | iptv-org | 线路待核 |

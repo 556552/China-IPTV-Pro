@@ -155,7 +155,7 @@
 | 国外频道 · 玻利维亚 | — | Radio Universitaria San Andres | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Uno PST | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio y Television San Ignacio | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Red America TV | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | Red America TV | iptv-org | 300 秒解码 |
 | 国外频道 · 玻利维亚 | — | Red CCTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red DTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red Rubi | iptv-org | 线路待核 |

@@ -464,16 +464,16 @@
 | 国外频道 · 美国 | — | Columbia Heights Channel 16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Combate World | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comedia Made in Spain | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Comedy Central | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Comedy Central | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comedy Central Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comedy Central Animation | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comedy Central Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comedy Central Made in Germany | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Comedy Central Pluto TV | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Comedy Central Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comedy Central South Park | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comedy Central en Espanol | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Comedy Dynamics | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Comedy.TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Comedy Dynamics | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Comedy.TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comercio TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comet | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Comfy TV | iptv-org | 线路待核 |

@@ -66,7 +66,7 @@
 | 国外频道 · 巴西 | — | Box Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | CBN Rio | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | CBN SP | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | CINDIE TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | CINDIE TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | CNN Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | CNN Brasil Money | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | COM Brasil | iptv-org | 线路待核 |
@@ -271,7 +271,7 @@
 | 国外频道 · 巴西 | — | Petlovers TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Play TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Playboy TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Plena TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Plena TV | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | Plenitude TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Polishop | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Polishop 2 | iptv-org | 线路待核 |
@@ -404,7 +404,7 @@
 | 国外频道 · 巴西 | — | SESC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SIC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SOS Espiritual | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SOU TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | SOU TV | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | SRTV PB | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | STZ TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Santa Cecilia TV | iptv-org | 线路待核 |

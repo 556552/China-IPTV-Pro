@@ -61,7 +61,7 @@
 | 国外频道 · 韩国 | — | Dramax | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | E Channel | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | EBS 1TV | iptv-org | 60 秒解码 |
+| 国外频道 · 韩国 | — | EBS 1TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS 2TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS English | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS Kids | iptv-org | 线路待核 |
@@ -187,7 +187,7 @@
 | 国外频道 · 韩国 | — | Life Sports TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Living TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Lotte Home Shopping | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | Lotte OneTV | iptv-org | 线路待核 |
+| 国外频道 · 韩国 | — | Lotte OneTV | iptv-org | 60 秒解码 |
 | 国外频道 · 韩国 | — | MBC Drama | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | MBC Every1 | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | MBC Gyeongnam TV | iptv-org | 线路待核 |
@@ -210,7 +210,7 @@
 | 国外频道 · 韩国 | — | NBS | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | NHTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | NS Home Shopping | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | NS Shop+ | iptv-org | 线路待核 |
+| 国外频道 · 韩国 | — | NS Shop+ | iptv-org | 短时快检 |
 | 国外频道 · 韩国 | — | National Assembly TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Nickelodeon | iptv-org | 线路待核 |

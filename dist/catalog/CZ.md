@@ -75,7 +75,7 @@
 | 国外频道 · 捷克 | — | Music Box 80s | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Music Box 90s | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Music Box Classic | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Music Box Dance | iptv-org | 300 秒解码 |
+| 国外频道 · 捷克 | — | Music Box Dance | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Music Box Hits | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Music Box Sexy | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | National Geographic | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 捷克 | — | TN Live | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Barrandov | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Beskyd | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | TV Brno 1 | iptv-org | 线路待核 |
+| 国外频道 · 捷克 | — | TV Brno 1 | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | TV DAKR | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Morava | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | TV Natura | iptv-org | 线路待核 |

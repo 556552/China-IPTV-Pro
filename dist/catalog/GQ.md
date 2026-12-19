@@ -11,6 +11,6 @@
 | 国外频道 · 赤道几内亚 | — | Sol Junior | iptv-org | 线路待核 |
 | 国外频道 · 赤道几内亚 | — | Sol Music | iptv-org | 线路待核 |
 | 国外频道 · 赤道几内亚 | — | Sol Series | iptv-org | 线路待核 |
-| 国外频道 · 赤道几内亚 | — | SolTV | iptv-org | 60 秒解码 |
+| 国外频道 · 赤道几内亚 | — | SolTV | iptv-org | 300 秒解码 |
 | 国外频道 · 赤道几内亚 | — | TVGE | iptv-org | 线路待核 |
 | 国外频道 · 赤道几内亚 | — | TVGE Internacional | iptv-org | 线路待核 |

@@ -32,10 +32,10 @@
 | 国外频道 · 印度 | — | Har Khabar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hare Krsna Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hare Krsna Pravachan | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Hare Krsna TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Harvest TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Hare Krsna TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Harvest TV | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Harvest TV Keralam | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Harvest USA | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Harvest USA | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Harvest Worship TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Haryana Beats | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Haryana Music | iptv-org | 线路待核 |
@@ -48,8 +48,8 @@
 | 国外频道 · 印度 | — | Hathway Amritbani | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hathway Bhakti TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hathway Haryanvi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Headlines Tripura | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Hebron TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Headlines Tripura | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Hebron TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Herald TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hi Dost! | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | High News | iptv-org | 线路待核 |
@@ -340,14 +340,14 @@
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NE Bharat24 | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | NE News | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | NE News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyFlix | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyGold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyRaga | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH Tamil Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NK TV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NK TV Bangla | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NKR TV Kannada | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | NKR TV Kannada | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NM Media Channel HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NSC9 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NT 1 | iptv-org | 线路待核 |
@@ -395,7 +395,7 @@
 | 国外频道 · 印度 | — | News 11 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 1st | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 21 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News 24 | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | News 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24 MP &amp; Chhattisgarh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24 Tass | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24x7 | iptv-org | 线路待核 |

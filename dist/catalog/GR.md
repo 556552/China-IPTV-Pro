@@ -23,7 +23,7 @@
 | 国外频道 · 希腊 | — | Alfa Dramas | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Aliteia TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Alpha Sat | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Alpha TV | iptv-org | 300 秒解码 |
+| 国外频道 · 希腊 | — | Alpha TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Astra TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Attica TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | BCI 24 News | iptv-org | 线路待核 |
@@ -104,7 +104,7 @@
 | 国外频道 · 希腊 | — | Gnomi TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Greek Cinema | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Groovy TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Hellenic Parliament TV | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Hellenic Parliament TV | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | Hellenic Parliament TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Hellenic Parliament TV 3 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | High TV | iptv-org | 线路待核 |

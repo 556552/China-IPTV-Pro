@@ -182,7 +182,7 @@
 | 国外频道 · 泰国 | — | Thai Chaiyo | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Thai Channel 2 142 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Thai Lite TV 135 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | Thai PBS | iptv-org | 300 秒解码 |
+| 国外频道 · 泰国 | — | Thai PBS | iptv-org | 60 秒解码 |
 | 国外频道 · 泰国 | — | Thai Parliament Television | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Thai TV Global Network | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Thai Variety Channel | iptv-org | 线路待核 |
