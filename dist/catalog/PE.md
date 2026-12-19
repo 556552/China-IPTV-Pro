@@ -21,7 +21,7 @@
 | 国外频道 · 秘鲁 | — | Amazonia TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Amazonica TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | America Internacional | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | America Television | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | America Television | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | Anas Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Andes Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Andina RTV | iptv-org | 线路待核 |
@@ -30,7 +30,7 @@
 | 国外频道 · 秘鲁 | — | Antena 1 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena 2 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena Regional TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Antena SUR | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Antena SUR | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Antena Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Arpegio TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Arussa Television | iptv-org | 线路待核 |
@@ -53,7 +53,7 @@
 | 国外频道 · 秘鲁 | — | Bethel TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bicolor+ | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bicolor+ Premium | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Bicolor+ Premium 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Bicolor+ Premium 2 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bicolor+ Premium 3 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bitt Channel | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CANAL M Television | iptv-org | 线路待核 |

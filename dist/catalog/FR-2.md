@@ -69,6 +69,9 @@
 | 国外频道 · 法国 | — | XXL | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | XilamTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | arte | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | eCLUTCH Acesss | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | eCLUTCH Arabic | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | eCLUTCH Live 1 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ici Elsass | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | viaTelePaese | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | zenith | iptv-org | 线路待核 |

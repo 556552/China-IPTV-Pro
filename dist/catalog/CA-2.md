@@ -6,6 +6,19 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 加拿大 | — | Stingray Today's Latin Pop | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Treehouse | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Urban Beat | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Vibe | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Y2K | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray iConcerts | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Super Channel Fuse | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Super Channel Heart &amp; Home | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Super Channel Quest | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Super Channel Vault | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Super Ecran 1 | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Super Ecran 2 | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Super Ecran 3 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Super Ecran 4 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Sur Sagar TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | T+E | iptv-org | 线路待核 |
@@ -16,7 +29,7 @@
 | 国外频道 · 加拿大 | — | TLN | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TLN en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TQ5 TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | TSC | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | TSC | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TSN 4K | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TSN The Ocho | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TSN1 | iptv-org | 线路待核 |
@@ -38,6 +51,8 @@
 | 国外频道 · 加拿大 | — | TVA Sports 3 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TVA West | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TVC9 | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | TVCB | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | TVME | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TVO | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | TVOKids | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Talentvision | iptv-org | 线路待核 |
@@ -79,6 +94,7 @@
 | 国外频道 · 加拿大 | — | VBS | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | VOS Television | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Valemount Community TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Vanakkam TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Venus 0 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Venus 1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Venus 10 | iptv-org | 线路待核 |

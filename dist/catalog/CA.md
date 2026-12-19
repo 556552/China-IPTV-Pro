@@ -14,6 +14,8 @@
 | 国外频道 · 加拿大 | — | AOV Adult Movie Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | APTN | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | APTN Languages | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | ATN &amp;TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | ATN ABP News | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN ABP Sanjha | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN ARY Digital | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN ARY Musik | iptv-org | 线路待核 |
@@ -21,11 +23,12 @@
 | 国外频道 · 加拿大 | — | ATN ARY Zauq | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Aapka Colors | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Aastha TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | ATN Alpha Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN B4U Movies | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN B4U Music | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN B4U Plus | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | ATN Bangla | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Brit Asia TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | ATN Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Colors Bangla | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Colors Marathi | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Colors Rishtey | iptv-org | 线路待核 |
@@ -41,6 +44,7 @@
 | 国外频道 · 加拿大 | — | ATN IBC Tamil | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Jaya TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Life | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | ATN MTV India | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Max 2 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Movies | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN News | iptv-org | 线路待核 |
@@ -51,17 +55,22 @@
 | 国外频道 · 加拿大 | — | ATN Punjabi News | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Punjabi Plus | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN SAB TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | ATN SVBC | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Set Max | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Sikh Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Sony | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Sony Aath | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | ATN Star Plus | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Tamil Plus | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Times Now | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Urdu | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | ATN Vijay TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | ATN Zee Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ATN Zoom | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Adult Swim | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Afghan Nobel Movies | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Afghan Nobel TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Afroglobal Television | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | All TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | AllAnal | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Amazing Discoveries TV | iptv-org | 线路待核 |
@@ -147,6 +156,7 @@
 | 国外频道 · 加拿大 | — | Citytv Saskatchewan | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Classical FM | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Classique TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Commonwealth Broadcasting Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Cottage Life | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Crave 1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Crave 2 | iptv-org | 线路待核 |
@@ -194,10 +204,11 @@
 | 国外频道 · 加拿大 | — | GTN Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Game TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Game+ | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Gaunda Punjab TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Gaunda Punjab TV | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Global News | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global News: BC1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global Television Network | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Greek Music Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | GurSikh Sabha TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Gusto TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | HBO 1 | iptv-org | 线路待核 |
@@ -271,6 +282,7 @@
 | 国外频道 · 加拿大 | — | Merit TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MeteoMedia | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Miracle Channel | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Momo Kids | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Montreal Greek TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Movie Music by Stingray | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MovieTime | iptv-org | 线路待核 |
@@ -379,6 +391,7 @@
 | 国外频道 · 加拿大 | — | Smithsonian Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Sohail TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Sooriyan TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | SportPlus | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Sportsman Channel Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Sportsnet | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Sportsnet 360 | iptv-org | 线路待核 |
@@ -493,16 +506,3 @@
 | 国外频道 · 加拿大 | — | Stingray The Spa | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray TikTok Radio | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Today's K-Pop | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Today's Latin Pop | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Treehouse | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Urban Beat | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Vibe | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Y2K | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray iConcerts | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Super Channel Fuse | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Super Channel Heart &amp; Home | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Super Channel Quest | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Super Channel Vault | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Super Ecran 1 | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Super Ecran 2 | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Super Ecran 3 | iptv-org | 线路待核 |

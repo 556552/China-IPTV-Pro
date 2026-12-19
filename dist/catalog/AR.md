@@ -52,7 +52,7 @@
 | 国外频道 · 阿根廷 | — | Cabletel Zarate Canal 4 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Cadena Cover's Clasicos | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Cadena VIVO | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Cadena103.TV | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Cadena103.TV | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Calchaqui TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 1 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 10 Cordoba | iptv-org | 线路待核 |
@@ -132,7 +132,7 @@
 | 国外频道 · 阿根廷 | — | Canal 4 Mar de Ajo | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 4 Pergamino | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 4 Posadas | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 4 San Juan | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal 4 San Juan | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 4 Tartagal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 4 Teleaire | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 4 Villa Constitucion | iptv-org | 线路待核 |
@@ -227,7 +227,7 @@
 | 国外频道 · 阿根廷 | — | Chamame TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Chilecito TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Cinco TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Cine.Ar | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Cine.Ar | iptv-org | 60 秒解码 |
 | 国外频道 · 阿根廷 | — | Ciudad Magazine | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad Magica | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad TV Resistencia | iptv-org | 线路待核 |
@@ -261,7 +261,7 @@
 | 国外频道 · 阿根廷 | — | El 10 TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | El Destape | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | El Doce | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | El Gourmet | iptv-org | 短时快检 |
+| 国外频道 · 阿根廷 | — | El Gourmet | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | El Histonauta TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | El Nueve | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | El Ocho | iptv-org | 线路待核 |
@@ -452,7 +452,7 @@
 | 国外频道 · 阿根廷 | — | Unife TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Unirio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Uniteve | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 60 秒解码 |
+| 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Urbana Play 104.3 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Urbana TeVe | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | VIVE TV | iptv-org | 线路待核 |

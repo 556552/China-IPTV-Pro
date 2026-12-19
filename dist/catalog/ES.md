@@ -419,7 +419,7 @@
 | 国外频道 · 西班牙 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Navarra TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Navarra TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Negocios TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Negocios TV | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Neox | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nesting TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nick Jr. | iptv-org | 线路待核 |
@@ -496,7 +496,7 @@
 | 国外频道 · 西班牙 | — | Rakuten TV Spotlight | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Rakuten TV Top Movies | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Real Madrid TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Real Madrid TV English | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Real Madrid TV English | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Ribera TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Runtime Accion | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Runtime Cine Series | iptv-org | 线路待核 |

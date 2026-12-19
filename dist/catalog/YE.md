@@ -6,6 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 也门 | — | AIC TV | iptv-org | 线路待核 |
 | 国外频道 · 也门 | — | Aden TV | iptv-org | 线路待核 |
+| 国外频道 · 也门 | — | Al Joumhouriya TV | iptv-org | 线路待核 |
 | 国外频道 · 也门 | — | Al Mahrah TV | iptv-org | 线路待核 |
 | 国外频道 · 也门 | — | Al Masirah | iptv-org | 线路待核 |
 | 国外频道 · 也门 | — | Al Masirah Mubacher | iptv-org | 线路待核 |

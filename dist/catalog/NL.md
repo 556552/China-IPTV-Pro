@@ -44,7 +44,7 @@
 | 国外频道 · 荷兰 | — | Den Haag TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Disney Channel | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Dit is Helmond | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | Dit is Helmond | iptv-org | 300 秒解码 |
 | 国外频道 · 荷兰 | — | DocuBox | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Docustream | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Dorcel TV | iptv-org | 线路待核 |
@@ -101,7 +101,7 @@
 | 国外频道 · 荷兰 | — | INPLUS | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INTRAVEL | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INULTRA | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | INWILD | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | INWILD | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Ideaal TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Ijsselmond TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | InTrouble | iptv-org | 线路待核 |
@@ -109,7 +109,7 @@
 | 国外频道 · 荷兰 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jenz TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jin TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | KempenTV | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | KempenTV | iptv-org | 300 秒解码 |
 | 国外频道 · 荷兰 | — | Kontakt TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | L1 TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | LEO Middelse TV | iptv-org | 线路待核 |
@@ -266,7 +266,7 @@
 | 国外频道 · 荷兰 | — | SLOGO TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | SLOS TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | SOL2 | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | SRC TV | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | SRC TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | STAR Channel | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Salto 1 | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Salto 2 | iptv-org | 线路待核 |

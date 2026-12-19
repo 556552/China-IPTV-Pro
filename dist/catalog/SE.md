@@ -19,7 +19,7 @@
 | 国外频道 · 瑞典 | — | BET | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Beavis and Butt-Head | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Becker | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Best of MTV | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Best of MTV | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Finalveckan | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Kyssar &amp; karlek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Pandoras Ask | iptv-org | 线路待核 |
@@ -34,7 +34,7 @@
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Bull | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Buying Blind Denmark | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Caroline in the City | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Catfish: OMG! | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Chappelle's Show | iptv-org | 线路待核 |
@@ -162,9 +162,9 @@
 | 国外频道 · 瑞典 | — | Pluto TV Kauhu | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Klassiske tegnefilm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Klassiske tegnefilmer | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Komedi | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Komedi | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Komedia | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Komedie | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Komedie | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kultfilm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kultfilmer | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kulttileffat | iptv-org | 线路待核 |
@@ -187,7 +187,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Tegnefilm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Toiminta | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Toimintasankarit | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Ungdomsserier | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Ungdomsserier | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Varldskrigen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Verdenskrigene | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Vintage | iptv-org | 线路待核 |

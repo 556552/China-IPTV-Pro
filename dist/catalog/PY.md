@@ -38,7 +38,7 @@
 | 国外频道 · 巴拉圭 | — | Canal 5 TV Max | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Canal 8 C&amp;C Producciones | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Canal 8 Vision TV | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | Canal Guapa | iptv-org | 300 秒解码 |
+| 国外频道 · 巴拉圭 | — | Canal Guapa | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Canal Pro | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Canal de Salvacion TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Caritas TV | iptv-org | 线路待核 |

@@ -8,6 +8,7 @@
 | 国外频道 · 阿尔及利亚 | — | AL24 News | iptv-org | 线路待核 |
 | 国外频道 · 阿尔及利亚 | — | AL24 News International | iptv-org | 线路待核 |
 | 国外频道 · 阿尔及利亚 | — | Al Anis TV | iptv-org | 线路待核 |
+| 国外频道 · 阿尔及利亚 | — | Al Baraka TV | iptv-org | 线路待核 |
 | 国外频道 · 阿尔及利亚 | — | Alaqaria TV | iptv-org | 线路待核 |
 | 国外频道 · 阿尔及利亚 | — | Alsir TV | iptv-org | 线路待核 |
 | 国外频道 · 阿尔及利亚 | — | Amou Yazid TV | iptv-org | 线路待核 |

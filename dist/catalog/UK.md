@@ -63,7 +63,7 @@
 | 国外频道 · 英国 | — | BBC Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC One | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Parliament | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Persian | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | BBC Persian | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | BBC Pie | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Red Button 1 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Red Button 10 | iptv-org | 线路待核 |
@@ -115,6 +115,7 @@
 | 国外频道 · 英国 | — | Bible TV Global | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Black Diamondz | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Blaze | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Blippi &amp; Friends | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Bluey | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Boomerang | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Brit Asia TV | iptv-org | 线路待核 |
@@ -139,7 +140,7 @@
 | 国外频道 · 英国 | — | Cartoon Network Western Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito CEE | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Cartoonito MENA | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Cartoonito MENA | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito Western Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Celeb TV UK | iptv-org | 线路待核 |
@@ -311,7 +312,7 @@
 | 国外频道 · 英国 | — | Iqra Bangla | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Iqra TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Iran International | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | IraneFarda TV | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | IraneFarda TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Islam Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Islam Channel Urdu | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Islam TV | iptv-org | 线路待核 |
@@ -342,7 +343,6 @@
 | 国外频道 · 英国 | — | Legend | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Liberty Erotika FHD | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Lolly Kids | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | London Live | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | LuaLua TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Luxe &amp; Life | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | MATV Channel | iptv-org | 线路待核 |
@@ -358,7 +358,6 @@
 | 国外频道 · 英国 | — | MTA8 America | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | MTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | MTV Global | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | MTV Music | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | MUTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Magnavision TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Manchester TV | iptv-org | 线路待核 |
@@ -384,7 +383,6 @@
 | 国外频道 · 英国 | — | National Geographic Middle East | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | National Geographic Wild Middle East | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Nepali TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | New Media TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | New Vision | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Nicely | iptv-org | 线路待核 |
@@ -397,7 +395,7 @@
 | 国外频道 · 英国 | — | Nolly Africa | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Noor TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | North Africa TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Now 70s | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | Now 70s | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Now 80s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Now 90s00s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Ocean News Network | iptv-org | 线路待核 |
@@ -412,7 +410,6 @@
 | 国外频道 · 英国 | — | Planet Knowledge | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Politics Punjab | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Pop | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Pop Max | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Pop Up | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Potta-Divine TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Psychic Today | iptv-org | 线路待核 |
@@ -454,14 +451,12 @@
 | 国外频道 · 英国 | — | Shaun the Sheep &amp; Friends | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sheffield Live TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ShortsTV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Shots! | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sikh Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Simaye Azadi | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Siraj TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Arts | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Atlantic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Cinema Action | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Sky Cinema Animation | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Cinema Comedy | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Cinema Drama | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Cinema Family | iptv-org | 线路待核 |
@@ -485,9 +480,7 @@
 | 国外频道 · 英国 | — | Sky News Weather | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky One | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Pal | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Sky Replay | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Sci-Fi | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Sky Sports Arena | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Sports Box Office | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Sports Cricket | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sky Sports F1 | iptv-org | 线路待核 |
@@ -506,3 +499,10 @@
 | 国外频道 · 英国 | — | Smilie TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Smithsonian Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | SomNews TV | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Somali Cable TV | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Songbird | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Sony Max | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Space Live powered by sen | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Spark TV | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Speed Factor | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Sport 24 | iptv-org | 线路待核 |

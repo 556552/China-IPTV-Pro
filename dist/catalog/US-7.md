@@ -112,7 +112,7 @@
 | 国外频道 · 美国 | — | North Star Sports &amp; Entertainment Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Northwest Access TV Channel 1079 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Northwest Access TV Channel 1089 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nosey | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 美国 | — | Nosey | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Nosey Casos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nosey Divorce Court | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nosey Escandalos | iptv-org | 线路待核 |
@@ -124,10 +124,10 @@
 | 国外频道 · 美国 | — | Novelas con la abuela | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Novelisima | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Now This | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NowMedia Television | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | NowMedia Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NuDu TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nuestra Vision | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Numbers | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Numbers | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Numeros | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | O Encantador de Caes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | O Reino Infantil | iptv-org | 线路待核 |

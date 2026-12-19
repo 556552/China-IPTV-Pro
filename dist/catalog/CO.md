@@ -221,7 +221,7 @@
 | 国外频道 · 哥伦比亚 | — | Eduvision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Gen Caribe | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Kanal Tunja Oficial | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | El Mundo del Campo | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | El Mundo del Campo | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | El Tiempo TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | ElCanal.co | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Emisora Comunitaria 104.1 FM | iptv-org | 线路待核 |
@@ -245,6 +245,7 @@
 | 国外频道 · 哥伦比亚 | — | Guasca FM 88.9 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Heliconia Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Hits Channel | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Hogar TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Honda TV Canal 6 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Huellas.TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Huila TV | iptv-org | 线路待核 |
@@ -280,7 +281,7 @@
 | 国外频道 · 哥伦比亚 | — | Maguare Estereo TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Marina Stereo | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Mariquita Stereo | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Marsella TV | iptv-org | 60 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Marsella TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Mas 104 Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Mas Norte TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Mas TV Sincelejo | iptv-org | 线路待核 |
@@ -309,7 +310,7 @@
 | 国外频道 · 哥伦比亚 | — | Multivision Canal 8 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Mundo Mas | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | NSTV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | NTN24 | iptv-org | 短时快检 |
+| 国外频道 · 哥伦比亚 | — | NTN24 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Nacion TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Necocli TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Negocios Ditu | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 哥伦比亚 | — | Vive TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Vocero Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Voz del Cielo TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Win Sports | iptv-org | 线路待核 |

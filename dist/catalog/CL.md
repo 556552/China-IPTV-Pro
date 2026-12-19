@@ -52,7 +52,7 @@
 | 国外频道 · 智利 | — | CHV de Culto | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | CNN Chile | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | CNTV Infantil | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | CRTV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | CRTV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | CTV35 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Calama TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Caldera Vision | iptv-org | 线路待核 |
@@ -308,7 +308,7 @@
 | 国外频道 · 智利 | — | RTC Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | RTV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | RTV Nuble | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio America TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Radio America TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Ancoa TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Armonia TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Bohemia TV | iptv-org | 线路待核 |

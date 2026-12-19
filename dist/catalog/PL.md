@@ -23,7 +23,7 @@
 | 国外频道 · 波兰 | — | American Crime Channel | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Antena HD | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | BTB | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | BTB 2 | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | BTB 2 | iptv-org | 短时快检 |
 | 国外频道 · 波兰 | — | BTB 3 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | BTB Info | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | BTB International | iptv-org | 线路待核 |
@@ -155,7 +155,6 @@
 | 国外频道 · 波兰 | — | Novela TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Novelas+ | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Nowa TV | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Nuta Gold | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | PanerexTV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Paramount Network | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | PinoTV | iptv-org | 线路待核 |

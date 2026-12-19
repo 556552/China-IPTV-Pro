@@ -392,7 +392,7 @@
 | 国外频道 · 土耳其 | — | V TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Van 65 TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Vatan TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Vav TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Vav TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Viasat Explore | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Viasat History | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Vizyon 58 TV | iptv-org | 线路待核 |
@@ -419,7 +419,7 @@
 | 国外频道 · 土耳其 | — | beIN Series Drama | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Series Sci-Fi | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Series Vice | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | beIN Sports 1 Turk | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | beIN Sports 1 Turk | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | beIN Sports 2 Turk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Sports 3 Turk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Sports 4 Turk | iptv-org | 线路待核 |

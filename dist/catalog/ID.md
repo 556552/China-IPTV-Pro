@@ -152,7 +152,7 @@
 | 国外频道 · 印度尼西亚 | — | JTV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jak TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jakarta Globe News Channel | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | Jambi TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度尼西亚 | — | Jambi TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度尼西亚 | — | Jawa Pos TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jaya TV Jayapura | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Jek TV | iptv-org | 线路待核 |
@@ -237,7 +237,7 @@
 | 国外频道 · 印度尼西亚 | — | Online TV Nusantara | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | PJTV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | PKTV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | PONTV | iptv-org | 线路待核 |
+| 国外频道 · 印度尼西亚 | — | PONTV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度尼西亚 | — | PSJ TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Padang TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Palembang TV | iptv-org | 线路待核 |

@@ -360,7 +360,7 @@
 | 国外频道 · 美国 | — | Impact TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Impossible Quiz Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | In Country TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | In the Kitchen | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | In the Kitchen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | InTouch+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inazuma Eleven | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ind TV USA | iptv-org | 线路待核 |
@@ -374,7 +374,7 @@
 | 国外频道 · 美国 | — | Inspiration TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Instant Saga | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Intrigue TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Investiga | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Investiga | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Investigation Discovery Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Investigation Discovery Europe | iptv-org | 线路待核 |

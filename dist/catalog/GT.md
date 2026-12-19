@@ -92,7 +92,7 @@
 | 国外频道 · 危地马拉 | — | La Red TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Lago TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Luna Vision | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | MAS TV | iptv-org | 300 秒解码 |
+| 国外频道 · 危地马拉 | — | MAS TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | MCN Television | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Maranatha TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Mas Musica TV | iptv-org | 线路待核 |

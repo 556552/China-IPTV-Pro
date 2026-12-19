@@ -6,13 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 英国 | — | Somali Cable TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Songbird | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Sony Max | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Space Live powered by sen | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Spark TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Speed Factor | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Sport 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sport 24 Extra | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sports Tonight | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | SportyStuff TV | iptv-org | 线路待核 |
@@ -103,9 +96,6 @@
 | 国外频道 · 英国 | — | UK44 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | UTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Universal Somali TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Utsav Bharat | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Utsav Gold | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Utsav Plus | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Venus TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Verite TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Viaplay Xtra | iptv-org | 线路待核 |

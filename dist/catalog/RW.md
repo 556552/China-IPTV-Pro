@@ -20,7 +20,7 @@
 | 国外频道 · 卢旺达 | — | Goodrich TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | Isango TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | Ishusho TV | iptv-org | 线路待核 |
-| 国外频道 · 卢旺达 | — | Isibo TV | iptv-org | 60 秒解码 |
+| 国外频道 · 卢旺达 | — | Isibo TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | Izuba TV | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | KC2 | iptv-org | 线路待核 |
 | 国外频道 · 卢旺达 | — | Magic Sports TV | iptv-org | 线路待核 |

@@ -66,7 +66,7 @@
 | 国外频道 · 巴西 | — | Box Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | CBN Rio | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | CBN SP | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | CINDIE TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | CINDIE TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | CNN Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | CNN Brasil Money | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | COM Brasil | iptv-org | 线路待核 |
@@ -87,12 +87,12 @@
 | 国外频道 · 巴西 | — | Canal Rural | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal START | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Saude | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal Sete | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Canal Sete | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal TV Rio | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal UOL | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Viva | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal da Juventude Crista | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Cliente | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Criador | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Inter | iptv-org | 线路待核 |
@@ -271,7 +271,7 @@
 | 国外频道 · 巴西 | — | Petlovers TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Play TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Playboy TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Plena TV | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | Plena TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Plenitude TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Polishop | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Polishop 2 | iptv-org | 线路待核 |

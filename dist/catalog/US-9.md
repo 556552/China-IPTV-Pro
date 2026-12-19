@@ -67,11 +67,11 @@
 | 国外频道 · 美国 | — | South Park: Colecao Kyle | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Colecao Stan | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Coleccion Cartman | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | South Park: Coleccion Kenny | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | South Park: Coleccion Kyle | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | South Park: Coleccion Kenny | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | South Park: Coleccion Kyle | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Coleccion Stan | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Kenny Collection | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | South Park: Kyle Collection | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | South Park: Kyle Collection | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Stan Collection | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Welcome to Canada! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Southwick Channel 15 | iptv-org | 线路待核 |
@@ -467,25 +467,25 @@
 | 国外频道 · 美国 | — | The Tim Conway Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Titanic Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Ultimate Music Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Walk TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Walk TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | The Walking Dead en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wall Street Journal Live | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Way TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | The Weather Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Word Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Young Turks | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Word Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Young Turks | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | TheGrio TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | This Old House | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | This Old House | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | This TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Thornton 8 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Three's Company | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tierra de lobos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Time Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Timeless TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Timeless TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Timeless Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tin TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tiny House Nation | iptv-org | 线路待核 |

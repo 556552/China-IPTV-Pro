@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T21:58:57.436757+00:00",
+  "checked_at_utc": "2026-12-19T05:10:44.951814+00:00",
   "seconds": 8,
   "method": "ffmpeg_realtime_hls_av",
   "checked": 80,
@@ -16,9 +16,73 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 23.35,
+      "elapsed_seconds": 18.79,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 9.47
+    },
+    {
+      "id": "AlAimmaTV.iq@SD",
+      "name": "Al-Aimma TV",
+      "country": "iq",
+      "group": "国外频道 · 伊拉克",
+      "url": "https://alaimma.tv/live/index.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 199,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 8.76,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.1
+    },
+    {
+      "id": "AmouzeshTV.ir@SD",
+      "name": "Amouzesh TV",
+      "country": "ir",
+      "group": "国外频道 · 伊朗",
+      "url": "https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 197,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 22.44,
       "max_progress_gap_seconds": 2.0,
-      "first_progress_seconds": 11.84
+      "first_progress_seconds": 11.59
+    },
+    {
+      "id": "Afontovo.ru@SD",
+      "name": "Afontovo",
+      "country": "ru",
+      "group": "国外频道 · 俄罗斯",
+      "url": "https://stream.afontovo.ru/hd.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 196,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 60.3,
+      "max_progress_gap_seconds": 3.0,
+      "first_progress_seconds": 10.51
+    },
+    {
+      "id": "Arkhyz24.ru@SD",
+      "name": "Arkhyz 24",
+      "country": "ru",
+      "group": "国外频道 · 俄罗斯",
+      "url": "https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 200,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 20.63,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 11.19
     },
     {
       "id": "Russia1.ru@SD",
@@ -32,25 +96,89 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 18.33,
+      "elapsed_seconds": 15.93,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 9.71
+      "first_progress_seconds": 7.82
     },
     {
-      "id": "Russia1.ru@HD",
-      "name": "Russia-1 · HD",
-      "country": "ru",
-      "group": "国外频道 · 俄罗斯",
-      "url": "https://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8",
+      "id": "ArgusNews.in@SD",
+      "name": "Argus News",
+      "country": "in",
+      "group": "国外频道 · 印度",
+      "url": "https://mumt05.tangotv.in/87NeALx2ARGUSNEWS/index.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
       "video_frames": 200,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 19.91,
+      "elapsed_seconds": 13.85,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 12.28
+      "first_progress_seconds": 6.53
+    },
+    {
+      "id": "AsianNews.in@SD",
+      "name": "Asian News",
+      "country": "in",
+      "group": "国外频道 · 印度",
+      "url": "https://stream.ottlive.co.in/asiannews/index.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 198,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 24.87,
+      "max_progress_gap_seconds": 3.0,
+      "first_progress_seconds": 15.52
+    },
+    {
+      "id": "AsianetCinema.in@SD",
+      "name": "Asianet Cinema",
+      "country": "in",
+      "group": "国外频道 · 印度",
+      "url": "https://b-tr1.planetcast.in/asianet/master.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 200,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 28.93,
+      "max_progress_gap_seconds": 4.0,
+      "first_progress_seconds": 14.8
+    },
+    {
+      "id": "Asianet.in@HD",
+      "name": "Asianet · HD",
+      "country": "in",
+      "group": "国外频道 · 印度",
+      "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 199,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 8.09,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.34
+    },
+    {
+      "id": "Asianet.in@HD",
+      "name": "Asianet · HD",
+      "country": "in",
+      "group": "国外频道 · 印度",
+      "url": "https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ASIANETHD.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 199,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 7.93,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 1.24
     },
     {
       "id": "JoyTV.in@SD",
@@ -60,13 +188,13 @@
       "url": "https://ktismaservers.in:3412/live/joytvlive.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 199,
+      "video_frames": 198,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 11.69,
+      "elapsed_seconds": 10.68,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.71
+      "first_progress_seconds": 3.07
     },
     {
       "id": "JoyTV.in@SD",
@@ -80,41 +208,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 14.16,
+      "elapsed_seconds": 13.78,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 6.83
-    },
-    {
-      "id": "K7KeralamChannel.in@SD",
-      "name": "K7 Keralam Channel",
-      "country": "in",
-      "group": "国外频道 · 印度",
-      "url": "https://live.skystream.in/live/keralam2742/index.m3u8",
-      "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 192,
-      "audio_output": true,
-      "tv_media_compatible": true,
-      "hls_input": true,
-      "elapsed_seconds": 10.47,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.82
-    },
-    {
-      "id": "NDTVRajasthan.in@SD",
-      "name": "NDTV Rajasthan",
-      "country": "in",
-      "group": "国外频道 · 印度",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/46b5543f-e66f-40c7-a687-1ce4e7ecb4f4/main.m3u8",
-      "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 198,
-      "audio_output": true,
-      "tv_media_compatible": true,
-      "hls_input": true,
-      "elapsed_seconds": 13.2,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 5.81
+      "first_progress_seconds": 6.44
     },
     {
       "id": "NEBharat24.in@SD",
@@ -128,9 +224,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 16.9,
+      "elapsed_seconds": 16.33,
       "max_progress_gap_seconds": 3.0,
-      "first_progress_seconds": 7.23
+      "first_progress_seconds": 6.81
     },
     {
       "id": "NENews.in@SD",
@@ -144,9 +240,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 15.08,
+      "elapsed_seconds": 14.19,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 7.3
+      "first_progress_seconds": 6.55
     },
     {
       "id": "NKRTVKannada.in@SD",
@@ -160,9 +256,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 14.9,
+      "elapsed_seconds": 14.02,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 7.14
+      "first_progress_seconds": 6.26
     },
     {
       "id": "News24.in@SD",
@@ -176,9 +272,25 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 14.88,
+      "elapsed_seconds": 14.21,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 6.92
+      "first_progress_seconds": 6.59
+    },
+    {
+      "id": "EcotelTV.ec@SD",
+      "name": "Ecotel TV",
+      "country": "ec",
+      "group": "国外频道 · 厄瓜多尔",
+      "url": "https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 239,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 11.53,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 3.98
     },
     {
       "id": "OromarTV.ec@SD",
@@ -192,25 +304,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 11.98,
+      "elapsed_seconds": 11.61,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.91
-    },
-    {
-      "id": "NTN24.co@SD",
-      "name": "NTN24",
-      "country": "co",
-      "group": "国外频道 · 哥伦比亚",
-      "url": "https://stream1.bitred.cl/ntn24/index.m3u8",
-      "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 239,
-      "audio_output": true,
-      "tv_media_compatible": true,
-      "hls_input": true,
-      "elapsed_seconds": 12.26,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.14
+      "first_progress_seconds": 3.72
     },
     {
       "id": "Number1Damar.tr@SD",
@@ -224,25 +320,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 11.42,
+      "elapsed_seconds": 10.68,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.71
-    },
-    {
-      "id": "MegaCineTV.do@HD",
-      "name": "Mega Cine TV",
-      "country": "do",
-      "group": "国外频道 · 多米尼加共和国",
-      "url": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8",
-      "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 239,
-      "audio_output": true,
-      "tv_media_compatible": true,
-      "hls_input": true,
-      "elapsed_seconds": 9.51,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.85
+      "first_progress_seconds": 4.0
     },
     {
       "id": "TN8.ni@SD",
@@ -251,14 +331,30 @@
       "group": "国外频道 · 尼加拉瓜",
       "url": "https://streamingcws30.com/tn8/videotn8/playlist.m3u8",
       "result": "passed",
-      "decoded_seconds": 8.01,
-      "video_frames": 240,
+      "decoded_seconds": 8.0,
+      "video_frames": 239,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 8.82,
+      "elapsed_seconds": 9.11,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.15
+      "first_progress_seconds": 2.44
+    },
+    {
+      "id": "BrideTV.ng@SD",
+      "name": "Bride TV",
+      "country": "ng",
+      "group": "国外频道 · 尼日利亚",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_013/Stream/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 204,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 11.66,
+      "max_progress_gap_seconds": 2.0,
+      "first_progress_seconds": 3.6
     },
     {
       "id": "PalestineEdu.ps@SD",
@@ -272,9 +368,25 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 18.4,
+      "elapsed_seconds": 16.76,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 11.72
+      "first_progress_seconds": 10.08
+    },
+    {
+      "id": "CINDIETV.br@HD",
+      "name": "CINDIE TV",
+      "country": "br",
+      "group": "国外频道 · 巴西",
+      "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 237,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 13.13,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 5.8
     },
     {
       "id": "PlenaTV.br@SD",
@@ -284,13 +396,13 @@
       "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 480,
+      "video_frames": 478,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 9.42,
+      "elapsed_seconds": 9.31,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.73
+      "first_progress_seconds": 2.6
     },
     {
       "id": "SOUTV.br@SD",
@@ -300,13 +412,29 @@
       "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 239,
+      "video_frames": 238,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 13.21,
+      "elapsed_seconds": 11.95,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 5.65
+      "first_progress_seconds": 4.54
+    },
+    {
+      "id": "AlphaTV.gr@SD",
+      "name": "Alpha TV",
+      "country": "gr",
+      "group": "国外频道 · 希腊",
+      "url": "https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 197,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 13.19,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 6.53
     },
     {
       "id": "MegaNews.gr@HD",
@@ -320,9 +448,25 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 14.84,
+      "elapsed_seconds": 16.65,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 8.11
+      "first_progress_seconds": 9.33
+    },
+    {
+      "id": "BibelTVImpuls.de@SD",
+      "name": "Bibel TV Impuls",
+      "country": "de",
+      "group": "国外频道 · 德国",
+      "url": "https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 199,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 12.85,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 5.35
     },
     {
       "id": "PlutoTVANIMEGO.de@FR",
@@ -336,25 +480,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 13.48,
+      "elapsed_seconds": 10.55,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 6.77
-    },
-    {
-      "id": "PlutoTVAdultAnimation.de@DACH",
-      "name": "Pluto TV Adult Animation",
-      "country": "de",
-      "group": "国外频道 · 德国",
-      "url": "https://jmp2.uk/plu-67f68bd2135aeda9ddf0ef54.m3u8",
-      "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 238,
-      "audio_output": true,
-      "tv_media_compatible": true,
-      "hls_input": true,
-      "elapsed_seconds": 9.99,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.29
+      "first_progress_seconds": 3.86
     },
     {
       "id": "PlutoTVFood.de@GB",
@@ -364,13 +492,13 @@
       "url": "https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 238,
+      "video_frames": 240,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 11.73,
+      "elapsed_seconds": 10.3,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.51
+      "first_progress_seconds": 3.6
     },
     {
       "id": "PlutoTVKultComedies.de@DACH",
@@ -380,13 +508,29 @@
       "url": "https://jmp2.uk/plu-66337de656fc840008ff7a65.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 239,
+      "video_frames": 240,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 11.28,
+      "elapsed_seconds": 11.03,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.99
+      "first_progress_seconds": 4.29
+    },
+    {
+      "id": "CafeTV24.it@SD",
+      "name": "CafeTV24",
+      "country": "it",
+      "group": "国外频道 · 意大利",
+      "url": "https://srvx1.selftv.video/cafe/live/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 199,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 10.24,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 3.53
     },
     {
       "id": "Radiofreccia.it@SD",
@@ -396,13 +540,13 @@
       "url": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 199,
+      "video_frames": 200,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 18.51,
+      "elapsed_seconds": 14.87,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 10.53
+      "first_progress_seconds": 8.16
     },
     {
       "id": "Medi1TVArabic.ma@SD",
@@ -416,25 +560,25 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 12.23,
+      "elapsed_seconds": 12.02,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 5.52
+      "first_progress_seconds": 4.83
     },
     {
-      "id": "RadioAmericaTV.cl@SD",
-      "name": "Radio America TV",
+      "id": "CRTV.cl@SD",
+      "name": "CRTV",
       "country": "cl",
       "group": "国外频道 · 智利",
-      "url": "https://v2.tustreaming.cl/americamovil/index.m3u8",
+      "url": "https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8",
       "result": "passed",
-      "decoded_seconds": 8.01,
-      "video_frames": 240,
+      "decoded_seconds": 8.0,
+      "video_frames": 237,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 10.59,
+      "elapsed_seconds": 8.38,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.91
+      "first_progress_seconds": 1.67
     },
     {
       "id": "France24.fr@French",
@@ -448,9 +592,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 10.75,
+      "elapsed_seconds": 9.61,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.31
+      "first_progress_seconds": 2.03
     },
     {
       "id": "LCP.fr@SD",
@@ -464,9 +608,9 @@
       "audio_output": true,
       "tv_media_compatible": false,
       "hls_input": true,
-      "elapsed_seconds": 17.81,
+      "elapsed_seconds": 15.83,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 7.13
+      "first_progress_seconds": 6.6
     },
     {
       "id": "MyZenTV.fr@SD",
@@ -480,9 +624,25 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 17.36,
+      "elapsed_seconds": 15.12,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 9.76
+      "first_progress_seconds": 7.61
+    },
+    {
+      "id": "BTB2.pl@SD",
+      "name": "BTB 2",
+      "country": "pl",
+      "group": "国外频道 · 波兰",
+      "url": "https://emisja.btb.j00r.us/iptv/session/2/live.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 200,
+      "audio_output": true,
+      "tv_media_compatible": false,
+      "hls_input": true,
+      "elapsed_seconds": 9.7,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.5
     },
     {
       "id": "DLTV7.th@SD",
@@ -492,13 +652,29 @@
       "url": "https://cdn-live.dltv.ac.th/dltv07.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 200,
+      "video_frames": 198,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 13.03,
+      "elapsed_seconds": 13.54,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 6.34
+      "first_progress_seconds": 6.85
+    },
+    {
+      "id": "DanceTVAlgorhythm.ee@SD",
+      "name": "DanceTV Algorhythm",
+      "country": "ee",
+      "group": "国外频道 · 爱沙尼亚",
+      "url": "https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 240,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 13.62,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 6.7
     },
     {
       "id": "SankhyaTV.tt@SD",
@@ -507,14 +683,46 @@
       "group": "国外频道 · 特立尼达和多巴哥",
       "url": "https://5c59fd5680a05.streamlock.net/live/_definst_/ngrp:SANKHYATV.stream_all/playlist.m3u8",
       "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 201,
+      "decoded_seconds": 7.97,
+      "video_frames": 121,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 14.68,
+      "elapsed_seconds": 15.33,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 7.26
+      "first_progress_seconds": 8.36
+    },
+    {
+      "id": "BestofMTV.se@SE",
+      "name": "Best of MTV",
+      "country": "se",
+      "group": "国外频道 · 瑞典",
+      "url": "https://jmp2.uk/plu-632afdf820e83e000710ea12.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 238,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 9.35,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.65
+    },
+    {
+      "id": "AntenaSUR.pe@SD",
+      "name": "Antena SUR",
+      "country": "pe",
+      "group": "国外频道 · 秘鲁",
+      "url": "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 238,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 10.33,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 3.65
     },
     {
       "id": "ObservatorNews.ro@SD",
@@ -528,25 +736,153 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 14.91,
+      "elapsed_seconds": 10.79,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 7.6
+      "first_progress_seconds": 3.91
     },
     {
-      "id": "IntheKitchen.us@SD",
-      "name": "In the Kitchen",
+      "id": "AvangTV.us@SD",
+      "name": "Avang TV",
       "country": "us",
       "group": "国外频道 · 美国",
-      "url": "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8",
+      "url": "https://hls.avang.live/hls/stream.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 214,
+      "video_frames": 196,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 9.96,
+      "elapsed_seconds": 10.33,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.58
+      "first_progress_seconds": 2.96
+    },
+    {
+      "id": "AvatarAlendadeAang.us@BR",
+      "name": "Avatar: A lenda de Aang",
+      "country": "us",
+      "group": "国外频道 · 美国",
+      "url": "https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 238,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 10.02,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 3.33
+    },
+    {
+      "id": "AvatarLaLeyendadeAang.us@LatAm",
+      "name": "Avatar: La Leyenda de Aang",
+      "country": "us",
+      "group": "国外频道 · 美国",
+      "url": "https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 238,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 9.02,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.32
+    },
+    {
+      "id": "BATVEducationalChannel.us@SD",
+      "name": "BATV Educational Channel",
+      "country": "us",
+      "group": "国外频道 · 美国",
+      "url": "https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 239,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 9.71,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 3.01
+    },
+    {
+      "id": "BATVGovernmentChannel.us@SD",
+      "name": "BATV Government Channel",
+      "country": "us",
+      "group": "国外频道 · 美国",
+      "url": "https://livestream.telvue.com/billerica3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 237,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 9.62,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.91
+    },
+    {
+      "id": "BATVPublicChannel.us@SD",
+      "name": "BATV Public Channel",
+      "country": "us",
+      "group": "国外频道 · 美国",
+      "url": "https://livestream.telvue.com/billerica1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 238,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 9.26,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.59
+    },
+    {
+      "id": "BBCFood.us@SD",
+      "name": "BBC Food",
+      "country": "us",
+      "group": "国外频道 · 美国",
+      "url": "https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.01,
+      "video_frames": 240,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 9.98,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 2.98
+    },
+    {
+      "id": "BBCHomeGarden.us@SD",
+      "name": "BBC Home & Garden",
+      "country": "us",
+      "group": "国外频道 · 美国",
+      "url": "https://d11r33s5i066xh.cloudfront.net/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 240,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 12.62,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 4.06
+    },
+    {
+      "id": "BBCTravel.us@Germany",
+      "name": "BBC Travel",
+      "country": "us",
+      "group": "国外频道 · 美国",
+      "url": "https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 90,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 15.29,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 12.84
     },
     {
       "id": "InkMaster.us@SD",
@@ -556,13 +892,13 @@
       "url": "https://jmp2.uk/plu-60807fd5db701400078219c2.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 238,
+      "video_frames": 240,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 11.82,
+      "elapsed_seconds": 10.0,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.6
+      "first_progress_seconds": 3.27
     },
     {
       "id": "InsideCrime.us@UK",
@@ -576,9 +912,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 12.29,
+      "elapsed_seconds": 10.32,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 5.02
+      "first_progress_seconds": 3.61
     },
     {
       "id": "InstantSaga.us@US",
@@ -592,41 +928,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 10.44,
+      "elapsed_seconds": 11.23,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.7
-    },
-    {
-      "id": "Investiga.us@LatAm",
-      "name": "Investiga",
-      "country": "us",
-      "group": "国外频道 · 美国",
-      "url": "https://jmp2.uk/plu-5dcde27ffae9520009c0c75a.m3u8",
-      "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 238,
-      "audio_output": true,
-      "tv_media_compatible": true,
-      "hls_input": true,
-      "elapsed_seconds": 11.09,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.8
-    },
-    {
-      "id": "Investiga.us@US",
-      "name": "Investiga · US",
-      "country": "us",
-      "group": "国外频道 · 美国",
-      "url": "https://jmp2.uk/plu-5cf96b8f4f1ca3f0629f4bf1.m3u8",
-      "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 240,
-      "audio_output": true,
-      "tv_media_compatible": true,
-      "hls_input": true,
-      "elapsed_seconds": 13.61,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 6.88
+      "first_progress_seconds": 4.5
     },
     {
       "id": "NBCLXHome.us@HD",
@@ -640,9 +944,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 9.94,
+      "elapsed_seconds": 9.15,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.4
+      "first_progress_seconds": 1.24
     },
     {
       "id": "NBCNewsNOW.us@SD",
@@ -656,9 +960,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 12.91,
+      "elapsed_seconds": 11.58,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.43
+      "first_progress_seconds": 3.1
     },
     {
       "id": "NBCNewsNOW.us@SD",
@@ -672,9 +976,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 12.62,
+      "elapsed_seconds": 11.07,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.45
+      "first_progress_seconds": 2.92
     },
     {
       "id": "NBCSportsNOW.us@SD",
@@ -688,9 +992,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 14.23,
+      "elapsed_seconds": 14.86,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.72
+      "first_progress_seconds": 5.73
     },
     {
       "id": "Nosey.us@US",
@@ -700,13 +1004,13 @@
       "url": "https://jmp2.uk/plu-62e93d0a80d8d10008a0181e.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 90,
+      "video_frames": 238,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 15.13,
+      "elapsed_seconds": 9.71,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 12.68
+      "first_progress_seconds": 3.02
     },
     {
       "id": "Nosey.us@US",
@@ -720,9 +1024,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 9.63,
+      "elapsed_seconds": 8.55,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.92
+      "first_progress_seconds": 1.84
     },
     {
       "id": "LaoNetTV.la@SD",
@@ -731,30 +1035,30 @@
       "group": "国外频道 · 老挝",
       "url": "https://livefta.malimarcdn.com/ftaedge00/laonet.sdp/playlist.m3u8",
       "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 239,
+      "decoded_seconds": 8.01,
+      "video_frames": 240,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 8.62,
+      "elapsed_seconds": 8.74,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 1.92
+      "first_progress_seconds": 2.0
     },
     {
-      "id": "IraneFardaTV.uk@SD",
-      "name": "IraneFarda TV",
+      "id": "BBCPersian.uk@SD",
+      "name": "BBC Persian",
       "country": "uk",
       "group": "国外频道 · 英国",
-      "url": "https://iranefardalive.com/stream/live.m3u8",
+      "url": "https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
       "video_frames": 200,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 11.1,
+      "elapsed_seconds": 13.4,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 3.48
+      "first_progress_seconds": 4.26
     },
     {
       "id": "Now70s.uk@SD",
@@ -768,9 +1072,25 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 11.02,
+      "elapsed_seconds": 12.39,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.01
+      "first_progress_seconds": 3.94
+    },
+    {
+      "id": "DitisHelmond.nl@SD",
+      "name": "Dit is Helmond",
+      "country": "nl",
+      "group": "国外频道 · 荷兰",
+      "url": "https://ms2.mx-cd.net/tv/228-1864150/Omroep_Helmond.smil/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 200,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 11.1,
+      "max_progress_gap_seconds": 1.0,
+      "first_progress_seconds": 4.41
     },
     {
       "id": "TVM.mz@SD",
@@ -784,25 +1104,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 18.11,
-      "max_progress_gap_seconds": 3.0,
-      "first_progress_seconds": 7.19
-    },
-    {
-      "id": "FuengirolaTV.es@SD",
-      "name": "Fuengirola TV",
-      "country": "es",
-      "group": "国外频道 · 西班牙",
-      "url": "https://streaming004.gestec-video.com/hls/FTV.m3u8",
-      "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 196,
-      "audio_output": true,
-      "tv_media_compatible": true,
-      "hls_input": true,
-      "elapsed_seconds": 10.84,
-      "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.15
+      "elapsed_seconds": 15.88,
+      "max_progress_gap_seconds": 2.0,
+      "first_progress_seconds": 6.54
     },
     {
       "id": "NegociosTV.es@SD",
@@ -816,9 +1120,9 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 10.67,
+      "elapsed_seconds": 10.0,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 4.02
+      "first_progress_seconds": 3.35
     },
     {
       "id": "SCTV4.vn@SD",
@@ -832,41 +1136,41 @@
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 24.17,
+      "elapsed_seconds": 23.95,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 15.48
+      "first_progress_seconds": 15.52
     },
     {
-      "id": "ElGourmet.ar@South",
-      "name": "El Gourmet · South",
-      "country": "ar",
-      "group": "国外频道 · 阿根廷",
-      "url": "https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8",
+      "id": "AyazTV.az@SD",
+      "name": "Ayaz TV",
+      "country": "az",
+      "group": "国外频道 · 阿塞拜疆",
+      "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8",
       "result": "passed",
       "decoded_seconds": 8.0,
-      "video_frames": 239,
-      "audio_output": true,
-      "tv_media_compatible": false,
-      "hls_input": true,
-      "elapsed_seconds": 12.57,
-      "max_progress_gap_seconds": 2.0,
-      "first_progress_seconds": 4.17
-    },
-    {
-      "id": "HeartRadioAruba.aw@SD",
-      "name": "Heart Radio Aruba",
-      "country": "aw",
-      "group": "国外频道 · 阿鲁巴",
-      "url": "https://live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8",
-      "result": "passed",
-      "decoded_seconds": 8.0,
-      "video_frames": 234,
+      "video_frames": 198,
       "audio_output": true,
       "tv_media_compatible": true,
       "hls_input": true,
-      "elapsed_seconds": 9.12,
+      "elapsed_seconds": 11.82,
+      "max_progress_gap_seconds": 2.0,
+      "first_progress_seconds": 3.82
+    },
+    {
+      "id": "Cadena103TV.ar@SD",
+      "name": "Cadena103.TV",
+      "country": "ar",
+      "group": "国外频道 · 阿根廷",
+      "url": "https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8",
+      "result": "passed",
+      "decoded_seconds": 8.0,
+      "video_frames": 240,
+      "audio_output": true,
+      "tv_media_compatible": true,
+      "hls_input": true,
+      "elapsed_seconds": 8.35,
       "max_progress_gap_seconds": 1.0,
-      "first_progress_seconds": 2.39
+      "first_progress_seconds": 1.62
     }
   ]
 }

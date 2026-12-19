@@ -193,7 +193,7 @@
 | 国外频道 · 法国 | — | Euronews French | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews German | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Greek | iptv-org | 300 秒解码 |
-| 国外频道 · 法国 | — | Euronews Hungarian | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Euronews Hungarian | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | Euronews Italian | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Portuguese | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Russian | iptv-org | 线路待核 |
@@ -245,7 +245,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -336,7 +336,7 @@
 | 国外频道 · 法国 | — | My Gospel TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MyComedy | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MyZen Nature | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MyZen TV | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | MyZen TV | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | MyZen TV 4K | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | N31 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | NA TV | iptv-org | 线路待核 |
@@ -438,8 +438,8 @@
 | 国外频道 · 法国 | — | Reveil TV SAT | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RugbyZone.TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | SQOOL TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | SciFi | iptv-org | 300 秒解码 |
-| 国外频道 · 法国 | — | Science &amp; Vie TV | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | SciFi | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Science &amp; Vie TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ScreamIN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Seasons | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Senat Direct | iptv-org | 线路待核 |
@@ -488,7 +488,7 @@
 | 国外频道 · 法国 | — | TV5MONDE Chefs | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Asia | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TV5Monde Europe | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | TV5Monde Europe | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | TV5Monde France Belgium Switzerland Monaco | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Info | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV5Monde Latin America | iptv-org | 线路待核 |

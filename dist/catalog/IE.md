@@ -52,7 +52,6 @@
 | 国外频道 · 爱尔兰 | — | Setanta Sports 1 Eurasia | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Setanta Sports 2 Eurasia | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Shalom Europe | iptv-org | 线路待核 |
-| 国外频道 · 爱尔兰 | — | Sky Arts | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Sky Atlantic | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Sky Comedy | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Sky Crime | iptv-org | 线路待核 |
@@ -61,9 +60,7 @@
 | 国外频道 · 爱尔兰 | — | Sky Mix | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Sky Nature | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Sky News | iptv-org | 线路待核 |
-| 国外频道 · 爱尔兰 | — | Sky Replay | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Sky Showcase | iptv-org | 线路待核 |
-| 国外频道 · 爱尔兰 | — | Sky Sports Arena | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Sky Sports Cricket | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Sky Sports F1 | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Sky Sports Football | iptv-org | 线路待核 |

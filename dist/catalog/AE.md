@@ -86,6 +86,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Noor Dubai | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Nour TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Comedy | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | OSN Documentary | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Family | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Kids | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Kidzone | iptv-org | 线路待核 |
@@ -103,6 +104,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Yahala | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Yahala Aflam | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | OSN Yahala Bil Arabi | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | OSNtv iQIYI | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | PMC | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | PMC Royale | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Peace TV Bangla | iptv-org | 线路待核 |
@@ -117,6 +119,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Radio | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Radio Quran | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Sports | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Sports 2 | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sky News Arabia | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sky News Arabia Vertical | iptv-org | 线路待核 |
@@ -126,6 +129,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Star World Middle East | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | TeenNick Arabia | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Towheed TV | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Turcorama | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | U Toon | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | UBL | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Urdu 1 Middle East | iptv-org | 线路待核 |
@@ -140,6 +144,4 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Zee Alwan | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Zee TV Middle East | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Zorins TV | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | eClutch Access | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | eClutch Arabic | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | eClutch Live 1 | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | eClutch Live 2 | iptv-org | 线路待核 |

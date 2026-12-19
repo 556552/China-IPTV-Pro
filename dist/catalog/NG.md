@@ -74,7 +74,7 @@
 | 国外频道 · 尼日利亚 | — | Blackdrum TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Bonanza Ballz | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Branama TV | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | Bride TV | iptv-org | 线路待核 |
+| 国外频道 · 尼日利亚 | — | Bride TV | iptv-org | 短时快检 |
 | 国外频道 · 尼日利亚 | — | Bright Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | CAC TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Capital TV | iptv-org | 线路待核 |

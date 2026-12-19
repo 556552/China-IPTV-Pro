@@ -112,7 +112,7 @@
 | 国外频道 · 俄罗斯 | — | Romantichnyy serial | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rossiya 1 Vainah | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rus | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | Russia-24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russia-K | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russian Extreme | iptv-org | 线路待核 |
@@ -251,7 +251,6 @@
 | 国外频道 · 俄罗斯 | — | TV Guberniya | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV PRO | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV-3 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | TV1000 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV1000 Russian Kino Global | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV3 International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV4 | iptv-org | 线路待核 |

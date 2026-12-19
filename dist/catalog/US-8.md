@@ -135,7 +135,7 @@
 | 国外频道 · 美国 | — | QCTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QCTV Andover | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QCTV+ | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | QVC | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | QVC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QVC 365 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QVC2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | QVC3 | iptv-org | 线路待核 |

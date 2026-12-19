@@ -39,7 +39,7 @@
 | 国外频道 · 塞浦路斯 | — | Magic TV | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Masha y el Oso | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Mena TV | iptv-org | 线路待核 |
-| 国外频道 · 塞浦路斯 | — | Middle East TV | iptv-org | 60 秒解码 |
+| 国外频道 · 塞浦路斯 | — | Middle East TV | iptv-org | 300 秒解码 |
 | 国外频道 · 塞浦路斯 | — | Movies Best HD | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | MyCam TV Anal | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | MyCam TV Arab | iptv-org | 线路待核 |
