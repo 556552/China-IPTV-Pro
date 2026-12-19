@@ -63,7 +63,7 @@
 | 国外频道 · 瑞士 | — | Loly TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | M Le Media | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | M6 | iptv-org | 线路待核 |
-| 国外频道 · 瑞士 | — | Max TV | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞士 | — | Max TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Meteonews | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Musig24 TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | My Cinema Europe | iptv-org | 线路待核 |

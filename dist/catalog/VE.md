@@ -72,7 +72,7 @@
 | 国外频道 · 委内瑞拉 | — | IVC | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | IVC Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Imparcial TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Inter TV | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | Inter TV | iptv-org | 300 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Isla TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Italianissimo | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Kaina TV | iptv-org | 线路待核 |

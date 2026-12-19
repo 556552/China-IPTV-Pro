@@ -189,8 +189,8 @@
 | 国外频道 · 法国 | — | Equidia Pro 2 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ere TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euromed TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews English | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews French | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Euronews English | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Euronews French | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Euronews German | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Greek | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Hungarian | iptv-org | 线路待核 |
@@ -245,7 +245,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |

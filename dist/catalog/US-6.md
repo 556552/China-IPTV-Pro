@@ -375,7 +375,7 @@
 | 国外频道 · 美国 | — | NBA TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA TV International | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA TV Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | NBC American Crimes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Comedy Vault | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC LX Home | iptv-org | 短时快检 |

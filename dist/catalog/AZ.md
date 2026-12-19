@@ -12,7 +12,7 @@
 | 国外频道 · 阿塞拜疆 | — | Agro TV Azerbaijan | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | Alvin Channel TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | AnewZ TV | iptv-org | 线路待核 |
-| 国外频道 · 阿塞拜疆 | — | Ayaz TV | iptv-org | 短时快检 |
+| 国外频道 · 阿塞拜疆 | — | Ayaz TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | Az TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | Azad TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | Aznews TV | iptv-org | 线路待核 |

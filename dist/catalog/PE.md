@@ -114,7 +114,7 @@
 | 国外频道 · 秘鲁 | — | Cumbia TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cumo TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | DMJ | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | DTV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | DTV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | DUB TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Dac TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | DeltaTV | iptv-org | 线路待核 |
@@ -203,7 +203,7 @@
 | 国外频道 · 秘鲁 | — | Machupicchu Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Master TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | MaticesTV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Media TV | iptv-org | 短时快检 |
+| 国外频道 · 秘鲁 | — | Media TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Mega TV Arequipa | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Mega TV Jaen | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Mega TV Tarapoto | iptv-org | 线路待核 |
@@ -255,7 +255,7 @@
 | 国外频道 · 秘鲁 | — | Planeta TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Prattel TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Presencia TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Primavera 15 | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Primavera 15 | iptv-org | 短时快检 |
 | 国外频道 · 秘鲁 | — | Proyecta Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Pucallpa Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | PymeTV | iptv-org | 线路待核 |

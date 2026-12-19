@@ -32,7 +32,7 @@
 | 国外频道 · 瑞典 | — | Britain's Next Top Model | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Broad City | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Bull | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Bull | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 瑞典 | — | Buying Blind Denmark | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Caroline in the City | iptv-org | 线路待核 |
@@ -112,7 +112,7 @@
 | 国外频道 · 瑞典 | — | MasterChef Danmarks storste madtalenter | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | McLeods dotre &amp; Grantchester | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Med kniven for struben | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Medium | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Medium | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Merry Christmas from Viafree | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Miracle Channel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 线路待核 |
@@ -149,7 +149,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Danske klassikere | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokkarit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokumentar | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Fishing | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 线路待核 |

@@ -99,7 +99,7 @@
 | 国外频道 · 墨西哥 | — | Canal 44 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 47 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 48 TV Universo | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Canal 5 | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | Canal 5 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 5 Donde Tu Te Ves | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 5 San Cristobal | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 5 TV Cozumel | iptv-org | 线路待核 |
@@ -205,7 +205,7 @@
 | 国外频道 · 墨西哥 | — | Icrtv Colima | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Imagen Multicast | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Imagen Radio | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Imagen TV | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Imagen TV | iptv-org | 300 秒解码 |
 | 国外频道 · 墨西哥 | — | Imagen UABC TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Info TV 9 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Ingenio TV | iptv-org | 线路待核 |

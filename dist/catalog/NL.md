@@ -44,7 +44,7 @@
 | 国外频道 · 荷兰 | — | Den Haag TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Disney Channel | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Dit is Helmond | iptv-org | 短时快检 |
+| 国外频道 · 荷兰 | — | Dit is Helmond | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | DocuBox | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Docustream | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Dorcel TV | iptv-org | 线路待核 |
@@ -99,7 +99,7 @@
 | 国外频道 · 荷兰 | — | Hype Visual Radio | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INFAST | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INPLUS | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | INTRAVEL | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | INTRAVEL | iptv-org | 300 秒解码 |
 | 国外频道 · 荷兰 | — | INULTRA | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INWILD | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Ideaal TV | iptv-org | 线路待核 |
@@ -172,7 +172,7 @@
 | 国外频道 · 荷兰 | — | Omroep Meierijstad | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep Ons West Brabant | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep P&amp;M | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Omroep Peelrand | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | Omroep Peelrand | iptv-org | 短时快检 |
 | 国外频道 · 荷兰 | — | Omroep RSH | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep Sudwest | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep Tilburg | iptv-org | 线路待核 |

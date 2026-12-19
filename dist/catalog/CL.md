@@ -117,7 +117,7 @@
 | 国外频道 · 智利 | — | Cloudserver CloudFM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Cloudserver Latam CSTV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Cloudserver Latam Kids90 | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Club TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Club TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Colina TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Concepcion TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Conecta TV | iptv-org | 线路待核 |
@@ -313,8 +313,8 @@
 | 国外频道 · 智利 | — | Radio Armonia TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Bohemia TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Camila TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Chiloe | iptv-org | 300 秒解码 |
-| 国外频道 · 智利 | — | Radio Contemporanea Coihueco | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Radio Chiloe | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Radio Contemporanea Coihueco | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Duna | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Edelweiss | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio El Sembrador | iptv-org | 线路待核 |

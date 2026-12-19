@@ -144,11 +144,11 @@
 | 国外频道 · 意大利 | — | GoldBet League | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | GoldBet Racing | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Granducato TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | HGTV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | HGTV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | History Lab | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | HopeMedia Italia | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Horse TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Horse TV | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Icaro TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Il13 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Info Media News | iptv-org | 线路待核 |
@@ -491,7 +491,7 @@
 | 国外频道 · 意大利 | — | TV Sei | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Yes Italia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV1 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TV2000 | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | TV2000 | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | TV7 Benevento | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV7 Triveneta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV8 | iptv-org | 线路待核 |

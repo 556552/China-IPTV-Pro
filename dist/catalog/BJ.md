@@ -26,7 +26,7 @@
 | 国外频道 · 贝宁 | — | HC2 TV | iptv-org | 线路待核 |
 | 国外频道 · 贝宁 | — | HMD 4 | iptv-org | 线路待核 |
 | 国外频道 · 贝宁 | — | Hope TV Benin | iptv-org | 线路待核 |
-| 国外频道 · 贝宁 | — | ICONE TV | iptv-org | 线路待核 |
+| 国外频道 · 贝宁 | — | ICONE TV | iptv-org | 短时快检 |
 | 国外频道 · 贝宁 | — | ISMA Studio Ecole | iptv-org | 线路待核 |
 | 国外频道 · 贝宁 | — | ISN24 TV | iptv-org | 线路待核 |
 | 国外频道 · 贝宁 | — | Imanle Africa TV | iptv-org | 线路待核 |

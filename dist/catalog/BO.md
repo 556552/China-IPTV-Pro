@@ -93,7 +93,7 @@
 | 国外频道 · 玻利维亚 | — | Entel Gol+ | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Erbol | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | F10 HD | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | FAP TV | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | FAP TV | iptv-org | 300 秒解码 |
 | 国外频道 · 玻利维亚 | — | FB TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | FTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Fedecomin TV | iptv-org | 线路待核 |
@@ -140,7 +140,7 @@
 | 国外频道 · 玻利维亚 | — | Radio Acer | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Activa 91.9 | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Centro | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Radio Clasica TV | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | Radio Clasica TV | iptv-org | 短时快检 |
 | 国外频道 · 玻利维亚 | — | Radio Concierto | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Gente | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Kawsachun Coca | iptv-org | 线路待核 |

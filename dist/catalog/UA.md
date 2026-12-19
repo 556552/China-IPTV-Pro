@@ -53,7 +53,7 @@
 | 国外频道 · 乌克兰 | — | DIM | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Dacha | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | DiviSport | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | Dnipro TV | iptv-org | 60 秒解码 |
+| 国外频道 · 乌克兰 | — | Dnipro TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Donbass Online | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Donechchyna TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Dumskaya TV | iptv-org | 线路待核 |

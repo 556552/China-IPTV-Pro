@@ -17,7 +17,7 @@
 | 国外频道 · 美国 | — | Sino TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sitcom Legends | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skagit21 Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sketchy AF | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Sketchy AF | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skills + Thrills | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
@@ -33,8 +33,8 @@
 | 国外频道 · 美国 | — | Smithsonian Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smithsonian Channel Asia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smithsonian Channel Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel Pluto TV | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 美国 | — | Smithsonian Channel Selects | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Smithsonian Channel Pluto TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Smithsonian Channel Selects | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Smurf TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Smyrna TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | So Yummy! | iptv-org | 线路待核 |
@@ -472,7 +472,7 @@
 | 国外频道 · 美国 | — | The Walking Dead en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wall Street Journal Live | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Way TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | The Weather Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |

@@ -24,9 +24,9 @@
 | 国外频道 · 伊拉克 | — | Al Rabiaa TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Rasheed TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Salam TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Al Sharqiya | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Al Sharqiya | iptv-org | 300 秒解码 |
 | 国外频道 · 伊拉克 | — | Al Sharqiya News | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Al-Aimma TV | iptv-org | 短时快检 |
+| 国外频道 · 伊拉克 | — | Al-Aimma TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al-Baghdadia 1 | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al-Baghdadia 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al-Etejah | iptv-org | 线路待核 |

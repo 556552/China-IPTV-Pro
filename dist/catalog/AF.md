@@ -31,7 +31,7 @@
 | 国外频道 · 阿富汗 | — | Maarif TV | iptv-org | 线路待核 |
 | 国外频道 · 阿富汗 | — | Maawj TV | iptv-org | 线路待核 |
 | 国外频道 · 阿富汗 | — | RTA | iptv-org | 线路待核 |
-| 国外频道 · 阿富汗 | — | RTA Education | iptv-org | 60 秒解码 |
+| 国外频道 · 阿富汗 | — | RTA Education | iptv-org | 线路待核 |
 | 国外频道 · 阿富汗 | — | RTA News | iptv-org | 线路待核 |
 | 国外频道 · 阿富汗 | — | RTA Sport | iptv-org | 线路待核 |
 | 国外频道 · 阿富汗 | — | Rah-e-Farda TV | iptv-org | 线路待核 |

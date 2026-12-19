@@ -51,7 +51,7 @@
 | 国外频道 · 哥斯达黎加 | — | Garabito TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Gex TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Guatuso TV | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | Hope Channel PROYECTO JA | iptv-org | 线路待核 |
+| 国外频道 · 哥斯达黎加 | — | Hope Channel PROYECTO JA | iptv-org | 300 秒解码 |
 | 国外频道 · 哥斯达黎加 | — | Humor 24-7 | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | IQ Channel | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Impact Channel | iptv-org | 线路待核 |

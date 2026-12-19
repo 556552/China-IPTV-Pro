@@ -198,7 +198,7 @@
 | 国外频道 · 波兰 | — | Poradnik Zdrowie TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Porucznik Kabura TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Power TV | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Puls 2 | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | Puls 2 | iptv-org | 60 秒解码 |
 | 国外频道 · 波兰 | — | RACER International | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | RADIO CLUB DJ TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | RTVP | iptv-org | 线路待核 |
@@ -350,7 +350,7 @@
 | 国外频道 · 波兰 | — | WTK | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Warner TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Water Planet | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | World Billiards | iptv-org | 300 秒解码 |
+| 国外频道 · 波兰 | — | World Billiards | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Wydarzenia 24 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Zachodniopomorska Telewizja | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Zee One | iptv-org | 线路待核 |

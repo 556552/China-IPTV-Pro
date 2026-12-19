@@ -48,7 +48,7 @@
 | 国外频道 · 印度 | — | Hathway Amritbani | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hathway Bhakti TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hathway Haryanvi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Headlines Tripura | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Headlines Tripura | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Hebron TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Herald TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hi Dost! | iptv-org | 线路待核 |
@@ -139,7 +139,7 @@
 | 国外频道 · 印度 | — | Jk Samachar News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jonack | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jothi TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Joy TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Joy TV | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Jyotish Duniya | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | K News India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | K7 Keralam Channel | iptv-org | 线路待核 |
@@ -160,8 +160,8 @@
 | 国外频道 · 印度 | — | Kairali News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kairali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kairali We | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalaignar TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Kalika TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalinga Bharat | iptv-org | 线路待核 |
@@ -279,11 +279,11 @@
 | 国外频道 · 印度 | — | Manoranjan Movies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Manoranjan Prime | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Manoranjan TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Mantavya News | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Mantavya News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mantra TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Marathi Talkies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Marutam Music | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Marutam TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Marutam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mastiii | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Matha TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mathrubhumi News | iptv-org | 线路待核 |
@@ -334,9 +334,9 @@
 | 国外频道 · 印度 | — | NDTV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Good Times | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | NDTV India | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NE Bharat24 | iptv-org | 短时快检 |

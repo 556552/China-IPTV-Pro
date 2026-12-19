@@ -93,7 +93,7 @@
 | 国外频道 · 德国 | — | DFB.TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMF | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | DW | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | DW | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Da Vinci | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Da Vinci Asia | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Das Erste | iptv-org | 线路待核 |
@@ -310,8 +310,8 @@
 | 国外频道 · 德国 | — | Pluto TV Adult Animation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Alberto Sordi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Alien Invasion | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV American True Crime | iptv-org | 短时快检 |
-| 国外频道 · 德国 | — | Pluto TV Animales | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV American True Crime | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Animales | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animals | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animaux | iptv-org | 线路待核 |
@@ -358,10 +358,10 @@
 | 国外频道 · 德国 | — | Pluto TV Film Ancora Piu Romantici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Azione | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Commedia | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Film Romantici | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Film Romantici | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Film Storici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Thriller | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Footanim' | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Forever Kids | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Fran: Beste Mama-Momente | iptv-org | 线路待核 |
@@ -381,7 +381,7 @@
 | 国外频道 · 德国 | — | Pluto TV K-Drama | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kids Classics | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kult Comedies | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Kultfilme | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Kultfilme | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Laughs in Spanish | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Legami Letali | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Motor | iptv-org | 线路待核 |

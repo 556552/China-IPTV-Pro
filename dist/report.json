@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T17:10:06.319645+00:00",
+  "checked_at_utc": "2026-12-19T21:23:18.236443+00:00",
   "sources": {
     "https://iptv-org.github.io/iptv/countries/cn.m3u": 164,
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u": 526,
@@ -8,25 +8,25 @@
     "https://iptv-org.github.io/iptv/countries/tw.m3u": 32
   },
   "candidate_lines": 2441,
-  "probe_passed": 131,
-  "probe_not_passed": 472,
+  "probe_passed": 132,
+  "probe_not_passed": 471,
   "note": "One-time video packet probe on GitHub runner; not proof of sustained playback or overseas accessibility.",
   "outputs": {
     "China-Stable.m3u": {
       "status": "updated",
-      "lines": 65
+      "lines": 66
     },
     "China-HD.m3u": {
       "status": "updated",
-      "lines": 57
+      "lines": 54
     },
     "China-Global.m3u": {
       "status": "updated",
-      "lines": 61
+      "lines": 59
     },
     "China-All.m3u": {
       "status": "updated",
-      "lines": 487
+      "lines": 494
     },
     "China-Capital-Direct.m3u": {
       "status": "updated",
@@ -34,7 +34,7 @@
     },
     "World-Sample.m3u": {
       "status": "updated",
-      "lines": 66
+      "lines": 64
     },
     "Local-Recheck.m3u": {
       "status": "updated",

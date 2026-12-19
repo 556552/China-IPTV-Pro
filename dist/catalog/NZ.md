@@ -74,5 +74,5 @@
 | 国外频道 · 新西兰 | — | Vibe | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | Viva La Dirt League 24/7 | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | Wairarapa TV | iptv-org | 线路待核 |
-| 国外频道 · 新西兰 | — | Whakaata Maori | iptv-org | 300 秒解码 |
+| 国外频道 · 新西兰 | — | Whakaata Maori | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | eden | iptv-org | 线路待核 |

@@ -319,9 +319,9 @@
 | 国外频道 · 印度尼西亚 | — | TVKU | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVM | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVR Parlemen | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | TVRI | iptv-org | 300 秒解码 |
+| 国外频道 · 印度尼西亚 | — | TVRI | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVRI Sport | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | TVRI World | iptv-org | 300 秒解码 |
+| 国外频道 · 印度尼西亚 | — | TVRI World | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Tanjungpinang TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Tegar TV Jogja | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Tegar TV Lampung | iptv-org | 线路待核 |

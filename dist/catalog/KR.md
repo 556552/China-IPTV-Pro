@@ -12,7 +12,7 @@
 | 国外频道 · 韩国 | — | Animax | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Anione | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Aniplus | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | Arirang Radio | iptv-org | 60 秒解码 |
+| 国外频道 · 韩国 | — | Arirang Radio | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Arirang TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Arirang UN | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Arirang World | iptv-org | 线路待核 |
@@ -210,7 +210,7 @@
 | 国外频道 · 韩国 | — | NBS | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | NHTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | NS Home Shopping | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | NS Shop+ | iptv-org | 短时快检 |
+| 国外频道 · 韩国 | — | NS Shop+ | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | National Assembly TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Nickelodeon | iptv-org | 线路待核 |

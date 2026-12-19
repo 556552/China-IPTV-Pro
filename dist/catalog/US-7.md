@@ -13,7 +13,7 @@
 | 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |
@@ -197,8 +197,8 @@
 | 国外频道 · 美国 | — | PADNET | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PATV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PBC TV Channel 20 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | PBC Tapesh TV | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | PBR RidePass | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | PBC Tapesh TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | PBR RidePass | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PBS | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | PBS Antiques Roadshow | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | PBS Kids | iptv-org | 60 秒解码 |

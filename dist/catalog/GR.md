@@ -114,7 +114,7 @@
 | 国外频道 · 希腊 | — | Irida TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Keedoo | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Kontra Channel | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Kos TV | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Kos TV | iptv-org | 短时快检 |
 | 国外频道 · 希腊 | — | Kriti TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Kriti1 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Lepanto TV | iptv-org | 线路待核 |
@@ -169,7 +169,7 @@
 | 国外频道 · 希腊 | — | Olympiakos Super League Pass | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | One Channel | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Opap Powerspin | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Open TV | iptv-org | 300 秒解码 |
+| 国外频道 · 希腊 | — | Open TV | iptv-org | 60 秒解码 |
 | 国外频道 · 希腊 | — | Osios Nikanor | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | PLP | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Pame Stoixima Lepto Pros Lepto | iptv-org | 线路待核 |

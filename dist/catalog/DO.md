@@ -126,7 +126,7 @@
 | 国外频道 · 多米尼加共和国 | — | HAY TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | HM | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | HTV Live | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Haina Vision | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Haina Vision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Hato Del Yaque TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Hermanas Mirabal TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Hilando Fino TV | iptv-org | 线路待核 |
@@ -184,7 +184,7 @@
 | 国外频道 · 多米尼加共和国 | — | Musavision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Naranja TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Navarrete Television | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Nexxo TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Nexxo TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Nicol Studio RD | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Nisibon TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Nitida TV | iptv-org | 线路待核 |

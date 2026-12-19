@@ -11,11 +11,11 @@
 | 国外频道 · 白俄罗斯 | — | Belarus-2 | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | Belarus-24 | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | Belarus-3 | iptv-org | 线路待核 |
-| 国外频道 · 白俄罗斯 | — | Belarus-4 | iptv-org | 线路待核 |
+| 国外频道 · 白俄罗斯 | — | Belarus-4 | iptv-org | 300 秒解码 |
 | 国外频道 · 白俄罗斯 | — | Belarus-5 | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | Bug-TV | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | Channel 8 | iptv-org | 线路待核 |
-| 国外频道 · 白俄罗斯 | — | First Music Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 白俄罗斯 | — | First Music Channel | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | First Music Channel Russia | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | Laguna TV | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | Lida-TV | iptv-org | 线路待核 |

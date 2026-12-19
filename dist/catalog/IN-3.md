@@ -51,7 +51,7 @@
 | 国外频道 · 印度 | — | Punjabi Shorts | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Punjabi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Punjabi Zindabad TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Puthiya Thalaimurai | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Puthiya Thalaimurai | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Puthiya Thalaimurai Express | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Puthuyugam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Q TV | iptv-org | 60 秒解码 |
@@ -160,7 +160,7 @@
 | 国外频道 · 印度 | — | Sampoorna News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Samrat News TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sana Plus | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sana TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Sana TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Sanatan TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sanatan Vedic TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sandesh News | iptv-org | 60 秒解码 |
