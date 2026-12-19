@@ -88,7 +88,7 @@
 | 国外频道 · 瑞典 | — | Kanal 5 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kanal 9 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Key &amp; Peele | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Klovn | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Klovn | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Koch'en pa toppen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Komala TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kunnian miehet | iptv-org | 线路待核 |
@@ -109,10 +109,10 @@
 | 国外频道 · 瑞典 | — | MTV Siesta Key | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | MTV The Hills | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Man with a Plan | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | MasterChef Danmarks storste madtalenter | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | MasterChef Danmarks storste madtalenter | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | McLeods dotre &amp; Grantchester | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Med kniven for struben | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Medium | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Medium | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Merry Christmas from Viafree | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Miracle Channel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 线路待核 |
@@ -135,7 +135,7 @@
 | 国外频道 · 瑞典 | — | Oppna Kanalen Skovde | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Stockholm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paavo Pesusieni | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Paradise | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Paradise | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Paradise Hotel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise Hotel: Under lagnerne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paramount+ Movies | iptv-org | 线路待核 |
@@ -206,7 +206,7 @@
 | 国外频道 · 瑞典 | — | SVT2 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SVT24 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Sabrina the Teenage Witch | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Scorpion | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Scorpion | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Sjuan | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Skjonnhetsfellen Danmark | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Skonhetsfallan Danmark | iptv-org | 线路待核 |

@@ -310,8 +310,8 @@
 | 国外频道 · 德国 | — | Pluto TV Adult Animation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Alberto Sordi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Alien Invasion | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV American True Crime | iptv-org | 60 秒解码 |
-| 国外频道 · 德国 | — | Pluto TV Animales | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV American True Crime | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Animales | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Animals | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animaux | iptv-org | 线路待核 |
@@ -381,7 +381,7 @@
 | 国外频道 · 德国 | — | Pluto TV K-Drama | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kids Classics | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kult Comedies | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Kultfilme | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Kultfilme | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Laughs in Spanish | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Legami Letali | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Motor | iptv-org | 线路待核 |

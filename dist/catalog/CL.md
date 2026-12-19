@@ -127,7 +127,7 @@
 | 国外频道 · 智利 | — | Cooperativa | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Corcubio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Cosmos TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Coyhaique TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Coyhaique TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Cronicas del Sur TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Cultura Online | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Curanilahue Television | iptv-org | 线路待核 |
@@ -213,7 +213,7 @@
 | 国外频道 · 智利 | — | La Metro TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | La Nuestra | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | La Popular TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | La Red | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | La Red | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Lanco TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Latina Network TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Latinos Radio | iptv-org | 线路待核 |
@@ -230,7 +230,7 @@
 | 国外频道 · 智利 | — | Macarena FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Madero TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Maqui TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Maray TV | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | Maray TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Marga Marga TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Mas Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Mata O Te Rapa Nui | iptv-org | 线路待核 |
@@ -313,8 +313,8 @@
 | 国外频道 · 智利 | — | Radio Armonia TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Bohemia TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Camila TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Chiloe | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Contemporanea Coihueco | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Radio Chiloe | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Radio Contemporanea Coihueco | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Radio Duna | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Edelweiss | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio El Sembrador | iptv-org | 线路待核 |

@@ -90,7 +90,7 @@
 | 国外频道 · 委内瑞拉 | — | MDA Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Margarita TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Mas Network Television | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Mas Talk | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | Mas Talk | iptv-org | 短时快检 |
 | 国外频道 · 委内瑞拉 | — | Maxima TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Meridiano TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Mira TV | iptv-org | 线路待核 |
@@ -173,7 +173,7 @@
 | 国外频道 · 委内瑞拉 | — | Tiuna FM TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Torococo TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Tovarena de Television | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Tu TV | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | Tu TV | iptv-org | 300 秒解码 |
 | 国外频道 · 委内瑞拉 | — | UN24 | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Unare TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | UniTV | iptv-org | 线路待核 |

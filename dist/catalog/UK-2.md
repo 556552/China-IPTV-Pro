@@ -14,7 +14,7 @@
 | 国外频道 · 英国 | — | Star Gold | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | StarPlus | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Strongman Champions League | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | TBN UK | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | TBN UK | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | TJC | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | TJC Beauty | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | TLC | iptv-org | 线路待核 |
@@ -62,7 +62,7 @@
 | 国外频道 · 英国 | — | That's TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | The Chat Show Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | The Craft Store | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | The Graham Norton Show | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | The Graham Norton Show | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | The Guardian | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Timeline | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Tiny Pop | iptv-org | 线路待核 |

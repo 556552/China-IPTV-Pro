@@ -367,7 +367,7 @@
 | 国外频道 · 美国 | — | IndiMusic TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | IndiePlex | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ink Master | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Inside Crime | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Inside Crime | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Inside Edition | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Insomniac TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inspector Gadget | iptv-org | 线路待核 |
@@ -420,12 +420,12 @@
 | 国外频道 · 美国 | — | Jornada nas Estrelas: A Nova Geracao | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Jornada nas Estrelas: Deep Space Nine | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Jornada nas Estrelas: Voyager | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Journy | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Journy | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Journy's Bourdain All Day | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Jovem Pan Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Judge Faith | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Judge Karen's Court | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Judge Nosey | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Judge Nosey | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Juicy | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Julia Child | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Juntos TV | iptv-org | 线路待核 |
@@ -433,7 +433,7 @@
 | 国外频道 · 美国 | — | Jus One | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Jus Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Just for Laughs | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Just for Laughs Gags | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Just for Laughs Gags | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Juste pour Rire | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Justice Central.TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Juventud Renovada en el Espiritu Santo | iptv-org | 线路待核 |

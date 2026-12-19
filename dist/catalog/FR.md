@@ -245,7 +245,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -291,7 +291,7 @@
 | 国外频道 · 法国 | — | L'Esprit Sorcier TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | L'intelligent TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LCI | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | LCP | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | LCP | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | LCP – AN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LM TV Sarthe | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine 32 | iptv-org | 线路待核 |
@@ -310,7 +310,7 @@
 | 国外频道 · 法国 | — | M6 Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MCM Top | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MDL | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MGG TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | MGG TV | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | MTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Maison &amp; Travaux TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mandarin TV | iptv-org | 线路待核 |

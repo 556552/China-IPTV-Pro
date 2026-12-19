@@ -99,7 +99,7 @@
 | 国外频道 · 墨西哥 | — | Canal 44 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 47 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 48 TV Universo | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Canal 5 | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Canal 5 | iptv-org | 300 秒解码 |
 | 国外频道 · 墨西哥 | — | Canal 5 Donde Tu Te Ves | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 5 San Cristobal | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal 5 TV Cozumel | iptv-org | 线路待核 |

@@ -217,7 +217,7 @@
 | 国外频道 · 意大利 | — | NOVAHOT22 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | NSL | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | NTN | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Nautical Channel | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Nautical Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | NewSignal | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Nickelodeon | iptv-org | 线路待核 |
@@ -287,11 +287,11 @@
 | 国外频道 · 意大利 | — | Radio Iglesias Sardegna | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Italia Anni 60 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Italia TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Italia Trend TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Radio Italia Trend TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Marte TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Millenium TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Monte Carlo TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Norba TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Radio Norba TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Number One | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Parsifal Radio Visione | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Piter Pan TV | iptv-org | 线路待核 |
@@ -305,7 +305,7 @@
 | 国外频道 · 意大利 | — | Radio Ticino Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Zeta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RadioMusica TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Radiolina TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 1 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 2 | iptv-org | 线路待核 |
@@ -491,7 +491,7 @@
 | 国外频道 · 意大利 | — | TV Sei | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Yes Italia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV1 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TV2000 | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | TV2000 | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | TV7 Benevento | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV7 Triveneta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV8 | iptv-org | 线路待核 |

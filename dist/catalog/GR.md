@@ -87,7 +87,7 @@
 | 国外频道 · 希腊 | — | Ellada TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Ellas TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Ellinikos FM | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Epiloges TV | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Epiloges TV | iptv-org | 60 秒解码 |
 | 国外频道 · 希腊 | — | Epirus TV1 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Epsilon TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Euro TV | iptv-org | 线路待核 |
@@ -104,7 +104,7 @@
 | 国外频道 · 希腊 | — | Gnomi TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Greek Cinema | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Groovy TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Hellenic Parliament TV | iptv-org | 300 秒解码 |
+| 国外频道 · 希腊 | — | Hellenic Parliament TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Hellenic Parliament TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Hellenic Parliament TV 3 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | High TV | iptv-org | 线路待核 |
@@ -169,7 +169,7 @@
 | 国外频道 · 希腊 | — | Olympiakos Super League Pass | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | One Channel | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Opap Powerspin | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Open TV | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Open TV | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | Osios Nikanor | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | PLP | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Pame Stoixima Lepto Pros Lepto | iptv-org | 线路待核 |

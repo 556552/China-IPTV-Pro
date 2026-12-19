@@ -254,7 +254,7 @@
 | 国外频道 · 土耳其 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Nora TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Number 1 Ask | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Number 1 Ask | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 Damar | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Number 1 Dance | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 TV | iptv-org | 线路待核 |

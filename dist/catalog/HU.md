@@ -136,7 +136,7 @@
 | 国外频道 · 匈牙利 | — | Rakosmente TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | RegioPlusz TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | RemenyTV | iptv-org | 线路待核 |
-| 国外频道 · 匈牙利 | — | SIXO TV | iptv-org | 300 秒解码 |
+| 国外频道 · 匈牙利 | — | SIXO TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Slager TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Soltvadkerti Televizio | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Sorozat+ | iptv-org | 线路待核 |

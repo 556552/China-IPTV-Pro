@@ -10,7 +10,7 @@
 | 国外频道 · 爱沙尼亚 | — | Best of Dance TV | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | CTC Estonia | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | CTV Dla Ciebie TV | iptv-org | 线路待核 |
-| 国外频道 · 爱沙尼亚 | — | DanceTV Algorhythm | iptv-org | 60 秒解码 |
+| 国外频道 · 爱沙尼亚 | — | DanceTV Algorhythm | iptv-org | 短时快检 |
 | 国外频道 · 爱沙尼亚 | — | DanceTV Chill AF | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | DanceTV Deep House District | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | DanceTV EDM Mainstage | iptv-org | 线路待核 |

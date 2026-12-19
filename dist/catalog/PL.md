@@ -23,7 +23,7 @@
 | 国外频道 · 波兰 | — | American Crime Channel | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Antena HD | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | BTB | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | BTB 2 | iptv-org | 60 秒解码 |
+| 国外频道 · 波兰 | — | BTB 2 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | BTB 3 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | BTB Info | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | BTB International | iptv-org | 线路待核 |
@@ -350,7 +350,7 @@
 | 国外频道 · 波兰 | — | WTK | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Warner TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Water Planet | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | World Billiards | iptv-org | 60 秒解码 |
+| 国外频道 · 波兰 | — | World Billiards | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | Wydarzenia 24 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Zachodniopomorska Telewizja | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Zee One | iptv-org | 线路待核 |

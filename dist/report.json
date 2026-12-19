@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T12:10:13.328996+00:00",
+  "checked_at_utc": "2026-12-19T17:10:06.319645+00:00",
   "sources": {
     "https://iptv-org.github.io/iptv/countries/cn.m3u": 164,
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u": 526,
@@ -7,34 +7,34 @@
     "https://iptv-org.github.io/iptv/countries/mo.m3u": 7,
     "https://iptv-org.github.io/iptv/countries/tw.m3u": 32
   },
-  "candidate_lines": 2450,
-  "probe_passed": 133,
-  "probe_not_passed": 470,
+  "candidate_lines": 2441,
+  "probe_passed": 131,
+  "probe_not_passed": 472,
   "note": "One-time video packet probe on GitHub runner; not proof of sustained playback or overseas accessibility.",
   "outputs": {
     "China-Stable.m3u": {
       "status": "updated",
-      "lines": 61
+      "lines": 65
     },
     "China-HD.m3u": {
       "status": "updated",
-      "lines": 45
+      "lines": 57
     },
     "China-Global.m3u": {
       "status": "updated",
-      "lines": 55
+      "lines": 61
     },
     "China-All.m3u": {
       "status": "updated",
-      "lines": 495
+      "lines": 487
     },
     "China-Capital-Direct.m3u": {
       "status": "updated",
-      "lines": 8
+      "lines": 7
     },
     "World-Sample.m3u": {
       "status": "updated",
-      "lines": 63
+      "lines": 66
     },
     "Local-Recheck.m3u": {
       "status": "updated",
@@ -43,11 +43,11 @@
   },
   "extra_catalogs": {
     "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u": 481,
-    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 315,
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 305,
     "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u": 747,
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_china.m3u8": 2,
     "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china.m3u8": 19
   },
   "world_rotation_lines": 160,
-  "awaiting_decode": 1847
+  "awaiting_decode": 1838
 }

@@ -112,8 +112,8 @@
 | 国外频道 · 俄罗斯 | — | Romantichnyy serial | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rossiya 1 Vainah | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rus | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Russia-24 | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | Russia-24 | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Russia-K | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russian Extreme | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russian Extreme Retro | iptv-org | 线路待核 |
@@ -327,7 +327,7 @@
 | 国外频道 · 俄罗斯 | — | VHS-ka Russkoe kino | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | VHS-ka detskiy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | VHS-ka serial | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | VIVA Russia | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | VIVA Russia | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Vash Telemagazin | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Vechernyaya Moskva | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Velvet. European Movies | iptv-org | 线路待核 |

@@ -271,7 +271,7 @@
 | 国外频道 · 巴西 | — | Petlovers TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Play TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Playboy TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Plena TV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Plena TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Plenitude TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Polishop | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Polishop 2 | iptv-org | 线路待核 |
@@ -290,7 +290,7 @@
 | 国外频道 · 巴西 | — | Premiere FC 9 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Prime Box Brazil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Primer TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | RBATV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | RBATV | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | RBI TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBS TV Caxias do Sul | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBS TV Pelotas | iptv-org | 线路待核 |
@@ -404,7 +404,7 @@
 | 国外频道 · 巴西 | — | SESC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SIC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SOS Espiritual | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SOU TV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | SOU TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | SRTV PB | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | STZ TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Santa Cecilia TV | iptv-org | 线路待核 |

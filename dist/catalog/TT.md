@@ -30,7 +30,7 @@
 | 国外频道 · 特立尼达和多巴哥 | — | Real TV | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Riddim &amp; Hope TV | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Sangeet 106.1 FM | iptv-org | 线路待核 |
-| 国外频道 · 特立尼达和多巴哥 | — | Sankhya TV | iptv-org | 300 秒解码 |
+| 国外频道 · 特立尼达和多巴哥 | — | Sankhya TV | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Scorch TV | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Sky 99.5 FM | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Slam 100.5 FM | iptv-org | 线路待核 |

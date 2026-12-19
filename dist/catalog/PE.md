@@ -30,7 +30,7 @@
 | 国外频道 · 秘鲁 | — | Antena 1 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena 2 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena Regional TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Antena SUR | iptv-org | 短时快检 |
+| 国外频道 · 秘鲁 | — | Antena SUR | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Antena Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Arpegio TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Arussa Television | iptv-org | 线路待核 |
@@ -203,7 +203,7 @@
 | 国外频道 · 秘鲁 | — | Machupicchu Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Master TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | MaticesTV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Media TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Media TV | iptv-org | 短时快检 |
 | 国外频道 · 秘鲁 | — | Mega TV Arequipa | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Mega TV Jaen | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Mega TV Tarapoto | iptv-org | 线路待核 |

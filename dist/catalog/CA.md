@@ -420,7 +420,7 @@
 | 国外频道 · 加拿大 | — | Stingray Cityscapes | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Classic Masters / Grands classiques | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Classic R&amp;B | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Classic Rock | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Classic Rock | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | Stingray Classica | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Country | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Country Classics | iptv-org | 线路待核 |

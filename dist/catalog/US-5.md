@@ -221,10 +221,10 @@
 | 国外频道 · 美国 | — | KZMM-CD 22.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kajou TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kaloopy TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Kartoon Channel! | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Kartoon Channel! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kartoon Circus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kaybo Classics | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Kenan &amp; Kel | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Kenan &amp; Kel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kentucky Educational Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kern County TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ketchup TV | iptv-org | 线路待核 |
@@ -262,16 +262,16 @@
 | 国外频道 · 美国 | — | LCTV 1303 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LCTV Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LCTV Public Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | LEGO Kids TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | LEGO Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LEO-21 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LETV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LGTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LHTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LISD TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LIT | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | LIVExLIVE | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | LIVExLIVE | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LLBN His Light | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | LLBN His Word | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | LLBN His Word | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LLBN TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LLBN TV Arabic | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | LLBN TV Chinese | iptv-org | 线路待核 |

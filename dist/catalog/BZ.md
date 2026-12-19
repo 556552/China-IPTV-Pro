@@ -12,7 +12,7 @@
 | 国外频道 · 伯利兹 | — | Channel 7 | iptv-org | 线路待核 |
 | 国外频道 · 伯利兹 | — | Flex Studio Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 伯利兹 | — | Greater Belize Media | iptv-org | 线路待核 |
-| 国外频道 · 伯利兹 | — | Guadalupe Media | iptv-org | 60 秒解码 |
+| 国外频道 · 伯利兹 | — | Guadalupe Media | iptv-org | 线路待核 |
 | 国外频道 · 伯利兹 | — | Hitz TV | iptv-org | 线路待核 |
 | 国外频道 · 伯利兹 | — | Love Television | iptv-org | 线路待核 |
 | 国外频道 · 伯利兹 | — | Max TV | iptv-org | 线路待核 |

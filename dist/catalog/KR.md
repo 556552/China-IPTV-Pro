@@ -12,7 +12,7 @@
 | 国外频道 · 韩国 | — | Animax | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Anione | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Aniplus | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | Arirang Radio | iptv-org | 线路待核 |
+| 国外频道 · 韩国 | — | Arirang Radio | iptv-org | 60 秒解码 |
 | 国外频道 · 韩国 | — | Arirang TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Arirang UN | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Arirang World | iptv-org | 线路待核 |
@@ -187,7 +187,7 @@
 | 国外频道 · 韩国 | — | Life Sports TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Living TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Lotte Home Shopping | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | Lotte OneTV | iptv-org | 60 秒解码 |
+| 国外频道 · 韩国 | — | Lotte OneTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | MBC Drama | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | MBC Every1 | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | MBC Gyeongnam TV | iptv-org | 线路待核 |

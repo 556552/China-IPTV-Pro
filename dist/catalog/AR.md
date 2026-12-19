@@ -52,7 +52,7 @@
 | 国外频道 · 阿根廷 | — | Cabletel Zarate Canal 4 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Cadena Cover's Clasicos | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Cadena VIVO | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Cadena103.TV | iptv-org | 短时快检 |
+| 国外频道 · 阿根廷 | — | Cadena103.TV | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Calchaqui TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 1 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 10 Cordoba | iptv-org | 线路待核 |
@@ -227,7 +227,7 @@
 | 国外频道 · 阿根廷 | — | Chamame TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Chilecito TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Cinco TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Cine.Ar | iptv-org | 60 秒解码 |
+| 国外频道 · 阿根廷 | — | Cine.Ar | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad Magazine | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad Magica | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad TV Resistencia | iptv-org | 线路待核 |

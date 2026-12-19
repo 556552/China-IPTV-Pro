@@ -117,7 +117,7 @@
 | 国外频道 · 厄瓜多尔 | — | OKTV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | OTV Television de Otavalo | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Ondas Quevedenas TV | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Oromar TV | iptv-org | 60 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | Oromar TV | iptv-org | 300 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | Oromar TV+ | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Orovision | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Orva TV | iptv-org | 线路待核 |
@@ -184,7 +184,7 @@
 | 国外频道 · 厄瓜多尔 | — | TV MICC | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Pacifico | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Universal Ecuador | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | TVC | iptv-org | 60 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | TVC | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TVN Canal | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TVNet Lago Canal 3 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TVS Canal 13 | iptv-org | 线路待核 |
@@ -194,7 +194,7 @@
 | 国外频道 · 厄瓜多尔 | — | Telecom TV Canal 2 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Telecosta | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Teledigital | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Telemar | iptv-org | 线路待核 |
+| 国外频道 · 厄瓜多尔 | — | Telemar | iptv-org | 300 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | Telepremier Plus | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Telerama | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Telesucesos | iptv-org | 线路待核 |

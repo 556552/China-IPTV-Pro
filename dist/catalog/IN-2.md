@@ -33,9 +33,9 @@
 | 国外频道 · 印度 | — | Hare Krsna Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hare Krsna Pravachan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hare Krsna TV | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Harvest TV | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | Harvest TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Harvest TV Keralam | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Harvest USA | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Harvest USA | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Harvest Worship TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Haryana Beats | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Haryana Music | iptv-org | 线路待核 |
@@ -48,7 +48,7 @@
 | 国外频道 · 印度 | — | Hathway Amritbani | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hathway Bhakti TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hathway Haryanvi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Headlines Tripura | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Headlines Tripura | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Hebron TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Herald TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hi Dost! | iptv-org | 线路待核 |
@@ -159,13 +159,13 @@
 | 国外频道 · 印度 | — | Kairali Arabia | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kairali News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kairali TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kairali We | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kalaignar TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kairali We | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Kalaignar TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Kalika TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalinga Bharat | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kalinga TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kalinga TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Kalvi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kanak News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kannada Cinema | iptv-org | 线路待核 |
@@ -279,11 +279,11 @@
 | 国外频道 · 印度 | — | Manoranjan Movies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Manoranjan Prime | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Manoranjan TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Mantavya News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Mantavya News | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Mantra TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Marathi Talkies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Marutam Music | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Marutam TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Marutam TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Mastiii | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Matha TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mathrubhumi News | iptv-org | 线路待核 |

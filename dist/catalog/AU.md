@@ -128,7 +128,7 @@
 | 国外频道 · 澳大利亚 | — | My Nepal TV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | NITV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | News24 | iptv-org | 线路待核 |
-| 国外频道 · 澳大利亚 | — | News24 Weather | iptv-org | 60 秒解码 |
+| 国外频道 · 澳大利亚 | — | News24 Weather | iptv-org | 短时快检 |
 | 国外频道 · 澳大利亚 | — | News24 World | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Ngaarda TV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Nick Jr Club | iptv-org | 线路待核 |

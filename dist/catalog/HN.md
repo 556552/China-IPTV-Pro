@@ -114,7 +114,7 @@
 | 国外频道 · 洪都拉斯 | — | SiTV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Sula TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Sur TV | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | Suyapa TV | iptv-org | 线路待核 |
+| 国外频道 · 洪都拉斯 | — | Suyapa TV | iptv-org | 60 秒解码 |
 | 国外频道 · 洪都拉斯 | — | TCtv Honduras | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | TDV TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | TEN Canal 10 | iptv-org | 线路待核 |

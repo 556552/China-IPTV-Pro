@@ -90,7 +90,7 @@
 | 国外频道 · 越南 | — | Mien Tay TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Music Box | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Nam Dinh TV | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | Nghe An TV | iptv-org | 300 秒解码 |
+| 国外频道 · 越南 | — | Nghe An TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Ninh Binh TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | ON BiBi | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | ON Cine | iptv-org | 线路待核 |
@@ -138,7 +138,7 @@
 | 国外频道 · 越南 | — | SCTV18 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV19 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV2 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | SCTV20 | iptv-org | 线路待核 |
+| 国外频道 · 越南 | — | SCTV20 | iptv-org | 300 秒解码 |
 | 国外频道 · 越南 | — | SCTV21 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV22 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV3 | iptv-org | 线路待核 |

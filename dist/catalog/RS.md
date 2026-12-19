@@ -244,7 +244,7 @@
 | 国外频道 · 塞尔维亚 | — | Super Sat TV | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | Super TV Smederevo | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | T1 | iptv-org | 线路待核 |
-| 国外频道 · 塞尔维亚 | — | TDI Radio TV | iptv-org | 线路待核 |
+| 国外频道 · 塞尔维亚 | — | TDI Radio TV | iptv-org | 300 秒解码 |
 | 国外频道 · 塞尔维亚 | — | TIKTAK | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | TMS Televizija Telemark | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | TV 101 | iptv-org | 线路待核 |

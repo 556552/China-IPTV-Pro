@@ -114,7 +114,7 @@
 | 国外频道 · 尼泊尔 | — | TV Birgunj | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | TV Filmy | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | TV Today | iptv-org | 线路待核 |
-| 国外频道 · 尼泊尔 | — | TV Today Janakpur | iptv-org | 60 秒解码 |
+| 国外频道 · 尼泊尔 | — | TV Today Janakpur | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Tharu Television | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Triveni Television | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Universal TV HD | iptv-org | 线路待核 |

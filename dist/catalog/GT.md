@@ -136,7 +136,7 @@
 | 国外频道 · 危地马拉 | — | TDS | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | TN23 | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | TV Arquidiocesana | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | TV Florencia | iptv-org | 线路待核 |
+| 国外频道 · 危地马拉 | — | TV Florencia | iptv-org | 300 秒解码 |
 | 国外频道 · 危地马拉 | — | TV Maria | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | TV Maya | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | TV San Pedro | iptv-org | 线路待核 |

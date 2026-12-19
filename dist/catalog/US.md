@@ -403,9 +403,9 @@
 | 国外频道 · 美国 | — | BB&amp;T | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BBC America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BBC Food | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | BBC Home &amp; Garden | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | BBC Home &amp; Garden | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | BBC Kids | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | BBC Travel | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | BBC Travel | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | BBQ Pitmasters | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BCAMtv Government Access | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BCAMtv Public Access | iptv-org | 线路待核 |

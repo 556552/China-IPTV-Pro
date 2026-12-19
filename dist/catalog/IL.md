@@ -40,7 +40,7 @@
 | 国外频道 · 以色列 | — | Food Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Foody | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Comedy | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | FreeTV Comedy 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 以色列 | — | FreeTV Comedy 2 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Doco | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Drama | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Food | iptv-org | 线路待核 |

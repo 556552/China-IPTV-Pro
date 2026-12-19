@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 海地 | — | Canal Bleu | iptv-org | 线路待核 |
 | 国外频道 · 海地 | — | Canal+ Haiti | iptv-org | 线路待核 |
-| 国外频道 · 海地 | — | Haiti News Channel | iptv-org | 线路待核 |
+| 国外频道 · 海地 | — | Haiti News Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 海地 | — | Haiti Sports TV 1 | iptv-org | 线路待核 |
 | 国外频道 · 海地 | — | Haiti Sports TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 海地 | — | Haiti Viral News | iptv-org | 线路待核 |

@@ -155,7 +155,7 @@
 | 国外频道 · 玻利维亚 | — | Radio Universitaria San Andres | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Uno PST | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio y Television San Ignacio | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Red America TV | iptv-org | 300 秒解码 |
+| 国外频道 · 玻利维亚 | — | Red America TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red CCTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red DTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red Rubi | iptv-org | 线路待核 |
@@ -193,7 +193,7 @@
 | 国外频道 · 玻利维亚 | — | TV Latina | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Municipal Huanuni | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Norte | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | TV OFF | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | TV OFF | iptv-org | 60 秒解码 |
 | 国外频道 · 玻利维亚 | — | TV Show Oruro | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Universitaria | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TVA | iptv-org | 线路待核 |

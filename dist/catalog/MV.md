@@ -27,5 +27,5 @@
 | 国外频道 · 马尔代夫 | — | Sangu TV | iptv-org | 线路待核 |
 | 国外频道 · 马尔代夫 | — | TV Maldives | iptv-org | 线路待核 |
 | 国外频道 · 马尔代夫 | — | TVM Qur'an | iptv-org | 线路待核 |
-| 国外频道 · 马尔代夫 | — | VTV | iptv-org | 300 秒解码 |
+| 国外频道 · 马尔代夫 | — | VTV | iptv-org | 线路待核 |
 | 国外频道 · 马尔代夫 | — | YES | iptv-org | 线路待核 |
