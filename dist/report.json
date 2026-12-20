@@ -1,24 +1,24 @@
 {
-  "checked_at_utc": "2026-12-20T12:20:51.991656+00:00",
+  "checked_at_utc": "2026-12-20T17:28:09.405227+00:00",
   "sources": {
     "https://iptv-org.github.io/iptv/countries/cn.m3u": 164,
-    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u": 526,
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u": 527,
     "https://iptv-org.github.io/iptv/countries/hk.m3u": 18,
     "https://iptv-org.github.io/iptv/countries/mo.m3u": 7,
     "https://iptv-org.github.io/iptv/countries/tw.m3u": 32
   },
-  "candidate_lines": 2620,
-  "probe_passed": 134,
-  "probe_not_passed": 469,
+  "candidate_lines": 2625,
+  "probe_passed": 138,
+  "probe_not_passed": 466,
   "note": "One-time video packet probe on GitHub runner; not proof of sustained playback or overseas accessibility.",
   "outputs": {
     "China-Stable.m3u": {
       "status": "updated",
-      "lines": 71
+      "lines": 65
     },
     "China-HD.m3u": {
       "status": "updated",
-      "lines": 52
+      "lines": 56
     },
     "China-Global.m3u": {
       "status": "updated",
@@ -26,11 +26,11 @@
     },
     "China-All.m3u": {
       "status": "updated",
-      "lines": 508
+      "lines": 488
     },
     "China-Capital-Direct.m3u": {
       "status": "updated",
-      "lines": 5
+      "lines": 4
     },
     "World-Sample.m3u": {
       "status": "updated",
@@ -43,11 +43,11 @@
   },
   "extra_catalogs": {
     "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u": 481,
-    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 318,
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 323,
     "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u": 917,
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_china.m3u8": 2,
     "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china.m3u8": 15
   },
   "world_rotation_lines": 160,
-  "awaiting_decode": 2017
+  "awaiting_decode": 2021
 }

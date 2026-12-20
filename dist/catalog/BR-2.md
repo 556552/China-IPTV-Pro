@@ -22,7 +22,7 @@
 | 国外频道 · 巴西 | — | TV Cidade de Petropolis | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cidade de Sao Paulo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cinec | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Clube | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | TV Clube | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Comunitaria | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cordeiro | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Correio | iptv-org | 线路待核 |
@@ -96,7 +96,7 @@
 | 国外频道 · 巴西 | — | TV Japi | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Jornal Caruaru | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Jornal do Nordeste | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Justica | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | TV Justica | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV La Verdad | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Latinasat Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Leste | iptv-org | 线路待核 |

@@ -56,7 +56,7 @@
 | 国外频道 · 新加坡 | — | K-Plus | iptv-org | 线路待核 |
 | 国外频道 · 新加坡 | — | KCM | iptv-org | 线路待核 |
 | 国外频道 · 新加坡 | — | Nick Jr. Asia | iptv-org | 线路待核 |
-| 国外频道 · 新加坡 | — | Nickelodeon Asia | iptv-org | 线路待核 |
+| 国外频道 · 新加坡 | — | Nickelodeon Asia | iptv-org | 60 秒解码 |
 | 国外频道 · 新加坡 | — | Preview Channel | iptv-org | 线路待核 |
 | 国外频道 · 新加坡 | — | ROCK Action | iptv-org | 线路待核 |
 | 国外频道 · 新加坡 | — | ROCK Entertainment | iptv-org | 线路待核 |

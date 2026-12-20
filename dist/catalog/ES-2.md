@@ -34,7 +34,7 @@
 | 国外频道 · 西班牙 | — | TPA8 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TPA9 HD | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV Almassora | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | TV BRICS Spanish | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | TV BRICS Spanish | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV Benavente | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV Bergueda | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV Carmona | iptv-org | 线路待核 |

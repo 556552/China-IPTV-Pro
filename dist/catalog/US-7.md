@@ -9,8 +9,8 @@
 | 国外频道 · 美国 | — | NNPS-TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NNTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NNTV2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NOST | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | NRBTV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NOST | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 60 秒解码 |
@@ -90,14 +90,14 @@
 | 国外频道 · 美国 | — | NickMusic | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NickRewind | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nickelodeon Clasico | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Nickelodeon Classico | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Nickelodeon Latin America | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Nickelodeon Clasico | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Nickelodeon Classico | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Nickelodeon Latin America | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Nickelodeon Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nickelodeon Teen | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Nickelodeon Teen | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Nickelodeon Toons | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon en espanol | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nicktoons | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NineNorth Sports Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ninja Kidz TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ninos por BBC Kids | iptv-org | 线路待核 |
@@ -387,20 +387,20 @@
 | 国外频道 · 美国 | — | Pluto TV Cine Inspiracao | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Inspirador | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Retro | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Romance | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Sucessos | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Suspenso | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Classic TV Variety | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Cine Romance | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Cine Sucessos | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Cine Suspenso | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Classic TV Variety | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Pluto TV Comedia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Comedy | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Comedy | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Pluto TV Comedy Central Latino | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Comedy Movies | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Competencias | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Competition | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Comedy Movies | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Competencias | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Competition | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Pluto TV Cookalong | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Courtroom | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cozinha | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Crime Drama | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Crime Drama | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Pluto TV Crime Investigation 360 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Crime Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cult Films | iptv-org | 线路待核 |

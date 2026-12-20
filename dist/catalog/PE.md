@@ -21,7 +21,7 @@
 | 国外频道 · 秘鲁 | — | Amazonia TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Amazonica TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | America Internacional | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | America Television | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | America Television | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Anas Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Andes Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Andina RTV | iptv-org | 线路待核 |

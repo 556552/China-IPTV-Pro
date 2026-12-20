@@ -49,7 +49,7 @@
 | 国外频道 · 波多黎各 | — | WIPM-TV 3.1 | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | WIPM-TV 3.3 | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | WIPR-TV 6.1 | iptv-org | 线路待核 |
-| 国外频道 · 波多黎各 | — | WKAQ-TV 2.2 | iptv-org | 线路待核 |
+| 国外频道 · 波多黎各 | — | WKAQ-TV 2.2 | iptv-org | 60 秒解码 |
 | 国外频道 · 波多黎各 | — | WNJX-TV 4.1 | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | WNJX-TV 4.2 | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | WNJX-TV 4.3 | iptv-org | 线路待核 |

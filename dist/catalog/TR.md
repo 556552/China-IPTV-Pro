@@ -285,7 +285,7 @@
 | 国外频道 · 土耳其 | — | Salam TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Sariyer TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Semerkand TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Sercem TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Sercem TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Show Max | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Show TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Show Turk | iptv-org | 线路待核 |

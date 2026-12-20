@@ -179,7 +179,7 @@
 | 国外频道 · 波兰 | — | Polsat News Polityka | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Polsat Play | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Polsat Reality | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Polsat Rodzina | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | Polsat Rodzina | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | Polsat Seriale | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Polsat Sport 1 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Polsat Sport 2 | iptv-org | 线路待核 |

@@ -77,7 +77,7 @@
 | 国外频道 · 多米尼加共和国 | — | Claro Vision TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Codigo TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Colimdo TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Colome TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Colome TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Color Vision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Comunion TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | ConstanzaTV | iptv-org | 线路待核 |
@@ -209,7 +209,7 @@
 | 国外频道 · 多米尼加共和国 | — | Punto TV Digital 40 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | R Television | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | R&amp;E TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | RDN | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | RDN | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | RNN | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | RVida TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Radio Tele Milenaire | iptv-org | 线路待核 |

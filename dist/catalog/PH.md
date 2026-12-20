@@ -71,7 +71,7 @@
 | 国外频道 · 菲律宾 | — | Living Asia Channel | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Magic 89.9 | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Metro Channel | iptv-org | 线路待核 |
-| 国外频道 · 菲律宾 | — | Mindanow Network | iptv-org | 60 秒解码 |
+| 国外频道 · 菲律宾 | — | Mindanow Network | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Myx | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Myx Middle East | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | NBA TV Philippines | iptv-org | 线路待核 |

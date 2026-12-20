@@ -314,7 +314,7 @@
 | 国外频道 · 德国 | — | Pluto TV Animales | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animals | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Animation | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Animaux | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Animaux | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Aventure | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Azione Cult | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Brigade Criminelle | iptv-org | 线路待核 |
@@ -354,14 +354,14 @@
 | 国外频道 · 德国 | — | Pluto TV Family Movie Club | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Fantasy &amp; Horror | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Ferne Galaxien | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Film | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Film | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Film Ancora Piu Romantici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Azione | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Commedia | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Romantici | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Film Storici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Thriller | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Footanim' | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Forever Kids | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Fran: Beste Mama-Momente | iptv-org | 线路待核 |
@@ -408,7 +408,7 @@
 | 国外频道 · 德国 | — | Pluto TV Serie Crime | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Serie Sci-Fi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Series Fantastiques | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Series criminales | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Series criminales | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Sharks | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Sherlock | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Shore | iptv-org | 线路待核 |

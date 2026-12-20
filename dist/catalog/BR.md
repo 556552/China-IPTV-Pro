@@ -179,7 +179,7 @@
 | 国外频道 · 巴西 | — | Ghost TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Giro TV News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | GloboNews | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Globoplay Novelas | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Globoplay Novelas | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 巴西 | — | Gloob | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Gloob Web | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Gloobinho | iptv-org | 线路待核 |

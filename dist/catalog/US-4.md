@@ -366,8 +366,8 @@
 | 国外频道 · 美国 | — | Ind TV USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | IndiMusic TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | IndiePlex | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Ink Master | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Inside Crime | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Ink Master | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Inside Crime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inside Edition | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Insomniac TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inspector Gadget | iptv-org | 线路待核 |

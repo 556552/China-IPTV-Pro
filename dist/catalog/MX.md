@@ -349,7 +349,7 @@
 | 国外频道 · 墨西哥 | — | TRC TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TUDN | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV BUAP | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | TV Cuatro 4.1 | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | TV Cuatro 4.1 | iptv-org | 60 秒解码 |
 | 国外频道 · 墨西哥 | — | TV Cuatro 4.2 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Cuatro 4.3 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Cuatro 4.4 | iptv-org | 线路待核 |

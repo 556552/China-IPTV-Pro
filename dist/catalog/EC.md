@@ -184,7 +184,7 @@
 | 国外频道 · 厄瓜多尔 | — | TV MICC | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Pacifico | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Universal Ecuador | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | TVC | iptv-org | 线路待核 |
+| 国外频道 · 厄瓜多尔 | — | TVC | iptv-org | 60 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | TVN Canal | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TVNet Lago Canal 3 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TVS Canal 13 | iptv-org | 线路待核 |

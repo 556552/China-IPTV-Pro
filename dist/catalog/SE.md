@@ -19,7 +19,7 @@
 | 国外频道 · 瑞典 | — | BET | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Beavis and Butt-Head | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Becker | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Best of MTV | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Best of MTV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Finalveckan | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Kyssar &amp; karlek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Pandoras Ask | iptv-org | 线路待核 |
@@ -32,7 +32,7 @@
 | 国外频道 · 瑞典 | — | Britain's Next Top Model | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Broad City | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Bull | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Bull | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Buying Blind Denmark | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Caroline in the City | iptv-org | 线路待核 |
@@ -117,8 +117,8 @@
 | 国外频道 · 瑞典 | — | Miracle Channel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Musik i Syd Channel | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | NCIS: Det bedste med Gibbs | iptv-org | 60 秒解码 |
-| 国外频道 · 瑞典 | — | NCIS: Det bedste med Tony &amp; Ziva | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | NCIS: Det bedste med Gibbs | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | NCIS: Det bedste med Tony &amp; Ziva | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Gibbsin parhaat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Tonyn ja Zivan parhaat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Nain meilla | iptv-org | 线路待核 |
@@ -178,7 +178,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Romantiikka | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Romantik | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Romantikk | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Snooker 900 | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Snooker 900 | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Pluto TV Space | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Sport | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 线路待核 |
@@ -196,7 +196,7 @@
 | 国外频道 · 瑞典 | — | RTV AlbSe | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nya avsnitt | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Ridiculousness: Nye afsnit | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Ridiculousness: Nye afsnit | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye episoder | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Robinson Ekspeditionen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SF-kanalen | iptv-org | 线路待核 |

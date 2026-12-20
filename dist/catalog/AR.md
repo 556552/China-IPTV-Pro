@@ -190,7 +190,7 @@
 | 国外频道 · 阿根廷 | — | Canal 9 Litoral | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 9 Norte Misionero | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 9 Proa Centro | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 9 Resistencia | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Canal 9 Resistencia | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Canal 9 Rio Cuarto | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 9 Santa Cruz | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 9 Televida | iptv-org | 线路待核 |
@@ -312,7 +312,7 @@
 | 国外频道 · 阿根廷 | — | Live Peru TV Streaming | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Los Primeros TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Malbec Play | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Mas FM | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Mas FM | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Mas Musica TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Maxima TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Mercurio Noticias | iptv-org | 线路待核 |

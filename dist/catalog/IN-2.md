@@ -184,12 +184,12 @@
 | 国外频道 · 印度 | — | Kaumudy TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ken TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kerala Today TV | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | Kerala Vision | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Kerala Vision | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kerala Vision News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Keralabhumi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Khabar 24x7 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Khabar 70 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Khabar Fast | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Khabar Fast | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Khabhar Bharat 360 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Khabrain Abhi Tak | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Khushboo Bangla | iptv-org | 线路待核 |
@@ -200,7 +200,7 @@
 | 国外频道 · 印度 | — | Knock TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kochu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kolkata News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kolkata TV | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | Kolkata TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Kripa TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Krishi Pitaara | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kushi TV | iptv-org | 线路待核 |
@@ -335,7 +335,7 @@
 | 国外频道 · 印度 | — | NDTV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Good Times | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
@@ -440,7 +440,7 @@
 | 国外频道 · 印度 | — | News18 Kerala | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Madhya Pradesh/Chhattisgarh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Marathi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News18 Odia | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | News18 Odia | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | News18 Punjab/Haryana/Himachal | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | News18 Rajasthan | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | News18 Tamil Nadu | iptv-org | 线路待核 |
@@ -490,11 +490,11 @@
 | 国外频道 · 印度 | — | Paras Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Paras TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Parvasi TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pasand TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Pasand TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Patnagar Network News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Patrika Rajasthan | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Peace of Mind TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pear TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Peace of Mind TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Pear TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Peppers TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Periyar Vision | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Pickleball Now | iptv-org | 线路待核 |

@@ -345,7 +345,7 @@
 | 国外频道 · 加拿大 | — | Probashi TV News | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | PublicAgent | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | QUB | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Qello Concerts by Stingray | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Qello Concerts by Stingray | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Quo Vadis TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | RDS | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | RDS 2 | iptv-org | 线路待核 |
@@ -362,7 +362,7 @@
 | 国外频道 · 加拿大 | — | Sanjha Punjab | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Sardari TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Saskatchewan Legislative Network | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Savoir media | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Savoir media | iptv-org | 短时快检 |
 | 国外频道 · 加拿大 | — | Series Plus | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Shaw Pay Per View 1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Shaw Pay Per View 11 | iptv-org | 线路待核 |

@@ -378,14 +378,14 @@
 | 国外频道 · 美国 | — | NBC | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | NBC American Crimes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Comedy Vault | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC LX Home | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NBC LX Home | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | NBC News NOW | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Boston | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC True CRMZ | iptv-org | 线路待核 |
@@ -399,7 +399,7 @@
 | 国外频道 · 美国 | — | NCAA Season Ticket 4 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCAA Season Ticket 5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCCTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NCIS | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | NCIS | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | NCIS: Los Angeles | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCM Community Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCM Educational &amp; Kids Channel | iptv-org | 线路待核 |
@@ -499,7 +499,7 @@
 | 国外频道 · 美国 | — | NHL Center Ice 9 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NHL Network | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NHL Network Alternate | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NHRA TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | NHRA TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NJ PBS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NLTV 53 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NLTV 54 | iptv-org | 线路待核 |

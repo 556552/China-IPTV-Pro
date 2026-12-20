@@ -112,7 +112,7 @@
 | 国外频道 · 俄罗斯 | — | Romantichnyy serial | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rossiya 1 Vainah | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rus | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Russia-24 | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Russia-K | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russian Extreme | iptv-org | 线路待核 |
@@ -192,8 +192,8 @@
 | 国外频道 · 俄罗斯 | — | Smotrim 100% Klassika | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Smotrim 100% Lyubov | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Smotrim 100% Muzhskoe | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Smotrim 100% Prazdnik | iptv-org | 60 秒解码 |
-| 国外频道 · 俄罗斯 | — | Smotrim 100% Serial | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Smotrim 100% Prazdnik | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Smotrim 100% Serial | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Smotrim 100% Talk-show | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Smotrim 100% k 1 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Smotrim Chestnyy Detektiv | iptv-org | 线路待核 |
