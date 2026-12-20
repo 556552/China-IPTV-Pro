@@ -93,7 +93,7 @@
 | 国外频道 · 玻利维亚 | — | Entel Gol+ | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Erbol | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | F10 HD | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | FAP TV | iptv-org | 300 秒解码 |
+| 国外频道 · 玻利维亚 | — | FAP TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | FB TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | FTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Fedecomin TV | iptv-org | 线路待核 |
@@ -122,7 +122,7 @@
 | 国外频道 · 玻利维亚 | — | PAT | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | PI MEDIA TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | PLUS Television | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | PTV | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | PTV | iptv-org | 60 秒解码 |
 | 国外频道 · 玻利维亚 | — | Palenque TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Pando Vision Canal 45 | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Plus TLT | iptv-org | 线路待核 |

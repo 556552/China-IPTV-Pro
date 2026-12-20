@@ -43,7 +43,7 @@
 | 国外频道 · 莫桑比克 | — | TAF TV | iptv-org | 线路待核 |
 | 国外频道 · 莫桑比克 | — | TV Accao | iptv-org | 线路待核 |
 | 国外频道 · 莫桑比克 | — | TV Gloria | iptv-org | 线路待核 |
-| 国外频道 · 莫桑比克 | — | TV Mana Mocambique | iptv-org | 短时快检 |
+| 国外频道 · 莫桑比克 | — | TV Mana Mocambique | iptv-org | 线路待核 |
 | 国外频道 · 莫桑比克 | — | TV Miramar | iptv-org | 线路待核 |
 | 国外频道 · 莫桑比克 | — | TV Muniga | iptv-org | 线路待核 |
 | 国外频道 · 莫桑比克 | — | TV Revolucao | iptv-org | 线路待核 |

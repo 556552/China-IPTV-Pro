@@ -105,9 +105,9 @@
 | 国外频道 · 捷克 | — | O2 TV Tenis | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | OIK TV | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | OK TV | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Ocko | iptv-org | 300 秒解码 |
+| 国外频道 · 捷克 | — | Ocko | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Ocko Black | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Ocko Expres | iptv-org | 线路待核 |
+| 国外频道 · 捷克 | — | Ocko Expres | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | Ocko Gold | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Ocko Star | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Plzen TV | iptv-org | 线路待核 |

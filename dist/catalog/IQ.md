@@ -9,7 +9,7 @@
 | 国外频道 · 伊拉克 | — | AVA Media | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Afaq TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Afarin Baxcha | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Afarin TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊拉克 | — | Afarin TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Ayyam TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Diwaniyah | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Eshraq TV | iptv-org | 线路待核 |

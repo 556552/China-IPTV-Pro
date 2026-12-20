@@ -313,14 +313,14 @@
 | 国外频道 · 美国 | — | Car Chase | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Caribbean World Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Carmel TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Cars.TV | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Cartoon Cartoons | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Cars.TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Cartoon Cartoons | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cartoon Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Cartoon Network Latin America | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Cartoon Network Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cartoonito Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Catchy Comedy | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Catholic Faith Network | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Catholic TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Catholic Faith Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Catholic TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cats 24/7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Caught in Providence | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cazador de Homicidas | iptv-org | 线路待核 |

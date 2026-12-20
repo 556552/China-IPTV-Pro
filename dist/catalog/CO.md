@@ -120,7 +120,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal Capital | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Cartagena | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Cine Dios | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal Congreso | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Canal Congreso | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Canal Doce | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Dos | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal FBN | iptv-org | 线路待核 |

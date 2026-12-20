@@ -190,8 +190,8 @@
 | 国外频道 · 法国 | — | Equidia Pro 2 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ere TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euromed TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews English | iptv-org | 300 秒解码 |
-| 国外频道 · 法国 | — | Euronews French | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Euronews English | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Euronews French | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews German | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Greek | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Hungarian | iptv-org | 线路待核 |
@@ -246,7 +246,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -292,14 +292,14 @@
 | 国外频道 · 法国 | — | L'Esprit Sorcier TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | L'intelligent TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LCI | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | LCP | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | LCP | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | LCP – AN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LM TV Sarthe | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine 32 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine FreeTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine Meteo | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Le Figaro Live | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Le Media TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ligue 1+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Littoral FM TV | iptv-org | 线路待核 |
@@ -312,7 +312,7 @@
 | 国外频道 · 法国 | — | MCM Top | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MDL | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MGG TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MTV | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | MTV | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Maison &amp; Travaux TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mandarin TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mangas | iptv-org | 线路待核 |
@@ -450,7 +450,7 @@
 | 国外频道 · 法国 | — | Sony One Blacklist | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Favoris | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Hits Action | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Sony One Hits Comedie | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | Sony One Hits Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Thriller | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sport en France | iptv-org | 线路待核 |

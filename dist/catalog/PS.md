@@ -20,7 +20,7 @@
 | 国外频道 · 巴勒斯坦领土 | — | Hettin | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Holy Quran Radio Nablus | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Kolalnas TV | iptv-org | 线路待核 |
-| 国外频道 · 巴勒斯坦领土 | — | Ma'an TV | iptv-org | 短时快检 |
+| 国外频道 · 巴勒斯坦领土 | — | Ma'an TV | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Marah FM | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Mawwal | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Musawa Channel | iptv-org | 线路待核 |

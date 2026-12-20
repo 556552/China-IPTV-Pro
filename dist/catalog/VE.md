@@ -72,7 +72,7 @@
 | 国外频道 · 委内瑞拉 | — | IVC | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | IVC Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Imparcial TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Inter TV | iptv-org | 60 秒解码 |
+| 国外频道 · 委内瑞拉 | — | Inter TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Isla TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Italianissimo | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Kaina TV | iptv-org | 线路待核 |
@@ -90,7 +90,7 @@
 | 国外频道 · 委内瑞拉 | — | MDA Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Margarita TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Mas Network Television | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Mas Talk | iptv-org | 短时快检 |
+| 国外频道 · 委内瑞拉 | — | Mas Talk | iptv-org | 60 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Maxima TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Meridiano TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Mira TV | iptv-org | 线路待核 |
@@ -122,7 +122,7 @@
 | 国外频道 · 委内瑞拉 | — | Roscio TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | SUR TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Santa Ana TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | ShowVen TV | iptv-org | 短时快检 |
+| 国外频道 · 委内瑞拉 | — | ShowVen TV | iptv-org | 300 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Siembra TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Siguaraya TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Somos TV | iptv-org | 线路待核 |
@@ -164,7 +164,7 @@
 | 国外频道 · 委内瑞拉 | — | Teleguarico | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Teleplus Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Telesol TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Telesur | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | Telesur | iptv-org | 60 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Televen | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Televisa Canal 7 del Zulia | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Televisora Falcon | iptv-org | 线路待核 |
@@ -173,7 +173,7 @@
 | 国外频道 · 委内瑞拉 | — | Tiuna FM TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Torococo TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Tovarena de Television | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Tu TV | iptv-org | 300 秒解码 |
+| 国外频道 · 委内瑞拉 | — | Tu TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | UN24 | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Unare TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | UniTV | iptv-org | 线路待核 |

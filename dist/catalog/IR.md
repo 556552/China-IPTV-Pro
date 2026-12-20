@@ -87,7 +87,7 @@
 | 国外频道 · 伊朗 | — | Irane Aryaee TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Iraneman | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Isfahan TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Jahanbin TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Jahanbin TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Jam TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Jame-Jam TV 1 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Jannatul Baqi TV | iptv-org | 线路待核 |
@@ -109,7 +109,7 @@
 | 国外频道 · 伊朗 | — | Mahabad TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Maxx | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Meta Film TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Mihan TV | iptv-org | 短时快检 |
+| 国外频道 · 伊朗 | — | Mihan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Mohabat TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nahal TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nama TV | iptv-org | 线路待核 |

@@ -17,4 +17,4 @@
 | 国外频道 · 墨西哥 | — | Xti Network | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | ZAZ | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | bitMe | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | bitMe Latin America | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | bitMe Latin America | iptv-org | 300 秒解码 |

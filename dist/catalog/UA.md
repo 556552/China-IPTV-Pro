@@ -93,7 +93,7 @@
 | 国外频道 · 乌克兰 | — | INTV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | IRT | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | IT3 | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | ITV | iptv-org | 线路待核 |
+| 国外频道 · 乌克兰 | — | ITV | iptv-org | 300 秒解码 |
 | 国外频道 · 乌克兰 | — | InRating TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Inshiy | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Inter | iptv-org | 线路待核 |

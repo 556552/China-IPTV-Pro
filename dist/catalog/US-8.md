@@ -233,7 +233,7 @@
 | 国外频道 · 美国 | — | Rev and Roll | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revenue Frontier | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revival TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Revolt | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Revolt | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry Brasil | iptv-org | 线路待核 |
@@ -305,7 +305,7 @@
 | 国外频道 · 美国 | — | SCTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | SCTV 17 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | SCVTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | SEC Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | SEC Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | SEC Network Alternate | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | SEC Network Alternate 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | SEN 502 | iptv-org | 线路待核 |
@@ -437,7 +437,7 @@
 | 国外频道 · 美国 | — | SUMtv English | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | SUMtv Latino | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | SWX NonStop Local Sports | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | SYFY | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | SYFY | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Saber Mas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sabrina la serie animee | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sada-E-Haq TV | iptv-org | 线路待核 |

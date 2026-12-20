@@ -56,7 +56,7 @@
 | 国外频道 · 印度 | — | Puthuyugam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Q TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R Hindustan Tv News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | R Plus | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | R Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R Plus Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R TV Bhakthi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | R9 TV | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 印度 | — | Sairam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sakshi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Salaam TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Salvation TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Salvation TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Samachar 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Samachar Nation | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Samachar Plus | iptv-org | 线路待核 |
@@ -160,10 +160,10 @@
 | 国外频道 · 印度 | — | Sampoorna News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Samrat News TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sana Plus | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sana TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Sana TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Sanatan TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sanatan Vedic TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sandesh News | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Sandesh News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sangamam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sangeet Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sangeet Bhojpuri | iptv-org | 线路待核 |
@@ -389,7 +389,7 @@
 | 国外频道 · 印度 | — | TV30 India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV45 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV5 Kannada | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | TV5 News | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | TV5 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV7 Bharat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV7 National | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV9 Bangla | iptv-org | 线路待核 |

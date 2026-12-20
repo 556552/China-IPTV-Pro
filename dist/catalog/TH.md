@@ -48,7 +48,7 @@
 | 国外频道 · 泰国 | — | DLTV 6 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 7 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 8 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | DLTV 9 | iptv-org | 线路待核 |
+| 国外频道 · 泰国 | — | DLTV 9 | iptv-org | 短时快检 |
 | 国外频道 · 泰国 | — | Dharma TV | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Doonee TV | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Dopa Channel | iptv-org | 线路待核 |
@@ -82,7 +82,7 @@
 | 国外频道 · 泰国 | — | Kaset Channel | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Kaset News Channel | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Khongdee | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | Lanthung TV | iptv-org | 线路待核 |
+| 国外频道 · 泰国 | — | Lanthung TV | iptv-org | 300 秒解码 |
 | 国外频道 · 泰国 | — | Lido Channel | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Live Sky 1 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Live Sky 3 | iptv-org | 线路待核 |

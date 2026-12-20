@@ -32,8 +32,8 @@
 | 国外频道 · 印度 | — | Har Khabar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hare Krsna Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hare Krsna Pravachan | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Hare Krsna TV | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Harvest TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Hare Krsna TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Harvest TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Harvest TV Keralam | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Harvest USA | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Harvest Worship TV | iptv-org | 线路待核 |
@@ -48,7 +48,7 @@
 | 国外频道 · 印度 | — | Hathway Amritbani | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hathway Bhakti TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hathway Haryanvi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Headlines Tripura | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Headlines Tripura | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hebron TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Herald TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hi Dost! | iptv-org | 线路待核 |
@@ -139,7 +139,7 @@
 | 国外频道 · 印度 | — | Jk Samachar News 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jonack | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jothi TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Joy TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Joy TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Jyotish Duniya | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | K News India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | K7 Keralam Channel | iptv-org | 线路待核 |
@@ -183,15 +183,15 @@
 | 国外频道 · 印度 | — | Kasutta | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kaumudy TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ken TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kerala Today TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kerala Vision | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kerala Today TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Kerala Vision | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Kerala Vision News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Keralabhumi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Khabar 24x7 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Khabar 70 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Khabar Fast | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Khabar Fast | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Khabhar Bharat 360 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Khabrain Abhi Tak | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Khabrain Abhi Tak | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Khushboo Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kiran TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kite Victers | iptv-org | 线路待核 |
@@ -200,7 +200,7 @@
 | 国外频道 · 印度 | — | Knock TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kochu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kolkata News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kolkata TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kolkata TV | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Kripa TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Krishi Pitaara | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kushi TV | iptv-org | 线路待核 |
@@ -335,8 +335,8 @@
 | 国外频道 · 印度 | — | NDTV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Good Times | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NE Bharat24 | iptv-org | 短时快检 |
@@ -437,10 +437,10 @@
 | 国外频道 · 印度 | — | News18 Gujarati | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Kannada | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News18 Kerala | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | News18 Madhya Pradesh/Chhattisgarh | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | News18 Marathi | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | News18 Odia | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | News18 Kerala | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | News18 Madhya Pradesh/Chhattisgarh | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | News18 Marathi | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | News18 Odia | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | News18 Punjab/Haryana/Himachal | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | News18 Rajasthan | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | News18 Tamil Nadu | iptv-org | 线路待核 |

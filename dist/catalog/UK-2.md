@@ -64,7 +64,7 @@
 | 国外频道 · 英国 | — | That's TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | The Chat Show Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | The Craft Store | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | The Graham Norton Show | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | The Graham Norton Show | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | The Guardian | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Timeline | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Tiny Pop | iptv-org | 线路待核 |

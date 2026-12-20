@@ -62,7 +62,7 @@
 | 国外频道 · 挪威 | — | TV6 | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | TVL | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | TVModum | iptv-org | 线路待核 |
-| 国外频道 · 挪威 | — | TVNorge | iptv-org | 线路待核 |
+| 国外频道 · 挪威 | — | TVNorge | iptv-org | 300 秒解码 |
 | 国外频道 · 挪威 | — | Telenor Sports 11 | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | Telenor Sports 12 | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | Telenor Sports 13 | iptv-org | 线路待核 |

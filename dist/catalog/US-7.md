@@ -9,11 +9,11 @@
 | 国外频道 · 美国 | — | NNPS-TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NNTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NNTV2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NOST | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NOST | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NRBTV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |
@@ -90,11 +90,11 @@
 | 国外频道 · 美国 | — | NickMusic | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NickRewind | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nickelodeon Clasico | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Nickelodeon Clasico | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Nickelodeon Classico | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Nickelodeon Latin America | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 美国 | — | Nickelodeon Latin America | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Nickelodeon Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nickelodeon Teen | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Nickelodeon Teen | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Nickelodeon Toons | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon en espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nicktoons | iptv-org | 300 秒解码 |
@@ -122,7 +122,7 @@
 | 国外频道 · 美国 | — | Nosey Steve Wilkos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nothing Scripted | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Novelas con la abuela | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Novelisima | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Novelisima | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Now This | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NowMedia Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NuDu TV | iptv-org | 线路待核 |
@@ -143,7 +143,7 @@
 | 国外频道 · 美国 | — | ONTV Public Access | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OPM TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OURTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | OWN | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | OWN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OaheTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Oggy and the Cockroaches | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Oggy e as Baratas Tontas | iptv-org | 线路待核 |
@@ -160,7 +160,7 @@
 | 国外频道 · 美国 | — | OnDirecTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OnTV4U | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | One Albuquerque Media | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | One America News Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | One America News Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | One Caribbean Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | One Piece | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ontario Public Access Channel | iptv-org | 线路待核 |
@@ -181,7 +181,7 @@
 | 国外频道 · 美国 | — | Oromia News Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Our City TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Outdoor America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Outdoor Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Outdoor Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Outdoor Channel International | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OuterSphere | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Outlaw | iptv-org | 线路待核 |
@@ -261,7 +261,7 @@
 | 国外频道 · 美国 | — | Panarmenian TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paradis Entertainment Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paramount Movie Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Paramount Network | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Paramount Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paramount Network Asia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paramount Network de Pluto | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Paramount+ Picks | iptv-org | 线路待核 |
@@ -275,7 +275,7 @@
 | 国外频道 · 美国 | — | Party Tyme Karaoke | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pasco TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pasiones | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pasiones Latin America | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Pasiones Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pastor Melissa Scott | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Patient Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Payam Javan TV | iptv-org | 线路待核 |

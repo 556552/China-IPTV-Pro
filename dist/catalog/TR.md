@@ -182,7 +182,7 @@
 | 国外频道 · 土耳其 | — | Kanal 15 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal 19 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal 23 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Kanal 26 | iptv-org | 60 秒解码 |
+| 国外频道 · 土耳其 | — | Kanal 26 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal 3 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal 32 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal 33 | iptv-org | 线路待核 |
@@ -254,7 +254,7 @@
 | 国外频道 · 土耳其 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Nora TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Number 1 Ask | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | Number 1 Ask | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 Damar | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 Dance | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Number 1 TV | iptv-org | 线路待核 |
@@ -285,7 +285,7 @@
 | 国外频道 · 土耳其 | — | Salam TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Sariyer TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Semerkand TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Sercem TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Sercem TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Show Max | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Show TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Show Turk | iptv-org | 线路待核 |

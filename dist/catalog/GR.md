@@ -129,7 +129,7 @@
 | 国外频道 · 希腊 | — | Makedonia TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Maroussiotika TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Mega Channel | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Mega News | iptv-org | 短时快检 |
+| 国外频道 · 希腊 | — | Mega News | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | Mesogeios TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Messatida TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | My Radio TV | iptv-org | 线路待核 |

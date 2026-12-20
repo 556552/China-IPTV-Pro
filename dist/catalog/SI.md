@@ -112,7 +112,7 @@
 | 国外频道 · 斯洛文尼亚 | — | TV Maribor | iptv-org | 线路待核 |
 | 国外频道 · 斯洛文尼亚 | — | TV Medvode | iptv-org | 线路待核 |
 | 国外频道 · 斯洛文尼亚 | — | TV Miklavz | iptv-org | 线路待核 |
-| 国外频道 · 斯洛文尼亚 | — | TV SLO 1 | iptv-org | 短时快检 |
+| 国外频道 · 斯洛文尼亚 | — | TV SLO 1 | iptv-org | 线路待核 |
 | 国外频道 · 斯洛文尼亚 | — | TV SLO 2 | iptv-org | 线路待核 |
 | 国外频道 · 斯洛文尼亚 | — | TV SLO 3 | iptv-org | 线路待核 |
 | 国外频道 · 斯洛文尼亚 | — | TV SRK-11 | iptv-org | 线路待核 |

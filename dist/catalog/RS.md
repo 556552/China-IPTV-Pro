@@ -219,7 +219,7 @@
 | 国外频道 · 塞尔维亚 | — | RTV Srece | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | RTV Sumadija | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | Radio Hit FM TV | iptv-org | 线路待核 |
-| 国外频道 · 塞尔维亚 | — | Radio Karolina TV | iptv-org | 线路待核 |
+| 国外频道 · 塞尔维亚 | — | Radio Karolina TV | iptv-org | 300 秒解码 |
 | 国外频道 · 塞尔维亚 | — | Radio Lola TV | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | Radio S TV | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | Red TV | iptv-org | 线路待核 |

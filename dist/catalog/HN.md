@@ -100,8 +100,8 @@
 | 国外频道 · 洪都拉斯 | — | RHC TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | RSV Honduras | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | RTV | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | Radio Fiesta de Milagros TV | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | Radio Ideal | iptv-org | 60 秒解码 |
+| 国外频道 · 洪都拉斯 | — | Radio Fiesta de Milagros TV | iptv-org | 300 秒解码 |
+| 国外频道 · 洪都拉斯 | — | Radio Ideal | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Radio Omega TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Roatan Infoinsular TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Roatan Travel Network | iptv-org | 线路待核 |

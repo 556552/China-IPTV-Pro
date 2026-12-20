@@ -22,7 +22,7 @@
 | 国外频道 · 巴西 | — | TV Cidade de Petropolis | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cidade de Sao Paulo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cinec | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Clube | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TV Clube | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | TV Comunitaria | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cordeiro | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Correio | iptv-org | 线路待核 |

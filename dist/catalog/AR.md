@@ -107,7 +107,7 @@
 | 国外频道 · 阿根廷 | — | Canal 3 Arroyito | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Formosa | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 La Pampa | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 3 Las Heras | iptv-org | 60 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal 3 Las Heras | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Mendoza | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Pinamar | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Puerto Rico | iptv-org | 线路待核 |
@@ -208,7 +208,7 @@
 | 国外频道 · 阿根廷 | — | Canal Pulpo TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Rural | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Santa Maria | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal Showsport | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Canal Showsport | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Canal Siete | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Siete Colon | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal TDC | iptv-org | 线路待核 |
@@ -312,7 +312,7 @@
 | 国外频道 · 阿根廷 | — | Live Peru TV Streaming | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Los Primeros TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Malbec Play | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Mas FM | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Mas FM | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Mas Musica TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Maxima TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Mercurio Noticias | iptv-org | 线路待核 |

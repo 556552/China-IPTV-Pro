@@ -54,7 +54,7 @@
 | 国外频道 · 罗马尼亚 | — | Cinethronix | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Columna TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Comedy Central | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Comedy Play | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Comedy Play | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Cornea TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Credo TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Crime + Investigation | iptv-org | 线路待核 |
@@ -160,7 +160,7 @@
 | 国外频道 · 罗马尼亚 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Nostalgia Radio | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Nostalgia TV | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | Nostalgia TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Nova TV Brasov | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Observator News | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Orange Info | iptv-org | 线路待核 |
@@ -223,7 +223,7 @@
 | 国外频道 · 罗马尼亚 | — | TLC | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV AS | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV Arad | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TV Buzau | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TV Buzau | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV Paprika | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV SE | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV SUD | iptv-org | 线路待核 |

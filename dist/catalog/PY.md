@@ -95,7 +95,7 @@
 | 国外频道 · 巴拉圭 | — | Nihon Gakko TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Oasis TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Obedira TV | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | Occidental TV | iptv-org | 线路待核 |
+| 国外频道 · 巴拉圭 | — | Occidental TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴拉圭 | — | Oviedo Press TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Oviedo TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | PDS Radio-TV Digital | iptv-org | 线路待核 |
