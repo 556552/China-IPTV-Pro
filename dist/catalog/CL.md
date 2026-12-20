@@ -52,7 +52,7 @@
 | 国外频道 · 智利 | — | CHV de Culto | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | CNN Chile | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | CNTV Infantil | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | CRTV | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | CRTV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | CTV35 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Calama TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Caldera Vision | iptv-org | 线路待核 |
@@ -117,7 +117,7 @@
 | 国外频道 · 智利 | — | Cloudserver CloudFM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Cloudserver Latam CSTV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Cloudserver Latam Kids90 | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Club TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Club TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Colina TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Concepcion TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Conecta TV | iptv-org | 线路待核 |
@@ -213,7 +213,7 @@
 | 国外频道 · 智利 | — | La Metro TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | La Nuestra | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | La Popular TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | La Red | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | La Red | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Lanco TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Latina Network TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Latinos Radio | iptv-org | 线路待核 |
@@ -371,7 +371,7 @@
 | 国外频道 · 智利 | — | SUR TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Sabor TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Salesianos TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | San Nicolas TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | San Nicolas TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Santa Maria Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Sello de Raza | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Senal 21 | iptv-org | 线路待核 |

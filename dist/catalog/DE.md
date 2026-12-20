@@ -92,11 +92,11 @@
 | 国外频道 · 德国 | — | DF1 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DFB.TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMAX | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | DMF | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | DW | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | DMF | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | DW | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Da Vinci | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Da Vinci Asia | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Das Erste | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Das Erste | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Deluxe Dance | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Deluxe Flashback | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Deluxe Lounge | iptv-org | 线路待核 |
@@ -358,7 +358,7 @@
 | 国外频道 · 德国 | — | Pluto TV Film Ancora Piu Romantici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Azione | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Commedia | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Film Romantici | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Film Romantici | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Film Storici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Thriller | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 短时快检 |
@@ -376,8 +376,8 @@
 | 国外频道 · 德国 | — | Pluto TV Horror-Serien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Impacto | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Inside | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Invasion Alien | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Investigation | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Invasion Alien | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Investigation | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV K-Drama | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kids Classics | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kult Comedies | iptv-org | 线路待核 |

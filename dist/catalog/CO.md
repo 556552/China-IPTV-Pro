@@ -187,7 +187,7 @@
 | 国外频道 · 哥伦比亚 | — | Chiriguana TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Cine35mm | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Citara TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Citytv Bogota | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Citytv Bogota | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | CiudadelaTV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Civica TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Claro Musica TV | iptv-org | 线路待核 |

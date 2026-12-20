@@ -142,7 +142,7 @@
 | 国外频道 · 越南 | — | SCTV21 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV22 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV3 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | SCTV4 | iptv-org | 300 秒解码 |
+| 国外频道 · 越南 | — | SCTV4 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV5 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV6 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV7 | iptv-org | 线路待核 |

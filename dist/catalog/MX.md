@@ -196,7 +196,7 @@
 | 国外频道 · 墨西哥 | — | Hipodromo de las Americas | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Hola!13 TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | IERTBCS Canal 8.2 | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | IERTBCS Canal 8.2 | iptv-org | 60 秒解码 |
 | 国外频道 · 墨西哥 | — | ILCE Canal 13 Innova Conocimiento | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | ILCE Canal 15 Summa Saberes | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | IMRyT | iptv-org | 线路待核 |
@@ -205,7 +205,7 @@
 | 国外频道 · 墨西哥 | — | Icrtv Colima | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Imagen Multicast | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Imagen Radio | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Imagen TV | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | Imagen TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Imagen UABC TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Info TV 9 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Ingenio TV | iptv-org | 线路待核 |

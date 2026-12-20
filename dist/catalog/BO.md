@@ -140,7 +140,7 @@
 | 国外频道 · 玻利维亚 | — | Radio Acer | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Activa 91.9 | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Centro | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Radio Clasica TV | iptv-org | 短时快检 |
+| 国外频道 · 玻利维亚 | — | Radio Clasica TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Concierto | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Gente | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Kawsachun Coca | iptv-org | 线路待核 |
@@ -193,7 +193,7 @@
 | 国外频道 · 玻利维亚 | — | TV Latina | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Municipal Huanuni | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Norte | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | TV OFF | iptv-org | 60 秒解码 |
+| 国外频道 · 玻利维亚 | — | TV OFF | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Show Oruro | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Universitaria | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TVA | iptv-org | 线路待核 |

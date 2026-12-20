@@ -162,7 +162,7 @@
 | 国外频道 · 罗马尼亚 | — | Nostalgia Radio | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Nostalgia TV | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Nova TV Brasov | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Observator News | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Observator News | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Orange Info | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Orizont TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | PRO TV | iptv-org | 线路待核 |
@@ -223,7 +223,7 @@
 | 国外频道 · 罗马尼亚 | — | TLC | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV AS | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV Arad | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TV Buzau | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | TV Buzau | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TV Paprika | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV SE | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV SUD | iptv-org | 线路待核 |

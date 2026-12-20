@@ -19,7 +19,7 @@
 | 国外频道 · 瑞典 | — | BET | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Beavis and Butt-Head | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Becker | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Best of MTV | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Best of MTV | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Finalveckan | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Kyssar &amp; karlek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Pandoras Ask | iptv-org | 线路待核 |
@@ -32,7 +32,7 @@
 | 国外频道 · 瑞典 | — | Britain's Next Top Model | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Broad City | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Bull | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 瑞典 | — | Bull | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Buying Blind Denmark | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Caroline in the City | iptv-org | 线路待核 |
@@ -109,7 +109,7 @@
 | 国外频道 · 瑞典 | — | MTV Siesta Key | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | MTV The Hills | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Man with a Plan | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | MasterChef Danmarks storste madtalenter | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | MasterChef Danmarks storste madtalenter | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | McLeods dotre &amp; Grantchester | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Med kniven for struben | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Medium | iptv-org | 短时快检 |
@@ -135,7 +135,7 @@
 | 国外频道 · 瑞典 | — | Oppna Kanalen Skovde | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Stockholm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paavo Pesusieni | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Paradise | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Paradise | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise Hotel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise Hotel: Under lagnerne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paramount+ Movies | iptv-org | 线路待核 |
@@ -149,14 +149,14 @@
 | 国外频道 · 瑞典 | — | Pluto TV Danske klassikere | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokkarit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokumentar | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Fishing | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorikerho | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kauhu | iptv-org | 线路待核 |

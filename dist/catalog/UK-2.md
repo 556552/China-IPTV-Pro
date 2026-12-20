@@ -6,6 +6,8 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 英国 | — | Speed Factor | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Sport 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sport 24 Extra | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sports Tonight | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | SportyStuff TV | iptv-org | 线路待核 |

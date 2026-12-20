@@ -113,7 +113,7 @@
 | 国外频道 · 俄罗斯 | — | Rossiya 1 Vainah | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rus | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Russia-24 | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Russia-24 | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Russia-K | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russian Extreme | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russian Extreme Retro | iptv-org | 线路待核 |
@@ -224,7 +224,7 @@
 | 国外频道 · 俄罗斯 | — | Studiya Fakt | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Subbota! | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Sumiko | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | SuperGeroi | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | SuperGeroi | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Surgut 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Svaty | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Svoboda | iptv-org | 线路待核 |

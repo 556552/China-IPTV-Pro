@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 法国 | — | Tebeo TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Tech &amp; Co | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Tele Bocal | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TeleAntilles | iptv-org | 线路待核 |
@@ -72,6 +73,7 @@
 | 国外频道 · 法国 | — | eCLUTCH Acesss | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | eCLUTCH Arabic | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | eCLUTCH Live 1 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | eCLUTCH Live 2 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ici Elsass | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | viaTelePaese | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | zenith | iptv-org | 线路待核 |

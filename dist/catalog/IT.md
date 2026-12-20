@@ -144,7 +144,7 @@
 | 国外频道 · 意大利 | — | GoldBet League | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | GoldBet Racing | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Granducato TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | HGTV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | HGTV | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | History Lab | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | HopeMedia Italia | iptv-org | 线路待核 |
@@ -291,7 +291,7 @@
 | 国外频道 · 意大利 | — | Radio Marte TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Millenium TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Monte Carlo TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Norba TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Radio Norba TV | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Radio Number One | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Parsifal Radio Visione | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Piter Pan TV | iptv-org | 线路待核 |
@@ -471,7 +471,7 @@
 | 国外频道 · 意大利 | — | TG Norba 24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TGCom24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TLN Tele Lazio Nord | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TLT Molise | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | TLT Molise | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TR Sport | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TRC Bologna | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TRC Modena | iptv-org | 线路待核 |
@@ -491,7 +491,7 @@
 | 国外频道 · 意大利 | — | TV Sei | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Yes Italia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV1 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TV2000 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | TV2000 | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | TV7 Benevento | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV7 Triveneta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV8 | iptv-org | 线路待核 |

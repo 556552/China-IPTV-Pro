@@ -200,7 +200,7 @@
 | 国外频道 · 印度 | — | Big TV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Big Thrill | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Blessing TV Tamil | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Bollygold | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Bollygold | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Bollywood Masala | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Boogle Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Boogle Bollywood | iptv-org | 线路待核 |
@@ -209,7 +209,7 @@
 | 国外频道 · 印度 | — | Btv News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Buletin India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Business 24x7 TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | C-10 | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | C-10 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | C-Channel | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | CC NET | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | CCC Cine Channel | iptv-org | 线路待核 |
@@ -217,7 +217,7 @@
 | 国外频道 · 印度 | — | CCV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | CD News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | CENTA TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | CNBC Awaaz | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | CNBC Awaaz | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | CNBC Bajar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | CNBC TV18 | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | CNBC TV18 Prime HD | iptv-org | 线路待核 |

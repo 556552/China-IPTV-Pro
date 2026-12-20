@@ -144,4 +144,3 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Zee Alwan | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Zee TV Middle East | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Zorins TV | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | eClutch Live 2 | iptv-org | 线路待核 |

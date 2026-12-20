@@ -9,7 +9,7 @@
 | 国外频道 · 伊拉克 | — | AVA Media | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Afaq TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Afarin Baxcha | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Afarin TV | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Afarin TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊拉克 | — | Al Ayyam TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Diwaniyah | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Eshraq TV | iptv-org | 线路待核 |
@@ -24,7 +24,7 @@
 | 国外频道 · 伊拉克 | — | Al Rabiaa TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Rasheed TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Salam TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Al Sharqiya | iptv-org | 300 秒解码 |
+| 国外频道 · 伊拉克 | — | Al Sharqiya | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Sharqiya News | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al-Aimma TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al-Baghdadia 1 | iptv-org | 线路待核 |

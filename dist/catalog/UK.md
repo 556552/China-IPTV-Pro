@@ -202,6 +202,7 @@
 | 国外频道 · 英国 | — | DM News | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DP Fanatics | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | DP World Tour | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Deen TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Dennis and Gnasher | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Der TV | iptv-org | 线路待核 |
@@ -243,7 +244,7 @@
 | 国外频道 · 英国 | — | European Racing Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Eurovision Sport | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Exotic 4K | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | FIFA+ | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 英国 | — | FIFA+ | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | FIFA+ Women | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | FMTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Fadak TV | iptv-org | 线路待核 |
@@ -369,6 +370,7 @@
 | 国外频道 · 英国 | — | More4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Morphle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Most Haunted | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | MotoGP Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 + | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 线路待核 |
@@ -395,7 +397,7 @@
 | 国外频道 · 英国 | — | Nolly Africa | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Noor TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | North Africa TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Now 70s | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | Now 70s | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Now 80s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Now 90s00s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Ocean News Network | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 英国 | — | Sony Max | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Space Live powered by sen | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Spark TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Speed Factor | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Sport 24 | iptv-org | 线路待核 |

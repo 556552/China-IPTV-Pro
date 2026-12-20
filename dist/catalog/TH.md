@@ -88,7 +88,7 @@
 | 国外频道 · 泰国 | — | Live Sky 3 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Live Sky 4 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | M Channel | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | MCOT HD | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 泰国 | — | MCOT HD | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | MCU TV | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | MONO29 Plus | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | MONOMAX Sports | iptv-org | 线路待核 |

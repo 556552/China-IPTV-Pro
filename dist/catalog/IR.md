@@ -109,7 +109,7 @@
 | 国外频道 · 伊朗 | — | Mahabad TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Maxx | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Meta Film TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Mihan TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Mihan TV | iptv-org | 短时快检 |
 | 国外频道 · 伊朗 | — | Mohabat TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nahal TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nama TV | iptv-org | 线路待核 |

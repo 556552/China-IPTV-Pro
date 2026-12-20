@@ -184,7 +184,7 @@
 | 国外频道 · 多米尼加共和国 | — | Musavision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Naranja TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Navarrete Television | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Nexxo TV | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Nexxo TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Nicol Studio RD | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Nisibon TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Nitida TV | iptv-org | 线路待核 |

@@ -225,7 +225,7 @@
 | 国外频道 · 波兰 | — | Szlagier TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TBN Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TLC | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | TNA Wrestling Channel | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | TNA Wrestling Channel | iptv-org | 短时快检 |
 | 国外频道 · 波兰 | — | TOP Barca | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TTV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TV ASTA | iptv-org | 线路待核 |
@@ -287,7 +287,7 @@
 | 国外频道 · 波兰 | — | TVP Nauka | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP Parlament | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP Polonia | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | TVP Rozrywka | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | TVP Rozrywka | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | TVP Seriale | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP Sport | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TVP Wilno | iptv-org | 线路待核 |

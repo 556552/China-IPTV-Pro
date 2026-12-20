@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Showtime Family Zone | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Showtime Next | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Showtime Selects | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Showtime Showcase | iptv-org | 线路待核 |
@@ -34,11 +35,11 @@
 | 国外频道 · 美国 | — | Smithsonian Channel Asia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smithsonian Channel Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smithsonian Channel Pluto TV | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Smithsonian Channel Selects | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Smithsonian Channel Selects | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Smurf TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Smyrna TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | So Yummy! | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | So... Real | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | So... Real | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Sodere TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Somerville GovTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Song TV | iptv-org | 线路待核 |
@@ -468,11 +469,11 @@
 | 国外频道 · 美国 | — | The Titanic Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Ultimate Music Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Walk TV | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Walking Dead en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wall Street Journal Live | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Way TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Weather Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | Toosheh TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Top Cine | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Top Gear en Espanol | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Top Stories by Newsy | iptv-org | 线路待核 |

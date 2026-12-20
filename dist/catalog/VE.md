@@ -72,7 +72,7 @@
 | 国外频道 · 委内瑞拉 | — | IVC | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | IVC Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Imparcial TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Inter TV | iptv-org | 300 秒解码 |
+| 国外频道 · 委内瑞拉 | — | Inter TV | iptv-org | 60 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Isla TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Italianissimo | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Kaina TV | iptv-org | 线路待核 |
@@ -122,7 +122,7 @@
 | 国外频道 · 委内瑞拉 | — | Roscio TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | SUR TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Santa Ana TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | ShowVen TV | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | ShowVen TV | iptv-org | 短时快检 |
 | 国外频道 · 委内瑞拉 | — | Siembra TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Siguaraya TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Somos TV | iptv-org | 线路待核 |

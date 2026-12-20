@@ -107,7 +107,7 @@
 | 国外频道 · 阿根廷 | — | Canal 3 Arroyito | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Formosa | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 La Pampa | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 3 Las Heras | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal 3 Las Heras | iptv-org | 60 秒解码 |
 | 国外频道 · 阿根廷 | — | Canal 3 Mendoza | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Pinamar | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Puerto Rico | iptv-org | 线路待核 |
@@ -240,7 +240,7 @@
 | 国外频道 · 阿根廷 | — | Cordoba TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Correa Radiovision | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Corrientes TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Cosmos Tv | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Cosmos Tv | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Cronica TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Crossing Canal IPTV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Cumbia Mix | iptv-org | 线路待核 |

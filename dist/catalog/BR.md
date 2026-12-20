@@ -162,7 +162,7 @@
 | 国外频道 · 巴西 | — | ESPN 4 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ESPN Extra | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | EUTV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Elemental Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Elemental Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | ElyTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Entretendo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Estude em casa | iptv-org | 线路待核 |
@@ -290,7 +290,7 @@
 | 国外频道 · 巴西 | — | Premiere FC 9 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Prime Box Brazil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Primer TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | RBATV | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | RBATV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBI TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBS TV Caxias do Sul | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBS TV Pelotas | iptv-org | 线路待核 |
@@ -389,7 +389,7 @@
 | 国外频道 · 巴西 | — | Retro Cartoon | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rio TV Camara | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Cuiaba | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SBT Interior | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | SBT Interior | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | SBT Internacional America | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Kids | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT MS | iptv-org | 线路待核 |
@@ -402,9 +402,9 @@
 | 国外频道 · 巴西 | — | SBT Rondonopolis | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Sinop | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SESC TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SIC TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | SIC TV | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | SOS Espiritual | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SOU TV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | SOU TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | SRTV PB | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | STZ TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Santa Cecilia TV | iptv-org | 线路待核 |

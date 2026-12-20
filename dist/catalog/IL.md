@@ -132,7 +132,7 @@
 | 国外频道 · 以色列 | — | Vacation Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Vamos | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Viva | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Viva Istanbul | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Viva Istanbul | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | Viva Plus | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Viva Premium | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Viva Sheli | iptv-org | 线路待核 |

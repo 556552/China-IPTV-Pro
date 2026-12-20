@@ -79,6 +79,7 @@
 | 国外频道 · 法国 | — | Boomerang | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Bostra TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Box Office Thriller | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Bravo | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Brionnais TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | C Star | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | CDirect | iptv-org | 线路待核 |
@@ -245,7 +246,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -310,8 +311,8 @@
 | 国外频道 · 法国 | — | M6 Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MCM Top | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MDL | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MGG TV | iptv-org | 300 秒解码 |
-| 国外频道 · 法国 | — | MTV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | MGG TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | MTV | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Maison &amp; Travaux TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mandarin TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mangas | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 法国 | — | TVR | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TZiK | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TebeSud | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Tebeo TV | iptv-org | 线路待核 |
