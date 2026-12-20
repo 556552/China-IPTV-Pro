@@ -237,7 +237,7 @@
 | 国外频道 · 印度尼西亚 | — | Online TV Nusantara | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | PJTV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | PKTV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | PONTV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度尼西亚 | — | PONTV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | PSJ TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Padang TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Palembang TV | iptv-org | 线路待核 |

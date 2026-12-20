@@ -70,7 +70,7 @@
 | 国外频道 · 巴基斯坦 | — | Express Entertainment | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Express News | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Faiz TV Network | iptv-org | 线路待核 |
-| 国外频道 · 巴基斯坦 | — | Falak TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴基斯坦 | — | Falak TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Fast Sports | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Fazal TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Film World | iptv-org | 线路待核 |

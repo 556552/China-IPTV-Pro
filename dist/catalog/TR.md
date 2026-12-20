@@ -274,7 +274,7 @@
 | 国外频道 · 土耳其 | — | PowerTurk Akustik | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk En Iyiler | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk Slow | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | PowerTurk TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | PowerTurk TV | iptv-org | 短时快检 |
 | 国外频道 · 土耳其 | — | PowerTurk Taptaze | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Qaf TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Rehber TV | iptv-org | 线路待核 |

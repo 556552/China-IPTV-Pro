@@ -32,7 +32,7 @@
 | 国外频道 · 瑞典 | — | Britain's Next Top Model | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Broad City | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Bull | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Bull | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Buying Blind Denmark | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Caroline in the City | iptv-org | 线路待核 |
@@ -117,7 +117,7 @@
 | 国外频道 · 瑞典 | — | Miracle Channel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Musik i Syd Channel | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | NCIS: Det bedste med Gibbs | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | NCIS: Det bedste med Gibbs | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Det bedste med Tony &amp; Ziva | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Gibbsin parhaat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Tonyn ja Zivan parhaat | iptv-org | 线路待核 |
@@ -199,7 +199,7 @@
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye afsnit | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye episoder | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Robinson Ekspeditionen | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | SF-kanalen | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | SF-kanalen | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | SVT Barn | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SVT Barn/SVT24 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SVT1 | iptv-org | 线路待核 |

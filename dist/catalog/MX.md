@@ -307,7 +307,7 @@
 | 国外频道 · 墨西哥 | — | Salud TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Secrets | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Sintesis TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Sistema Michoacano de TV | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Sistema Michoacano de TV | iptv-org | 60 秒解码 |
 | 国外频道 · 墨西哥 | — | Sky One | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Sky Premiere 1 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Sky Premiere 10 | iptv-org | 线路待核 |
@@ -349,7 +349,7 @@
 | 国外频道 · 墨西哥 | — | TRC TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TUDN | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV BUAP | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | TV Cuatro 4.1 | iptv-org | 60 秒解码 |
+| 国外频道 · 墨西哥 | — | TV Cuatro 4.1 | iptv-org | 短时快检 |
 | 国外频道 · 墨西哥 | — | TV Cuatro 4.2 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Cuatro 4.3 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Cuatro 4.4 | iptv-org | 线路待核 |

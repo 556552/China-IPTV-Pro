@@ -46,7 +46,7 @@
 | 国外频道 · 比利时 | — | Kanaal Z | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | Ketnet | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | Ketnet Junior | iptv-org | 线路待核 |
-| 国外频道 · 比利时 | — | Klara | iptv-org | 60 秒解码 |
+| 国外频道 · 比利时 | — | Klara | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | LN24 | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | La Trois | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | La Une | iptv-org | 线路待核 |

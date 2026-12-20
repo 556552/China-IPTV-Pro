@@ -327,7 +327,7 @@
 | 国外频道 · 智利 | — | Radio Infinita | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio La Sabrosura | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio La Senal | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio La Serena TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Radio La Serena TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Radio Las Nieves | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Nuble | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Panoramica | iptv-org | 线路待核 |

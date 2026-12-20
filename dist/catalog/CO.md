@@ -221,7 +221,7 @@
 | 国外频道 · 哥伦比亚 | — | Eduvision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Gen Caribe | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Kanal Tunja Oficial | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | El Mundo del Campo | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | El Mundo del Campo | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Tiempo TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | ElCanal.co | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Emisora Comunitaria 104.1 FM | iptv-org | 线路待核 |
@@ -346,7 +346,7 @@
 | 国外频道 · 哥伦比亚 | — | Quinchia Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCM TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN HD2 | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | RCN Mas | iptv-org | 短时快检 |
+| 国外频道 · 哥伦比亚 | — | RCN Mas | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | RCN Movil | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Novelas | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Xtra | iptv-org | 线路待核 |

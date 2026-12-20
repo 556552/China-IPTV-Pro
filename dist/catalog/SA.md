@@ -67,7 +67,7 @@
 | 国外频道 · 沙特阿拉伯 | — | EN TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Fairuz | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Goal Zone | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Holy Quran Radio | iptv-org | 60 秒解码 |
+| 国外频道 · 沙特阿拉伯 | — | Holy Quran Radio | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros 1 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros 10 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros 11 | iptv-org | 线路待核 |
@@ -104,7 +104,7 @@
 | 国外频道 · 沙特阿拉伯 | — | KSA Sports 4 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Kaif TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Khaliji Comedy | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | LBC | iptv-org | 线路待核 |
+| 国外频道 · 沙特阿拉伯 | — | LBC | iptv-org | 60 秒解码 |
 | 国外频道 · 沙特阿拉伯 | — | M+ | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | MBC Gaming | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | MBC Loud | iptv-org | 线路待核 |

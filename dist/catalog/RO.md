@@ -108,7 +108,7 @@
 | 国外频道 · 罗马尼亚 | — | Hello Taste | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Hora TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Hunedoara 1 | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Hunedoara 1 | iptv-org | 60 秒解码 |
 | 国外频道 · 罗马尼亚 | — | IasiTV Life | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV 2 | iptv-org | 线路待核 |
@@ -202,7 +202,7 @@
 | 国外频道 · 罗马尼亚 | — | Realitatea Plus | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Realitatea Sportiva | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Realitatea Star | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | RepublikaNews TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | RepublikaNews TV | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Rock TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Roman TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Romania TV | iptv-org | 线路待核 |

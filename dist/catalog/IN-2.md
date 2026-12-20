@@ -183,7 +183,7 @@
 | 国外频道 · 印度 | — | Kasutta | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kaumudy TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ken TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kerala Today TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Kerala Today TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kerala Vision | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kerala Vision News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Keralabhumi | iptv-org | 线路待核 |
@@ -335,7 +335,7 @@
 | 国外频道 · 印度 | — | NDTV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Good Times | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
@@ -493,12 +493,12 @@
 | 国外频道 · 印度 | — | Pasand TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Patnagar Network News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Patrika Rajasthan | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Peace of Mind TV | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Pear TV | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Peppers TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Periyar Vision | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Peace of Mind TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Pear TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Peppers TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Periyar Vision | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Pickleball Now | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pitaara | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Pitaara | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Pitaara Comedy | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Pitaara International | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Planet M Shopping | iptv-org | 线路待核 |

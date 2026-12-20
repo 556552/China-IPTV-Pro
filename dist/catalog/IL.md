@@ -90,7 +90,7 @@
 | 国外频道 · 以色列 | — | Karaoke Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Keshet 12 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Knesset Channel | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Logi | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Logi | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | Luli | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | MTV 00s Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | MTV Hits Israel | iptv-org | 线路待核 |

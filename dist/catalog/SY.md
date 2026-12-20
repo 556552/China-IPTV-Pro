@@ -20,7 +20,7 @@
 | 国外频道 · 叙利亚 | — | Prime | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Radio Alkul TV | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Raqqa TV | iptv-org | 线路待核 |
-| 国外频道 · 叙利亚 | — | Rojava TV | iptv-org | 300 秒解码 |
+| 国外频道 · 叙利亚 | — | Rojava TV | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Ronahi TV | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Sama TV | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Sham FM TV | iptv-org | 线路待核 |

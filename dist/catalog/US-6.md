@@ -375,10 +375,10 @@
 | 国外频道 · 美国 | — | NBA TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA TV International | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA TV Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | NBC | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 美国 | — | NBC American Crimes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Comedy Vault | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC LX Home | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | NBC LX Home | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NBC News NOW | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area Plus | iptv-org | 线路待核 |

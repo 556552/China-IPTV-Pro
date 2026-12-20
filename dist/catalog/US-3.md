@@ -496,7 +496,7 @@
 | 国外频道 · 美国 | — | Fox Weather | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Frasier | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Free Speech TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Free Stuff | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Free Stuff | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | FreeTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Freebie TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Freebie TV Los Pitufos | iptv-org | 线路待核 |

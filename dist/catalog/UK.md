@@ -397,7 +397,7 @@
 | 国外频道 · 英国 | — | Nolly Africa | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Noor TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | North Africa TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Now 70s | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | Now 70s | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Now 80s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Now 90s00s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Ocean News Network | iptv-org | 线路待核 |
@@ -411,7 +411,7 @@
 | 国外频道 · 英国 | — | Planet Fun | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Planet Knowledge | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Politics Punjab | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Pop | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Pop | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Pop Up | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Potta-Divine TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Psychic Today | iptv-org | 线路待核 |

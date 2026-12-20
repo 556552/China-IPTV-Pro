@@ -292,14 +292,14 @@
 | 国外频道 · 法国 | — | L'Esprit Sorcier TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | L'intelligent TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LCI | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | LCP | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | LCP | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | LCP – AN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LM TV Sarthe | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine 32 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine FreeTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine Meteo | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Le Figaro Live | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Le Media TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ligue 1+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Littoral FM TV | iptv-org | 线路待核 |
@@ -381,8 +381,8 @@
 | 国外频道 · 法国 | — | Persiana Iranian | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Junior | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Korea | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Latino | iptv-org | 短时快检 |
-| 国外频道 · 法国 | — | Persiana Medical | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Persiana Latino | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Persiana Medical | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Persiana Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Nostalgia | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Plus | iptv-org | 线路待核 |

@@ -90,7 +90,7 @@
 | 国外频道 · 委内瑞拉 | — | MDA Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Margarita TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Mas Network Television | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Mas Talk | iptv-org | 300 秒解码 |
+| 国外频道 · 委内瑞拉 | — | Mas Talk | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Maxima TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Meridiano TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Mira TV | iptv-org | 线路待核 |
@@ -122,10 +122,10 @@
 | 国外频道 · 委内瑞拉 | — | Roscio TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | SUR TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Santa Ana TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | ShowVen TV | iptv-org | 短时快检 |
+| 国外频道 · 委内瑞拉 | — | ShowVen TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Siembra TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Siguaraya TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Somos TV | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | Somos TV | iptv-org | 60 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Sony Channel | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | SportsMax News | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Sucre tv | iptv-org | 线路待核 |

@@ -291,7 +291,7 @@
 | 国外频道 · 意大利 | — | Radio Marte TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Millenium TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Monte Carlo TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Norba TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Radio Norba TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Number One | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Parsifal Radio Visione | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Piter Pan TV | iptv-org | 线路待核 |
@@ -325,7 +325,7 @@
 | 国外频道 · 意大利 | — | Rai Storia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Sudtirol | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai World Premium | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai Yoyo | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Rai Yoyo | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Rainbow | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Real Time | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | ReggioTV | iptv-org | 线路待核 |

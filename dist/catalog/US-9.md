@@ -36,7 +36,7 @@
 | 国外频道 · 美国 | — | Smithsonian Channel Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smithsonian Channel Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smithsonian Channel Selects | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smurf TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Smurf TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smyrna TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | So Yummy! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | So... Real | iptv-org | 线路待核 |
@@ -476,14 +476,14 @@
 | 国外频道 · 美国 | — | The Weather Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Weather Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | The Word Network | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | The Young Turks | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Word Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Young Turks | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | TheGrio TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | This Old House | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | This TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Thornton 8 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Three's Company | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Three's Company | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Tierra de lobos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Time Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Timeless TV | iptv-org | 线路待核 |
