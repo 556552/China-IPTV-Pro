@@ -134,6 +134,7 @@
 | 国外频道 · 美国 | — | Discovery Family Middle East | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Kids Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Life | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Discovery Science | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Science Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Theater Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Turbo | iptv-org | 线路待核 |
@@ -355,15 +356,10 @@
 | 国外频道 · 美国 | — | FamilyTime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Racing | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Detroit | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Detroit Extra | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Florida | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Florida Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Indiana | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Indiana Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Kansas City | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Kansas City Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Midwest | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Midwest Central &amp; Downstate Illinois | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Midwest Iowa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Midwest Nebraska | iptv-org | 线路待核 |
@@ -371,18 +367,13 @@
 | 国外频道 · 美国 | — | FanDuel Sports Network Midwest Southeast Missouri | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Midwest Southwest &amp; Mid-Missouri | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Midwest St Louis | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network North | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network North Extra | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network North Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Ohio | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Ohio Cincinnati | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Ohio Cleveland | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Ohio Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Oklahoma | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Oklahoma Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network SoCal | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network SoCal Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network South Alabama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network South Georgia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network South Kentucky | iptv-org | 线路待核 |
@@ -391,7 +382,6 @@
 | 国外频道 · 美国 | — | FanDuel Sports Network South Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network South South Carolinas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network South Tennessee | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southeast | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southeast Alabama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southeast Georgia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southeast Kentucky | iptv-org | 线路待核 |
@@ -400,17 +390,13 @@
 | 国外频道 · 美国 | — | FanDuel Sports Network Southeast Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southeast South Carolina | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southeast Tennessee | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southwest | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southwest Arkansas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southwest Houston | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southwest Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southwest San Antonio | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southwest/Dallas Fort Worth | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Sun | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Sun Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network West | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network West Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Wisconsin | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Wisconsin Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fanatiz 1 | iptv-org | 线路待核 |
@@ -496,7 +482,7 @@
 | 国外频道 · 美国 | — | Fox Weather | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Frasier | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Free Speech TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Free Stuff | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Free Stuff | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FreeTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Freebie TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Freebie TV Los Pitufos | iptv-org | 线路待核 |
@@ -506,3 +492,17 @@
 | 国外频道 · 美国 | — | Fridley Public Access Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Friendswood TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FrightFlix | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Frisco Television Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Front Royal Channel 16 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Front Royal Channel 7 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Froot TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network 2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network 3 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network 4 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Full Custom Garage | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fun Roads | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Funny AF | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Funny or Die | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fuse | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fuse Beat | iptv-org | 线路待核 |

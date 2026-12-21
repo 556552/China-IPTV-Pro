@@ -119,7 +119,7 @@
 | 国外频道 · 西班牙 | — | Canal 9 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Blau | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Cocina | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Canal Coin TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Canal Coin TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Canal Diocesano | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Donana | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Extremadura | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 西班牙 | — | Canal Terrassa | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Terres de l'Ebre | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal4 TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | CanalCosta Huelva | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | CanalCosta Huelva | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Cancionero TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cantabria TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cap Terre | iptv-org | 线路待核 |
@@ -484,7 +484,7 @@
 | 国外频道 · 西班牙 | — | Radio Carnaval TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Radio Rutas del Peru | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Radio Television Ceuta | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Radio Television Marbella | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Radio Television Marbella | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Radio Television Mogan | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Rakuten TV Action Movies | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Rakuten TV Comedy Movies | iptv-org | 线路待核 |
@@ -496,7 +496,7 @@
 | 国外频道 · 西班牙 | — | Rakuten TV Spotlight | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Rakuten TV Top Movies | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Real Madrid TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Real Madrid TV English | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Real Madrid TV English | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ribera TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Runtime Accion | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Runtime Cine Series | iptv-org | 线路待核 |

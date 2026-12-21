@@ -33,7 +33,7 @@
 | 国外频道 · 巴拿马 | — | LaXitosa Panama | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | Luar TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | MINFAV TV | iptv-org | 线路待核 |
-| 国外频道 · 巴拿马 | — | Mas23 TV | iptv-org | 线路待核 |
+| 国外频道 · 巴拿马 | — | Mas23 TV | iptv-org | 60 秒解码 |
 | 国外频道 · 巴拿马 | — | Nex TV Canal 21 | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | Oye TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | Pindin TV | iptv-org | 线路待核 |

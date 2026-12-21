@@ -335,7 +335,7 @@
 | 国外频道 · 印度 | — | NDTV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Good Times | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
@@ -372,22 +372,22 @@
 | 国外频道 · 印度 | — | Nation Khabar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation Mirror | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation NE | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nation News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Nation News | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Nation Update | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation World News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National News Sattaxpress | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National TV India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nattuvartha | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Nattuvartha | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Navsarjan Sanskruti News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Naxatra News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Naxatra News Hindi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nazrana Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nee Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Neo Prime | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nepal 1 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Network 10 | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Nepal 1 | iptv-org | 300 秒解码、60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Network 10 | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Network Payyanur | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | New Vision HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NewStar | iptv-org | 线路待核 |
@@ -440,7 +440,7 @@
 | 国外频道 · 印度 | — | News18 Kerala | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Madhya Pradesh/Chhattisgarh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Marathi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News18 Odia | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | News18 Odia | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Punjab/Haryana/Himachal | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | News18 Rajasthan | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | News18 Tamil Nadu | iptv-org | 线路待核 |
@@ -490,13 +490,13 @@
 | 国外频道 · 印度 | — | Paras Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Paras TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Parvasi TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pasand TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Pasand TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Patnagar Network News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Patrika Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Peace of Mind TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Pear TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Peppers TV | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Periyar Vision | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Peppers TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Periyar Vision | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Pickleball Now | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Pitaara | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Pitaara Comedy | iptv-org | 线路待核 |

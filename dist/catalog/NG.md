@@ -167,7 +167,7 @@
 | 国外频道 · 尼日利亚 | — | LoveWorld Pacifics | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | LoveWorld Persia | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | LoveWorld UK | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | LoveWorld USA | iptv-org | 短时快检 |
+| 国外频道 · 尼日利亚 | — | LoveWorld USA | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Lovetoons TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Loveworld XP | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | LoveworldSAT | iptv-org | 线路待核 |
@@ -205,7 +205,7 @@
 | 国外频道 · 尼日利亚 | — | New Vision TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | News Central | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Ngwanu | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | Nigbati | iptv-org | 60 秒解码 |
+| 国外频道 · 尼日利亚 | — | Nigbati | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Nigezie Xtreme | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Nollywood Capital TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Nupe TV Africa | iptv-org | 线路待核 |

@@ -191,7 +191,7 @@
 | 国外频道 · 法国 | — | Ere TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euromed TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews English | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews French | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Euronews French | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 法国 | — | Euronews German | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Greek | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Hungarian | iptv-org | 线路待核 |
@@ -292,14 +292,14 @@
 | 国外频道 · 法国 | — | L'Esprit Sorcier TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | L'intelligent TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LCI | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | LCP | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | LCP | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | LCP – AN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | LM TV Sarthe | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine 32 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine FreeTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine Meteo | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Le Figaro Live | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Le Media TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ligue 1+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Littoral FM TV | iptv-org | 线路待核 |

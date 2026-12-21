@@ -97,7 +97,7 @@
 | 国外频道 · 厄瓜多尔 | — | Luz de America TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Macara TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Magica Tv | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Majestad Television | iptv-org | 线路待核 |
+| 国外频道 · 厄瓜多尔 | — | Majestad Television | iptv-org | 300 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | MakroDigital Television | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Manavision | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Manglar TV | iptv-org | 线路待核 |
@@ -133,7 +133,7 @@
 | 国外频道 · 厄瓜多尔 | — | Premier Television | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | PrensaEc | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Princesa Estereo TV | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Puruwa TV | iptv-org | 60 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | Puruwa TV | iptv-org | 300 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | REY TV Canal 39 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | RTRTV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | RTS | iptv-org | 线路待核 |
@@ -184,7 +184,7 @@
 | 国外频道 · 厄瓜多尔 | — | TV MICC | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Pacifico | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Universal Ecuador | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | TVC | iptv-org | 60 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | TVC | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TVN Canal | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TVNet Lago Canal 3 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TVS Canal 13 | iptv-org | 线路待核 |

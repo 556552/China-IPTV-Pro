@@ -107,6 +107,7 @@
 | 国外频道 · 瑞士 | — | Radio 3i | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Radio OneFive | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Radio Pilatus TV | iptv-org | 线路待核 |
+| 国外频道 · 瑞士 | — | Radio Ticino Channel | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | RegioTVplus | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Rheinwelten TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Rhone TV | iptv-org | 线路待核 |

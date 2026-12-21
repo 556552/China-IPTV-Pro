@@ -93,7 +93,7 @@
 | 国外频道 · 德国 | — | DFB.TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMF | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | DW | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | DW | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Da Vinci | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Da Vinci Asia | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Das Erste | iptv-org | 线路待核 |
@@ -361,7 +361,7 @@
 | 国外频道 · 德国 | — | Pluto TV Film Romantici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Storici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Thriller | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Footanim' | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Forever Kids | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Fran: Beste Mama-Momente | iptv-org | 线路待核 |
@@ -370,14 +370,14 @@
 | 国外频道 · 德国 | — | Pluto TV Gore &amp; Slasher | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Haialarm | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Heisse Nachte Retro | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Histoire | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Historia | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Histoire | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Historia | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Historische Serien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Horror-Serien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Impacto | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Inside | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Invasion Alien | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Investigation | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Investigation | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV K-Drama | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kids Classics | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Kult Comedies | iptv-org | 线路待核 |
@@ -410,7 +410,7 @@
 | 国外频道 · 德国 | — | Pluto TV Series Fantastiques | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Series criminales | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Sharks | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Sherlock | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Sherlock | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Shore | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Sitcoms | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Space | iptv-org | 线路待核 |

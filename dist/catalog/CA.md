@@ -210,7 +210,7 @@
 | 国外频道 · 加拿大 | — | Global Television Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Greek Music Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | GurSikh Sabha TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Gusto TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Gusto TV | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | HBO 1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | HBO 2 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | HGTV | iptv-org | 线路待核 |
@@ -309,7 +309,7 @@
 | 国外频道 · 加拿大 | — | Nandan TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Natyf TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Neepawa Access TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Newfoundland TV | iptv-org | 线路待核 |
@@ -339,7 +339,7 @@
 | 国外频道 · 加拿大 | — | Players TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Playmen TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Plymouth Rock TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Prime Asia TV | iptv-org | 60 秒解码 |
+| 国外频道 · 加拿大 | — | Prime Asia TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Prime Canada TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Prise 2 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Probashi TV News | iptv-org | 线路待核 |

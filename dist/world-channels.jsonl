@@ -7313,6 +7313,7 @@
 {"id":"DiscoveryPlusExtra7.se","name":"Discovery+ Extra 7","aliases":["Discovery+ Extra 7"],"country":"se","level":"foreign","group":"国外频道 · 瑞典"}
 {"id":"DiscoveryPlusExtra8.se","name":"Discovery+ Extra 8","aliases":["Discovery+ Extra 8"],"country":"se","level":"foreign","group":"国外频道 · 瑞典"}
 {"id":"DiscoveryScience.in","name":"Discovery Science","aliases":["Discovery Science"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
+{"id":"DiscoveryScience.us","name":"Discovery Science","aliases":["Discovery Science"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"DiscoveryScienceEurope.uk","name":"Discovery Science Europe","aliases":["Discovery Science Europe"],"country":"uk","level":"foreign","group":"国外频道 · 英国"}
 {"id":"DiscoveryScienceLatinAmerica.us","name":"Discovery Science Latin America","aliases":["Discovery Science Latin America"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"DiscoveryScienceSoutheastAsia.sg","name":"Discovery Science Southeast Asia","aliases":["Discovery Science Southeast Asia"],"country":"sg","level":"foreign","group":"国外频道 · 新加坡"}
@@ -8809,15 +8810,10 @@
 {"id":"FamypancTV.es","name":"Famypanc TV","aliases":["Famypanc TV"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
 {"id":"FanDuelRacing.us","name":"FanDuel Racing","aliases":["FanDuel Racing","TVG2","HRTV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetwork.us","name":"FanDuel Sports Network","aliases":["FanDuel Sports Network"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkDetroit.us","name":"FanDuel Sports Network Detroit","aliases":["FanDuel Sports Network Detroit","Bally Sports Detroit","Fox Sports Detroit"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkDetroitExtra.us","name":"FanDuel Sports Network Detroit Extra","aliases":["FanDuel Sports Network Detroit Extra","Bally Sports Detroit Extra"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkFlorida.us","name":"FanDuel Sports Network Florida","aliases":["FanDuel Sports Network Florida","Bally Sports Florida","Fox Sports Florida","SportsChannel Florida"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkFloridaPlus.us","name":"FanDuel Sports Network Florida Plus","aliases":["FanDuel Sports Network Florida Plus","Bally Sports Florida Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkIndiana.us","name":"FanDuel Sports Network Indiana","aliases":["FanDuel Sports Network Indiana","Bally Sports Indiana","Fox Sports Indiana"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkIndianaPlus.us","name":"FanDuel Sports Network Indiana Plus","aliases":["FanDuel Sports Network Indiana Plus","Bally Sports Indiana Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkKansasCity.us","name":"FanDuel Sports Network Kansas City","aliases":["FanDuel Sports Network Kansas City","Bally Sports Kansas City","Fox Sports Kansas City"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkKansasCityPlus.us","name":"FanDuel Sports Network Kansas City Plus","aliases":["FanDuel Sports Network Kansas City Plus","Bally Sports Kansas City Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkMidwest.us","name":"FanDuel Sports Network Midwest","aliases":["FanDuel Sports Network Midwest","Bally Sports Midwest","Fox Sports Midwest","Prime Sports Midwest"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkMidwestCentralDownstateIllinois.us","name":"FanDuel Sports Network Midwest Central & Downstate Illinois","aliases":["FanDuel Sports Network Midwest Central & Downstate Illinois","Bally Sports Midwest Central & Downstate Illinois"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkMidwestIowa.us","name":"FanDuel Sports Network Midwest Iowa","aliases":["FanDuel Sports Network Midwest Iowa","Bally Sports Midwest Iowa"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkMidwestNebraska.us","name":"FanDuel Sports Network Midwest Nebraska","aliases":["FanDuel Sports Network Midwest Nebraska","Bally Sports Midwest Nebraska"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -8825,18 +8821,13 @@
 {"id":"FanDuelSportsNetworkMidwestSoutheastMissouri.us","name":"FanDuel Sports Network Midwest Southeast Missouri","aliases":["FanDuel Sports Network Midwest Southeast Missouri","Bally Sports Midwest Southeast Missouri"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkMidwestSouthwestMidMissouri.us","name":"FanDuel Sports Network Midwest Southwest & Mid-Missouri","aliases":["FanDuel Sports Network Midwest Southwest & Mid-Missouri","Bally Sports Midwest Southwest & Mid-Missouri"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkMidwestStLouis.us","name":"FanDuel Sports Network Midwest St Louis","aliases":["FanDuel Sports Network Midwest St Louis","Bally Sports Midwest St Louis"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkNorth.us","name":"FanDuel Sports Network North","aliases":["FanDuel Sports Network North","Bally Sports North","Fox Sports North","Midwest Sports Channel"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkNorthExtra.us","name":"FanDuel Sports Network North Extra","aliases":["FanDuel Sports Network North Extra","Bally Sports North Extra"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkNorthPlus.us","name":"FanDuel Sports Network North Plus","aliases":["FanDuel Sports Network North Plus","Bally Sports North Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkOhio.us","name":"FanDuel Sports Network Ohio","aliases":["FanDuel Sports Network Ohio","Bally Sports Ohio","Fox Sports Ohio","SportsChannel Ohio"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkOhioCincinnati.us","name":"FanDuel Sports Network Ohio Cincinnati","aliases":["FanDuel Sports Network Ohio Cincinnati","Bally Sports Ohio Cincinnati"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkOhioCleveland.us","name":"FanDuel Sports Network Ohio Cleveland","aliases":["FanDuel Sports Network Ohio Cleveland","Bally Sports Ohio Cleveland"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkOhioPlus.us","name":"FanDuel Sports Network Ohio Plus","aliases":["FanDuel Sports Network Ohio Plus","Bally Sports Ohio Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkOklahoma.us","name":"FanDuel Sports Network Oklahoma","aliases":["FanDuel Sports Network Oklahoma","Bally Sports Oklahoma","Fox Sports Oklahoma"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkOklahomaPlus.us","name":"FanDuel Sports Network Oklahoma Plus","aliases":["FanDuel Sports Network Oklahoma Plus","Bally Sports Oklahoma Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkSoCal.us","name":"FanDuel Sports Network SoCal","aliases":["FanDuel Sports Network SoCal","Bally Sports SoCal","Prime Ticket","Fox Sports West 2"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSoCalPlus.us","name":"FanDuel Sports Network SoCal Plus","aliases":["FanDuel Sports Network SoCal Plus","Bally Sports SoCal Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkSouth.us","name":"FanDuel Sports Network South","aliases":["FanDuel Sports Network South","Bally Sports South","Fox Sports South","SportSouth"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSouthAlabama.us","name":"FanDuel Sports Network South Alabama","aliases":["FanDuel Sports Network South Alabama","Bally Sports South Alabama"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSouthGeorgia.us","name":"FanDuel Sports Network South Georgia","aliases":["FanDuel Sports Network South Georgia","Bally Sports South Georgia"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSouthKentucky.us","name":"FanDuel Sports Network South Kentucky","aliases":["FanDuel Sports Network South Kentucky","Bally Sports South Kentucky"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -8845,7 +8836,6 @@
 {"id":"FanDuelSportsNetworkSouthPlus.us","name":"FanDuel Sports Network South Plus","aliases":["FanDuel Sports Network South Plus","Bally Sports South Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSouthSouthCarolinas.us","name":"FanDuel Sports Network South South Carolinas","aliases":["FanDuel Sports Network South South Carolinas","Bally Sports South South Carolinas"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSouthTennessee.us","name":"FanDuel Sports Network South Tennessee","aliases":["FanDuel Sports Network South Tennessee","Bally Sports South Tennessee"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkSoutheast.us","name":"FanDuel Sports Network Southeast","aliases":["FanDuel Sports Network Southeast","Bally Sports Southeast","Fox Sports Southeast","SportSouth","Turner South"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSoutheastAlabama.us","name":"FanDuel Sports Network Southeast Alabama","aliases":["FanDuel Sports Network Southeast Alabama","Bally Sports Southeast Alabama"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSoutheastGeorgia.us","name":"FanDuel Sports Network Southeast Georgia","aliases":["FanDuel Sports Network Southeast Georgia","Bally Sports Southeast Georgia"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSoutheastKentucky.us","name":"FanDuel Sports Network Southeast Kentucky","aliases":["FanDuel Sports Network Southeast Kentucky","Bally Sports Southeast Kentucky"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -8854,17 +8844,13 @@
 {"id":"FanDuelSportsNetworkSoutheastPlus.us","name":"FanDuel Sports Network Southeast Plus","aliases":["FanDuel Sports Network Southeast Plus","Bally Sports Southeast Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSoutheastSouthCarolina.us","name":"FanDuel Sports Network Southeast South Carolina","aliases":["FanDuel Sports Network Southeast South Carolina","Bally Sports Southeast South Carolina"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSoutheastTennessee.us","name":"FanDuel Sports Network Southeast Tennessee","aliases":["FanDuel Sports Network Southeast Tennessee","Bally Sports Southeast Tennessee"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkSouthwest.us","name":"FanDuel Sports Network Southwest","aliases":["FanDuel Sports Network Southwest","Bally Sports Southwest","Fox Sports Southwest","Prime Sports Southwest","Home Sports Entertainment"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSouthwestArkansas.us","name":"FanDuel Sports Network Southwest Arkansas","aliases":["FanDuel Sports Network Southwest Arkansas","Bally Sports Southwest Arkansas"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSouthwestDallasFortWorth.us","name":"FanDuel Sports Network Southwest/Dallas Fort Worth","aliases":["FanDuel Sports Network Southwest/Dallas Fort Worth","Bally Sports Southwest/Dallas Fort Worth"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSouthwestHouston.us","name":"FanDuel Sports Network Southwest Houston","aliases":["FanDuel Sports Network Southwest Houston","Bally Sports Southwest Houston"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSouthwestPlus.us","name":"FanDuel Sports Network Southwest Plus","aliases":["FanDuel Sports Network Southwest Plus","Bally Sports Southwest Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSouthwestSanAntonio.us","name":"FanDuel Sports Network Southwest San Antonio","aliases":["FanDuel Sports Network Southwest San Antonio","Bally Sports Southwest San Antonio"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkSun.us","name":"FanDuel Sports Network Sun","aliases":["FanDuel Sports Network Sun","Bally Sports Sun","Fox Sports Sun","Sun Sports","Sunshine Network"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkSunPlus.us","name":"FanDuel Sports Network Sun Plus","aliases":["FanDuel Sports Network Sun Plus","Bally Sports Sun Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkWest.us","name":"FanDuel Sports Network West","aliases":["FanDuel Sports Network West","Bally Sports West","Fox Sports West","Prime Sports West","Prime Ticket"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkWestPlus.us","name":"FanDuel Sports Network West Plus","aliases":["FanDuel Sports Network West Plus","Bally Sports West Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"FanDuelSportsNetworkWisconsin.us","name":"FanDuel Sports Network Wisconsin","aliases":["FanDuel Sports Network Wisconsin","Bally Sports Wisconsin","Fox Sports Wisconsin"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelSportsNetworkWisconsinPlus.us","name":"FanDuel Sports Network Wisconsin Plus","aliases":["FanDuel Sports Network Wisconsin Plus","Bally Sports Wisconsin Plus"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanDuelTV.us","name":"FanDuel TV","aliases":["FanDuel TV","TVG"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FanaPlusTV.et","name":"Fana Plus TV","aliases":["Fana Plus TV"],"country":"et","level":"foreign","group":"国外频道 · 埃塞俄比亚"}
@@ -14221,6 +14207,7 @@
 {"id":"MBCPlusDrama.sa","name":"MBC+ Drama","aliases":["MBC+ Drama"],"country":"sa","level":"foreign","group":"国外频道 · 沙特阿拉伯"}
 {"id":"MBCPlusPower.ae","name":"MBC+ Power","aliases":["MBC+ Power"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
 {"id":"MBCPlusVariety.ae","name":"MBC+ Variety","aliases":["MBC+ Variety"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
+{"id":"MBCPluse.ae","name":"MBC+ e&","aliases":["MBC+ e&"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
 {"id":"MBCSat.mu","name":"MBC Sat","aliases":["MBC Sat"],"country":"mu","level":"foreign","group":"国外频道 · 毛里求斯"}
 {"id":"MBCSportsPlus.kr","name":"MBC Sports+","aliases":["MBC Sports+","MBC 스포츠플러스"],"country":"kr","level":"foreign","group":"国外频道 · 韩国"}
 {"id":"MBCTV.in","name":"MBC TV","aliases":["MBC TV"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
@@ -16299,8 +16286,8 @@
 {"id":"NOOSTV.nl","name":"NOOS TV","aliases":["NOOS TV"],"country":"nl","level":"foreign","group":"国外频道 · 荷兰"}
 {"id":"NORTVAntofagasta.cl","name":"NORTV Antofagasta","aliases":["NORTV Antofagasta"],"country":"cl","level":"foreign","group":"国外频道 · 智利"}
 {"id":"NOST.us","name":"NOST","aliases":["NOST","The Nostalgia Network"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
-{"id":"NOTFM.gp","name":"NOT' FM","aliases":["NOT' FM"],"country":"gp","level":"foreign","group":"国外频道 · 瓜德罗普"}
 {"id":"NOTIMATV.ni","name":"NOTIMATV","aliases":["NOTIMATV"],"country":"ni","level":"foreign","group":"国外频道 · 尼加拉瓜"}
+{"id":"NOTTV.gp","name":"NOT'TV","aliases":["NOT'TV"],"country":"gp","level":"foreign","group":"国外频道 · 瓜德罗普"}
 {"id":"NOVAHOT22TV.it","name":"NOVAHOT22 TV","aliases":["NOVAHOT22 TV","NOVAHOT22"],"country":"it","level":"foreign","group":"国外频道 · 意大利"}
 {"id":"NOVO19.fr","name":"NOVO19","aliases":["NOVO19"],"country":"fr","level":"foreign","group":"国外频道 · 法国"}
 {"id":"NOW.tr","name":"NOW","aliases":["NOW"],"country":"tr","level":"foreign","group":"国外频道 · 土耳其"}
@@ -20592,7 +20579,7 @@
 {"id":"RadioTelevizijaBanovina.hr","name":"Radio Televizija Banovina","aliases":["Radio Televizija Banovina"],"country":"hr","level":"foreign","group":"国外频道 · 克罗地亚"}
 {"id":"RadioTelevizijaVogosca.ba","name":"Radio Televizija Vogosca","aliases":["Radio Televizija Vogosca","RTVVogošća"],"country":"ba","level":"foreign","group":"国外频道 · 波斯尼亚和黑塞哥维那"}
 {"id":"RadioTelevizuneaDiasporei.ro","name":"Radio Televizunea Diasporei","aliases":["Radio Televizunea Diasporei","RTVD"],"country":"ro","level":"foreign","group":"国外频道 · 罗马尼亚"}
-{"id":"RadioTicinoChannel.it","name":"Radio Ticino Channel","aliases":["Radio Ticino Channel"],"country":"it","level":"foreign","group":"国外频道 · 意大利"}
+{"id":"RadioTicinoChannel.ch","name":"Radio Ticino Channel","aliases":["Radio Ticino Channel"],"country":"ch","level":"foreign","group":"国外频道 · 瑞士"}
 {"id":"RadioToppers.nl","name":"RadioToppers","aliases":["RadioToppers"],"country":"nl","level":"foreign","group":"国外频道 · 荷兰"}
 {"id":"RadioTouchTV.cl","name":"Radio Touch TV","aliases":["Radio Touch TV"],"country":"cl","level":"foreign","group":"国外频道 · 智利"}
 {"id":"RadioTributoValentina.cl","name":"Radio Tributo Valentina","aliases":["Radio Tributo Valentina"],"country":"cl","level":"foreign","group":"国外频道 · 智利"}
@@ -24413,7 +24400,7 @@
 {"id":"TLTMolise.it","name":"TLT Molise","aliases":["TLT Molise"],"country":"it","level":"foreign","group":"国外频道 · 意大利"}
 {"id":"TLVA.fr","name":"TLVA","aliases":["TLVA","Télévision Locale du Val d'Argent"],"country":"fr","level":"foreign","group":"国外频道 · 法国"}
 {"id":"TM1TV.ml","name":"TM1 TV","aliases":["TM1 TV"],"country":"ml","level":"foreign","group":"国外频道 · 马里"}
-{"id":"TMA.gp","name":"TMA","aliases":["TMA","Télévision Musicale Antillaise","TMA Caraibes"],"country":"gp","level":"foreign","group":"国外频道 · 瓜德罗普"}
+{"id":"TMA.gp","name":"TMA","aliases":["TMA","Télévision Musicale Antillaise","TMA Caraïbes"],"country":"gp","level":"foreign","group":"国外频道 · 瓜德罗普"}
 {"id":"TMB.tr","name":"TMB","aliases":["TMB"],"country":"tr","level":"foreign","group":"国外频道 · 土耳其"}
 {"id":"TMC.fr","name":"TMC","aliases":["TMC"],"country":"fr","level":"foreign","group":"国外频道 · 法国"}
 {"id":"TMCPalau.pw","name":"TMC Palau","aliases":["TMC Palau","TMC 38"],"country":"pw","level":"foreign","group":"国外频道 · 帕劳"}

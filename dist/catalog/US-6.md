@@ -6,20 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | MLB Extra Innings 743 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 744 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 745 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 746 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 747 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 748 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 749 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 8 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Extra Innings 9 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Network Alternate | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB Strike Zone | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLS | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MMA Junkie | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMA TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMC TV USA | iptv-org | 线路待核 |
@@ -375,7 +361,7 @@
 | 国外频道 · 美国 | — | NBA TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA TV International | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA TV Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 美国 | — | NBC | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | NBC American Crimes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Comedy Vault | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC LX Home | iptv-org | 300 秒解码 |
@@ -385,7 +371,7 @@
 | 国外频道 · 美国 | — | NBC Sports Boston | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC True CRMZ | iptv-org | 线路待核 |
@@ -499,10 +485,24 @@
 | 国外频道 · 美国 | — | NHL Center Ice 9 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NHL Network | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NHL Network Alternate | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NHRA TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NHRA TV | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | NJ PBS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NLTV 53 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NLTV 54 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NLTV 55 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NMBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NMTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NNPS-TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NNTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NNTV2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NOST | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTD TV Europe | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTV-America | iptv-org | 线路待核 |

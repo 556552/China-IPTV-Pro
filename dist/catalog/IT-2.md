@@ -6,7 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 意大利 | — | Tele Liguria Sud | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Tele Moda | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Tele One 16 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Tele Pegaso Catania | iptv-org | 线路待核 |

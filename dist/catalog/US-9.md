@@ -6,20 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Showtime Family Zone | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime Next | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime Selects | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime Showcase | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime Women | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Showtime at the Apollo | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | SilverSpur TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Simsalabim Sabrina | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sin tetas no hay paraiso | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sino TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sitcom Legends | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skagit21 Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sketchy AF | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skills + Thrills | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV 2 | iptv-org | 线路待核 |
@@ -469,7 +455,7 @@
 | 国外频道 · 美国 | — | The Titanic Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Ultimate Music Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Walk TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Walking Dead en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wall Street Journal Live | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Way TV | iptv-org | 线路待核 |
@@ -477,13 +463,13 @@
 | 国外频道 · 美国 | — | The Weather Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Word Network | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | The Young Turks | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Word Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Young Turks | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | TheGrio TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | This Old House | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | This TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Thornton 8 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Three's Company | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Three's Company | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Tierra de lobos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Time Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Timeless TV | iptv-org | 线路待核 |
@@ -506,3 +492,17 @@
 | 国外频道 · 美国 | — | Toosheh TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Top Cine | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Top Gear en Espanol | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Top Stories by Newsy | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Torah TV Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tortues Ninja TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tosh.0 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Totally Turtles | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Totally Turtles OV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tough Jobs | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Town Meeting TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Town of Florence Channel 11 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Township of Marlboro | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Trailer Park Boys: The SwearNet Show | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Trailers From Hell | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Transformers TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Travel Adventures With Jeff Swan | iptv-org | 线路待核 |

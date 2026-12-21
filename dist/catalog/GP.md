@@ -12,7 +12,7 @@
 | 国外频道 · 瓜德罗普 | — | Guadeloupe 4 TV | iptv-org | 线路待核 |
 | 国外频道 · 瓜德罗普 | — | Madras FM TV | iptv-org | 线路待核 |
 | 国外频道 · 瓜德罗普 | — | MyTV Caraibes | iptv-org | 线路待核 |
-| 国外频道 · 瓜德罗普 | — | NOT' FM | iptv-org | 线路待核 |
+| 国外频道 · 瓜德罗普 | — | NOT'TV | iptv-org | 线路待核 |
 | 国外频道 · 瓜德罗普 | — | RHT Guadeloupe | iptv-org | 线路待核 |
 | 国外频道 · 瓜德罗普 | — | Radio TV Basse-Terre | iptv-org | 线路待核 |
 | 国外频道 · 瓜德罗普 | — | TEVEKA | iptv-org | 线路待核 |

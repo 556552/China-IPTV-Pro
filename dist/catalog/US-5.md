@@ -6,20 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | KFDA-TV 10.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFKZ-LD 35.6 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFMS-LD 47.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFMS-LD 47.5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFOL-CD 30.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFON TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFTV-DT 21.4 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFTY-LD 45.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KG9Blu | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGBS-CD 19.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGBS-CD 19.5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGNG-LD 26.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGNG-LD 26.5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGO-DT1 24/7 News | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KGOV TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KHFD-LD 16.6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KHLM-LD 12.7 | iptv-org | 线路待核 |
@@ -221,10 +207,10 @@
 | 国外频道 · 美国 | — | KZMM-CD 22.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kajou TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kaloopy TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Kartoon Channel! | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Kartoon Channel! | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Kartoon Circus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kaybo Classics | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Kenan &amp; Kel | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Kenan &amp; Kel | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Kentucky Educational Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kern County TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ketchup TV | iptv-org | 线路待核 |
@@ -506,3 +492,17 @@
 | 国外频道 · 美国 | — | MLB Extra Innings 740 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 741 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 742 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 743 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 744 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 745 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 746 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 747 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 748 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 749 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 8 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 9 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Network Alternate | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Strike Zone | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLS | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMA Junkie | iptv-org | 线路待核 |

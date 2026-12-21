@@ -161,7 +161,7 @@
 | 国外频道 · 巴西 | — | ESPN 3 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ESPN 4 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ESPN Extra | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | EUTV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | EUTV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Elemental Channel | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ElyTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Entretendo | iptv-org | 线路待核 |
@@ -394,7 +394,7 @@
 | 国外频道 · 巴西 | — | SBT Kids | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT MS | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SBT News | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | SBT News | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | SBT Nova Mutum | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Para | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Rio | iptv-org | 线路待核 |
@@ -404,7 +404,7 @@
 | 国外频道 · 巴西 | — | SESC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SIC TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | SOS Espiritual | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SOU TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | SOU TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SRTV PB | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | STZ TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Santa Cecilia TV | iptv-org | 线路待核 |

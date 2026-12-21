@@ -144,7 +144,7 @@
 | 国外频道 · 意大利 | — | GoldBet League | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | GoldBet Racing | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Granducato TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | HGTV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | HGTV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | History Lab | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | HopeMedia Italia | iptv-org | 线路待核 |
@@ -286,7 +286,7 @@
 | 国外频道 · 意大利 | — | Radio Iglesias | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Iglesias Sardegna | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Italia Anni 60 TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Italia TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Radio Italia TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Radio Italia Trend TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Marte TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Millenium TV | iptv-org | 线路待核 |
@@ -302,7 +302,6 @@
 | 国外频道 · 意大利 | — | Radio Studio Delta TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio TV Serie A | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Taormina Sicilia | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Ticino Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Zeta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RadioMusica TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 短时快检 |
@@ -325,7 +324,7 @@
 | 国外频道 · 意大利 | — | Rai Storia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Sudtirol | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai World Premium | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai Yoyo | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | Rai Yoyo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rainbow | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Real Time | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | ReggioTV | iptv-org | 线路待核 |
@@ -506,3 +505,4 @@
 | 国外频道 · 意大利 | — | Tele Clusone | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Tele Costa Smeralda | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Tele Dehon | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Tele Liguria Sud | iptv-org | 线路待核 |

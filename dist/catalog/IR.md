@@ -30,7 +30,7 @@
 | 国外频道 · 伊朗 | — | Arko TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Arvan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Asil TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Assirat TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Assirat TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Atrak TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Atrina TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Ayeneh TV | iptv-org | 线路待核 |
@@ -108,7 +108,7 @@
 | 国外频道 · 伊朗 | — | Lenz Film | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Mahabad TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Maxx | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Meta Film TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Meta Film TV | iptv-org | 短时快检 |
 | 国外频道 · 伊朗 | — | Mihan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Mohabat TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nahal TV | iptv-org | 线路待核 |

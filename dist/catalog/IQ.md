@@ -99,7 +99,7 @@
 | 国外频道 · 伊拉克 | — | Karbala TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kirkuk TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Korek TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Kurd Channel | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Kurd Channel | iptv-org | 短时快检 |
 | 国外频道 · 伊拉克 | — | KurdMax Kurmanci | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | KurdMax Music | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | KurdMax Show | iptv-org | 线路待核 |

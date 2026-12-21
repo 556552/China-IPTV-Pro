@@ -89,8 +89,8 @@
 | 国外频道 · 土耳其 | — | Diyanet TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Diyar TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | DiziSmart Max | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Dost TV | iptv-org | 300 秒解码 |
-| 国外频道 · 土耳其 | — | Dream Turk | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Dost TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Dream Turk | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | EMAX | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | ERTV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | ES TV | iptv-org | 线路待核 |
@@ -274,7 +274,7 @@
 | 国外频道 · 土耳其 | — | PowerTurk Akustik | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk En Iyiler | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk Slow | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | PowerTurk TV | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | PowerTurk TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk Taptaze | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Qaf TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Rehber TV | iptv-org | 线路待核 |

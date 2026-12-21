@@ -106,7 +106,7 @@
 | 国外频道 · 印度 | — | Anandpur Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anbu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Andy Haryana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Angel TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Angel TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjan TV | iptv-org | 线路待核 |
@@ -191,13 +191,13 @@
 | 国外频道 · 印度 | — | Bharat Update | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bharat24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bhaskar News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Bhojpuri Cinema | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Bhojpuri Cinema | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Bhojpuri Junction | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bhojpuri Manoranjan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Big Ganga Talkies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Big Magic | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Big Magic Punjab | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Big TV 24x7 | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Big TV 24x7 | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Big Thrill | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Blessing TV Tamil | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bollygold | iptv-org | 线路待核 |

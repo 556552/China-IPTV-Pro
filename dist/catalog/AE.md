@@ -72,6 +72,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC Persia | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC+ Power | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC+ Variety | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | MBC+ e&amp; | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Majid | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Media Office | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Music Now | iptv-org | 线路待核 |

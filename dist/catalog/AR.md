@@ -208,7 +208,7 @@
 | 国外频道 · 阿根廷 | — | Canal Pulpo TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Rural | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Santa Maria | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal Showsport | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal Showsport | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Siete | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Siete Colon | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal TDC | iptv-org | 线路待核 |

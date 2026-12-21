@@ -169,7 +169,7 @@
 | 国外频道 · 多米尼加共和国 | — | Maniel TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Marka TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Marla Vision | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Mega Cine TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Mega Cine TV | iptv-org | 短时快检 |
 | 国外频道 · 多米尼加共和国 | — | MegaVision TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Mi Pueblo Tv | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | MiTV | iptv-org | 线路待核 |

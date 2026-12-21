@@ -6,20 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Pluto TV Novelas de Venezuela | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Nuestro Cine | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Oh My Pet | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Paisagens por Stingray | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Paranormal | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Peleas | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Pets | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Policial | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Pranks | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Pro Wrestling | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Reaction | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Realities ESP | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Reality | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Record News | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Action Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Crime Action | iptv-org | 线路待核 |
@@ -506,3 +492,17 @@
 | 国外频道 · 美国 | — | Shout! Factory TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Showtime 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Showtime Extreme | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Showtime Family Zone | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Showtime Next | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Showtime Selects | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Showtime Showcase | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Showtime Women | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Showtime at the Apollo | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | SilverSpur TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Simsalabim Sabrina | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sin tetas no hay paraiso | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sino TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sitcom Legends | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Skagit21 Television | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sketchy AF | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Skills + Thrills | iptv-org | 线路待核 |

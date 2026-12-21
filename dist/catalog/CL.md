@@ -290,7 +290,7 @@
 | 国外频道 · 智利 | — | Preludio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Primicia TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Primicia Vida | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Primitivos TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Primitivos TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Providencia Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Provincial TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Pucon TV | iptv-org | 线路待核 |

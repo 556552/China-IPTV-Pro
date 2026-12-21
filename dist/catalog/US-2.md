@@ -253,7 +253,7 @@
 | 国外频道 · 美国 | — | CPTV-10 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CSI | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | CSI en espanol | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | CSI en espanol | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | CSI: Miami | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CSI: Miami en espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CSI: NY | iptv-org | 线路待核 |
@@ -282,9 +282,9 @@
 | 国外频道 · 美国 | — | CURRENTTV-Education | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CURRENTTV-Government | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CVA Hmong Fresno | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | CVC Education | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | CVC Government | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | CVC Public | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | CVC Education | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | CVC Government | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | CVC Public | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | CVTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CVTV Channel 192 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CVTV Channel 194 | iptv-org | 线路待核 |
@@ -292,8 +292,8 @@
 | 国外频道 · 美国 | — | CVTV Channel 23 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cable Hits | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cadena Salvacion | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | California Music Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Camera Smile TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | California Music Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Camera Smile TV | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Camp Spoopy | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CampusLore | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CampusLore Sports | iptv-org | 线路待核 |
@@ -301,8 +301,8 @@
 | 国外频道 · 美国 | — | Canal 6 USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Canal Infantil | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Canal SUR | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Canal de la Fe | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Canela TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Canal de la Fe | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Canela TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Cannella Response TV Verizon Fios | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Canton Community TV Government Station | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Capital City Connection Montgomery | iptv-org | 线路待核 |
@@ -313,7 +313,7 @@
 | 国外频道 · 美国 | — | Car Chase | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Caribbean World Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Carmel TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Cars.TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Cars.TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Cartoon Cartoons | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cartoon Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cartoon Network Latin America | iptv-org | 线路待核 |

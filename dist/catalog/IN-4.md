@@ -41,7 +41,7 @@
 | 国外频道 · 印度 | — | Wah Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Wayanad Vision | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Wayanad Vision Movies | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Wayanad Vision Plus | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Wayanad Vision Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | We One Kerala | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | WeatherSpy | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Win TV | iptv-org | 线路待核 |

@@ -61,7 +61,7 @@
 | 国外频道 · 秘鲁 | — | CNC Cajamarca | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CNC Digital | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CNH TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | CR Television | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | CR Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CTC | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CTV Qollasuyo | iptv-org | 线路待核 |
@@ -92,7 +92,7 @@
 | 国外频道 · 秘鲁 | — | Caribe Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Casma TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Central TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Charapa TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Charapa TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Chicos IPe | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Chikitoonz | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Chincha TV | iptv-org | 线路待核 |
@@ -109,7 +109,7 @@
 | 国外频道 · 秘鲁 | — | Cosmos TV Puno | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CreoTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cuba TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Cultura 24 | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Cultura 24 | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Cultural RTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cumbia TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cumo TV | iptv-org | 线路待核 |
@@ -267,7 +267,7 @@
 | 国外频道 · 秘鲁 | — | Quillavision | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RCR | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RN Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | RPP TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | RPP TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | RSelvaTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RTP | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RTV Chota | iptv-org | 线路待核 |
@@ -304,7 +304,7 @@
 | 国外频道 · 秘鲁 | — | Radio y Tv Filadelfia | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RadioTV Oriente | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Real Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Region TV Callao | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Region TV Callao | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Riberena TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Riku TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Riqsiy Peru TV | iptv-org | 线路待核 |

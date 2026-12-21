@@ -155,7 +155,7 @@
 | 国外频道 · 越南 | — | TVB Vietnam | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Tay Ninh TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Tay Ninh TV1 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | Tea TV | iptv-org | 短时快检 |
+| 国外频道 · 越南 | — | Tea TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Tea TV Khmer | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Thai Binh TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Thai Nguyen TV | iptv-org | 线路待核 |

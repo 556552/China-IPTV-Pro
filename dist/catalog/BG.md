@@ -31,7 +31,7 @@
 | 国外频道 · 保加利亚 | — | CineStar Action Bulgaria | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | City TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Code Fashion TV | iptv-org | 线路待核 |
-| 国外频道 · 保加利亚 | — | Code Health TV | iptv-org | 线路待核 |
+| 国外频道 · 保加利亚 | — | Code Health TV | iptv-org | 60 秒解码 |
 | 国外频道 · 保加利亚 | — | Crime + Investigation | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | DSTV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Diana Kabel TV | iptv-org | 线路待核 |
