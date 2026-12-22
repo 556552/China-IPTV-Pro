@@ -65,5 +65,5 @@
 | 国外频道 · 芬兰 | — | WorTV | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | Yle TV1 | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | Yle TV2 | iptv-org | 线路待核 |
-| 国外频道 · 芬兰 | — | Yle Teema &amp; Fem | iptv-org | 线路待核 |
+| 国外频道 · 芬兰 | — | Yle Teema &amp; Fem | iptv-org | 300 秒解码 |
 | 国外频道 · 芬兰 | — | YleX | iptv-org | 线路待核 |

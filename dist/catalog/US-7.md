@@ -14,14 +14,14 @@
 | 国外频道 · 美国 | — | Napa Valley Channel 28 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Narcos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Narcos en espanol | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Naruto | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 美国 | — | Naruto | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Naruto Shippuden | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Naruto en espanol | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Nash Bridges | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nashua ETV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nashville | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Nat Geo Mundo | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Natick Education Channel | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Natick Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Natick Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Natick Public Access Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | National Black TV | iptv-org | 线路待核 |
@@ -78,7 +78,7 @@
 | 国外频道 · 美国 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon Clasico | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Nickelodeon Classico | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nickelodeon Latin America | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Nickelodeon Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon Teen | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Nickelodeon Toons | iptv-org | 线路待核 |
@@ -400,9 +400,9 @@
 | 国外频道 · 美国 | — | Pluto TV Dogs | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Drama | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Pluto TV Drama Life | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Drama Movies | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Drama Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Drama+ | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Dramas Coreanos | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Dramas Coreanos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Dramas Coreanos Teen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV E-Sports | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV El Reino Infantil | iptv-org | 线路待核 |

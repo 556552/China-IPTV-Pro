@@ -19,6 +19,7 @@
 | 国外频道 · 墨西哥 | — | Alcance TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Allende TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Anesma TV | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Antena Lince UAdeO | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Antena TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Aprende TV | iptv-org | 线路待核 |
@@ -171,7 +172,7 @@
 | 国外频道 · 墨西哥 | — | Especiales | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Exa TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Excelsior TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Expresa TV | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Expresa TV | iptv-org | 短时快检 |
 | 国外频道 · 墨西哥 | — | FOX | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | FOX Central | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | FX | iptv-org | 线路待核 |
@@ -198,7 +199,7 @@
 | 国外频道 · 墨西哥 | — | Hola!13 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | IERTBCS Canal 8.2 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | ILCE Canal 13 Innova Conocimiento | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | ILCE Canal 15 Summa Saberes | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | ILCE Canal 15 Summa Saberes | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | IMRyT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | INFO7 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | ITV Deportes | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 墨西哥 | — | XHMNL-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHRIO-TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHS-TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | XHST-TDT | iptv-org | 线路待核 |

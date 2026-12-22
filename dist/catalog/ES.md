@@ -67,7 +67,7 @@
 | 国外频道 · 西班牙 | — | Aragon TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AstroShow | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Atrescine | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Atrescine | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Atreseries | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atresplayer Clasicos | iptv-org | 线路待核 |
@@ -119,7 +119,7 @@
 | 国外频道 · 西班牙 | — | Canal 9 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Blau | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Cocina | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Canal Coin TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Canal Coin TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Diocesano | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Donana | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Extremadura | iptv-org | 线路待核 |
@@ -155,7 +155,7 @@
 | 国外频道 · 西班牙 | — | Cine Espanol por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cine Feel Good | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cine Friki | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Cine Western | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Cine Western | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Cine por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cines Verdi | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ciudad Real TV | iptv-org | 线路待核 |

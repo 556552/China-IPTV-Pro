@@ -385,7 +385,7 @@
 | 国外频道 · 美国 | — | NCAA Season Ticket 4 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCAA Season Ticket 5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCCTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NCIS | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | NCIS | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NCIS: Los Angeles | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCM Community Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCM Educational &amp; Kids Channel | iptv-org | 线路待核 |
@@ -483,9 +483,9 @@
 | 国外频道 · 美国 | — | NHL Center Ice 787 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NHL Center Ice 8 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NHL Center Ice 9 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NHL Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NHL Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NHL Network Alternate | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NHRA TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | NHRA TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NJ PBS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NLTV 53 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NLTV 54 | iptv-org | 线路待核 |
@@ -499,7 +499,7 @@
 | 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |

@@ -13,7 +13,7 @@
 | 国外频道 · 约旦 | — | Alhaqeqa Aldawlia | iptv-org | 线路待核 |
 | 国外频道 · 约旦 | — | Altaghier TV | iptv-org | 线路待核 |
 | 国外频道 · 约旦 | — | Amen FM TV | iptv-org | 线路待核 |
-| 国外频道 · 约旦 | — | Amman TV | iptv-org | 线路待核 |
+| 国外频道 · 约旦 | — | Amman TV | iptv-org | 300 秒解码 |
 | 国外频道 · 约旦 | — | Awdeh | iptv-org | 线路待核 |
 | 国外频道 · 约旦 | — | Azhari TV | iptv-org | 线路待核 |
 | 国外频道 · 约旦 | — | Darsak 1 | iptv-org | 线路待核 |

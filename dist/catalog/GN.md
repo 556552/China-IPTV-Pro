@@ -24,7 +24,7 @@
 | 国外频道 · 几内亚 | — | GuineeBuzz TV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | Happy TV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | Horewoury TV | iptv-org | 线路待核 |
-| 国外频道 · 几内亚 | — | IBM Soul TV | iptv-org | 线路待核 |
+| 国外频道 · 几内亚 | — | IBM Soul TV | iptv-org | 300 秒解码 |
 | 国外频道 · 几内亚 | — | Kaback TV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | Kalac TV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | La Guinee Fe | iptv-org | 线路待核 |

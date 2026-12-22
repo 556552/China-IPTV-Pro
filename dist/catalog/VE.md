@@ -88,6 +88,8 @@
 | 国外频道 · 委内瑞拉 | — | Luz TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | MAX Anime | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | MDA Television | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | MagicaTV | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | ManamoTV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Margarita TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Mas Network Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Mas Talk | iptv-org | 线路待核 |
@@ -118,7 +120,7 @@
 | 国外频道 · 委内瑞拉 | — | RLV TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Radio Cayaurima TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Radio Natividad TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Reforma TV | iptv-org | 短时快检 |
+| 国外频道 · 委内瑞拉 | — | Reforma TV | iptv-org | 60 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Roscio TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | SUR TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Santa Ana TV | iptv-org | 线路待核 |

@@ -21,7 +21,7 @@
 | 国外频道 · 秘鲁 | — | Amazonia TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Amazonica TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | America Internacional | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | America Television | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | America Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Anas Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Andes Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Andina RTV | iptv-org | 线路待核 |
@@ -92,7 +92,7 @@
 | 国外频道 · 秘鲁 | — | Caribe Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Casma TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Central TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Charapa TV | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Charapa TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Chicos IPe | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Chikitoonz | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Chincha TV | iptv-org | 线路待核 |
@@ -267,7 +267,7 @@
 | 国外频道 · 秘鲁 | — | Quillavision | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RCR | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RN Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | RPP TV | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | RPP TV | iptv-org | 短时快检 |
 | 国外频道 · 秘鲁 | — | RSelvaTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RTP | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RTV Chota | iptv-org | 线路待核 |
@@ -414,7 +414,7 @@
 | 国外频道 · 秘鲁 | — | Vinilos TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Virgen de Natividad de Paruro | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Vision | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Vision Sur | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Vision Sur | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | Vision TV Musica | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Viva TV Yurimaguas | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VivaTV | iptv-org | 线路待核 |

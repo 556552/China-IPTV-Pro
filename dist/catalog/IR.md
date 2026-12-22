@@ -30,7 +30,7 @@
 | 国外频道 · 伊朗 | — | Arko TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Arvan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Asil TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Assirat TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Assirat TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Atrak TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Atrina TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Ayeneh TV | iptv-org | 线路待核 |
@@ -143,7 +143,7 @@
 | 国外频道 · 伊朗 | — | SL 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | SNN TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sabalan TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Sabz TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Sabz TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sahand TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sahar Afghanistan | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sahar Azeri | iptv-org | 线路待核 |

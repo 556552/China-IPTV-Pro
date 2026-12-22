@@ -155,7 +155,7 @@
 | 国外频道 · 智利 | — | Elion Canal Digital | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Elquina TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Emocion TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | En Linea Maule | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | En Linea Maule | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | EnerGeek | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | EnerGeek FAN | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | EnerGeek Radio | iptv-org | 线路待核 |
@@ -290,7 +290,7 @@
 | 国外频道 · 智利 | — | Preludio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Primicia TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Primicia Vida | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Primitivos TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Primitivos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Providencia Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Provincial TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Pucon TV | iptv-org | 线路待核 |

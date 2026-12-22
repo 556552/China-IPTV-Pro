@@ -53,11 +53,11 @@
 | 国外频道 · 美国 | — | GTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GVTV 881 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gagsnetwork | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Galavision | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Galavision | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Galveston County TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Galveston Municipal TV Channel 16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Galxy TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Game Show Central | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Game Show Central | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Game Show Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GameLoop | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GameSpot | iptv-org | 线路待核 |
@@ -145,7 +145,7 @@
 | 国外频道 · 美国 | — | Greensboro TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Greenwich Community Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Grit | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Grit Xtra | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Grit Xtra | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gross Out TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Groton Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Guangdong TV America | iptv-org | 线路待核 |
@@ -215,7 +215,7 @@
 | 国外频道 · 美国 | — | Haiti News Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hallmark Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hallmark Family | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Hallmark Movies &amp; More | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Hallmark Movies &amp; More | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hallmark Mystery | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hampton Channel 22 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hampton TV | iptv-org | 线路待核 |
@@ -233,7 +233,7 @@
 | 国外频道 · 美国 | — | Hastings Community TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Healing Streams TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Health Media TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Heartland | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Heartland | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Helena Civic TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Helene et les garcons | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hell's Kitchen | iptv-org | 线路待核 |

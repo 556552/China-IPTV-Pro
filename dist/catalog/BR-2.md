@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 巴西 | — | TV Ceara | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Centro America | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Centro America Cuiaba | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Centro America Rondonopolis | iptv-org | 线路待核 |

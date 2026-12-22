@@ -128,7 +128,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal INFO TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Institucional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal JMTV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal Mas Television | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Canal Mas Television | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Canal Metropolitano | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Monteria | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Mundo Vision | iptv-org | 线路待核 |
@@ -390,6 +390,7 @@
 | 国外频道 · 哥伦比亚 | — | Son Latino | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Son Popular | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Sonson TV | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Sony Channel | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Soona TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Sopo TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Soto Red TV | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 哥伦比亚 | — | Virgen de Chiquinquira | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Vive TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Vocero Television | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Voz del Cielo TV | iptv-org | 线路待核 |

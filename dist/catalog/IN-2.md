@@ -191,7 +191,7 @@
 | 国外频道 · 印度 | — | Khabar 70 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Khabar Fast | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Khabhar Bharat 360 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Khabrain Abhi Tak | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Khabrain Abhi Tak | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Khushboo Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kiran TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kite Victers | iptv-org | 线路待核 |
@@ -339,7 +339,7 @@
 | 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NE Bharat24 | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | NE Bharat24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NE News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyFlix | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyGold | iptv-org | 线路待核 |
@@ -372,22 +372,22 @@
 | 国外频道 · 印度 | — | Nation Khabar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation Mirror | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation NE | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nation News | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Nation News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation Update | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation World News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National News Sattaxpress | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National TV India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nattuvartha | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Nattuvartha | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Navsarjan Sanskruti News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Naxatra News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Naxatra News Hindi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nazrana Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nee Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Neo Prime | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nepal 1 | iptv-org | 300 秒解码、60 秒解码、短时快检 |
-| 国外频道 · 印度 | — | Network 10 | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Nepal 1 | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Network 10 | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Network Payyanur | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | New Vision HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NewStar | iptv-org | 线路待核 |
@@ -478,11 +478,11 @@
 | 国外频道 · 印度 | — | PEACE MUSIC | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PMC Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PR News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | PTC Chakde | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | PTC Chakde | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | PTC Dhol TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | PTC Music | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | PTC News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | PTC Punjabi | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | PTC Music | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | PTC News | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | PTC Punjabi | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | PTC Punjabi Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Simran | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Padharo SA | iptv-org | 线路待核 |

@@ -245,4 +245,4 @@
 | 国外频道 · 玻利维亚 | — | Zoy TV Turcas | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | ZoyTV Bolivia | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | ZoyTV Plus | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Zuraca TV | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | Zuraca TV | iptv-org | 300 秒解码 |

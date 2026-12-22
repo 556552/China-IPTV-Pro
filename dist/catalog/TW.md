@@ -71,8 +71,8 @@
 | 港澳台 · 台湾 | — | TVBS | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TVBS Entertainment Channel | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TVBS News | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | TVBS-Asia | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | Taiwan Indigenous TV | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | TVBS-Asia | iptv-org | 300 秒解码 |
+| 港澳台 · 台湾 | — | Taiwan Indigenous TV | iptv-org | 线路待核 |
 | 中国国际 · 港澳台 · 台湾 | — | Taiwan Plus TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Top TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | UCTV | iptv-org | 线路待核 |

@@ -27,6 +27,7 @@
 | 国外频道 · 阿根廷 | — | America Sports | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | America TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | America Tucuman | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Antena 91 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Argentina/12 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Argentinisima Satelital | iptv-org | 线路待核 |

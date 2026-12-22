@@ -32,7 +32,7 @@
 | 国外频道 · 瑞典 | — | Britain's Next Top Model | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Broad City | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Bull | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 瑞典 | — | Bull | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Buying Blind Denmark | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Camp Kulinaris | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Caroline in the City | iptv-org | 线路待核 |
@@ -71,7 +71,7 @@
 | 国外频道 · 瑞典 | — | Frasier: tahtivieraat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Freaks and Geeks | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Frusna Vagar | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Geordie Shore | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Geordie Shore | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Glimt TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Godare | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Gustav &amp; Linse pa udebane | iptv-org | 线路待核 |
@@ -113,7 +113,7 @@
 | 国外频道 · 瑞典 | — | McLeods dotre &amp; Grantchester | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Med kniven for struben | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Medium | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Merry Christmas from Viafree | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Merry Christmas from Viafree | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Miracle Channel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Musik i Syd Channel | iptv-org | 线路待核 |
@@ -152,11 +152,11 @@
 | 国外频道 · 瑞典 | — | Pluto TV Film | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Fishing | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Highlights | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorikerho | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kauhu | iptv-org | 线路待核 |
@@ -180,7 +180,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Romantikk | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Snooker 900 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Space | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Sport | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Sport | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknade klassiker | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknat | iptv-org | 线路待核 |
@@ -199,7 +199,7 @@
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye afsnit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye episoder | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Robinson Ekspeditionen | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | SF-kanalen | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | SF-kanalen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SVT Barn | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SVT Barn/SVT24 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SVT1 | iptv-org | 线路待核 |

@@ -58,7 +58,7 @@
 | 国外频道 · 英国 | — | BBC Four | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Four/CBeebies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Lifestyle | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC News | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | BBC News | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC News Pashto | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC One | iptv-org | 线路待核 |
@@ -200,7 +200,7 @@
 | 国外频道 · 英国 | — | DAZN Pro League 3 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN Women's Football | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DM News | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | DMAX | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | DMAX | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | DP Fanatics | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DP World Tour | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Deen TV | iptv-org | 线路待核 |
@@ -209,7 +209,7 @@
 | 国外频道 · 英国 | — | Desire | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Direct Store TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Discover Film | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Discovery Channel | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Discovery Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Discovery Channel Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Discovery History | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Discovery Science Europe | iptv-org | 线路待核 |
@@ -244,7 +244,7 @@
 | 国外频道 · 英国 | — | European Racing Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Eurovision Sport | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Exotic 4K | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | FIFA+ | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | FIFA+ | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | FIFA+ Women | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | FMTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Fadak TV | iptv-org | 线路待核 |
@@ -260,7 +260,7 @@
 | 国外频道 · 英国 | — | Food Network | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Foodies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Foodxp | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | GB News | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | GB News | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | GINX TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | GOD TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | GOD TV Asia | iptv-org | 线路待核 |
@@ -353,7 +353,7 @@
 | 国外频道 · 英国 | — | MTA2 Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | MTA3 Al-Arabia | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | MTA4 Africa | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | MTA5 Africa | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | MTA5 Africa | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | MTA6 Asia | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | MTA7 Asia | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | MTA8 America | iptv-org | 线路待核 |

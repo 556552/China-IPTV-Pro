@@ -105,7 +105,7 @@
 | 国外频道 · 荷兰 | — | Ideaal TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Ijsselmond TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | InTrouble | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | InWonder | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | InWonder | iptv-org | 短时快检 |
 | 国外频道 · 荷兰 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jenz TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jin TV | iptv-org | 线路待核 |

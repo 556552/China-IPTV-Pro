@@ -107,7 +107,7 @@
 | 国外频道 · 土耳其 | — | Ert Sah TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Erzurum Web TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Euro 90 Channel | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Euro D | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Euro D | iptv-org | 短时快检 |
 | 国外频道 · 土耳其 | — | EuroStar | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Eva TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | FB TV | iptv-org | 线路待核 |
@@ -401,7 +401,7 @@
 | 国外频道 · 土耳其 | — | World Turk TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Yaban TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Yildiz TV En | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Zarok TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Zarok TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | beIN Box Office 1 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Box Office 2 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Box Office 3 | iptv-org | 线路待核 |

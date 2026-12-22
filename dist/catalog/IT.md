@@ -144,7 +144,7 @@
 | 国外频道 · 意大利 | — | GoldBet League | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | GoldBet Racing | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Granducato TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | HGTV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | HGTV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | History Lab | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | HopeMedia Italia | iptv-org | 线路待核 |
@@ -161,7 +161,7 @@
 | 国外频道 · 意大利 | — | Italia2TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Italian Fishing TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Italiana | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Iunior TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Iunior TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Juwelo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | K2 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Kiss Kiss Napoli TV | iptv-org | 线路待核 |
@@ -286,7 +286,7 @@
 | 国外频道 · 意大利 | — | Radio Iglesias | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Iglesias Sardegna | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Italia Anni 60 TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Italia TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Radio Italia TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Italia Trend TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Marte TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Millenium TV | iptv-org | 线路待核 |
@@ -316,7 +316,7 @@
 | 国外频道 · 意大利 | — | Rai Gulp | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Italia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Ladinia | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai Movie | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Rai Movie | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai News 24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Premium | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Radio 2 Visual | iptv-org | 线路待核 |

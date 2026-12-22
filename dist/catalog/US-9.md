@@ -176,7 +176,7 @@
 | 国外频道 · 美国 | — | Surprise TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Survivor | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Swerve Combat | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Swerve Sports | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Swerve Sports | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Sword and Shield | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TACM Channel 191 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TAG TV | iptv-org | 线路待核 |
@@ -187,8 +187,8 @@
 | 国外频道 · 美国 | — | TATV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TBAE Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TBCN | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | TBN | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | TBN Armenia | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | TBN | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | TBN Armenia | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | TBN Asia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TBN Europe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TBN Inspire | iptv-org | 线路待核 |
@@ -464,12 +464,12 @@
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Word Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Young Turks | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Young Turks | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TheGrio TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | This Old House | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | This Old House | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | This TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Thornton 8 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Three's Company | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Three's Company | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tierra de lobos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Time Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Timeless TV | iptv-org | 线路待核 |

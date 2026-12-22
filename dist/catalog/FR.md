@@ -191,7 +191,7 @@
 | 国外频道 · 法国 | — | Ere TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euromed TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews English | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews French | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 法国 | — | Euronews French | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews German | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Greek | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Hungarian | iptv-org | 线路待核 |
@@ -299,7 +299,7 @@
 | 国外频道 · 法国 | — | La Chaine FreeTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine Meteo | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Le Figaro Live | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Le Media TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ligue 1+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Littoral FM TV | iptv-org | 线路待核 |
@@ -382,7 +382,7 @@
 | 国外频道 · 法国 | — | Persiana Junior | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Korea | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Latino | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Medical | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Persiana Medical | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Persiana Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Nostalgia | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Plus | iptv-org | 线路待核 |
@@ -461,8 +461,8 @@
 | 国外频道 · 法国 | — | Sundance TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | T18 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TCM Cinema | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TF1 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TF1 Series Films | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | TF1 | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | TF1 Series Films | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | TFX | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TL7 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TLC | iptv-org | 线路待核 |

@@ -210,7 +210,7 @@
 | 国外频道 · 加拿大 | — | Global Television Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Greek Music Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | GurSikh Sabha TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Gusto TV | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Gusto TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | HBO 1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | HBO 2 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | HGTV | iptv-org | 线路待核 |
@@ -222,7 +222,7 @@
 | 国外频道 · 加拿大 | — | Halla Bol! Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hamdard TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hard Knocks | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | HauntTV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | HauntTV | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Hay River TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Historia | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | History | iptv-org | 线路待核 |
@@ -269,7 +269,7 @@
 | 国外频道 · 加拿大 | — | Ligue Nationale de Hockey 1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ligue Nationale de Hockey 2 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Living Springs TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Love Nature | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Love Nature | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Love Pets | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MAtv | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MHZ | iptv-org | 线路待核 |
@@ -309,7 +309,7 @@
 | 国外频道 · 加拿大 | — | Nandan TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | Natyf TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Neepawa Access TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Newfoundland TV | iptv-org | 线路待核 |

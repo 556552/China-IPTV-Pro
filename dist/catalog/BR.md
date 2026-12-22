@@ -161,7 +161,7 @@
 | 国外频道 · 巴西 | — | ESPN 3 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ESPN 4 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ESPN Extra | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | EUTV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | EUTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Elemental Channel | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ElyTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Entretendo | iptv-org | 线路待核 |
@@ -179,12 +179,12 @@
 | 国外频道 · 巴西 | — | Ghost TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Giro TV News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | GloboNews | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Globoplay Novelas | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Globoplay Novelas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Gloob | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Gloob Web | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Gloobinho | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Gospel Cartoon | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Gospel Movie TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Gospel Movie TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Guia de Canais | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | HBO | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | HBO 2 | iptv-org | 线路待核 |
@@ -301,6 +301,7 @@
 | 国外频道 · 巴西 | — | RCTV Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RDC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RDTV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | REDE SBC | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RIT Noticias | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RIT TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RPC TV | iptv-org | 线路待核 |
@@ -402,7 +403,7 @@
 | 国外频道 · 巴西 | — | SBT Rondonopolis | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Sinop | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SESC TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SIC TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | SIC TV | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | SOS Espiritual | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SOU TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SRTV PB | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 巴西 | — | TV Caravelas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Carioca | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Carioca Internacional | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Ceara | iptv-org | 线路待核 |
