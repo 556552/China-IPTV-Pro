@@ -7,9 +7,9 @@ CCTV-1 综合,http://204.12.221.218:8181/3m1080p/cctv1.m3u8
 CCTV-1 综合,http://69.30.245.50/live/cctv1.m3u8
 CCTV-1 综合,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
 CCTV-1 综合,http://74.91.26.218:82/live/cctv1hd.m3u8
+CCTV-2 财经,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 CCTV-2 财经,http://198.204.228.26/live/cctv2hd.m3u8
 CCTV-2 财经,http://173.208.234.146/live/cctv2.m3u8
-CCTV-2 财经,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 CCTV-2 财经,http://204.12.221.218:8181/3m1080p/cctv2.m3u8
 CCTV-2 财经,http://107.150.60.122/live/cctv2hd.m3u8
 CCTV-2 财经,http://74.91.26.218:82/live/cctv2hd.m3u8
@@ -30,8 +30,8 @@ CCTV-4 中文国际（亚洲）,http://107.150.60.122/live/cctv4hd.m3u8
 CCTV-4 中文国际（欧洲）,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 CCTV-4 中文国际（美洲）,https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 CCTV-4 中文国际（美洲）,https://cdnbarinas.tvzamora.com/cctv/index.m3u8
-CCTV-5 体育,http://173.208.234.146/live/cctv5.m3u8
 CCTV-5 体育,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+CCTV-5 体育,http://173.208.234.146/live/cctv5.m3u8
 CCTV-5 体育,http://8.138.7.223/so/tool/live/20261201111447_00003.m3u8
 CCTV-5 体育,http://45.192.97.170:8880/play/1837.m3u8
 CCTV-5 体育,http://122.136.195.178:8085/hls/5/index.m3u8
@@ -251,8 +251,8 @@ CETV4,https://iptv.raind.fun/923287339
 东方卫视,http://198.204.228.26/live/dfwshd.m3u8
 东方卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
 东方卫视,http://107.150.60.122/live/dfwshd.m3u8
-江苏卫视,http://192.151.150.154/live/jswshd.m3u8
 江苏卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
+江苏卫视,http://192.151.150.154/live/jswshd.m3u8
 江苏卫视,http://198.204.228.26/live/jswshd.m3u8
 江苏卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
 江苏卫视,http://107.150.60.122/live/jswshd.m3u8
@@ -448,10 +448,10 @@ CETV-1 综合教育,http://198.204.228.26/live/cetv1hd.m3u8
 CETV-2 空中课堂,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-2/G_CETV-2.m3u8
 CETV-4 职业教育,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-4/G_CETV-4.m3u8
 06 CGTN,#genre#
+CGTN 英语,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 CGTN 英语,https://english-livebkali.cgtn.com/live/encgtn.m3u8
 CGTN 英语,https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
 CGTN 英语,https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
-CGTN 英语,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 CGTN 法语,https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
 CGTN 法语,https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
 CGTN 法语,https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
@@ -4734,6 +4734,7 @@ Dien Bien TV,https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413
 Gia Lai TV,http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
 Tây Ninh TV,https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
 Tea TV,https://livefta.malimarcdn.com/ftaedge00/teatv.sdp/playlist.m3u8
+Cool Channel,https://live-iptv.cool-channel.com/cool/live-720P.m3u8
 103 南亚及中亚,#genre#
 Dunya Naw TV,https://dunyanhls.wns.live/hls/stream.m3u8
 Kayhan TV,https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
@@ -4992,7 +4993,6 @@ Vantage Dance,https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8
 ETV+,https://sb.err.ee/live/etvpluss.m3u8
 Life TV,https://lifetv.bitflip.ee/live/stream1.m3u8
 Belarus-4 Vitebsk,https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
-Belarus-2 HD,https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8
 TV Spravedliva Bulgariya,https://tv.tvsb.bg/112.m3u8
 TV Zagora,http://zagoratv.ddns.net:8080/tvzagora.m3u8
 Magic TV,https://bss1.neterra.tv/magictv/magictv.m3u8
@@ -5243,7 +5243,6 @@ AMusic Channel,https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stre
 SenJeunes TV,https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8
 A2i Music,https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
 Ahlou Sunnah TV,https://tv.sunnahmediagroupe.com/index.m3u8
-Alzarga TV,https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
 Dabanga TV,https://hls.dabangasudan.org/hls/stream.m3u8
 Sudan TV,https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
 Mahaasin TV,https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8
