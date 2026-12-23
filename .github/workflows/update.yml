@@ -116,15 +116,29 @@ jobs:
           rm dist/audit-candidates.m3u
       - name: Publish playlists
         run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          tested_sha="$(git rev-parse HEAD)"
           git fetch origin main
-          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
-            echo 'Newer commit detected; skipping obsolete output'
+          target_sha="$(git rev-parse origin/main)"
+          if [ "$tested_sha" != "$target_sha" ]; then
+            if ! git merge-base --is-ancestor "$tested_sha" "$target_sha" ||
+               ! git diff --quiet --no-ext-diff --no-renames "$tested_sha" "$target_sha" -- . ':(top,exclude,literal)all.txt'; then
+              echo 'Main changed outside all.txt or ancestry is unknown; skipping obsolete output'
+              exit 0
+            fi
+            echo 'Only all.txt changed; preserving the newer manual playlist'
+          fi
+          git add -- dist
+          if git diff --cached --quiet; then
+            echo 'No generated playlist changes to publish'
             exit 0
           fi
-          git add dist
-          if ! git diff --cached --quiet; then
-            git commit -m 'Update IPTV playlists and full decode audit'
-            git push
+          git commit -m 'Update IPTV playlists and full decode audit'
+          if [ "$tested_sha" != "$target_sha" ]; then
+            git rebase --onto "$target_sha" "$tested_sha"
           fi
+          # A concurrent advance must fail safely, never overwrite main.
+          git push origin HEAD:refs/heads/main
+          echo 'Published generated playlists'
