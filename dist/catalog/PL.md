@@ -95,7 +95,7 @@
 | 国外频道 · 波兰 | — | FILMBOX+ Action | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | FILMBOX+ Comedy | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | FILMBOX+ Emotion | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | FILMBOX+ Festival | iptv-org | 300 秒解码 |
+| 国外频道 · 波兰 | — | FILMBOX+ Festival | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | FILMBOX+ Hits | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | FILMBOX+ Love &amp; Crime | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | FILMBOX+ One | iptv-org | 线路待核 |
@@ -146,7 +146,7 @@
 | 国外频道 · 波兰 | — | Nat Geo People | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | NewTV | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | NewTV | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | News24 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Newsmax Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Nick Jr. | iptv-org | 线路待核 |

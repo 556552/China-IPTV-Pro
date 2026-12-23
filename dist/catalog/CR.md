@@ -33,7 +33,7 @@
 | 国外频道 · 哥斯达黎加 | — | Canal Olimpico | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Caribe TV CR | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Cartago Medios TV | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | Colosal TV | iptv-org | 线路待核 |
+| 国外频道 · 哥斯达黎加 | — | Colosal TV | iptv-org | 60 秒解码 |
 | 国外频道 · 哥斯达黎加 | — | Comunicaciones Jimenez | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Conexion Positiva Television | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Costa Rica Channel | iptv-org | 线路待核 |

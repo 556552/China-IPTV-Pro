@@ -29,7 +29,7 @@
 | 国外频道 · 菲律宾 | — | CongressTV | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | DWAN 1206 | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | DWIZ News TV | iptv-org | 线路待核 |
-| 国外频道 · 菲律宾 | — | DZBB-TV 7.1 | iptv-org | 线路待核 |
+| 国外频道 · 菲律宾 | — | DZBB Super Radyo 594 | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | DZMM TeleRadyo | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | DZMM TeleRadyo Global | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | DZRH News TV | iptv-org | 线路待核 |
@@ -40,9 +40,6 @@
 | 国外频道 · 菲律宾 | — | GMA Life TV | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | GMA News TV | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | GMA Pinoy TV | iptv-org | 线路待核 |
-| 国外频道 · 菲律宾 | — | GMA Pinoy TV Asia-Pacific | iptv-org | 线路待核 |
-| 国外频道 · 菲律宾 | — | GMA Pinoy TV Middle East | iptv-org | 线路待核 |
-| 国外频道 · 菲律宾 | — | GMA Pinoy TV USA &amp; Canada | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | GMA TV | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | GTV | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Golden Nation Network | iptv-org | 线路待核 |
@@ -124,6 +121,7 @@
 | 国外频道 · 菲律宾 | — | TV5 | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | TVUP | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Tagalized Movie Channel | iptv-org | 线路待核 |
+| 国外频道 · 菲律宾 | — | The Filipino Channel | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Timeless TV | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Truth Channel | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | UAAP Varsity Channel | iptv-org | 线路待核 |

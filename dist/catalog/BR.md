@@ -184,7 +184,7 @@
 | 国外频道 · 巴西 | — | Gloob Web | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Gloobinho | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Gospel Cartoon | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Gospel Movie TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Gospel Movie TV | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | Guia de Canais | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | HBO | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | HBO 2 | iptv-org | 线路待核 |
@@ -199,7 +199,7 @@
 | 国外频道 · 巴西 | — | IMPD TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | IMPD TV Africa | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | IMPD TV Worldwide | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | ISTV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | ISTV | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | ITV Brazil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Ideal TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Igreja Crista Maranata | iptv-org | 线路待核 |
@@ -403,7 +403,7 @@
 | 国外频道 · 巴西 | — | SBT Rondonopolis | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Sinop | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SESC TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SIC TV | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | SIC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SOS Espiritual | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SOU TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SRTV PB | iptv-org | 线路待核 |

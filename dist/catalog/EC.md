@@ -97,7 +97,7 @@
 | 国外频道 · 厄瓜多尔 | — | Luz de America TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Macara TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Magica Tv | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Majestad Television | iptv-org | 300 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | Majestad Television | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | MakroDigital Television | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Manavision | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Manglar TV | iptv-org | 线路待核 |
@@ -180,7 +180,7 @@
 | 国外频道 · 厄瓜多尔 | — | TV Chunchi | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Cisne | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Color Canal 36 | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | TV Legislativa | iptv-org | 线路待核 |
+| 国外频道 · 厄瓜多尔 | — | TV Legislativa | iptv-org | 60 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | TV MICC | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Pacifico | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Universal Ecuador | iptv-org | 线路待核 |

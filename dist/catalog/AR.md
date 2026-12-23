@@ -332,7 +332,7 @@
 | 国外频道 · 阿根廷 | — | NET TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | NG Federal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Neo TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Neox TV | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Neox TV | iptv-org | 60 秒解码 |
 | 国外频道 · 阿根廷 | — | Norte TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | OneRadio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Pakapaka | iptv-org | 线路待核 |

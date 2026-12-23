@@ -180,7 +180,7 @@
 | 国外频道 · 德国 | — | Kanal12 Spremberg TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | KaufBei TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Khatereh TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | KiKA | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | KiKA | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Kinowelt TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | KultKrimi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | KulturMD | iptv-org | 线路待核 |
@@ -229,7 +229,7 @@
 | 国外频道 · 德国 | — | More TV Sci-fi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | More Than Sports TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Motorvision | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Motorvision+ | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Motorvision+ | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Moviepilot TV mit Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Muldental TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Munchen TV | iptv-org | 线路待核 |
@@ -361,7 +361,7 @@
 | 国外频道 · 德国 | — | Pluto TV Film Romantici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Storici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Thriller | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Footanim' | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Forever Kids | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Fran: Beste Mama-Momente | iptv-org | 线路待核 |
@@ -371,7 +371,7 @@
 | 国外频道 · 德国 | — | Pluto TV Haialarm | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Heisse Nachte Retro | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Histoire | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Historia | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Historia | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Historische Serien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Horror-Serien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Impacto | iptv-org | 线路待核 |
@@ -491,12 +491,12 @@
 | 国外频道 · 德国 | — | SYFY | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Saale Info TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Saarland Fernsehen 1 | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Saarland Fernsehen 2 | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Saarland Fernsehen 2 | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Sabrina The Teenage Witch | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sabrina: Total verhext! | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sachsen Eins | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sachsen Fernsehen Chemnitz | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Sachsen Fernsehen Dresden | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Sachsen Fernsehen Dresden | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Sachsen Fernsehen Lausitz | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sachsen Fernsehen Leipzig | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sachsen Fernsehen Vogtland | iptv-org | 线路待核 |

@@ -99,17 +99,17 @@
 | 国外频道 · 荷兰 | — | Hype Visual Radio | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INFAST | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INPLUS | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | INTRAVEL | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | INTRAVEL | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INULTRA | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INWILD | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Ideaal TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Ijsselmond TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | InTrouble | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | InWonder | iptv-org | 短时快检 |
+| 国外频道 · 荷兰 | — | InWonder | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jenz TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jin TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | KempenTV | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | KempenTV | iptv-org | 短时快检 |
 | 国外频道 · 荷兰 | — | Kontakt TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | L1 TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | LEO Middelse TV | iptv-org | 线路待核 |
@@ -243,7 +243,7 @@
 | 国外频道 · 荷兰 | — | RTV Zulthe | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RTV-7 | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Radio 10 | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Radio 350 | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | Radio 350 | iptv-org | 60 秒解码 |
 | 国外频道 · 荷兰 | — | Radio 538 | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Radio Aalsmeer TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Radio Continu | iptv-org | 线路待核 |

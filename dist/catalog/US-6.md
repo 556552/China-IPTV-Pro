@@ -371,7 +371,7 @@
 | 国外频道 · 美国 | — | NBC Sports Boston | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC True CRMZ | iptv-org | 线路待核 |
@@ -385,7 +385,7 @@
 | 国外频道 · 美国 | — | NCAA Season Ticket 4 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCAA Season Ticket 5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCCTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NCIS | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NCIS | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | NCIS: Los Angeles | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCM Community Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCM Educational &amp; Kids Channel | iptv-org | 线路待核 |
@@ -499,7 +499,7 @@
 | 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |

@@ -128,7 +128,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal INFO TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Institucional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal JMTV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal Mas Television | iptv-org | 60 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Canal Mas Television | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Canal Metropolitano | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Monteria | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Mundo Vision | iptv-org | 线路待核 |
@@ -346,7 +346,7 @@
 | 国外频道 · 哥伦比亚 | — | Quinchia Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCM TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN HD2 | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | RCN Mas | iptv-org | 短时快检 |
+| 国外频道 · 哥伦比亚 | — | RCN Mas | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Movil | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Novelas | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Xtra | iptv-org | 线路待核 |

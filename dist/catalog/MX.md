@@ -172,7 +172,7 @@
 | 国外频道 · 墨西哥 | — | Especiales | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Exa TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Excelsior TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Expresa TV | iptv-org | 短时快检 |
+| 国外频道 · 墨西哥 | — | Expresa TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | FOX | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | FOX Central | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | FX | iptv-org | 线路待核 |
@@ -384,7 +384,7 @@
 | 国外频道 · 墨西哥 | — | TVC Deportes 2 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TVMas | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TVNC Canal 14 | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | TVP Culiacan | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | TVP Culiacan | iptv-org | 60 秒解码 |
 | 国外频道 · 墨西哥 | — | TVP Los Mochis | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TVP Mazatlan | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TVP Obregon | iptv-org | 线路待核 |

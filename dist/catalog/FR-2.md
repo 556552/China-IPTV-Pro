@@ -15,7 +15,7 @@
 | 国外频道 · 法国 | — | TeleToon Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Telenantes | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Telesud | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Teletoon+ | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Teletoon+ | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Television Locale du Choletais | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Teva | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TiJi | iptv-org | 线路待核 |

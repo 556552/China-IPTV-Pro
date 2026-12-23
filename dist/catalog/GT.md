@@ -47,7 +47,7 @@
 | 国外频道 · 危地马拉 | — | Canal Iglesia Luz y Verdad | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal Peniel | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal Puerto TV | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | Canal TV Radio Maya TGBA | iptv-org | 300 秒解码 |
+| 国外频道 · 危地马拉 | — | Canal TV Radio Maya TGBA | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal Visof | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal de Gobierno | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal9 Toliman | iptv-org | 线路待核 |
@@ -56,7 +56,7 @@
 | 国外频道 · 危地马拉 | — | Centro Vision | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Cielo TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Como Antes TV | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | Conectados con Dios | iptv-org | 线路待核 |
+| 国外频道 · 危地马拉 | — | Conectados con Dios | iptv-org | 60 秒解码 |
 | 国外频道 · 危地马拉 | — | Cotzal TV Canal 36 | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Cristo TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Cuilapa TV Canal 6 | iptv-org | 线路待核 |

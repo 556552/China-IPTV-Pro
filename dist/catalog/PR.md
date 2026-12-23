@@ -22,7 +22,7 @@
 | 国外频道 · 波多黎各 | — | Faro de Santidad TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | La Gran Carpa Catedral TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | La-X | iptv-org | 线路待核 |
-| 国外频道 · 波多黎各 | — | Master Video | iptv-org | 线路待核 |
+| 国外频道 · 波多黎各 | — | Master Video | iptv-org | 300 秒解码 |
 | 国外频道 · 波多黎各 | — | NG Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | NotiUno TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Noticias 24/7 | iptv-org | 线路待核 |

@@ -210,7 +210,7 @@
 | 国外频道 · 美国 | — | Kartoon Channel! | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Kartoon Circus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kaybo Classics | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Kenan &amp; Kel | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Kenan &amp; Kel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kentucky Educational Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kern County TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ketchup TV | iptv-org | 线路待核 |

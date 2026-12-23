@@ -301,8 +301,8 @@
 | 国外频道 · 美国 | — | Canal 6 USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Canal Infantil | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Canal SUR | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Canal de la Fe | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Canela TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Canal de la Fe | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Canela TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cannella Response TV Verizon Fios | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Canton Community TV Government Station | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Capital City Connection Montgomery | iptv-org | 线路待核 |
@@ -313,7 +313,7 @@
 | 国外频道 · 美国 | — | Car Chase | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Caribbean World Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Carmel TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Cars.TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Cars.TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cartoon Cartoons | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cartoon Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cartoon Network Latin America | iptv-org | 线路待核 |

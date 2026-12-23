@@ -260,7 +260,6 @@
 | 国外频道 · 日本 | — | Tachikawa &amp; Seibuen Keirin Channel | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | Tetsudo Channel | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | The Cinema | iptv-org | 线路待核 |
-| 国外频道 · 日本 | — | The Filipino Channel Japan | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | Toei Channel | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | Tokyo MX | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | Tokyo MX1 | iptv-org | 线路待核 |

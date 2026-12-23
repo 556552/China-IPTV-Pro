@@ -1209,16 +1209,15 @@
 {"id":"ArirangRadio.kr@SD","url":"http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8"}
 {"id":"ArirangRadio.kr@SD","url":"https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8"}
 {"id":"ArirangTV.kr@HD","url":"https://dash3.antik.sk/live/test_arirang/playlist.m3u8","feed_name":"HD"}
-{"id":"ArirangTV.kr@SD","url":"http://202.80.222.20/cdn/iptv/Tvod/001/channel2000034/1024.m3u8"}
-{"id":"ArirangTV.kr@SD","url":"http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"}
-{"id":"ArirangTV.kr@SD","url":"http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"}
-{"id":"ArirangTV.kr@SD","url":"http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"}
-{"id":"ArirangTV.kr@SD","url":"http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"}
-{"id":"ArirangTV.kr@SD","url":"https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"}
-{"id":"ArirangTV.kr@SD","url":"https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"}
-{"id":"ArirangTV.kr@SD","url":"https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"}
-{"id":"ArirangTV.kr@SD","url":"https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8"}
-{"id":"ArirangUN.kr@SD","url":"https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8"}
+{"id":"ArirangTV.kr@SD","url":"http://202.80.222.20/cdn/iptv/Tvod/001/channel2000034/1024.m3u8","feed_name":"SD"}
+{"id":"ArirangTV.kr@SD","url":"http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8","feed_name":"SD"}
+{"id":"ArirangTV.kr@SD","url":"http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8","feed_name":"SD"}
+{"id":"ArirangTV.kr@SD","url":"http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8","feed_name":"SD"}
+{"id":"ArirangTV.kr@SD","url":"http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8","feed_name":"SD"}
+{"id":"ArirangTV.kr@SD","url":"https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8","feed_name":"SD"}
+{"id":"ArirangTV.kr@SD","url":"https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8","feed_name":"SD"}
+{"id":"ArirangTV.kr@SD","url":"https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8","feed_name":"SD"}
+{"id":"ArirangTV.kr@SD","url":"https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8","feed_name":"SD"}
 {"id":"Aris24.ru@SD","url":"http://serv25.vintera.tv:8081/test/aris/playlist.m3u8","flags":"Not 24/7"}
 {"id":"AristoTV.de@SD","url":"https://ma.anixa.tv/clips/stream/aristo/index.m3u8"}
 {"id":"ArkTV.ug@SD","url":"https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8","flags":"Not 24/7"}
@@ -4997,9 +4996,8 @@
 {"id":"GNFTV.za@SD","url":"https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a861000.sdp/playlist.m3u8"}
 {"id":"GNNTV.jm@SD","url":"https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/live.m3u8"}
 {"id":"GNT.br@SD","url":"http://170.82.202.31/GNT/index.m3u8"}
-{"id":"GODTV.uk@SD","url":"https://cdn.pishow.tv/ott/live/1391/master.m3u8"}
-{"id":"GODTV.uk@SD","url":"https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8"}
-{"id":"GODTVAsia.uk@SD","url":"https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8"}
+{"id":"GODTV.uk@SD","url":"https://cdn.pishow.tv/ott/live/1391/master.m3u8","feed_name":"SD"}
+{"id":"GODTV.uk@SD","url":"https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8","feed_name":"SD"}
 {"id":"GOTV.py@SD","url":"https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8"}
 {"id":"GOTVCanale163.it@SD","url":"https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8"}
 {"id":"GREATmovies.uk@UK","url":"https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8"}
@@ -13461,7 +13459,6 @@
 {"id":"TheDesignNetwork.us@SD","url":"https://d4483wsd7yl91.cloudfront.net/The_Design_Network.m3u8"}
 {"id":"TheDoctors.us@HD","url":"https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Doctors/index.m3u8","flags":"Geo-blocked"}
 {"id":"TheExplorers.ru@SD","url":"https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8"}
-{"id":"TheFilipinoChannelMiddleEast.us@SD","url":"http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8"}
 {"id":"TheFirstTV.us@SD","url":"https://a-cdn.klowdtv.com/live2/thefirst_720p/playlist.m3u8"}
 {"id":"TheFirstTV.us@SD","url":"https://jmp2.uk/plu-5d486acc34ceb37d3c458a64.m3u8"}
 {"id":"TheFirstTV.us@SD","url":"https://pb-7dne0wn288z2f.akamaized.net/The_First.m3u8","flags":"Geo-blocked"}

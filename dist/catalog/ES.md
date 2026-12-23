@@ -67,7 +67,7 @@
 | 国外频道 · 西班牙 | — | Aragon TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AstroShow | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Atrescine | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Atrescine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atresplayer Clasicos | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 西班牙 | — | Canal Terrassa | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal Terres de l'Ebre | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Canal4 TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | CanalCosta Huelva | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | CanalCosta Huelva | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cancionero TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cantabria TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cap Terre | iptv-org | 线路待核 |
@@ -155,7 +155,7 @@
 | 国外频道 · 西班牙 | — | Cine Espanol por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cine Feel Good | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cine Friki | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Cine Western | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Cine Western | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Cine por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cines Verdi | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ciudad Real TV | iptv-org | 线路待核 |
@@ -198,7 +198,7 @@
 | 国外频道 · 西班牙 | — | Diez TV Ubeda | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Disney Junior | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Distrito TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Distrito TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Divinity | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Documentales por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Drama por Movistar Plus+ | iptv-org | 线路待核 |

@@ -15,11 +15,11 @@
 | 国外频道 · 美国 | — | Narcos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Narcos en espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Naruto | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Naruto Shippuden | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Naruto en espanol | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Naruto Shippuden | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Naruto en espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nash Bridges | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nashua ETV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nashville | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Nashville | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nat Geo Mundo | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Natick Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Natick Government Channel | iptv-org | 线路待核 |
@@ -66,7 +66,7 @@
 | 国外频道 · 美国 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nick Jr. Club | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nick Jr. Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nick Jr. Pluto TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Nick Jr. Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nick Jr. en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nick Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nick Space | iptv-org | 线路待核 |
@@ -76,7 +76,7 @@
 | 国外频道 · 美国 | — | NickMusic | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NickRewind | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nickelodeon Clasico | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Nickelodeon Clasico | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon Classico | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nickelodeon Pluto TV | iptv-org | 线路待核 |

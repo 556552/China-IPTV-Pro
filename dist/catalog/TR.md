@@ -90,7 +90,7 @@
 | 国外频道 · 土耳其 | — | Diyar TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | DiziSmart Max | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Dost TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Dream Turk | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Dream Turk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | EMAX | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | ERTV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | ES TV | iptv-org | 线路待核 |
@@ -107,7 +107,7 @@
 | 国外频道 · 土耳其 | — | Ert Sah TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Erzurum Web TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Euro 90 Channel | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Euro D | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | Euro D | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | EuroStar | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Eva TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | FB TV | iptv-org | 线路待核 |
@@ -160,7 +160,7 @@
 | 国外频道 · 土耳其 | — | Gozde TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Grand Cinema | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Guney TV Tarsus | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Guneydogu TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Guneydogu TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | HRT Akdeniz TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | HTSpor TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Haber Global | iptv-org | 线路待核 |
@@ -401,7 +401,7 @@
 | 国外频道 · 土耳其 | — | World Turk TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Yaban TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Yildiz TV En | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Zarok TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Zarok TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Box Office 1 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Box Office 2 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | beIN Box Office 3 | iptv-org | 线路待核 |

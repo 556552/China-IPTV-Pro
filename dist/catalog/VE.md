@@ -89,6 +89,7 @@
 | 国外频道 · 委内瑞拉 | — | MAX Anime | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | MDA Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | MagicaTV | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | MagicaTVKids | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | ManamoTV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Margarita TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Mas Network Television | iptv-org | 线路待核 |

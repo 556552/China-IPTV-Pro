@@ -29,4 +29,4 @@
 | 国外频道 · 老挝 | — | Sieng Khaen Lao TV | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | TV Lao | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | VTE 9 | iptv-org | 线路待核 |
-| 国外频道 · 老挝 | — | Vati Lao | iptv-org | 300 秒解码 |
+| 国外频道 · 老挝 | — | Vati Lao | iptv-org | 线路待核 |

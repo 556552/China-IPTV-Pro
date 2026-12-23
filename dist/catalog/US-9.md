@@ -176,7 +176,7 @@
 | 国外频道 · 美国 | — | Surprise TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Survivor | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Swerve Combat | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Swerve Sports | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Swerve Sports | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sword and Shield | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TACM Channel 191 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TAG TV | iptv-org | 线路待核 |
@@ -187,8 +187,8 @@
 | 国外频道 · 美国 | — | TATV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TBAE Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TBCN | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | TBN | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | TBN Armenia | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | TBN | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | TBN Armenia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TBN Asia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TBN Europe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TBN Inspire | iptv-org | 线路待核 |
@@ -404,11 +404,6 @@
 | 国外频道 · 美国 | — | The Doctors | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Elvis Presley Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Family Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Filipino Channel Asia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Filipino Channel Europe | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Filipino Channel Guam | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Filipino Channel Middle East | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Filipino Channel North America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Film Detective | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The First TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Florida Channel | iptv-org | 线路待核 |
@@ -506,3 +501,8 @@
 | 国外频道 · 美国 | — | Trailers From Hell | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Transformers TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Travel Adventures With Jeff Swan | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Travel Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Travis County TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tribeca Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | TrillerTV 24/7 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Trinity Channel | iptv-org | 线路待核 |

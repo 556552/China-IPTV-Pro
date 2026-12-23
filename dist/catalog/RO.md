@@ -50,7 +50,7 @@
 | 国外频道 · 罗马尼亚 | — | Chefi.ro | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | CineMaraton | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | CineWow | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Cinemaraton Plus | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Cinemaraton Plus | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Cinethronix | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Columna TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Comedy Central | iptv-org | 线路待核 |
@@ -87,7 +87,7 @@
 | 国外频道 · 罗马尼亚 | — | Exclusiv DIGI TV 3 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Exclusiv TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Exploris | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Favorit TV | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | Favorit TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Favorit TV2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Film Now | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Focus TV | iptv-org | 线路待核 |
@@ -113,7 +113,7 @@
 | 国外频道 · 罗马尼亚 | — | Impact TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV Dance | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | In Puii Mei | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Inedit TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Info HD | iptv-org | 线路待核 |
@@ -255,7 +255,7 @@
 | 国外频道 · 罗马尼亚 | — | Tezaur TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Timeless Dizi Channel | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TraLaLa DSN | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TraLaLa TV | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TraLaLa TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Traditional TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Travel Mix | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Travel Mix 4K | iptv-org | 线路待核 |

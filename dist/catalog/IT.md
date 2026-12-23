@@ -161,7 +161,7 @@
 | 国外频道 · 意大利 | — | Italia2TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Italian Fishing TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Italiana | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Iunior TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Iunior TV | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Juwelo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | K2 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Kiss Kiss Napoli TV | iptv-org | 线路待核 |
@@ -217,7 +217,7 @@
 | 国外频道 · 意大利 | — | NOVAHOT22 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | NSL | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | NTN | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Nautical Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Nautical Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | NewSignal | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Nickelodeon | iptv-org | 线路待核 |
@@ -304,7 +304,7 @@
 | 国外频道 · 意大利 | — | Radio Taormina Sicilia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Zeta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RadioMusica TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radiolina TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 1 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 2 | iptv-org | 线路待核 |

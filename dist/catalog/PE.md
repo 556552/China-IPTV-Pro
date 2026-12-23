@@ -81,7 +81,7 @@
 | 国外频道 · 秘鲁 | — | Canal 43 Sudamericana | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Canal 49 Chiclayo | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Canal 6 Mollendo | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Canal 8 Catacaos | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Canal 8 Catacaos | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | Canal E | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Canal IPe | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Canal J | iptv-org | 线路待核 |
@@ -109,7 +109,7 @@
 | 国外频道 · 秘鲁 | — | Cosmos TV Puno | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CreoTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cuba TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Cultura 24 | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Cultura 24 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cultural RTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cumbia TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cumo TV | iptv-org | 线路待核 |
@@ -267,7 +267,7 @@
 | 国外频道 · 秘鲁 | — | Quillavision | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RCR | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RN Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | RPP TV | iptv-org | 短时快检 |
+| 国外频道 · 秘鲁 | — | RPP TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RSelvaTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RTP | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RTV Chota | iptv-org | 线路待核 |

@@ -83,7 +83,7 @@
 | 国外频道 · 玻利维亚 | — | Coral TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Cotes TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | DT Play | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Delta TV | iptv-org | 300 秒解码 |
+| 国外频道 · 玻利维亚 | — | Delta TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Dialogo La Red Educativa | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Dmoda Channel | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | EL DEBER | iptv-org | 线路待核 |
@@ -122,7 +122,7 @@
 | 国外频道 · 玻利维亚 | — | PAT | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | PI MEDIA TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | PLUS Television | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | PTV | iptv-org | 短时快检 |
+| 国外频道 · 玻利维亚 | — | PTV | iptv-org | 300 秒解码 |
 | 国外频道 · 玻利维亚 | — | Palenque TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Pando Vision Canal 45 | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Plus TLT | iptv-org | 线路待核 |
@@ -245,4 +245,4 @@
 | 国外频道 · 玻利维亚 | — | Zoy TV Turcas | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | ZoyTV Bolivia | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | ZoyTV Plus | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Zuraca TV | iptv-org | 300 秒解码 |
+| 国外频道 · 玻利维亚 | — | Zuraca TV | iptv-org | 线路待核 |

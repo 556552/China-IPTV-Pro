@@ -6,8 +6,8 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 印度 | — | Guarantee News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Gujarat First | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Guarantee News | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Gujarat First | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Gulistan News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Gurbani TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Gurkibani | iptv-org | 线路待核 |
@@ -49,7 +49,7 @@
 | 国外频道 · 印度 | — | Hathway Bhakti TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hathway Haryanvi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Headlines Tripura | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Hebron TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Hebron TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Herald TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Hi Dost! | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | High News | iptv-org | 线路待核 |
@@ -386,8 +386,8 @@
 | 国外频道 · 印度 | — | Nazrana Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nee Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Neo Prime | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nepal 1 | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Network 10 | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Nepal 1 | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Network 10 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Network Payyanur | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | New Vision HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NewStar | iptv-org | 线路待核 |
@@ -478,11 +478,11 @@
 | 国外频道 · 印度 | — | PEACE MUSIC | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PMC Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PR News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | PTC Chakde | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | PTC Chakde | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Dhol TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | PTC Music | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | PTC News | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | PTC Punjabi | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | PTC Music | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | PTC News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | PTC Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Punjabi Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Simran | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Padharo SA | iptv-org | 线路待核 |

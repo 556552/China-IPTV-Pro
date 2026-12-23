@@ -48,7 +48,6 @@
 | 国外频道 · 南非 | — | FliekNet | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Fresh | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | GNF TV | iptv-org | 线路待核 |
-| 国外频道 · 南非 | — | GOD TV Africa | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Galaxy Universal Network | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Gallop TV | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Gau TV | iptv-org | 线路待核 |
