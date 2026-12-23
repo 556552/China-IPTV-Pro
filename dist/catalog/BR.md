@@ -92,7 +92,7 @@
 | 国外频道 · 巴西 | — | Canal UOL | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Viva | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal da Juventude Crista | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Canal do Cliente | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Criador | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Inter | iptv-org | 线路待核 |
@@ -184,7 +184,7 @@
 | 国外频道 · 巴西 | — | Gloob Web | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Gloobinho | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Gospel Cartoon | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Gospel Movie TV | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | Gospel Movie TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Guia de Canais | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | HBO | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | HBO 2 | iptv-org | 线路待核 |
@@ -199,7 +199,7 @@
 | 国外频道 · 巴西 | — | IMPD TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | IMPD TV Africa | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | IMPD TV Worldwide | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | ISTV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | ISTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ITV Brazil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Ideal TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Igreja Crista Maranata | iptv-org | 线路待核 |
@@ -480,7 +480,7 @@
 | 国外频道 · 巴西 | — | TV Beltrao | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Birigui | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Boqueirao | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Brasil | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TV Brasil | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | TV Brasil Central | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Brasil Internacional | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Brasil Oeste | iptv-org | 线路待核 |

@@ -266,15 +266,15 @@
 | 国外频道 · 美国 | — | El encantador de perros | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Elbeshara GTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Electric Now | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Elevation Church Network | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Elevation Church Network | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Emergencia 911 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Emma einfach magisch! Nick | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Empenos a lo bestia | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | En el punto de mira | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Empenos a lo bestia | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | En el punto de mira | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Enlace TBN | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Entertainment Tonight | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Entertainment Tonight | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Entre nosotras | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | EntrepreneurTV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | EntrepreneurTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Enumclaw City Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ErTV Channel 180 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | EriSat | iptv-org | 线路待核 |
@@ -284,7 +284,7 @@
 | 国外频道 · 美国 | — | Esperanza TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Espiritu TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Esports TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Estrella Games | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Estrella Games | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Estrella News | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Estrella TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Estudio 5 | iptv-org | 线路待核 |

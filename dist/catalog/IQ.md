@@ -108,7 +108,7 @@
 | 国外频道 · 伊拉克 | — | Kurdistan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kurdsat | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kurdsat News | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | MBC Iraq | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | MBC Iraq | iptv-org | 短时快检 |
 | 国外频道 · 伊拉克 | — | MahdawiounTV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Manu Chat | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Marjaeyat TV Arabic | iptv-org | 线路待核 |

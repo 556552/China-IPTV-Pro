@@ -177,10 +177,10 @@
 | 国外频道 · 瑞典 | — | Pluto TV Paranormaali | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Romantiikka | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Romantik | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Romantikk | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Romantikk | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Snooker 900 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Space | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Sport | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Sport | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknade klassiker | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknat | iptv-org | 线路待核 |

@@ -11,7 +11,7 @@
 | 国外频道 · 加拿大 | — | Stingray Urban Beat | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Vibe | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Y2K | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray iConcerts | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray iConcerts | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Super Channel Fuse | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Super Channel Heart &amp; Home | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Super Channel Quest | iptv-org | 线路待核 |

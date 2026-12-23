@@ -81,7 +81,7 @@
 | 国外频道 · 秘鲁 | — | Canal 43 Sudamericana | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Canal 49 Chiclayo | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Canal 6 Mollendo | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Canal 8 Catacaos | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | Canal 8 Catacaos | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Canal E | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Canal IPe | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Canal J | iptv-org | 线路待核 |
@@ -404,7 +404,7 @@
 | 国外频道 · 秘鲁 | — | Universitario TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Uranio TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VNP | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | VR Canal 21 Nasca | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | VR Canal 21 Nasca | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | VZ TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VamisaTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Vemos TV | iptv-org | 线路待核 |
@@ -414,7 +414,7 @@
 | 国外频道 · 秘鲁 | — | Vinilos TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Virgen de Natividad de Paruro | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Vision | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Vision Sur | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | Vision Sur | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Vision TV Musica | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Viva TV Yurimaguas | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VivaTV | iptv-org | 线路待核 |

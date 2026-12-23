@@ -112,8 +112,8 @@
 | 国外频道 · 沙特阿拉伯 | — | MBC Max | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | MBC Mood | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | MBC+ Drama | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Majid Al Mohandis | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Makkah TV | iptv-org | 300 秒解码 |
+| 国外频道 · 沙特阿拉伯 | — | Majid Al Mohandis | iptv-org | 300 秒解码 |
+| 国外频道 · 沙特阿拉伯 | — | Makkah TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Maraya | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Masah | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Mohammed Abdo | iptv-org | 线路待核 |

@@ -233,7 +233,7 @@
 | 国外频道 · 美国 | — | Hastings Community TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Healing Streams TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Health Media TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Heartland | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Heartland | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Helena Civic TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Helene et les garcons | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hell's Kitchen | iptv-org | 线路待核 |
@@ -246,7 +246,7 @@
 | 国外频道 · 美国 | — | Hi-YAH! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | High TV 3D | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | High Times | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | High Vision TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | High Vision TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Highland Village Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Highway to Heaven | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hillsborough TV | iptv-org | 线路待核 |
@@ -261,7 +261,7 @@
 | 国外频道 · 美国 | — | History Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | History Middle East | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | History en Espanol | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Hmong Star TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Hmong Star TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hmong TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | HmongUSA TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ho'ike Kaua'i Channel 53 | iptv-org | 线路待核 |

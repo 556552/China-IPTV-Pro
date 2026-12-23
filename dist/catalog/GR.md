@@ -115,7 +115,7 @@
 | 国外频道 · 希腊 | — | Keedoo | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Kontra Channel | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Kos TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Kriti TV | iptv-org | 短时快检 |
+| 国外频道 · 希腊 | — | Kriti TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Kriti1 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Lepanto TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Live TV | iptv-org | 线路待核 |
@@ -140,7 +140,7 @@
 | 国外频道 · 希腊 | — | Naftemporiki TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Nea TV | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Nea TV | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | Netmax TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Next TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Nickelodeon Plus | iptv-org | 线路待核 |
@@ -208,7 +208,7 @@
 | 国外频道 · 希腊 | — | TV Creta | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV Filopoli | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV Kosmos | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | TV Rodopi | iptv-org | 300 秒解码 |
+| 国外频道 · 希腊 | — | TV Rodopi | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Telekriti | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Thessalia TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Thraki Net TV | iptv-org | 线路待核 |

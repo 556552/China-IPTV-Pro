@@ -69,7 +69,7 @@
 | 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atrescine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | Atresplayer Clasicos | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atresplayer Comedia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atresplayer Inquietos | iptv-org | 线路待核 |
@@ -464,7 +464,7 @@
 | 国外频道 · 西班牙 | — | Popular TV Melilla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Popular TV Murcia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Punt 3 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV El Vendrell | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Eume | iptv-org | 线路待核 |

@@ -256,7 +256,7 @@
 | 国外频道 · 尼日利亚 | — | Sunna TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Sunna TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Sunna TV Savana | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | Superscreen TV | iptv-org | 线路待核 |
+| 国外频道 · 尼日利亚 | — | Superscreen TV | iptv-org | 300 秒解码 |
 | 国外频道 · 尼日利亚 | — | Surebet 247 Horse Racing | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Surebet 247 Num Games | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Synagogue TV | iptv-org | 线路待核 |

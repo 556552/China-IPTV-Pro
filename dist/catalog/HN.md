@@ -58,7 +58,7 @@
 | 国外频道 · 洪都拉斯 | — | Go TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Guaimaca TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Guayape TV | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | HCH | iptv-org | 线路待核 |
+| 国外频道 · 洪都拉斯 | — | HCH | iptv-org | 300 秒解码 |
 | 国外频道 · 洪都拉斯 | — | Hondured 13 | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | ICN Digital | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Imagen FM 105.1 | iptv-org | 线路待核 |

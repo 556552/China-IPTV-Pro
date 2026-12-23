@@ -281,7 +281,7 @@
 | 国外频道 · 乌克兰 | — | Rudana | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Ruh TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Rybalka | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | SK 1 | iptv-org | 300 秒解码 |
+| 国外频道 · 乌克兰 | — | SK 1 | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | STB | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Salt TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Setanta Sports Ukraine | iptv-org | 线路待核 |

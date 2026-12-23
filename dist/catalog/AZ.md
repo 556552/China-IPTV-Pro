@@ -25,7 +25,7 @@
 | 国外频道 · 阿塞拜疆 | — | Idman TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | KN Music TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | Kanal 35 | iptv-org | 线路待核 |
-| 国外频道 · 阿塞拜疆 | — | Kanal S | iptv-org | 线路待核 |
+| 国外频道 · 阿塞拜疆 | — | Kanal S | iptv-org | 300 秒解码 |
 | 国外频道 · 阿塞拜疆 | — | Kapaz TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | Medeniyyet TV | iptv-org | 线路待核 |
 | 国外频道 · 阿塞拜疆 | — | Media Turk TV | iptv-org | 线路待核 |

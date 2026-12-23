@@ -365,15 +365,15 @@
 | 国外频道 · 美国 | — | Pluto TV Cine Classicos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Comedia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Comedia Romantica | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Crime | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Crimen | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Drama | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Estelar | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Familia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Inspiracao | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Inspirador | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Cine Crime | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Cine Crimen | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Cine Drama | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Cine Estelar | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Cine Familia | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Cine Inspiracao | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Cine Inspirador | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Pluto TV Cine Retro | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Romance | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Cine Romance | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Sucessos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Suspenso | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Classic TV Variety | iptv-org | 线路待核 |

@@ -30,7 +30,7 @@
 | 国外频道 · 阿尔及利亚 | — | Elikhbaria TV | iptv-org | 线路待核 |
 | 国外频道 · 阿尔及利亚 | — | Eliktisadia El Oula TV | iptv-org | 线路待核 |
 | 国外频道 · 阿尔及利亚 | — | Elwatania TV | iptv-org | 线路待核 |
-| 国外频道 · 阿尔及利亚 | — | Ennahar TV | iptv-org | 线路待核 |
+| 国外频道 · 阿尔及利亚 | — | Ennahar TV | iptv-org | 300 秒解码 |
 | 国外频道 · 阿尔及利亚 | — | Essalam TV | iptv-org | 线路待核 |
 | 国外频道 · 阿尔及利亚 | — | Fairs TV | iptv-org | 线路待核 |
 | 国外频道 · 阿尔及利亚 | — | Jeel DZ TV | iptv-org | 线路待核 |

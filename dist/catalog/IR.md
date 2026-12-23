@@ -59,7 +59,7 @@
 | 国外频道 · 伊朗 | — | Golkhane Tv | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Guilan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Habib TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Hamedan TV | iptv-org | 短时快检 |
+| 国外频道 · 伊朗 | — | Hamedan TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Hamoon TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | HausaTV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Hispan TV | iptv-org | 线路待核 |
@@ -87,7 +87,7 @@
 | 国外频道 · 伊朗 | — | Irane Aryaee TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Iraneman | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Isfahan TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Jahanbin TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Jahanbin TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Jam TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Jame-Jam TV 1 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Jannatul Baqi TV | iptv-org | 线路待核 |

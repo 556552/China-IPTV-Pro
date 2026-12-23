@@ -68,7 +68,7 @@
 | 国外频道 · 萨尔瓦多 | — | SolTV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | TDF Canal 99 | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | TL+ | iptv-org | 线路待核 |
-| 国外频道 · 萨尔瓦多 | — | TL+ Santa Ana | iptv-org | 60 秒解码 |
+| 国外频道 · 萨尔瓦多 | — | TL+ Santa Ana | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | TV CRET | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | TV Getsemani | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | TV Impacto | iptv-org | 线路待核 |

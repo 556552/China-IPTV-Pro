@@ -318,7 +318,7 @@
 | 国外频道 · 塞尔维亚 | — | TV Panon | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | TV Partizan | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | TV Petrovec | iptv-org | 线路待核 |
-| 国外频道 · 塞尔维亚 | — | TV Pi Kanal | iptv-org | 60 秒解码 |
+| 国外频道 · 塞尔维亚 | — | TV Pi Kanal | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | TV Pirot | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | TV Plana | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | TV Plus | iptv-org | 线路待核 |

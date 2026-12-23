@@ -67,7 +67,7 @@
 | 国外频道 · 奥地利 | — | ORF Kids | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | ORF Sport+ | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | OTV | iptv-org | 线路待核 |
-| 国外频道 · 奥地利 | — | Okto | iptv-org | 短时快检 |
+| 国外频道 · 奥地利 | — | Okto | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | P3tv | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | PTV Vienna | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | Paragliding TV | iptv-org | 线路待核 |

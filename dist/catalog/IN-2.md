@@ -457,12 +457,12 @@
 | 国外频道 · 印度 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nijam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nimbark TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nireekshana TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Nireekshana TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Nistha | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Non Stop Bharat | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Northeast Live | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Non Stop Bharat | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Northeast Live | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | OM TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Odisha TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Odisha TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Oli TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Om Shanti | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | On TV | iptv-org | 线路待核 |
@@ -484,13 +484,13 @@
 | 国外频道 · 印度 | — | PTC News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Punjabi Gold | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | PTC Simran | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Padharo SA | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pankh | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Paras Gold | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | PTC Simran | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Padharo SA | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Pankh | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Paras Gold | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Paras TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Parvasi TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pasand TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Pasand TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Patnagar Network News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Patrika Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Peace of Mind TV | iptv-org | 线路待核 |

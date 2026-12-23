@@ -189,7 +189,7 @@
 | 国外频道 · 英国 | — | DAZN 5 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN 6 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN Combat | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | DAZN F1 | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | DAZN F1 | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | DAZN LaLiga | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN LaLiga 2 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN LaLiga 3 | iptv-org | 线路待核 |
@@ -200,7 +200,7 @@
 | 国外频道 · 英国 | — | DAZN Pro League 3 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN Women's Football | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DM News | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | DMAX | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | DMAX | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | DP Fanatics | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DP World Tour | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Deen TV | iptv-org | 线路待核 |
@@ -209,7 +209,7 @@
 | 国外频道 · 英国 | — | Desire | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Direct Store TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Discover Film | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Discovery Channel | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Discovery Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Discovery Channel Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Discovery History | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Discovery Science Europe | iptv-org | 线路待核 |
@@ -260,7 +260,7 @@
 | 国外频道 · 英国 | — | Food Network | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Foodies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Foodxp | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | GB News | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | GB News | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | GINX TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | GOD TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | GREAT! action | iptv-org | 线路待核 |
@@ -410,7 +410,7 @@
 | 国外频道 · 英国 | — | Planet Fun | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Planet Knowledge | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Politics Punjab | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Pop | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Pop | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Pop Up | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Potta-Divine TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Psychic Today | iptv-org | 线路待核 |

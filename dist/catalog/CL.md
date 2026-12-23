@@ -75,7 +75,7 @@
 | 国外频道 · 智利 | — | Canal 74 San Antonio | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 8 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 8 Saavedra | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Canal 9 Bio-Bio Television | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | Canal 9 Bio-Bio Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal Alta Frontera | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal CHV Noticias | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal Chilote | iptv-org | 线路待核 |
@@ -319,7 +319,7 @@
 | 国外频道 · 智利 | — | Radio Edelweiss | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio El Sembrador | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio FM Dance | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Fantasia TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Radio Fantasia TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Radio Favorita | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Fiessta | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Frecuencia Uno | iptv-org | 线路待核 |

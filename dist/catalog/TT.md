@@ -38,7 +38,7 @@
 | 国外频道 · 特立尼达和多巴哥 | — | Synergy TV | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | TTT | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | TV Jaagriti | iptv-org | 线路待核 |
-| 国外频道 · 特立尼达和多巴哥 | — | The Islamic Network | iptv-org | 300 秒解码 |
+| 国外频道 · 特立尼达和多巴哥 | — | The Islamic Network | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | The Parliament Channel | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Tobago Channel 5 | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Tobago Inspirational Network | iptv-org | 线路待核 |

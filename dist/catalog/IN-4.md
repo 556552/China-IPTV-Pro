@@ -46,21 +46,21 @@
 | 国外频道 · 印度 | — | WeatherSpy | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Win TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Win TV UP | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | World Punjabi TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | World Punjabi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Wow Cinema One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | YET Max | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | YET TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | YRF Music | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | YRF Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Yoganadam News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Yolo | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Yupp Thirai | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | YuppTV Veda | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Z10 TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ZB Bhakti | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | ZB Bhakti | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | ZB Cartoon | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | ZB Cinema | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | ZB Cinema | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | ZB Music | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Zainabia Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Zainabia Channel | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Zee 24 Ghanta | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Zee 24 Kalak | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Zee 24 Taas | iptv-org | 线路待核 |

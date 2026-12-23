@@ -115,7 +115,7 @@
 | 国外频道 · 巴基斯坦 | — | Joshua TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | K21 News | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | KTN | iptv-org | 线路待核 |
-| 国外频道 · 巴基斯坦 | — | KTN News | iptv-org | 线路待核 |
+| 国外频道 · 巴基斯坦 | — | KTN News | iptv-org | 短时快检 |
 | 国外频道 · 巴基斯坦 | — | Kashish | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Kay2 HD | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Khyber Middle East TV | iptv-org | 线路待核 |

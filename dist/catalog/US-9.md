@@ -141,11 +141,11 @@
 | 国外频道 · 美国 | — | Stockton Gov TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Stoneham TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Stop Satellite Tax Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Stories by AMC | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Story Television | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Stories by AMC | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Story Television | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Strange Paradise | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Street Music 4U | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Strongman | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Strongman | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Stryk TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Studio 519 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Studio Universal Africa | iptv-org | 线路待核 |
@@ -161,20 +161,20 @@
 | 国外频道 · 美国 | — | Sundance TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Super Mario Bros | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Super Nice Online | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Super Simple Songs | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Super Simple Songs | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Super! Brothers and Sisters | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Super! Eroi | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Super! Mystery | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Super! Papa | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Super! Pop | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Super! SpongeBob | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Super! Pop | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Super! SpongeBob | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Super! Star | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Super! iCarly | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Supernatural Drama | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Supernatural Drama | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Surf Now TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Surf Roots TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Surprise TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Survivor | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Survivor | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Swerve Combat | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Swerve Sports | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sword and Shield | iptv-org | 线路待核 |

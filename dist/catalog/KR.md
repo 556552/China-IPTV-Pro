@@ -86,7 +86,7 @@
 | 国外频道 · 韩国 | — | Fun TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GCN | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GMTV | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | GS My Shop | iptv-org | 300 秒解码 |
+| 国外频道 · 韩国 | — | GS My Shop | iptv-org | 短时快检 |
 | 国外频道 · 韩国 | — | GS Shop | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GayoTV | iptv-org | 线路待核 |

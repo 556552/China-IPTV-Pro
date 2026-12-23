@@ -113,7 +113,7 @@
 | 国外频道 · 罗马尼亚 | — | Impact TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV Dance | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | In Puii Mei | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Inedit TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Info HD | iptv-org | 线路待核 |
@@ -251,7 +251,7 @@
 | 国外频道 · 罗马尼亚 | — | TeleM Iasi | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TeleMoldova + | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Telestar1 | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Tequila Music TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Tequila Music TV | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Tezaur TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Timeless Dizi Channel | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TraLaLa DSN | iptv-org | 线路待核 |

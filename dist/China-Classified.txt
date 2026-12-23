@@ -2,9 +2,9 @@
 CCTV-4 America,https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 CCTV-4 中文国际,https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 CCTV-4 中文国际,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
-CCTV-4 中文国际,http://173.208.212.130:8181/1080p/cctv4.m3u8
-CCTV-4 中文国际,http://107.150.60.122/live/cctv4hd.m3u8
 CCTV-4 中文国际,http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
+CCTV-4 中文国际,http://107.150.60.122/live/cctv4hd.m3u8
+CCTV-4 中文国际,http://173.208.212.130:8181/1080p/cctv4.m3u8
 CCTV-4 中文国际亚洲,http://74.91.26.218:82/live/cctv4hd.m3u8
 CCTV-4 中文国际欧洲,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 CGTN,https://english-livebkali.cgtn.com/live/encgtn.m3u8
@@ -13,32 +13,33 @@ CGTN Arabic,https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
 CGTN Arabic,https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 CGTN Documentary,https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8
 CGTN Documentary,https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8
+CGTN Documentary,https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 CGTN English,https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
 CGTN French,https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
 CGTN French,https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8
 CGTN French,http://145.239.5.177/214/index.m3u8
-CGTN French,https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
 CGTN Russian,https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
 CGTN Russian,https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
 CGTN Spanish,https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
+CGTN Spanish,https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8
 CGTN Spanish,http://45.186.106.147:8880/play/a06f/index.m3u8
 CGTN Spanish,https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
-CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 CGTN法语,https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 CGTN 纪录频道,https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
-CGTN纪录,https://0472.org/hls/cgtnd.m3u8
 CGTN 纪录频道,https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+CGTN纪录,https://0472.org/hls/cgtnd.m3u8
 CGTN西语,https://0472.org/hls/cgtnx.m3u8
+CGTN阿语,https://0472.org/hls/cgtna.m3u8
 中国国际电视台,https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 中国国际电视台,https://cdn-6.nxplay.com.br/CGTN/index.m3u8
-中国国际电视台,https://0472.org/hls/cgtn.m3u8
-中国国际电视台,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 中国国际电视台,https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-中国国际电视台,https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+中国国际电视台,https://0472.org/hls/cgtn.m3u8
 中国国际 · 省级 · 广西,#genre#
-广西国际,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj
-广西国际,http://107.150.60.122/live/gxgj.m3u8
 广西国际,http://198.204.228.26/live/gxgj.m3u8
+广西国际,http://107.150.60.122/live/gxgj.m3u8
+广西国际,http://192.151.150.154/live/gxgj.m3u8
+广西国际,http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
 县级 · 吉林 · 吉林市 · 桦甸市,#genre#
 桦甸,http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
 县级 · 吉林 · 吉林市 · 磐石市,#genre#
@@ -50,8 +51,6 @@ CGTN西语,https://0472.org/hls/cgtnx.m3u8
 珲春新闻,http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
 县级 · 吉林 · 延边朝鲜族自治州 · 龙井市,#genre#
 龙井,http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild
-县级 · 吉林 · 白山市 · 靖宇县,#genre#
-靖宇,http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
 县级 · 吉林 · 辽源市 · 东丰县,#genre#
 东丰,http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
 县级 · 吉林 · 通化市 · 柳河县,#genre#
@@ -59,8 +58,6 @@ CGTN西语,https://0472.org/hls/cgtnx.m3u8
 县级 · 吉林 · 通化市 · 辉南县,#genre#
 辉南新闻,http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
 辉南新闻综合,http://stream5.jlntv.cn/hn/sd/live.m3u8
-县级 · 吉林 · 通化市 · 集安市,#genre#
-集安综合,https://stream2.jlntv.cn/ja/sd/live.m3u8
 县级 · 吉林 · 长春市 · 农安县,#genre#
 农安新闻综合,https://stream2.jlntv.cn/naxw/sd/live.m3u8
 县级 · 吉林 · 长春市 · 德惠市,#genre#
@@ -70,7 +67,6 @@ CGTN西语,https://0472.org/hls/cgtnx.m3u8
 井研综合,https://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 县级 · 四川 · 广元市 · 青川县,#genre#
 青川综合,http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
-青川综合,https://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 县级 · 四川 · 资阳市 · 乐至县,#genre#
 乐至综合,http://175.155.106.72:89/live1/live1.m3u8?zsicd
 县级 · 四川 · 阿坝藏族羌族自治州 · 松潘县,#genre#
@@ -78,44 +74,33 @@ CGTN西语,https://0472.org/hls/cgtnx.m3u8
 县级 · 四川 · 阿坝藏族羌族自治州 · 金川县,#genre#
 金川乡村,http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
 金川新闻综合,http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd
-金川新闻综合,http://139.203.180.9:90/live/zhxw.m3u8
-县级 · 四川 · 雅安市 · 名山区,#genre#
-名山综合,https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 县级 · 四川 · 雅安市 · 荥经县,#genre#
 荥经综合,https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
 县级 · 天津 · 天津市 · 津南区,#genre#
 津南一套,http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
 县级 · 安徽 · 宣城市 · 广德市,#genre#
 广德生活,https://live.gdtv.ah.cn/live/newsTV.m3u8
-县级 · 安徽 · 蚌埠市 · 固镇县,#genre#
-固镇新闻,http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-县级 · 安徽 · 黄山市 · 祁门县,#genre#
-祁门综合,http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
-祁门综合,https://zbbf2.ahbztv.com/live/416.m3u8?zanhd
-县级 · 山东 · 临沂市 · 罗庄区,#genre#
-罗庄影视,https://iptv-search.com/live/fav/FogcK6vs3qBrK0VUTlVMPZCUduccw14o/febd6117
-县级 · 山东 · 临沂市 · 莒南县,#genre#
-莒南影视,https://iptv-search.com/live/fav/FogcK6vs3qBrK0VUTlVMPZCUduccw14o/a0d6d7dc
-县级 · 新疆 · 昌吉回族自治州 · 玛纳斯县,#genre#
-玛纳斯,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
+县级 · 山东 · 济南市 · 商河县,#genre#
+商河影视,https://iptv-search.com/live/fav/MSFnODUOLZ2copVgqKipIc4KBTnEaENq/bf240310
+县级 · 山东 · 淄博市 · 桓台县,#genre#
+桓台影视,https://iptv-search.com/live/fav/MSFnODUOLZ2copVgqKipIc4KBTnEaENq/494b6d34
 县级 · 江苏 · 常州市 · 武进区,#genre#
 武进新闻,https://live.wjyanghu.com/live/CH1.m3u8
+武进生活,http://live.wjyanghu.com/live/CH2.m3u8
 武进生活,https://live.wjyanghu.com/live/CH2.m3u8
-县级 · 江苏 · 苏州市 · 吴江区,#genre#
-苏州吴江新闻综合,https://ctlive2.wjdaily.com/wjtv/ch1.m3u8
 县级 · 河北 · 承德市 · 兴隆县,#genre#
 兴隆综合,https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
 县级 · 河北 · 承德市 · 滦平县,#genre#
 滦平新闻,https://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 县级 · 河北 · 秦皇岛市 · 昌黎县,#genre#
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+县级 · 浙江 · 丽水市 · 青田县,#genre#
+青田电视台,https://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
 县级 · 浙江 · 宁波市 · 象山县,#genre#
 象山综合,http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
 象山综合,https://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
 县级 · 浙江 · 绍兴市 · 柯桥区,#genre#
 柯桥新闻,https://play-a2.quklive.com/live/1640945211435051.m3u8
-县级 · 浙江 · 舟山市 · 嵊泗县,#genre#
-嵊泗综合,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
 县级 · 海南 · 省直辖 · 东方市,#genre#
 东方卫视,http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
 东方卫视,http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
@@ -123,39 +108,32 @@ CGTN西语,https://0472.org/hls/cgtnx.m3u8
 东方卫视,http://107.150.60.122/live/dfwshd.m3u8
 县级 · 湖北 · 武汉市 · 江夏区,#genre#
 江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
-县级 · 甘肃 · 庆阳市 · 西峰区,#genre#
-西峰综合,https://play.kankanlive.com/live/1683944827526991.m3u8
 县级 · 福建 · 泉州市 · 晋江市,#genre#
 晋江电视台,https://live.ijjnews.com/jjtv/sd/live.m3u8
 县级 · 重庆 · 重庆市 · 璧山区,#genre#
 璧山综合,http://222.179.42.129:8181/hls1.m3u8
-国外频道 · 乌克兰,#genre#
-SK 1,http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
-国外频道 · 乌拉圭,#genre#
-TV Universal Uruguay,https://stream.universal.org.uy/hls/0/stream.m3u8
 国外频道 · 亚美尼亚,#genre#
 First Channel News,https://amtvusdvr.tulix.tv/am3abr/index.m3u8
 国外频道 · 伊拉克,#genre#
 Kurd Channel,https://kurdchhls.wns.live/hls/stream.m3u8
+MBC Iraq,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
 国外频道 · 伊朗,#genre#
 Hamedan TV,https://ncdn.telewebion.ir/sina/live/playlist.m3u8
-Jahanbin TV,https://ncdn.telewebion.ir/jahanbin/live/playlist.m3u8
 国外频道 · 俄罗斯,#genre#
 Pro Business,https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
 Russia-1 · HD,https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8
-Russia-1 · HD,https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia1-hd/index.m3u8
 Russia-24 · HD,https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
+国外频道 · 保加利亚,#genre#
+RMTV,https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
 国外频道 · 加拿大,#genre#
-HauntTV,https://d1ak5jijks54h1.cloudfront.net/Haunt_TV.m3u8
-Love Nature,https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
 Movie Music by Stingray,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+Stingray iConcerts · HD,https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
+国外频道 · 卡塔尔,#genre#
+Baraem,http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
 国外频道 · 印度,#genre#
 Epic Bharat,https://mumt06.tangotv.in/qYyB8fXVEPICTV/index.m3u8
 Epic Bhojpuri,https://mumt01.tangotv.in/O5aw8Zn3EPICBHOJPURI/index.m3u8
 Epic Bhojpuri · Digital,https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8
-Epic Crimes,https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
-Epic Kids · Digital,https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
-Epic Music · Digital,https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
 Grace TV,https://samitaorigin.tangotv.in/GRACETV/SAMITAORIGIN/index.m3u8
 Green Gold TV,https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
 Guarantee News,https://samitaorigin.tangotv.in/GAURANTEENEWS/SAMITAORIGIN/index.m3u8
@@ -166,118 +144,120 @@ NDTV Madhya Pradesh Chhattisgarh,https://mumt06.tangotv.in/qYyB8fXVNDTVMPCG/inde
 NDTV Marathi,https://janya-ndtv.akamaized.net/ptnr-monitoring/vglive-sk-238731/ndtvmarathi_1500k.m3u8
 News18 Punjab/Haryana/Himachal,https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/master.m3u8
 News18 Rajasthan,https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/master.m3u8
+Nireekshana TV,https://samitaorigin.tangotv.in/NIREEKSHANATV/SAMITAORIGIN/index.m3u8
+Non Stop Bharat,https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8
+Northeast Live,https://mumt01.tangotv.in/O5aw8Zn3NORTHEASTLIVE/index.m3u8
+Odisha TV,https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8
+Padharo SA,https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8
+Pankh,https://samitaorigin.tangotv.in/PANKH/SAMITAORIGIN/index.m3u8
+Paras Gold,https://mumt04.tangotv.in/m18aqlK4PARASGOLD/index.m3u8
+Pasand TV,https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8
 Pitaara,https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8
-World Punjabi TV,https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1cd73d38-bbd2-4d81-9ba7-58293f2e65a8/index.m3u8
-YRF Music · Nepal,https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
-Zainabia Channel,https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
+PTC Simran,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3bc92ffb55814535801f929a1ac96c57/index.m3u8
+PTC Simran,https://mumt05.tangotv.in/87NeALx2PTCSIMRAN/index.m3u8
+PTC Simran,https://streams.tangotv.in/PTCSIMRAN/ORIGIN/index.m3u8
 ZB Bhakti,https://server.zillarbarta.com/zbbhakti/index.m3u8
 ZB Cartoon,https://server.zillarbarta.com/zbcatun/video.m3u8
 ZB Cinema,https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 ZB Music,https://server.zillarbarta.com/zbmusic/index.m3u8
+国外频道 · 印度尼西亚,#genre#
+JTV · Madiun,http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
 国外频道 · 危地马拉,#genre#
 Conectados con Dios,https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8
-国外频道 · 厄瓜多尔,#genre#
-Puruwa TV,https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
-TV Legislativa,https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 国外频道 · 哥伦比亚,#genre#
 Canal Mas Television,https://movil.ejeserver.com/live/teledoradahd.m3u8
-Zoom,http://138.121.15.230:9002/ZOOM/index.m3u8
-国外频道 · 哥斯达黎加,#genre#
-Colosal TV,http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8
 国外频道 · 土耳其,#genre#
 Guneydogu TV,https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
+Vav TV,https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
 国外频道 · 埃及,#genre#
 DMC Drama,http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
-国外频道 · 塞尔维亚,#genre#
-TV Pi Kanal,https://stream.pikanal.rs/pikanal/pgm.m3u8
 国外频道 · 墨西哥,#genre#
-TVP Culiacan,https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3u8
+TV Cuatro 4.1,https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
 国外频道 · 多米尼加共和国,#genre#
-Mega Cine TV,https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
-Montecristi Digital 8,https://soportedvb.click:3400/live/montecristitvlive.m3u8
+Miavision TV,https://edge.essastream.com/miavisiontv/playlist.m3u8
+OEPM TV,https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
 国外频道 · 奥地利,#genre#
-Okto,https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8
 Schladming-Dachstein TV,https://m317.video-stream-hosting.de/gzSoftware-live/_definst_/smil:livestream.smil/playlist.m3u8
 国外频道 · 委内瑞拉,#genre#
+IVC,http://200.59.191.177:8000/play/a00j/index.m3u8
 Reforma TV,https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8
-国外频道 · 巴拿马,#genre#
-Mas23 TV,https://movil.ejeserver.com/live/mas23tv.m3u8
+TV Familia,https://59d39900ebfb8.streamlock.net/tvfamilia_270p/tvfamilia_270p/playlist.m3u8
+国外频道 · 尼日利亚,#genre#
+Superscreen TV,https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8
+国外频道 · 尼泊尔,#genre#
+Ray TV HD · SD,https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8
+国外频道 · 巴基斯坦,#genre#
+KTN News,https://cdn4.mjunoon.tv:8087/streamtest/151M/chunks.m3u8
 国外频道 · 巴西,#genre#
-Gospel Movie TV,https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
-ISTV,https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
+Canal do Boi,http://186.219.52.187/canal_do_boi/index.m3u8
 SBT News,https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
+TV Brasil,https://tvbrasil-stream.ebc.com.br/index.m3u8
 国外频道 · 布基纳法索,#genre#
 Filinfo TV,https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
 国外频道 · 希腊,#genre#
-Kriti TV,https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
-TV Rodopi,https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8
+Nea TV,https://live.neatv.gr:8888/hls/neatv.m3u8
 国外频道 · 德国,#genre#
 KiKA · HD,https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
-Motorvision+,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 Pluto TV Historia,https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
 Pluto TV Investigation,https://jmp2.uk/plu-63808dc806aa4700075f319a.m3u8
-Saarland Fernsehen 2,https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3u8
-Sachsen Fernsehen Dresden,https://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8
+Pluto TV Series criminales,https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8
+Pluto TV Series Fantastiques,https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8
 国外频道 · 意大利,#genre#
+Esperia TV,http://wms.shared.streamshow.it/esperiatv/esperiatv/playlist.m3u8
+Euro Indie Music Chart TV,http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 Iunior TV,https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
+Rai News 24 · HD,https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_news_24/live.livx/playlist.m3u8
 国外频道 · 捷克,#genre#
 Ocko Expres,https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
 国外频道 · 斯洛伐克,#genre#
-TV Central,https://arenasportslovakia.ddns.net/hls/cetv2.m3u8
+TV8,http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/playlist.m3u8
+国外频道 · 斯里兰卡,#genre#
+Hiru TV,https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 国外频道 · 智利,#genre#
-Canal 9 Bio-Bio Television,https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 En Linea Maule,https://v2.tustreaming.cl/enlineamauletv/index.m3u8
-国外频道 · 柬埔寨,#genre#
-CTN,https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
+Radio Fantasia TV,https://v2.tustreaming.cl/fantasiatv/index.m3u8
 国外频道 · 沙特阿拉伯,#genre#
-Makkah TV,https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
+Majid Al Mohandis,https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
 国外频道 · 法国,#genre#
 France 24 · Arabic,https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_900.m3u8
-LCP,https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8
 MTV,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
+Persiana Korea,https://korhls.persiana.live/hls/stream.m3u8
+Sony One Hits Comedie,https://d3nvxupr08boay.cloudfront.net/playlist.m3u8
 Teletoon+,http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
-TF1,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 国外频道 · 波兰,#genre#
 NewTV,https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8
 国外频道 · 波多黎各,#genre#
 Master Video,https://eco.streams.ovh:8081/mastervideotv/index.m3u8
+WKAQ-TV 2.2,https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master_360.m3u8
 国外频道 · 洪都拉斯,#genre#
 Dios Te Ve,https://s.emisoras.tv:8081/diostevetv/index.m3u8
+HCH,http://190.124.20.69/HCH/index.m3u8
 国外频道 · 海地,#genre#
 Radio Tele Full Gospel,https://f-tx-edge-87.christianworldmedia.com/EJCFG/mp4:EJCFG/playlist.m3u8
 国外频道 · 澳大利亚,#genre#
-ABC TV · TAS,https://c.mjh.nz/abc-tas.m3u8
 News24 Weather,https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
-国外频道 · 牙买加,#genre#
-Jamaica Travel Channel,https://stream-207076.castr.net/651b2d8bde8119abf5dabf19/live_2e935360c78c11eea7a2615e1a7388f3/index.m3u8
-国外频道 · 特立尼达和多巴哥,#genre#
-The Islamic Network,https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8
 国外频道 · 玻利维亚,#genre#
 PTV,https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8
+Red TV Shop,https://master.tucableip.com/redtvshop/index.m3u8
 国外频道 · 瑞典,#genre#
 Geordie Shore · NO,https://jmp2.uk/plu-64424a1d5a0cd500083ed27c.m3u8
 Judge Judy,https://jmp2.uk/plu-6380c4ab81c8d2000790fbf3.m3u8
+Pluto TV Romantikk,https://jmp2.uk/plu-63a19bb5e6914b000721b5c0.m3u8
+Pluto TV Sport · DK,https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
+Pluto TV Sport · NO,https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8
 国外频道 · 秘鲁,#genre#
-Canal 8 Catacaos,https://live.obslivestream.com/canal8/index.m3u8
-Vision Sur,https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8
-国外频道 · 约旦,#genre#
-Amman TV,http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
+VR Canal 21 Nasca,https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playlist.m3u8
 国外频道 · 罗马尼亚,#genre#
 Impact TV Manele,https://online.tvimpact.live/hls/impact_tv.m3u8
+Tequila Music TV,https://stream.tequilamusic.net/hls/tequila_tv.m3u8
 国外频道 · 美国,#genre#
 ABN China,https://mediaserver.abnvideos.com/streams/abnchina.m3u8
 Elevation Church Network,https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8
-Empenos a lo bestia,https://jmp2.uk/plu-60218baa464ef900073168c1.m3u8
 En el punto de mira,https://jmp2.uk/plu-61922be835f3910007fc58f6.m3u8
-Entertainment Tonight,https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
-EntrepreneurTV,https://a-cdn.klowdtv.com/live3/entrepreneurtv_720p/playlist.m3u8
 Estrella Games,https://d3jx4o3w9313un.cloudfront.net/Estrella_Games.m3u8
 Fox · WFTX-TV,https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8
-Heartland,https://amg00353-amg00353c68-vizio-us-9821.playouts.now.amagi.tv/playlist.m3u8
 Heartland,https://freecast-lukentvlive.vgcdn.net/out/v1/ef4c45af299c46aaabc3f8713f92f163/index.m3u8
 Heartland,https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8
-High Vision TV,https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
-Hmong Star TV,https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8
 InTouch+,https://amg01540-amg01540c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8
 ION Plus,https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8
 ION TV,https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8
@@ -287,7 +267,6 @@ Naruto Shippuden,https://jmp2.uk/plu-64c92fea3c3344000869e8a9.m3u8
 NBC · KSBY,https://content.uplynk.com/channel/5545aa8a7e5a480d85fd1cff8d0cf610.m3u8
 NBC · KSBY,https://amg01438-amg01438c17-vizio-us-10900.playouts.now.amagi.tv/playlist.m3u8
 NBC · KSHB-TV,https://amg01438-amg01438c35-vizio-us-10899.playouts.now.amagi.tv/playlist.m3u8
-NBC · KSHB-TV,https://content.uplynk.com/channel/50d0fa1b042945a3a4f550f9b8412c83.m3u8
 NBC LX Home,https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
 NBC Sports NOW,https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 NBC Sports NOW,https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
@@ -295,149 +274,173 @@ NCIS · CA,https://jmp2.uk/plu-62f4f5de1c100100075665ef.m3u8
 NFL Channel,https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 Nickelodeon Teen,https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8
 NTD TV Asia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
-Pluto TV Cine Romance · LatAm,https://jmp2.uk/plu-5dd7ea2aeab5230009986735.m3u8
+Pluto TV Cine Crime,https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
+Pluto TV Cine Crimen,https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8
+Pluto TV Cine Drama,https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
+Pluto TV Cine Drama · LatAm,https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8
+Pluto TV Cine Estelar,https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8
+Pluto TV Cine Familia · LatAm,https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8
+Pluto TV Cine Inspiracao,https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
+Pluto TV Cine Inspirador,https://jmp2.uk/plu-6806d519fea7414f33f57016.m3u8
 Pluto TV Drama,https://jmp2.uk/plu-5b4e92e4694c027be6ecece1.m3u8
+Stories by AMC,https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
+Story Television · KPVM-LD,https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8
+Story Television · WCIU-TV,https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8
+Strongman,https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
+Strongman · UK,https://rightsboosterltd-scl-1-gb.samsung.wurl.tv/playlist.m3u8
+Strongman · UK,https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
+Super! Pop,https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8
+Super! SpongeBob,https://jmp2.uk/plu-6093f9281db477000759fce0.m3u8
+Supernatural Drama,https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
+Super Simple Songs,https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
+Survivor,https://jmp2.uk/plu-5f21e7b24744c60007c1f6fc.m3u8
+Survivor,https://jmp2.uk/plu-6874ac742704ca31d815b8ed.m3u8
 国外频道 · 芬兰,#genre#
 Yle Teema & Fem,http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
 国外频道 · 英国,#genre#
+DAZN F1,http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
+Discovery Channel,http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
+DMAX,http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 GB News,https://live-gbnews-ssai-test.simplestreamcdn.com/v1/master/82267e84b9e5053b3fd0ade12cb1a146df74169a/gbnews-live-TEST/index.m3u8
+Pop,https://narrative-popkids-rakuten.amagi.tv/playlist.m3u8
 国外频道 · 荷兰,#genre#
 KempenTV,https://ms2.mx-cd.net/tv/242-2079866/Omroep_de_Kempen.smil/playlist.m3u8
-Radio 350,https://stream.radio350.nl/hls/radio350.m3u8
-国外频道 · 萨尔瓦多,#genre#
-TL+ Santa Ana,https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
-国外频道 · 葡萄牙,#genre#
-FUEL TV · SD,https://amg01074-fueltv-amg01074c1-stirr-us-4214.playouts.now.amagi.tv/playlist.m3u8
 国外频道 · 西班牙,#genre#
+Atreseries Internacional,http://200.115.120.1:8000/play/ca0101/index.m3u8
 Cine Western,https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
 Distrito TV,https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
+RNE para todos,https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
+国外频道 · 阿塞拜疆,#genre#
+Kanal S,https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+国外频道 · 阿尔及利亚,#genre#
+Ennahar TV,http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 国外频道 · 阿根廷,#genre#
-Neox TV,https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
+Telefe Salta,https://canal11saltatv.unpocodeawita.workers.dev
+Telemax,https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 国外频道 · 韩国,#genre#
 GS My Shop,https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
+国外频道 · 黎巴嫩,#genre#
+OTV,https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
 央级,#genre#
 CCTV+ 2,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
-CCTV-10 科教,http://74.91.26.218:82/live/cctv10hd.m3u8
-CCTV-10 科教,http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
 CCTV-10 科教,http://204.12.221.218:8181/3m1080p/cctv10.m3u8
+CCTV-10 科教,http://74.91.26.218:82/live/cctv10hd.m3u8
 CCTV-11 戏曲,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-CCTV-11 戏曲,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
+CCTV-11 戏曲,http://204.12.221.218:8181/3m1080p/cctv11.m3u8
 CCTV-11 戏曲,http://74.91.26.218:82/live/cctv11hd.m3u8
 CCTV-11 戏曲,http://198.204.228.26/live/cctv11hd.m3u8
+CCTV-11 戏曲,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
 CCTV-12 社会与法,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 CCTV-12 社会与法,http://74.91.26.218:82/live/cctv12hd.m3u8
-CCTV-12 社会与法,http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
+CCTV-12 社会与法,http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
+CCTV-12 社会与法,http://107.150.60.122/live/cctv12hd.m3u8
 CCTV-13 新闻,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 CCTV-13 新闻,http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
-CCTV-13 新闻,http://go.bkpcp.top/mg/cctv13
 CCTV-13 新闻,http://74.91.26.218:82/live/cctv13hd.m3u8
 CCTV-13 新闻,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
-CCTV-14 少儿,http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009
-CCTV-14 少儿,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
-CCTV-14 少儿,http://74.91.26.218:82/live/cctv14hd.m3u8
-CCTV-14 少儿,http://198.204.228.26/live/cctv14hd.m3u8
-CCTV-14 少儿,http://204.12.221.218:8181/3m1080p/cctv14.m3u8
+CCTV-13 新闻,http://122.136.195.178:8085/hls/13/index.m3u8
 CCTV-14 少儿,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+CCTV-14 少儿,http://198.204.228.26/live/cctv14hd.m3u8
+CCTV-14 少儿,http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009
+CCTV-14 少儿,http://74.91.26.218:82/live/cctv14hd.m3u8
+CCTV-14 少儿,http://204.12.221.218:8181/3m1080p/cctv14.m3u8
+CCTV-14 少儿,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
 CCTV-15 音乐,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-CCTV-15 音乐,http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
-CCTV-15 音乐,http://204.12.221.218:8181/3m1080p/cctv15.m3u8
+CCTV-15 音乐,http://122.136.195.178:8085/hls/15/index.m3u8
 CCTV-15 音乐,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
 CCTV-15 音乐,http://74.91.26.218:82/live/cctv15hd.m3u8
-CCTV-15 音乐,http://122.136.195.178:8085/hls/15/index.m3u8
-CCTV-16 奥林匹克,http://173.208.212.130:8181/1080p/cctv16.m3u8
+CCTV-15 音乐,http://204.12.221.218:8181/3m1080p/cctv15.m3u8
+CCTV-15 音乐,http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
+CCTV-15 音乐,http://198.204.228.26/live/cctv15hd.m3u8
+CCTV-16 奥林匹克,http://104.152.209.49:8181/720p/cctv16.m3u8
 CCTV-16 奥林匹克,http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 CCTV-16 奥林匹克,http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
-CCTV-17 农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
-CCTV-17 农业农村,http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
+CCTV-16 奥林匹克,http://173.208.212.130:8181/1080p/cctv16.m3u8
 CCTV-17 农业农村,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
+CCTV-17 农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 CCTV-17 农业农村,http://107.150.60.122/live/cctv17hd.m3u8
 CCTV-1 综合,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-CCTV-1 综合,http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
-CCTV-1 综合,http://204.12.221.218:8181/3m1080p/cctv1.m3u8
-CCTV-1 综合,http://74.91.26.218:82/live/cctv1hd.m3u8
 CCTV-1 综合,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
+CCTV-1 综合,http://204.12.221.218:8181/3m1080p/cctv1.m3u8
+CCTV-1 综合,http://198.204.228.26/live/cctv1hd.m3u8
 CCTV-2 财经,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 CCTV-2 财经,http://204.12.221.218:8181/3m1080p/cctv2.m3u8
 CCTV-2 财经,http://192.151.150.154/live/cctv2hd.m3u8
+CCTV-2 财经,http://107.150.60.122/live/cctv2hd.m3u8
 CCTV-2 财经,http://74.91.26.218:82/live/cctv2hd.m3u8
-CCTV-2 财经,http://198.204.228.26/live/cctv2hd.m3u8
 CCTV-3 综艺,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 CCTV-3 综艺,http://69.30.245.50/live/cctv3.m3u8
-CCTV-3 综艺,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
-CCTV-3 综艺,http://107.150.60.122/live/cctv3hd.m3u8
 CCTV-3 综艺,http://74.91.26.218:82/live/cctv3hd.m3u8
+CCTV-3 综艺,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
+CCTV-5+ 体育赛事,http://107.150.60.122/live/cctv5p.m3u8
+CCTV-5+ 体育赛事,http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 CCTV-5 体育,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
-CCTV-5 体育,http://45.192.97.170:8880/play/1837.m3u8
 CCTV-5 体育,http://107.150.60.122/live/cctv5hd.m3u8
+CCTV-5 体育,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
+CCTV-5 体育,http://122.136.195.178:8085/hls/5/index.m3u8
 CCTV-6 电影,http://198.204.240.250:82/live/cctv6.m3u8
 CCTV-6 电影,http://69.30.245.50/live/cctv6.m3u8
-CCTV-6 电影,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
-CCTV-6 电影,http://74.91.26.218:82/live/cctv6hd.m3u8
 CCTV-6 电影,http://198.204.228.26/live/cctv6hd.m3u8
+CCTV-6 电影,http://74.91.26.218:82/live/cctv6hd.m3u8
+CCTV-6 电影,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
 CCTV-7 国防军事,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 CCTV-7 国防军事,http://192.151.150.154/live/cctv7hd.m3u8
-CCTV-7 国防军事,http://45.192.97.170:8880/play/1839.m3u8
-CCTV-7 国防军事,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
 CCTV-7 国防军事,http://74.91.26.218:82/live/cctv7hd.m3u8
+CCTV-7 国防军事,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
 CCTV-7 国防军事,http://69.30.245.50/live/cctv7.m3u8
+CCTV-7 国防军事,http://107.150.60.122/live/cctv7hd.m3u8
 CCTV-8K,http://192.151.150.154/live/cctv8k.m3u8
-CCTV-8 电视剧,http://198.204.228.26/live/cctv8hd.m3u8
-CCTV-8 电视剧,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 CCTV-8 电视剧,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+CCTV-8 电视剧,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
+CCTV-8 电视剧,http://74.91.26.218:82/live/cctv8hd.m3u8
+CCTV-8 电视剧,http://69.30.245.50/live/cctv8.m3u8
 CCTV-8 电视剧,http://121.57.88.206:898/hls/8/index.m3u8
-CCTV-9 纪录,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
+CCTV-9 纪录,http://74.91.26.218:82/live/cctv9hd.m3u8
 CCTV-9 纪录,http://107.150.60.122/live/cctv9hd.m3u8
+CCTV-9 纪录,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 CCTV-9 纪录,http://192.151.150.154/live/cctv9hd.m3u8
-CCTV-9 纪录,http://198.204.228.26/live/cctv9hd.m3u8
-CCTV-Billiards,http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
-CCTV-Weapon & Technology,http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-CCTV-Women's Fashion SD,http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
+CCTV-Golf & Tennis,http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+CCTV-Health,http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
+CCTV-Nostalgia Theater,http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
+CCTV-Storm Football,http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+CCTV-Storm Theater,http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
+CCTV-The First Theater,http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 CCTV-World Geography SD,http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-CETV-1,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd
 CETV-1,http://198.204.228.26/live/cetv1hd.m3u8
+CETV-1,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd
 CETV-1,http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
 世界地理,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
-兵器科技,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs
-央视台球,http://107.150.60.122/live/ystq.m3u8
-央视台球,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq
 女性时尚,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss
-怀旧剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hjjc
-第一剧场,http://107.150.60.122/live/dyjc.m3u8
 第一剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
 风云剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc
 风云剧场,http://173.208.212.130:8181/720p/fyjc.m3u8
 风云足球,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq
 风云音乐,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy
-市级 · 吉林 · 吉林市,#genre#
-吉林市新闻综合,https://stream2.jlntv.cn/jilin1/sd/live.m3u8
 市级 · 吉林 · 四平市,#genre#
 Siping TV,http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
-四平新闻综合,https://stream2.jlntv.cn/sptv/sd/live.m3u8
-市级 · 吉林 · 白城市,#genre#
-Baicheng TV,https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+市级 · 吉林 · 松原市,#genre#
+松原新闻综合,https://stream2.jlntv.cn/sytv/sd/live.m3u8
 市级 · 吉林 · 白山市,#genre#
 白山公共,http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
 白山新闻综合,https://stream2.jlntv.cn/baishan1/sd/live.m3u8
+市级 · 吉林 · 辽源市,#genre#
+辽源新闻综合,https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
+市级 · 吉林 · 长春市,#genre#
+长春综合,https://stream2.jlntv.cn/jlcc/sd/live.m3u8
 市级 · 四川 · 内江市,#genre#
 内江综合,https://njzb.scnj.tv/hls_njtv_direct/1.m3u8
-市级 · 四川 · 广安市,#genre#
-广安公共,http://live1.gatv.com.cn:85/live/GGPD.m3u8
-市级 · 安徽 · 亳州市,#genre#
-亳州农村,http://zbbf2.ahbztv.com/live/418.m3u8
-市级 · 安徽 · 淮北市,#genre#
-淮北新闻综合,https://vms-x.hbnews.net/video/xwzh/index.m3u8
 市级 · 山东 · 威海市,#genre#
 威海海洋,https://v.whnews.cn/hls1/y1Y8U3KWei.m3u8
 威海综合,https://v.whnews.cn/hls2/0k9ludd7N4.m3u8
 市级 · 山东 · 潍坊市,#genre#
-潍坊影视综艺,https://iptv-search.com/live/fav/FogcK6vs3qBrK0VUTlVMPZCUduccw14o/cf9711ca
+潍坊影视综艺,https://iptv-search.com/live/fav/MSFnODUOLZ2copVgqKipIc4KBTnEaENq/a9340369
 市级 · 广东 · 东莞市,#genre#
 Dongguan Comprehensive News Channel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 市级 · 广东 · 深圳市,#genre#
 深圳卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
-深圳卫视,http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
-市级 · 广东 · 肇庆市,#genre#
-肇庆综合频道,https://zqvlivestream.xjrb.com/zqLiveSlow/209.m3u8
+深圳卫视,http://107.150.60.122/live/szwshd.m3u8
+市级 · 广西 · 南宁市,#genre#
+南宁影视娱乐,http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 市级 · 广西 · 来宾市,#genre#
 来宾综合,http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
 市级 · 江苏 · 南京市,#genre#
@@ -445,126 +448,123 @@ Dongguan Comprehensive News Channel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500
 南京教科,https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
 南京教科,http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
 南京文旅纪录,https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
-南京新闻综合,http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
 南京新闻综合,https://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
+南京新闻综合,http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
 市级 · 河北 · 邢台市,#genre#
 邢台生活,https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
 邢台综合,https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
 市级 · 河北 · 邯郸市,#genre#
-邯郸公共频道,https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
 邯郸新闻,https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+邯郸科技教育,https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
+市级 · 河南 · 郑州市,#genre#
+郑州教育电视台,https://livezzutv.chinamcache.com/live/zb02.m3u8
 市级 · 浙江 · 嘉兴市,#genre#
 嘉兴新闻综合,http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
-市级 · 浙江 · 杭州市,#genre#
-杭州综合,https://ali-xwl.cztv.com/live/hangzhouds.m3u8
 市级 · 浙江 · 湖州市,#genre#
 湖州公共民生,http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
 市级 · 海南 · 三沙市,#genre#
+三沙卫视,http://107.150.60.122/live/ssws.m3u8
+三沙卫视,http://198.204.228.26/live/ssws.m3u8
 三沙卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws
 三沙卫视,http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
-市级 · 湖北 · 荆门市,#genre#
-荆门新闻综合,https://stream.jmtv.com.cn/xwzh/sd/live.m3u8
-荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
-市级 · 湖南 · 长沙市,#genre#
-Hunan Politics & Law Channel,https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
 市级 · 甘肃 · 兰州市,#genre#
 Lanzhou Comprehensive News Channel,https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+市级 · 甘肃 · 嘉峪关市,#genre#
+嘉峪关综合,http://play.kankanlive.com/live/1720583434627241.m3u8
 市级 · 甘肃 · 白银市,#genre#
-白银综合,https://play.kankanlive.com/live/1720408089419110.m3u8
 白银综合,http://play.kankanlive.com/live/1720408089419110.m3u8
 市级 · 福建 · 厦门市,#genre#
-厦门卫视,http://198.204.228.26/live/xmws.m3u8
-厦门卫视,http://192.151.150.154/live/xmws.m3u8
 厦门卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws
-市级 · 福建 · 福州市,#genre#
-福州广播电视台新闻综合频道 (FZTV-1),http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+厦门卫视,http://192.151.150.154/live/xmws.m3u8
+厦门卫视,http://107.150.60.122/live/xmws.m3u8
+市级 · 辽宁 · 朝阳市,#genre#
+朝阳新闻综合,http://120.76.248.139/live/bfgd/4200000282.m3u8
 归属待核,#genre#
 BRTV Kaku Childrens Channel,http://221.120.140.115:8000/play/a01f
+CHC动作电影,http://107.150.60.122/live/chcdz.m3u8
 CHC动作电影,http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
-CHC家庭影院,http://107.150.60.122/live/chcjt.m3u8
 CHC家庭影院,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt
-CHC家庭影院,http://198.204.228.26/live/chcjt.m3u8
+CHC家庭影院,http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
 CND Film Discovery Channel,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
-Lanzhou Culture & Tourism Channel,https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 TV BRICS Chinese,https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 VoA TV China,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
-Xinjiang TV 3,http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?authid=0&key=txiptv&playlive=1
-Xinjiang TV 5,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+Xinjiang TV 2,https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
+Xinjiang TV 3,http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 Xinjiang TV 8,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
-Yanbian Cinese Comprehensive Channel,https://srs.iybtv.cn/video/YBTV11/index.m3u8
+Yichang Sanxia General Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+Yichang Sanxia Travel & Life Channel,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+中华小当家,https://live.metshop.top/huya/11342413
 人间卫视,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+倚天屠龙记,https://live.metshop.top/huya/23734246
 刑事侦缉档案,https://live.metshop.top/huya/29465856
 刘德华电影,https://live.metshop.top/huya/11342424
 创世纪,https://live.metshop.top/huya/29465852
-功夫电影,https://live.metshop.top/huya/11352941
-古天乐电影,https://live.metshop.top/huya/29982675
 周星驰电影,https://live.metshop.top/huya/11342412
 哆啦A梦,https://live.metshop.top/huya/11601963
-喜羊羊与灰太狼,https://live.metshop.top/huya/23865080
 大唐双龙传,https://live.metshop.top/huya/29465850
+大时代,https://live.metshop.top/huya/23865161
 天龙八部,https://live.metshop.top/yy/1351814644
 妙手仁心,https://live.metshop.top/huya/29465853
+宇宙科幻合集,https://live.metshop.top/huya/11342428
 封神榜,https://live.metshop.top/huya/29465849
 延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8
-延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
-强森电影,https://live.metshop.top/huya/21059581
+怪兽电影,https://live.metshop.top/huya/21059577
+成龙电影,https://live.metshop.top/huya/11342386
+战争电影,https://live.metshop.top/huya/21059574
 扫黄先锋,https://live.metshop.top/huya/29465855
-李连杰电影,https://live.metshop.top/huya/11342390
-林正英电影,https://live.metshop.top/huya/11342421
 枪战电影,https://live.metshop.top/huya/21059579
 楚汉骄雄,https://live.metshop.top/huya/29465854
-武侠电影,https://live.metshop.top/huya/11342427
 水浒传,http://173.208.234.146/live/vlshz.m3u8
 沈腾电影,https://live.metshop.top/huya/11601968
 法政先锋,https://live.metshop.top/huya/23863804
 海绵宝宝,https://live.metshop.top/douyu/3949681
+灌篮高手,https://live.metshop.top/yy/1382735626
 狄仁杰电影,https://live.metshop.top/huya/30080229
 猫和老鼠,https://live.metshop.top/huya/11352879
 玄幻电影,https://live.metshop.top/huya/11342414
-王晶电影,https://live.metshop.top/huya/11602058
+甄子丹电影,https://live.metshop.top/huya/11352935
 电影丧尸片,http://live.metshop.top/huya/21059578?cdn=alicdn
 电影八点档,http://live.metshop.top/huya/880261?cdn=alicdn
 电影八点档,https://live.metshop.top/huya/880261?cdn=alicdn
-电影刘德华,https://live.metshop.top/huya/11342424?cdn=alicdn
 电影刘德华,http://live.metshop.top/huya/11342424?cdn=alicdn
 电影功夫片,https://live.metshop.top/huya/11352941?cdn=alicdn
 电影功夫片,http://live.metshop.top/huya/11352941?cdn=alicdn
+电影动作电影,https://live.metshop.top/huya/11602077?cdn=alicdn
 电影周星星,https://live.metshop.top/huya/11336587?cdn=alicdn
+电影周星星,http://live.metshop.top/huya/11336587?cdn=alicdn
 电影喜剧专场,https://live.metshop.top/huya/11602044?cdn=alicdn
 电影喜剧专场,http://live.metshop.top/huya/11602044?cdn=alicdn
+电影嫣然影厅,http://live.metshop.top/huya/11601977?cdn=alicdn
 电影嫣然影厅,https://live.metshop.top/huya/11601977?cdn=alicdn
 电影战争片,http://live.metshop.top/huya/21059574?cdn=alicdn
 电影搞笑喜剧,http://live.metshop.top/huya/11342423?cdn=alicdn
+电影搞笑喜剧,https://live.metshop.top/huya/11342423?cdn=alicdn
 电影梁家辉,https://live.metshop.top/huya/11342429?cdn=alicdn
 电影梁家辉,http://live.metshop.top/huya/11342429?cdn=alicdn
 电影犯罪片,https://live.metshop.top/huya/11352974?cdn=alicdn
+电影犯罪片,http://live.metshop.top/huya/11352974?cdn=alicdn
 电影蜘蛛侠,http://live.metshop.top/huya/21059599?cdn=alicdn
 电影蜘蛛侠,https://live.metshop.top/huya/21059599?cdn=alicdn
-电影谍战,https://live.metshop.top/huya/21059585?cdn=alicdn
-电影谍战,http://live.metshop.top/huya/21059585?cdn=alicdn
+电影谍战片,https://live.metshop.top/huya/21059587?cdn=alicdn
+电影贺岁,https://live.metshop.top/huya/11601971?cdn=alicdn
 电影贺岁,http://live.metshop.top/huya/11601971?cdn=alicdn
-电影高分动作,https://live.metshop.top/huya/11352884?cdn=alicdn
 电影高分动作,http://live.metshop.top/huya/11352884?cdn=alicdn
 神雕侠侣,http://live.metshop.top/yy/1351762426
 神雕侠侣,https://live.metshop.top/yy/1351762426
 笑看风云,https://live.metshop.top/huya/29465858
+罪犯电影,https://live.metshop.top/huya/11352962
 西游记,http://173.208.234.146/live/vlxyj.m3u8
-谈判专家,https://live.metshop.top/yy/1382735560
-谍战电影,https://live.metshop.top/huya/21059585
-贺岁电影,https://live.metshop.top/huya/11601986
 通化新闻,https://stream2.jlntv.cn/tonghua1/sd/live.m3u8
 野蛮亲家,https://live.metshop.top/huya/23863796
 金庸武侠,https://live.metshop.top/huya/11342435
 金枝欲孽,https://live.metshop.top/huya/29465847
 鉴证实录,https://live.metshop.top/huya/23903183
 闯关东,http://173.208.234.146/live/lbchuangguandong.m3u8
-陀枪师姐,https://live.metshop.top/huya/29465857
 韩国EBS少儿,http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
 韩国EBS少儿,https://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
-鹿鼎记,https://live.metshop.top/huya/23650774
 黄渤电影,https://live.metshop.top/huya/11352876
 归属待核 · 四川,#genre#
 Kangba TV,http://110.185.237.164:8888/hls/30/index.m3u8
@@ -578,119 +578,113 @@ CGNTV Chinese,https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379
 Dali TV,http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 Supreme Master TV,https://lbs-us1.suprememastertv.com/720p.m3u8
 TVBS-Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-WXTV,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 港澳台 · 香港,#genre#
 Pet Club TV,https://petclub-samsungaus.amagi.tv/playlist.m3u8
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 省级 · 上海,#genre#
 都市剧场,http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
 省级 · 云南,#genre#
-云南卫视,http://107.150.60.122/live/ynwshd.m3u8
 云南卫视,http://192.151.150.154/live/ynwshd.m3u8
-云南卫视,http://120.76.248.139/live/bfgd/4200000482.m3u8
+云南卫视,http://107.150.60.122/live/ynwshd.m3u8
 省级 · 内蒙古,#genre#
-内蒙古卫视,http://107.150.60.122/live/nmgws.m3u8
-内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 内蒙古卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
 省级 · 北京,#genre#
 北京卫视,http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
-北京卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
-北京卫视,http://120.76.248.139/live/bfgd/4200000083.m3u8
+北京卫视,http://107.150.60.122/live/bjwshd.m3u8
 省级 · 吉林,#genre#
+吉林卫视,http://107.150.60.122/live/jlwshd.m3u8
+吉林卫视,http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub
 吉林卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd
 省级 · 四川,#genre#
 四川卫视,http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub
-四川卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
+四川卫视,http://107.150.60.122/live/scwshd.m3u8
 省级 · 天津,#genre#
-天津体育,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
 天津体育,http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
-天津卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
+天津体育,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
 天津卫视,http://107.150.60.122/live/tjwshd.m3u8
+天津卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
 天津卫视,http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
 省级 · 宁夏,#genre#
 宁夏卫视,http://107.150.60.122/live/nxws.m3u8
 宁夏卫视,http://198.204.228.26/live/nxws.m3u8
 省级 · 安徽,#genre#
-安徽卫视,http://107.150.60.122/live/ahwshd.m3u8
-安徽卫视,http://198.204.228.26/live/ahwshd.m3u8
+安徽卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd
 安徽卫视,https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+安徽卫视,http://204.12.221.218:8181/3m1080p/ahws.m3u8
+安徽卫视,http://198.204.228.26/live/ahwshd.m3u8
 省级 · 山东,#genre#
-山东卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd
-山东卫视,http://107.150.60.122/live/sdwshd.m3u8
 山东卫视,http://198.204.228.26/live/sdwshd.m3u8
+山东卫视,http://107.150.60.122/live/sdwshd.m3u8
 山东卫视,http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub
 省级 · 山西,#genre#
 山西卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
 山西卫视,http://107.150.60.122/live/sxwshd.m3u8
-山西卫视,http://204.12.221.218:8181/3m1080p/sxws.m3u8
 省级 · 广东,#genre#
 广东体育,http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 广东卫视,https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
-广东卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
 广东卫视,http://107.150.60.122/live/gdwshd.m3u8
-广东卫视,http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
 广东珠江,http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
 省级 · 广西,#genre#
+广西卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
 广西卫视,http://107.150.60.122/live/gxwshd.m3u8
-广西卫视,http://120.76.248.139/live/bfgd/4200000116.m3u8
-广西卫视,http://198.204.228.26/live/gxwshd.m3u8
+广西新闻,http://107.150.60.122/live/gxxw.m3u8
 广西新闻,http://198.204.228.26/live/gxxw.m3u8
 广西新闻,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxxw
-广西新闻,http://38.75.136.137:98/gslb/dsdqpub/gxxw.m3u8?auth=testpub
-广西新闻,http://107.150.60.122/live/gxxw.m3u8
-广西新闻,http://192.151.150.154/live/gxxw.m3u8
 省级 · 新疆,#genre#
-新疆卫视,http://198.204.228.26/live/xjws.m3u8
-新疆卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws
 新疆卫视,http://107.150.60.122/live/xjws.m3u8
-新疆卫视,http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
+新疆卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws
 省级 · 江苏,#genre#
 江苏卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
-江苏卫视,http://107.150.60.122/live/jswshd.m3u8
 江苏卫视,http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009
 江苏卫视,http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
 省级 · 江西,#genre#
-江西卫视,http://107.150.60.122/live/jxwshd.m3u8
 江西卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd
+江西卫视,http://107.150.60.122/live/jxwshd.m3u8
 江西卫视,http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
 省级 · 河北,#genre#
 河北农民,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
 河北卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
 省级 · 河南,#genre#
+河南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd
 河南卫视,http://107.150.60.122/live/hawshd.m3u8
 省级 · 浙江,#genre#
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 浙江卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
-浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+浙江卫视,http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
 省级 · 湖北,#genre#
 湖北卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
-湖北卫视,http://107.150.60.122/live/hbwshd.m3u8
 省级 · 湖南,#genre#
-Hunan Economy Channel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 Hunan Entertainment Channel,http://192.151.150.154/live/hnyl.m3u8
 湖南卫视,https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 湖南卫视,http://107.150.60.122/live/hnwshd.m3u8
+湖南卫视,http://74.91.26.218:82/live/hnwshd.m3u8
+湖南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd
 省级 · 甘肃,#genre#
 甘肃卫视,http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
 甘肃卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
 省级 · 福建,#genre#
-东南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
-东南卫视,http://107.150.60.122/live/dnwshd.m3u8
 东南卫视,http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub
 省级 · 西藏,#genre#
-西藏卫视,http://107.150.60.122/live/xzws.m3u8
 西藏卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
 省级 · 贵州,#genre#
-贵州卫视,http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub
-贵州卫视,http://107.150.60.122/live/gzwshd.m3u8
+贵州卫视,http://204.12.221.218:8181/3m1080p/gzws.m3u8
 贵州卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
 省级 · 辽宁,#genre#
 辽宁卫视,http://204.12.221.218:8181/3m1080p/lnws.m3u8
 辽宁卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd
+辽宁卫视,http://107.150.60.122/live/lnwshd.m3u8
+辽宁卫视,http://198.204.228.26/live/lnwshd.m3u8
+辽宁卫视,http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub
 省级 · 重庆,#genre#
+重庆卫视,http://107.150.60.122/live/cqwshd.m3u8
 重庆卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
+省级 · 陕西,#genre#
+陕西卫视,http://107.150.60.122/live/snwshd.m3u8
+陕西卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd
 省级 · 青海,#genre#
-青海卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
 青海卫视,http://107.150.60.122/live/qhws.m3u8
+青海卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
 省级 · 黑龙江,#genre#
-黑龙江卫视,http://198.204.228.26/live/hljwshd.m3u8
+黑龙江卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
+黑龙江卫视,http://107.150.60.122/live/hljwshd.m3u8
 黑龙江卫视,http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub

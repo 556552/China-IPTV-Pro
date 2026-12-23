@@ -160,7 +160,7 @@
 | 国外频道 · 玻利维亚 | — | Red DTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red Rubi | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Red Sudamericana TV | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Red TV Shop | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | Red TV Shop | iptv-org | 短时快检 |
 | 国外频道 · 玻利维亚 | — | Red Uno | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | RedADvenir TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Reflejos TV | iptv-org | 线路待核 |

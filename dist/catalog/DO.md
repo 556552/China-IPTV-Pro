@@ -169,15 +169,15 @@
 | 国外频道 · 多米尼加共和国 | — | Maniel TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Marka TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Marla Vision | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Mega Cine TV | iptv-org | 短时快检 |
+| 国外频道 · 多米尼加共和国 | — | Mega Cine TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | MegaVision TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Mi Pueblo Tv | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | MiTV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Miavision TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Miavision TV | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Microvision 10 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Mision ELTV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Moca Vision Canal 48 | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Montecristi Digital 8 | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Montecristi Digital 8 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Montones TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | MorroTV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Mun2TV | iptv-org | 线路待核 |
@@ -191,7 +191,7 @@
 | 国外频道 · 多米尼加共和国 | — | Noticias 16 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Notisur TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Nueva Vision 14 | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | OEPM TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | OEPM TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | ORBIT TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Onda TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Oriental TV | iptv-org | 线路待核 |

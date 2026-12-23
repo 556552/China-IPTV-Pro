@@ -133,7 +133,7 @@
 | 国外频道 · 厄瓜多尔 | — | Premier Television | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | PrensaEc | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Princesa Estereo TV | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Puruwa TV | iptv-org | 短时快检 |
+| 国外频道 · 厄瓜多尔 | — | Puruwa TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | REY TV Canal 39 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | RTRTV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | RTS | iptv-org | 线路待核 |
@@ -180,7 +180,7 @@
 | 国外频道 · 厄瓜多尔 | — | TV Chunchi | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Cisne | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Color Canal 36 | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | TV Legislativa | iptv-org | 60 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | TV Legislativa | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV MICC | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Pacifico | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | TV Universal Ecuador | iptv-org | 线路待核 |

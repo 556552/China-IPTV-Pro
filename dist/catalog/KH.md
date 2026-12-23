@@ -10,7 +10,7 @@
 | 国外频道 · 柬埔寨 | — | Bayon TV | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | CITV Channel | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | CNC | iptv-org | 线路待核 |
-| 国外频道 · 柬埔寨 | — | CTN | iptv-org | 300 秒解码 |
+| 国外频道 · 柬埔寨 | — | CTN | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | CTV 9 | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | CTV8 HD | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | D Music | iptv-org | 线路待核 |
