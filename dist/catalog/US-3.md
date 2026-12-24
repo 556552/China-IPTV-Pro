@@ -186,7 +186,7 @@
 | 国外频道 · 美国 | — | Dungeon TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dungeons &amp; Dragons Adventures | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dunya News USA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Dynasty | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Dynasty | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | E! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | E! Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | E! Keeping Up | iptv-org | 线路待核 |
@@ -198,10 +198,10 @@
 | 国外频道 · 美国 | — | EBCAM Channel 6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | EBCAM Channel 9 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | EBCAM Channel 98 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | EBS | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | EBS | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | EBS America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | EBS Cinema | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | EBS Musika | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | EBS Cinema | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | EBS Musika | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | EBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ECAT Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ECAT Government Channel | iptv-org | 线路待核 |
@@ -215,7 +215,7 @@
 | 国外频道 · 美国 | — | EPlusTV 6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ERCN TV-12 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ERIPM | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ES.TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ES.TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | ESAN TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ESAT | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ESNE TV | iptv-org | 线路待核 |
@@ -232,7 +232,7 @@
 | 国外频道 · 美国 | — | ESPN Deportes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ESPN Extra Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ESPN Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ESPN8: The Ocho | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ESPN8: The Ocho | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | ESPNU | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ESPNews | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ESR 24x7 eSports Network | iptv-org | 线路待核 |
@@ -242,7 +242,7 @@
 | 国外频道 · 美国 | — | EVE | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | EVRGRN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | EVTV Miami | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | EWTN | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | EWTN | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | EXTV-G | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | EYE95 America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Eagle One News | iptv-org | 线路待核 |

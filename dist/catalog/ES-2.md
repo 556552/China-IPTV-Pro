@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 西班牙 | — | STZ Telebista | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | SX3 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Sal Television Cadiz | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Sal Television Cadiz | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Selekt | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Series por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Sevilla FC TV | iptv-org | 线路待核 |
@@ -132,7 +132,7 @@
 | 国外频道 · 西班牙 | — | Valles Visio | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vamos Bar por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vamos por Movistar Plus+ | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Ventdelnord TV | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Ventdelnord TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Veo7 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Verbena TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viaggi &amp; Sapori | iptv-org | 线路待核 |

@@ -20,12 +20,12 @@
 | 国外频道 · 美国 | — | Smithsonian Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smithsonian Channel Asia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smithsonian Channel Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel Pluto TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Smithsonian Channel Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smithsonian Channel Selects | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smurf TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smyrna TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | So Yummy! | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | So... Real | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | So... Real | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sodere TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Somerville GovTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Song TV | iptv-org | 线路待核 |
@@ -36,21 +36,21 @@
 | 国外频道 · 美国 | — | Sony Canal Escape Perfecto | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sony Canal Novelas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sony Channel Andes | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony KAL Hindi | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Sony KAL Hindi | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sony Max US | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony Movies | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Sony Movies Latin America | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Sony Movies | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sony Movies Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sony SAB USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sophie Braut wider Willen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sorpresa! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Soul of the South Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sound View Community Media | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Sound View Community Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Haven Government Access | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park En Francais | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Cartman Collection | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Colecao Cartman | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | South Park: Colecao Kenny | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | South Park: Colecao Kenny | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Colecao Kyle | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Colecao Stan | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | South Park: Coleccion Cartman | iptv-org | 线路待核 |
@@ -141,8 +141,8 @@
 | 国外频道 · 美国 | — | Stockton Gov TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Stoneham TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Stop Satellite Tax Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Stories by AMC | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Story Television | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Stories by AMC | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Story Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Strange Paradise | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Street Music 4U | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Strongman | iptv-org | 线路待核 |

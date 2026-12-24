@@ -101,7 +101,7 @@
 | 国外频道 · 匈牙利 | — | Mezokovesdi Televizio | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Minimax | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Miskolc TV | iptv-org | 线路待核 |
-| 国外频道 · 匈牙利 | — | Mora-Net TV | iptv-org | 线路待核 |
+| 国外频道 · 匈牙利 | — | Mora-Net TV | iptv-org | 300 秒解码 |
 | 国外频道 · 匈牙利 | — | Mozi+ | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Moziklub | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Moziverzum | iptv-org | 线路待核 |

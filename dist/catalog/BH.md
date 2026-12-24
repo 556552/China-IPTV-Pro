@@ -9,4 +9,4 @@
 | 国外频道 · 巴林 | — | Bahrain Quran | iptv-org | 线路待核 |
 | 国外频道 · 巴林 | — | Bahrain Sports 1 | iptv-org | 线路待核 |
 | 国外频道 · 巴林 | — | Bahrain Sports 2 | iptv-org | 线路待核 |
-| 国外频道 · 巴林 | — | Bahrain TV | iptv-org | 线路待核 |
+| 国外频道 · 巴林 | — | Bahrain TV | iptv-org | 60 秒解码 |

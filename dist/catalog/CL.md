@@ -155,7 +155,7 @@
 | 国外频道 · 智利 | — | Elion Canal Digital | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Elquina TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Emocion TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | En Linea Maule | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | En Linea Maule | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | EnerGeek | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | EnerGeek FAN | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | EnerGeek Radio | iptv-org | 线路待核 |
@@ -336,7 +336,7 @@
 | 国外频道 · 智利 | — | Radio Q | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Rancagua FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Ritmo FM | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Suyai TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Radio Suyai TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Radio Touch TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Tributo Valentina | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio UC | iptv-org | 线路待核 |
@@ -368,7 +368,7 @@
 | 国外频道 · 智利 | — | Romantica TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Ruidos FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | SB Television | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | SUR TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | SUR TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Sabor TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Salesianos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | San Nicolas TV | iptv-org | 线路待核 |

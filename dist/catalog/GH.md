@@ -202,7 +202,7 @@
 | 国外频道 · 加纳 | — | TAC TV | iptv-org | 线路待核 |
 | 国外频道 · 加纳 | — | TV Africa | iptv-org | 线路待核 |
 | 国外频道 · 加纳 | — | TV Xyz | iptv-org | 线路待核 |
-| 国外频道 · 加纳 | — | TV3 | iptv-org | 300 秒解码 |
+| 国外频道 · 加纳 | — | TV3 | iptv-org | 短时快检 |
 | 国外频道 · 加纳 | — | Temko TV | iptv-org | 线路待核 |
 | 国外频道 · 加纳 | — | The Base Gospel | iptv-org | 线路待核 |
 | 国外频道 · 加纳 | — | Thunder TV | iptv-org | 线路待核 |

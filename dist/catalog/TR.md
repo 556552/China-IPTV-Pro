@@ -159,9 +159,9 @@
 | 国外频道 · 土耳其 | — | Go2Travel | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Gonca TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Gozde TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Grand Cinema | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Grand Cinema | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Guney TV Tarsus | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Guneydogu TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Guneydogu TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | HRT Akdeniz TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | HTSpor TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Haber Global | iptv-org | 线路待核 |
@@ -311,7 +311,7 @@
 | 国外频道 · 土耳其 | — | Star TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Sun RTV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TAY TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TBMM TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | TBMM TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | TGRT | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TGRT Belgesel | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TGRT Europe | iptv-org | 线路待核 |
@@ -377,7 +377,7 @@
 | 国外频道 · 土耳其 | — | Toprak TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Trabzon Buyuksehir Belediyesi TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Trakya Turk | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TurkHaber TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | TurkHaber TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Turksat Saat | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Turksat Tanitim | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | UU TV 1 | iptv-org | 线路待核 |

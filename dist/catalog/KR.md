@@ -278,7 +278,7 @@
 | 国外频道 · 韩国 | — | Viki | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Vlending | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | W Shopping | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | WBC TV | iptv-org | 短时快检 |
+| 国外频道 · 韩国 | — | WBC TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | WBS TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | WeLike | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | WeeTV | iptv-org | 线路待核 |

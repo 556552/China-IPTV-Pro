@@ -60,7 +60,7 @@
 | 国外频道 · 西班牙 | — | Anime Vision | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Anime Vision Classics | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Antena 3 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Antena 3 Internacional | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 西班牙 | — | Antena 3 Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aqui No Hay Quien Viva | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Arabi TV Yecla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aragon TV | iptv-org | 线路待核 |
@@ -198,7 +198,7 @@
 | 国外频道 · 西班牙 | — | Diez TV Ubeda | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Disney Junior | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Distrito TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Distrito TV | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Divinity | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Documentales por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Drama por Movistar Plus+ | iptv-org | 线路待核 |
@@ -210,7 +210,7 @@
 | 国外频道 · 西班牙 | — | ETB 2 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | ETB Events 1 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | ETB1 On | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | ETB2 On | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | ETB2 On | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | EWTN Espana | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | EiTB 2 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | El 33 | iptv-org | 线路待核 |

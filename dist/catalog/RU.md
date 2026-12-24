@@ -299,7 +299,7 @@
 | 国外频道 · 俄罗斯 | — | IPTVPLAY MultSkazki | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Illusion+ | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | India | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Indiyskoye Kino | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Indiyskoye Kino | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Infokanal Dom.ru Gid | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Infokanal Telekarta | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ingushetia | iptv-org | 线路待核 |

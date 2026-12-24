@@ -106,7 +106,7 @@
 | 国外频道 · 印度 | — | Anandpur Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anbu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Andy Haryana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Angel TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Angel TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjan TV | iptv-org | 线路待核 |
@@ -306,12 +306,12 @@
 | 国外频道 · 印度 | — | DD Kashir | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Kisan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Madhya Pradesh | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD Malayalam | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD Manipur | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD Meghalaya | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD Mizoram | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD Nagaland | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD National | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | DD Malayalam | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | DD Manipur | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | DD Meghalaya | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | DD Mizoram | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | DD Nagaland | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | DD National | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | DD News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD News Gujarati | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Odia | iptv-org | 线路待核 |

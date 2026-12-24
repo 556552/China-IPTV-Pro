@@ -21,7 +21,7 @@
 | 国外频道 · 海地 | — | Radio Tele Caramel | iptv-org | 线路待核 |
 | 国外频道 · 海地 | — | Radio Tele Controle | iptv-org | 线路待核 |
 | 国外频道 · 海地 | — | Radio Tele Eclair | iptv-org | 线路待核 |
-| 国外频道 · 海地 | — | Radio Tele Full Gospel | iptv-org | 300 秒解码 |
+| 国外频道 · 海地 | — | Radio Tele Full Gospel | iptv-org | 短时快检 |
 | 国外频道 · 海地 | — | Radio Tele Galaxie | iptv-org | 线路待核 |
 | 国外频道 · 海地 | — | Radio Tele Ginen | iptv-org | 线路待核 |
 | 国外频道 · 海地 | — | Radio Tele Hit | iptv-org | 线路待核 |

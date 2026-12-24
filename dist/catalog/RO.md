@@ -104,7 +104,7 @@
 | 国外频道 · 罗马尼亚 | — | HD365 TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | HGTV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Halloween Non Stop | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Happy Channel | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Happy Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Hello Taste | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Hora TV | iptv-org | 线路待核 |
@@ -113,7 +113,7 @@
 | 国外频道 · 罗马尼亚 | — | Impact TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV Dance | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | In Puii Mei | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Inedit TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Info HD | iptv-org | 线路待核 |
@@ -211,7 +211,7 @@
 | 国外频道 · 罗马尼亚 | — | Romantic FM | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Salajeanul INFO | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Sangeorz TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Sens TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Sens TV | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Shop On TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | SkyShowtime 1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | SkyShowtime 2 | iptv-org | 线路待核 |
@@ -247,7 +247,7 @@
 | 国外频道 · 罗马尼亚 | — | TVR Timisoara | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVSat | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Taraf TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Tele7ABC HD | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Tele7ABC HD | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Tele7music | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TeleM Botosani | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TeleM Iasi | iptv-org | 线路待核 |

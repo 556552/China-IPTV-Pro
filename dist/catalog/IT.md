@@ -317,7 +317,7 @@
 | 国外频道 · 意大利 | — | Rai Italia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Ladinia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Movie | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai News 24 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Rai News 24 | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Rai Premium | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Radio 2 Visual | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Sport | iptv-org | 线路待核 |
@@ -345,7 +345,7 @@
 | 国外频道 · 意大利 | — | Retesole Lazio | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Reteveneta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Roma TV 82 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Romantica TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Romantica TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Rossini TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | S1 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | SCT | iptv-org | 线路待核 |

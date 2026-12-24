@@ -336,7 +336,7 @@
 | 国外频道 · 荷兰 | — | Visit-X TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | WEEFF TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | WOS | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | WeertFM TV | iptv-org | 60 秒解码 |
+| 国外频道 · 荷兰 | — | WeertFM TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | X-MO | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | XITE | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | XITE 60s &amp; 70s Groove | iptv-org | 线路待核 |

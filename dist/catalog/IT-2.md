@@ -96,7 +96,7 @@
 | 国外频道 · 意大利 | — | Uno4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | V2BEAT TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | VH1 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Value 24 TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Value 24 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Vera TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Video 33 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Video Calabria | iptv-org | 线路待核 |

@@ -329,7 +329,7 @@
 | 国外频道 · 阿根廷 | — | Multimedios Colonia Avellaneda | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Multivision Federal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | MusicTop | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | NET TV | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | NET TV | iptv-org | 短时快检 |
 | 国外频道 · 阿根廷 | — | NG Federal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Neo TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Neox TV | iptv-org | 线路待核 |
@@ -425,7 +425,7 @@
 | 国外频道 · 阿根廷 | — | Telefe Interior | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Internacional | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Rosario | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Telefe Salta | iptv-org | 60 秒解码 |
+| 国外频道 · 阿根廷 | — | Telefe Salta | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Santa Fe | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Tucuman | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telemax | iptv-org | 线路待核 |

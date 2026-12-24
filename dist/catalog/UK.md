@@ -140,7 +140,7 @@
 | 国外频道 · 英国 | — | Cartoon Network Western Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito CEE | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Cartoonito MENA | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Cartoonito MENA | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito Western Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Celeb TV UK | iptv-org | 线路待核 |
@@ -286,7 +286,7 @@
 | 国外频道 · 英国 | — | High Street TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | High Street TV 3 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | High Street TV 4 | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | History Hit | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | History Hit | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Hobby Maker | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Homey's | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Hope Channel UK | iptv-org | 线路待核 |
@@ -410,7 +410,7 @@
 | 国外频道 · 英国 | — | Planet Fun | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Planet Knowledge | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Politics Punjab | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Pop | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Pop | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Pop Up | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Potta-Divine TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Psychic Today | iptv-org | 线路待核 |
@@ -443,7 +443,7 @@
 | 国外频道 · 英国 | — | STV Central | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | STV North | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Safeer TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Sangat TV | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Sangat TV | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Sawt Alitra TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Setanta Sports | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Setareh TV | iptv-org | 线路待核 |

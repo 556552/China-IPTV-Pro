@@ -265,7 +265,7 @@
 | 国外频道 · 巴西 | — | Telecine Touch | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Tere TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Terra Viva | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TikTok Radio Brasil | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | TikTok Radio Brasil | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Times Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Tooncast Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Travel Box Brazil | iptv-org | 线路待核 |

@@ -9,7 +9,7 @@
 | 国外频道 · 卡塔尔 | — | Al Jazeera | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera 2 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera Documentary | iptv-org | 线路待核 |
-| 国外频道 · 卡塔尔 | — | Al Jazeera Mubasher | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | Al Jazeera Mubasher | iptv-org | 60 秒解码 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera Mubasher 24 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera Mubasher Broadcast 2 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Maaref TV | iptv-org | 线路待核 |
@@ -30,7 +30,7 @@
 | 国外频道 · 卡塔尔 | — | Alkass Ten | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass Three | iptv-org | 300 秒解码 |
 | 国外频道 · 卡塔尔 | — | Alkass Two | iptv-org | 线路待核 |
-| 国外频道 · 卡塔尔 | — | Baraem | iptv-org | 300 秒解码 |
+| 国外频道 · 卡塔尔 | — | Baraem | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Be Junior | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Dohat Alquran TV | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | JeemTV | iptv-org | 线路待核 |

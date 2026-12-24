@@ -43,7 +43,7 @@
 | 国外频道 · 洪都拉斯 | — | Choluvision Canal 27 | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | DTV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Deportes TVC | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | Dios Te Ve | iptv-org | 60 秒解码 |
+| 国外频道 · 洪都拉斯 | — | Dios Te Ve | iptv-org | 300 秒解码 |
 | 国外频道 · 洪都拉斯 | — | Dios Te Ve Kids | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Dios Tv Talanga | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | EDN TV | iptv-org | 线路待核 |

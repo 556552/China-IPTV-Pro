@@ -128,7 +128,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal INFO TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Institucional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal JMTV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal Mas Television | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Canal Mas Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Metropolitano | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Monteria | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Mundo Vision | iptv-org | 线路待核 |
@@ -362,7 +362,7 @@
 | 国外频道 · 哥伦比亚 | — | Raizal TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Ranchenato TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Red Oriente TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Red+ | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Red+ | iptv-org | 短时快检 |
 | 国外频道 · 哥伦比亚 | — | Region TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Reyali | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Rio Television | iptv-org | 线路待核 |

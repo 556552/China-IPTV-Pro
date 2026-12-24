@@ -200,7 +200,7 @@
 | 国外频道 · 印度 | — | Knock TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kochu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kolkata News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kolkata TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Kolkata TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kripa TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Krishi Pitaara | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kushi TV | iptv-org | 线路待核 |
@@ -335,8 +335,8 @@
 | 国外频道 · 印度 | — | NDTV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Good Times | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NE Bharat24 | iptv-org | 线路待核 |
@@ -416,12 +416,12 @@
 | 国外频道 · 印度 | — | News Live Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News Malayalam 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News Marathi 24x7 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News Nation | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 印度 | — | News Nation 81 | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | News Only | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | News Nation | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | News Nation 81 | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | News Only | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News Plus 24x7 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News State MP &amp; CHG | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | News State MP &amp; CHG | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | News State Maharashtra Goa | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | News State Punjab Haryana Himachal | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News State UP &amp; UK | iptv-org | 线路待核 |
@@ -457,7 +457,7 @@
 | 国外频道 · 印度 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nijam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nimbark TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nireekshana TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Nireekshana TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nistha | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Non Stop Bharat | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Northeast Live | iptv-org | 60 秒解码 |
@@ -485,7 +485,7 @@
 | 国外频道 · 印度 | — | PTC Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Punjabi Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Simran | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Padharo SA | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Padharo SA | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Pankh | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Paras Gold | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Paras TV | iptv-org | 线路待核 |

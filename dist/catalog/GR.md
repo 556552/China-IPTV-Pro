@@ -69,7 +69,7 @@
 | 国外频道 · 希腊 | — | ENA Channel | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | ENA TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | ERT Christmas | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | ERT Cosmos | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | ERT Cosmos | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | ERT Eurovision Channel | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | ERT Kids | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | ERT Music | iptv-org | 线路待核 |

@@ -361,17 +361,17 @@
 | 国外频道 · 美国 | — | NBA TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA TV International | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA TV Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NBC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC American Crimes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Comedy Vault | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC LX Home | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NBC LX Home | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC News NOW | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Boston | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports California Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NBC Sports NOW | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Philadelphia Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC True CRMZ | iptv-org | 线路待核 |
@@ -385,7 +385,7 @@
 | 国外频道 · 美国 | — | NCAA Season Ticket 4 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCAA Season Ticket 5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCCTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NCIS | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NCIS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCIS: Los Angeles | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCM Community Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NCM Educational &amp; Kids Channel | iptv-org | 线路待核 |
@@ -407,7 +407,7 @@
 | 国外频道 · 美国 | — | NETV-194 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NEW K-POP | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NEW K.MOVIES | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NFL Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | NFL Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NFL Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NFL RedZone | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NFL Sunday Ticket | iptv-org | 线路待核 |

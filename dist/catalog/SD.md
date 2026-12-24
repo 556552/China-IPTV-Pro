@@ -15,7 +15,7 @@
 | 国外频道 · 苏丹 | — | Ashorooq TV | iptv-org | 线路待核 |
 | 国外频道 · 苏丹 | — | Blue Nile Channel | iptv-org | 线路待核 |
 | 国外频道 · 苏丹 | — | Blue Nile Channel 2 | iptv-org | 线路待核 |
-| 国外频道 · 苏丹 | — | Dabanga TV | iptv-org | 线路待核 |
+| 国外频道 · 苏丹 | — | Dabanga TV | iptv-org | 300 秒解码 |
 | 国外频道 · 苏丹 | — | Kanon TV Sudan | iptv-org | 线路待核 |
 | 国外频道 · 苏丹 | — | Karari TV | iptv-org | 线路待核 |
 | 国外频道 · 苏丹 | — | Kassala TV | iptv-org | 线路待核 |

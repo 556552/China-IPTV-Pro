@@ -161,7 +161,7 @@
 | 国外频道 · 秘鲁 | — | Imagen TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Imagen Television Rioja | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Impacto Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Imperial Television | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Imperial Television | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | Inkavision | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Innova FM TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Intuitiva TV | iptv-org | 线路待核 |
@@ -322,7 +322,7 @@
 | 国外频道 · 秘鲁 | — | Sistema 1 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Sol Stereo TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | SolTV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Solar Television | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Solar Television | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Solnet TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Somos Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | SoriTV | iptv-org | 线路待核 |
@@ -400,7 +400,7 @@
 | 国外频道 · 秘鲁 | — | Unicentro TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Unife TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Unitel | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Universitaria TV | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Universitaria TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Universitario TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Uranio TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VNP | iptv-org | 线路待核 |

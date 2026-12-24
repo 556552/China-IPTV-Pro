@@ -192,7 +192,7 @@
 | 国外频道 · 伊朗 | — | Zagros TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Zanjan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Zed TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | iFilm 2 | iptv-org | 短时快检 |
+| 国外频道 · 伊朗 | — | iFilm 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | iFilm Arabic | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | iFilm English | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | iFilm Persian | iptv-org | 线路待核 |

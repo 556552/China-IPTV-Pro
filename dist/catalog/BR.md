@@ -6,7 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 巴西 | — | +MaisUm | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | +MaisUm | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | +SBT Novelas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | 1001 Noites | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | AWTV | iptv-org | 线路待核 |
@@ -84,7 +84,7 @@
 | 国外频道 · 巴西 | — | Canal Metropolitano de Noticias | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Off | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Ricos | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal Rural | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Canal Rural | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal START | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Saude | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Sete | iptv-org | 线路待核 |
@@ -290,7 +290,7 @@
 | 国外频道 · 巴西 | — | Premiere FC 9 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Prime Box Brazil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Primer TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | RBATV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | RBATV | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | RBI TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBS TV Caxias do Sul | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBS TV Pelotas | iptv-org | 线路待核 |
@@ -395,7 +395,7 @@
 | 国外频道 · 巴西 | — | SBT Kids | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT MS | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SBT News | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | SBT News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Nova Mutum | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Para | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Rio | iptv-org | 线路待核 |

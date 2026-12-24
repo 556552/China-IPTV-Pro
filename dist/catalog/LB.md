@@ -30,7 +30,7 @@
 | 国外频道 · 黎巴嫩 | — | Nabaa TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | New Vision TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Nour Al Koddass | iptv-org | 线路待核 |
-| 国外频道 · 黎巴嫩 | — | Nour Al Sharq | iptv-org | 线路待核 |
+| 国外频道 · 黎巴嫩 | — | Nour Al Sharq | iptv-org | 300 秒解码 |
 | 国外频道 · 黎巴嫩 | — | Nour El Shabeb | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Nour Kids | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Nour Mariam | iptv-org | 线路待核 |

@@ -44,9 +44,9 @@
 | 国外频道 · 瑞典 | — | Crazy Ex-Girlfriend | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Dalavision | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Dallas Cowboys Cheerleaders | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Dating Naked UK | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Dating Naked UK | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | De unge modre | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Den gule sofa med Allan Sindberg | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Den gule sofa med Allan Sindberg | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Det sene show med Christian Fuhlendorff | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Di TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Discovery Channel | iptv-org | 线路待核 |
@@ -260,7 +260,7 @@
 | 国外频道 · 瑞典 | — | The Twilight Zone | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Til Middag Hos | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Til julefrokost hos r8Dio | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | True crime fran Viaplay | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | True crime fran Viaplay | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Tvins | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Unga Mammor | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | V Classics | iptv-org | 线路待核 |

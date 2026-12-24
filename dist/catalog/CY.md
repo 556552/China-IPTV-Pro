@@ -59,7 +59,7 @@
 | 国外频道 · 塞浦路斯 | — | MyCam TV White | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | MyCam TV Young | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | OMONOIA TV | iptv-org | 线路待核 |
-| 国外频道 · 塞浦路斯 | — | Omega Channel | iptv-org | 线路待核 |
+| 国外频道 · 塞浦路斯 | — | Omega Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 塞浦路斯 | — | One Channel Cyprus | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Plus TV | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Primetel Sports 1 | iptv-org | 线路待核 |

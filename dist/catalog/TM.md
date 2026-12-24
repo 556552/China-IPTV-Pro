@@ -8,7 +8,7 @@
 | 国外频道 · 土库曼斯坦 | — | Arkadag TV | iptv-org | 线路待核 |
 | 国外频道 · 土库曼斯坦 | — | Asgabat | iptv-org | 线路待核 |
 | 国外频道 · 土库曼斯坦 | — | Miras | iptv-org | 线路待核 |
-| 国外频道 · 土库曼斯坦 | — | Turkmen Owazy | iptv-org | 60 秒解码 |
+| 国外频道 · 土库曼斯坦 | — | Turkmen Owazy | iptv-org | 线路待核 |
 | 国外频道 · 土库曼斯坦 | — | Turkmenistan | iptv-org | 线路待核 |
 | 国外频道 · 土库曼斯坦 | — | Turkmenistan Sport | iptv-org | 线路待核 |
 | 国外频道 · 土库曼斯坦 | — | Yaslyk | iptv-org | 线路待核 |

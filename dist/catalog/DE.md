@@ -151,9 +151,9 @@
 | 国外频道 · 德国 | — | GustrowTV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Gute Laune TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | HGTV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | HSE | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | HSE Extra | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | HSE Trend | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | HSE | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | HSE Extra | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | HSE Trend | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Hamburg 1 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Handystar | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Handystar 2 | iptv-org | 线路待核 |
@@ -371,7 +371,7 @@
 | 国外频道 · 德国 | — | Pluto TV Haialarm | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Heisse Nachte Retro | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Histoire | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Historia | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Historia | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Historische Serien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Horror-Serien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Impacto | iptv-org | 线路待核 |
@@ -408,7 +408,7 @@
 | 国外频道 · 德国 | — | Pluto TV Serie Crime | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Serie Sci-Fi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Series Fantastiques | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Series criminales | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Series criminales | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Sharks | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Sherlock | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Shore | iptv-org | 线路待核 |
@@ -421,7 +421,7 @@
 | 国外频道 · 德国 | — | Pluto TV Super Kids | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Teen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Telenovelas | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Telenovelas Clasicas | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Telenovelas Clasicas | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Telerealite France | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Toons | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Toto | iptv-org | 线路待核 |

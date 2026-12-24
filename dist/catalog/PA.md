@@ -64,5 +64,5 @@
 | 国外频道 · 巴拿马 | — | Tropical Moon Urban TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | Tu Canal TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | UniCOS | iptv-org | 线路待核 |
-| 国外频道 · 巴拿马 | — | Vision Latina | iptv-org | 60 秒解码 |
+| 国外频道 · 巴拿马 | — | Vision Latina | iptv-org | 300 秒解码 |
 | 国外频道 · 巴拿马 | — | Viva Canal 33 | iptv-org | 线路待核 |

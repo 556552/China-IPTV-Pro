@@ -38,10 +38,10 @@
 | 国外频道 · 印度 | — | Public First | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Public Movies | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Public Music | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Public TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pudhari News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pulari TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pulse 24 | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Public TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Pudhari News | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Pulari TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Pulse 24 | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Punjab Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Punjabi Beat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Punjabi Beats HD | iptv-org | 线路待核 |

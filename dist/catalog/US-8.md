@@ -26,15 +26,15 @@
 | 国外频道 · 美国 | — | Pluto TV Series | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series Acao | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series Comedia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Series Criminais | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Criminais | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Pluto TV Series Drama | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Series Latinas | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Series Novelescas | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Series Retro | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Series Sci-Fi | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Series de Accion | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Series de Comedia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Series de Crimen | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Latinas | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Series Novelescas | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Series Retro | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Series Sci-Fi | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Series de Accion | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Series de Comedia | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Series de Crimen | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Pluto TV Series de Drama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series de Otros Continentes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series de Sci-Fi | iptv-org | 线路待核 |

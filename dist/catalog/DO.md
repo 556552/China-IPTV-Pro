@@ -167,7 +167,7 @@
 | 国外频道 · 多米尼加共和国 | — | Makina TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Manaclar Television | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Maniel TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Marka TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Marka TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Marla Vision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Mega Cine TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | MegaVision TV | iptv-org | 线路待核 |
@@ -257,7 +257,7 @@
 | 国外频道 · 多米尼加共和国 | — | TV Daja | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TV Exitos | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TV Higuey Digital | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | TV Luz | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | TV Luz | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | TV Montana Canal 10 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TV Plata | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TV Vision | iptv-org | 线路待核 |
