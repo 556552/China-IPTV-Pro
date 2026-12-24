@@ -106,7 +106,7 @@
 | 国外频道 · 印度 | — | Anandpur Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anbu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Andy Haryana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Angel TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Angel TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjan TV | iptv-org | 线路待核 |
@@ -433,8 +433,8 @@
 | 国外频道 · 印度 | — | Enterr 10 Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Enterr 10 Rangeela | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Enterr10 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Epic Bharat | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Epic Bhojpuri | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Epic Bharat | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Epic Bhojpuri | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Epic Crimes | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Epic Kids | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Epic Music | iptv-org | 线路待核 |
@@ -501,8 +501,8 @@
 | 国外频道 · 印度 | — | Gospel TV India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | GosreeVision | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Grace Family TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Grace TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Grace TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Green Chillies | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Green Gold TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Green Gold TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Gregorian TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Growth Now News | iptv-org | 线路待核 |

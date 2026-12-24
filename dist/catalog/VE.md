@@ -69,7 +69,7 @@
 | 国外频道 · 委内瑞拉 | — | Guaro TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Humor Max | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | IVC | iptv-org | 300 秒解码 |
+| 国外频道 · 委内瑞拉 | — | IVC | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | IVC Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Imparcial TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Inter TV | iptv-org | 线路待核 |
@@ -121,7 +121,7 @@
 | 国外频道 · 委内瑞拉 | — | RLV TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Radio Cayaurima TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Radio Natividad TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Reforma TV | iptv-org | 300 秒解码 |
+| 国外频道 · 委内瑞拉 | — | Reforma TV | iptv-org | 60 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Roscio TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | SUR TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Santa Ana TV | iptv-org | 线路待核 |

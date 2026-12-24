@@ -170,7 +170,7 @@
 | 国外频道 · 德国 | — | ZDFinfo | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ZDFneo | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Zwei Music Television | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | arte | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | arte | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | auto motor und sport channel | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | bw-future.tv | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | dctp.tv | iptv-org | 线路待核 |

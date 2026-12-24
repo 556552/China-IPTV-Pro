@@ -5,6 +5,8 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 埃及 | — | 3yoon TV | iptv-org | 线路待核 |
+| 国外频道 · 埃及 | — | 5Kids | iptv-org | 线路待核 |
+| 国外频道 · 埃及 | — | 5Movies | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Aghapy TV | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Al Ahly TV | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Al Ghad Plus | iptv-org | 线路待核 |
@@ -39,7 +41,7 @@
 | 国外频道 · 埃及 | — | Cima | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Cookies Kids | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Coptic TV | iptv-org | 线路待核 |
-| 国外频道 · 埃及 | — | DMC | iptv-org | 线路待核 |
+| 国外频道 · 埃及 | — | DMC | iptv-org | 300 秒解码 |
 | 国外频道 · 埃及 | — | DMC Drama | iptv-org | 300 秒解码 |
 | 国外频道 · 埃及 | — | ERTU 1 | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | ERTU 2 | iptv-org | 线路待核 |

@@ -246,7 +246,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -380,7 +380,7 @@
 | 国外频道 · 法国 | — | Persiana HD | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Iranian | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Junior | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Korea | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | Persiana Korea | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | Persiana Latino | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Medical | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Music | iptv-org | 线路待核 |
@@ -448,9 +448,9 @@
 | 国外频道 · 法国 | — | Short Films TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sikka TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Blacklist | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Sony One Favoris | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Sony One Favoris | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | Sony One Hits Action | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Sony One Hits Comedie | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | Sony One Hits Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Thriller | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sport en France | iptv-org | 线路待核 |

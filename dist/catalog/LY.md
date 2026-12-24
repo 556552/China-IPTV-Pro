@@ -22,6 +22,7 @@
 | 国外频道 · 利比亚 | — | Libya Panorama Channel | iptv-org | 线路待核 |
 | 国外频道 · 利比亚 | — | Libya Sport TV 1 | iptv-org | 线路待核 |
 | 国外频道 · 利比亚 | — | Libya Sport TV 2 | iptv-org | 线路待核 |
+| 国外频道 · 利比亚 | — | Libya Tripoly | iptv-org | 线路待核 |
 | 国外频道 · 利比亚 | — | NLC Kids | iptv-org | 线路待核 |
 | 国外频道 · 利比亚 | — | NLC News | iptv-org | 线路待核 |
 | 国外频道 · 利比亚 | — | New Libya Channel | iptv-org | 线路待核 |

@@ -63,7 +63,7 @@
 | 国外频道 · 俄罗斯 | — | Premialnoe | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Priklyucheniya | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Prima | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Pro Business | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | Pro Business | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Pro Lyubov | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Pro100TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Prodvizhenie | iptv-org | 线路待核 |
@@ -112,7 +112,7 @@
 | 国外频道 · 俄罗斯 | — | Romantichnyy serial | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rossiya 1 Vainah | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rus | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Russia-24 | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | Russia-K | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russian Extreme | iptv-org | 线路待核 |
@@ -342,7 +342,7 @@
 | 国外频道 · 俄罗斯 | — | Vera 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Verba | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Vesna | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Vesti FM | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Vesti FM | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | Vestnik Nadyma | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Vetta 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Vital Basketball | iptv-org | 线路待核 |

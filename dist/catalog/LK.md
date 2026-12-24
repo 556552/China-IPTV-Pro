@@ -31,7 +31,7 @@
 | 国外频道 · 斯里兰卡 | — | Guru TV | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | Haritha TV | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | Hi TV | iptv-org | 线路待核 |
-| 国外频道 · 斯里兰卡 | — | Hiru TV | iptv-org | 60 秒解码 |
+| 国外频道 · 斯里兰卡 | — | Hiru TV | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | Holy Mary | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | ITN | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | Imai TV | iptv-org | 线路待核 |

@@ -72,6 +72,7 @@
 | 国外频道 · 土耳其 | — | Cem TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Ciftci TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Cine 1 | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Cine 5 TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Cocuk Smart | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Cosmo EN | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | DHA | iptv-org | 线路待核 |
@@ -160,7 +161,7 @@
 | 国外频道 · 土耳其 | — | Gozde TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Grand Cinema | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Guney TV Tarsus | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Guneydogu TV | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | Guneydogu TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | HRT Akdeniz TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | HTSpor TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Haber Global | iptv-org | 线路待核 |
@@ -376,7 +377,7 @@
 | 国外频道 · 土耳其 | — | Toprak TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Trabzon Buyuksehir Belediyesi TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Trakya Turk | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TurkHaber TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | TurkHaber TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Turksat Saat | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Turksat Tanitim | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | UU TV 1 | iptv-org | 线路待核 |
@@ -392,7 +393,7 @@
 | 国外频道 · 土耳其 | — | V TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Van 65 TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Vatan TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Vav TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Vav TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Viasat Explore | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Viasat History | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Vizyon 58 TV | iptv-org | 线路待核 |

@@ -6,8 +6,8 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 印度 | — | Guarantee News | iptv-org | 60 秒解码、短时快检 |
-| 国外频道 · 印度 | — | Gujarat First | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Guarantee News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Gujarat First | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Gulistan News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Gurbani TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Gurkibani | iptv-org | 线路待核 |
@@ -416,13 +416,13 @@
 | 国外频道 · 印度 | — | News Live Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News Malayalam 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News Marathi 24x7 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News Nation | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News Nation 81 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News Only | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | News Nation | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | News Nation 81 | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | News Only | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | News Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News Plus 24x7 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News State MP &amp; CHG | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News State Maharashtra Goa | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | News State MP &amp; CHG | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | News State Maharashtra Goa | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | News State Punjab Haryana Himachal | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News State UP &amp; UK | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News TV India | iptv-org | 线路待核 |
@@ -441,8 +441,8 @@
 | 国外频道 · 印度 | — | News18 Madhya Pradesh/Chhattisgarh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Marathi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Odia | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News18 Punjab/Haryana/Himachal | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | News18 Rajasthan | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | News18 Punjab/Haryana/Himachal | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | News18 Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Tamil Nadu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Urdu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News18 Uttar Pradesh Uttarakhand | iptv-org | 线路待核 |
@@ -484,8 +484,8 @@
 | 国外频道 · 印度 | — | PTC News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Punjabi Gold | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | PTC Simran | iptv-org | 60 秒解码、短时快检 |
-| 国外频道 · 印度 | — | Padharo SA | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | PTC Simran | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Padharo SA | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Pankh | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Paras Gold | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Paras TV | iptv-org | 线路待核 |

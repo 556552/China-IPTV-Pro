@@ -134,7 +134,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | U Toon | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | UBL | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Urdu 1 Middle East | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | Watar Radio | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Watar Radio | iptv-org | 短时快检 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Weyyak Action | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Weyyak Drama | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Weyyak Mix | iptv-org | 线路待核 |

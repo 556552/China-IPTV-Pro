@@ -60,7 +60,7 @@
 | 国外频道 · 西班牙 | — | Anime Vision | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Anime Vision Classics | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Antena 3 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Antena 3 Internacional | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Antena 3 Internacional | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 西班牙 | — | Aqui No Hay Quien Viva | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Arabi TV Yecla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aragon TV | iptv-org | 线路待核 |
@@ -69,7 +69,7 @@
 | 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atrescine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 60 秒解码 |
+| 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atresplayer Clasicos | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atresplayer Comedia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atresplayer Inquietos | iptv-org | 线路待核 |
@@ -155,7 +155,7 @@
 | 国外频道 · 西班牙 | — | Cine Espanol por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cine Feel Good | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cine Friki | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Cine Western | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Cine Western | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cine por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cines Verdi | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ciudad Real TV | iptv-org | 线路待核 |

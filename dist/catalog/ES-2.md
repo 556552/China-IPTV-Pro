@@ -132,7 +132,7 @@
 | 国外频道 · 西班牙 | — | Valles Visio | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vamos Bar por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vamos por Movistar Plus+ | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Ventdelnord TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Ventdelnord TV | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Veo7 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Verbena TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viaggi &amp; Sapori | iptv-org | 线路待核 |

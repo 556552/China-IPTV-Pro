@@ -36,7 +36,7 @@
 | 国外频道 · 黎巴嫩 | — | Nour Mariam | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Noursat | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Noursat English | iptv-org | 线路待核 |
-| 国外频道 · 黎巴嫩 | — | OTV | iptv-org | 短时快检 |
+| 国外频道 · 黎巴嫩 | — | OTV | iptv-org | 300 秒解码 |
 | 国外频道 · 黎巴嫩 | — | One TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | OneFM | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Palestine Al Yawm | iptv-org | 线路待核 |

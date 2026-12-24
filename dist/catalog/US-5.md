@@ -207,7 +207,7 @@
 | 国外频道 · 美国 | — | KZMM-CD 22.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kajou TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kaloopy TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Kartoon Channel! | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Kartoon Channel! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kartoon Circus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kaybo Classics | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Kenan &amp; Kel | iptv-org | 线路待核 |

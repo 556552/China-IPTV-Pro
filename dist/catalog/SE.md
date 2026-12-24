@@ -71,7 +71,7 @@
 | 国外频道 · 瑞典 | — | Frasier: tahtivieraat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Freaks and Geeks | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Frusna Vagar | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Geordie Shore | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Geordie Shore | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Glimt TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Godare | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Gustav &amp; Linse pa udebane | iptv-org | 线路待核 |
@@ -81,7 +81,7 @@
 | 国外频道 · 瑞典 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Jersey Shore Family Vacation | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Jonkopings Lokal-TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Judge Judy | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Judge Judy | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kanal 10 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kanal 10 Asia | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kanal 11 | iptv-org | 线路待核 |
@@ -176,11 +176,11 @@
 | 国外频道 · 瑞典 | — | Pluto TV Palkitut | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Paranormaali | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Romantiikka | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Romantik | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Romantikk | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Romantik | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Romantikk | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Snooker 900 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Space | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Sport | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Sport | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Star Trek | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknade klassiker | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Tecknat | iptv-org | 线路待核 |
@@ -260,7 +260,7 @@
 | 国外频道 · 瑞典 | — | The Twilight Zone | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Til Middag Hos | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Til julefrokost hos r8Dio | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | True crime fran Viaplay | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | True crime fran Viaplay | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Tvins | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Unga Mammor | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | V Classics | iptv-org | 线路待核 |

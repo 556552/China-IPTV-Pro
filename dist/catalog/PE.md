@@ -400,11 +400,11 @@
 | 国外频道 · 秘鲁 | — | Unicentro TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Unife TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Unitel | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Universitaria TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Universitaria TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Universitario TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Uranio TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VNP | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | VR Canal 21 Nasca | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | VR Canal 21 Nasca | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VZ TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | VamisaTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Vemos TV | iptv-org | 线路待核 |

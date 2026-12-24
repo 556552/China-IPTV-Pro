@@ -319,7 +319,7 @@
 | 国外频道 · 智利 | — | Radio Edelweiss | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio El Sembrador | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio FM Dance | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Fantasia TV | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | Radio Fantasia TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Favorita | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Fiessta | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Frecuencia Uno | iptv-org | 线路待核 |
@@ -368,7 +368,7 @@
 | 国外频道 · 智利 | — | Romantica TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Ruidos FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | SB Television | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | SUR TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | SUR TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Sabor TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Salesianos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | San Nicolas TV | iptv-org | 线路待核 |
@@ -457,7 +457,7 @@
 | 国外频道 · 智利 | — | UMAGTV2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | UTA TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | UTV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | UTalca TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | UTalca TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Ufrovision | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Unetev | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Unidad Evangelica TV | iptv-org | 线路待核 |

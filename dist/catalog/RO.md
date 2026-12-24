@@ -113,7 +113,7 @@
 | 国外频道 · 罗马尼亚 | — | Impact TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV Dance | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | In Puii Mei | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Inedit TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Info HD | iptv-org | 线路待核 |
@@ -128,11 +128,13 @@
 | 国外频道 · 罗马尼亚 | — | Kapital TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Kiss TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Light Channel | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | LooLoo Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | M9TV Romania | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | MISA TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Magic TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Maria TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | MediCOOL TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Medika TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | MeteoTV.TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Metropola TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Minimax | iptv-org | 线路待核 |
@@ -245,13 +247,13 @@
 | 国外频道 · 罗马尼亚 | — | TVR Timisoara | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVSat | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Taraf TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Tele7ABC HD | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Tele7ABC HD | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Tele7music | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TeleM Botosani | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TeleM Iasi | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TeleMoldova + | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Telestar1 | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Tequila Music TV | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Tequila Music TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Tezaur TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Timeless Dizi Channel | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TraLaLa DSN | iptv-org | 线路待核 |

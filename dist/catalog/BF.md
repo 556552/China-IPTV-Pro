@@ -17,7 +17,7 @@
 | 国外频道 · 布基纳法索 | — | El-Bethel TV | iptv-org | 线路待核 |
 | 国外频道 · 布基纳法索 | — | Espoir du Monde TV | iptv-org | 线路待核 |
 | 国外频道 · 布基纳法索 | — | Faso TV | iptv-org | 线路待核 |
-| 国外频道 · 布基纳法索 | — | Filinfo TV | iptv-org | 300 秒解码 |
+| 国外频道 · 布基纳法索 | — | Filinfo TV | iptv-org | 60 秒解码 |
 | 国外频道 · 布基纳法索 | — | Glory TV | iptv-org | 线路待核 |
 | 国外频道 · 布基纳法索 | — | Hakili TV Sport | iptv-org | 线路待核 |
 | 国外频道 · 布基纳法索 | — | Impact TV | iptv-org | 线路待核 |

@@ -84,7 +84,7 @@
 | 国外频道 · 巴西 | — | Canal Metropolitano de Noticias | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Off | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Ricos | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal Rural | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Canal Rural | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Canal START | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Saude | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Sete | iptv-org | 线路待核 |
@@ -92,7 +92,7 @@
 | 国外频道 · 巴西 | — | Canal UOL | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Viva | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal da Juventude Crista | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Cliente | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Criador | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Inter | iptv-org | 线路待核 |
@@ -480,7 +480,7 @@
 | 国外频道 · 巴西 | — | TV Beltrao | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Birigui | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Boqueirao | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Brasil | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | TV Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Brasil Central | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Brasil Internacional | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Brasil Oeste | iptv-org | 线路待核 |

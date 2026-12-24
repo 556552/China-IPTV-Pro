@@ -98,7 +98,7 @@
 | 国外频道 · 保加利亚 | — | Planeta TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Plovdiv Orthodox TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | RING | iptv-org | 线路待核 |
-| 国外频道 · 保加利亚 | — | RMTV | iptv-org | 60 秒解码 |
+| 国外频道 · 保加利亚 | — | RMTV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Roma TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | SKAT | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Soul &amp; Pepper | iptv-org | 线路待核 |

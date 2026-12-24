@@ -67,7 +67,7 @@
 {"id":"1Plus1International.ua","name":"1+1 International","aliases":["1+1 International","1+1 Інтернешнл"],"country":"ua","level":"foreign","group":"国外频道 · 乌克兰"}
 {"id":"1Plus1Marafon.ua","name":"1+1 Marafon","aliases":["1+1 Marafon","1+1 Марафон"],"country":"ua","level":"foreign","group":"国外频道 · 乌克兰"}
 {"id":"1Plus1Ukraina.ua","name":"1+1 Ukraina","aliases":["1+1 Ukraina","1+1 Україна"],"country":"ua","level":"foreign","group":"国外频道 · 乌克兰"}
-{"id":"1Plus2.lv","name":"1+2","aliases":["1+2"],"country":"lv","level":"foreign","group":"国外频道 · 拉脱维亚"}
+{"id":"1Plus2.ee","name":"1+2","aliases":["1+2","1+2 international"],"country":"ee","level":"foreign","group":"国外频道 · 爱沙尼亚"}
 {"id":"1SNews.in","name":"1S News","aliases":["1S News"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"1Severnyy.kz","name":"1 Severnyy","aliases":["1 Severnyy","Первый Северный","Pervyy Severnyy"],"country":"kz","level":"foreign","group":"国外频道 · 哈萨克斯坦"}
 {"id":"1TV.af","name":"1TV","aliases":["1TV","يک تلويزيونتلویزیون یک"],"country":"af","level":"foreign","group":"国外频道 · 阿富汗"}
@@ -262,8 +262,10 @@
 {"id":"5GPs.us","name":"5 GP's","aliases":["5 GP's"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"5Gold.il","name":"5Gold","aliases":["5Gold","Sports5"],"country":"il","level":"foreign","group":"国外频道 · 以色列"}
 {"id":"5Kanal.kz","name":"5 Kanal","aliases":["5 Kanal","5 канал","Пятый канал"],"country":"kz","level":"foreign","group":"国外频道 · 哈萨克斯坦"}
+{"id":"5Kids.eg","name":"5Kids","aliases":["5Kids"],"country":"eg","level":"foreign","group":"国外频道 · 埃及"}
 {"id":"5Live.il","name":"5Live","aliases":["5Live"],"country":"il","level":"foreign","group":"国外频道 · 以色列"}
 {"id":"5Max.il","name":"5Max","aliases":["5Max"],"country":"il","level":"foreign","group":"国外频道 · 以色列"}
+{"id":"5Movies.eg","name":"5Movies","aliases":["5Movies"],"country":"eg","level":"foreign","group":"国外频道 · 埃及"}
 {"id":"5Plus.ch","name":"5+","aliases":["5+"],"country":"ch","level":"foreign","group":"国外频道 · 瑞士"}
 {"id":"5Plus.il","name":"5Plus","aliases":["5Plus"],"country":"il","level":"foreign","group":"国外频道 · 以色列"}
 {"id":"5Plus.mm","name":"5 Plus","aliases":["5 Plus"],"country":"mm","level":"foreign","group":"国外频道 · 缅甸"}
@@ -3329,6 +3331,7 @@
 {"id":"BigBrotherBrazil.br","name":"Big Brother Brazil","aliases":["Big Brother Brazil","Big Brother Brasil"],"country":"br","level":"foreign","group":"国外频道 · 巴西"}
 {"id":"BigBrotherIsrael.il","name":"Big Brother Israel","aliases":["Big Brother Israel"],"country":"il","level":"foreign","group":"国外频道 · 以色列"}
 {"id":"BigBrotherMzansi.za","name":"Big Brother Mzansi","aliases":["Big Brother Mzansi"],"country":"za","level":"foreign","group":"国外频道 · 南非"}
+{"id":"BigBrotherVIP1LIVE.al","name":"Big Brother VIP 1 LIVE","aliases":["Big Brother VIP 1 LIVE"],"country":"al","level":"foreign","group":"国外频道 · 阿尔巴尼亚"}
 {"id":"BigCityTV.us","name":"Big City TV","aliases":["Big City TV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"BigGangaTalkies.in","name":"Big Ganga Talkies","aliases":["Big Ganga Talkies"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"BigLifeTV.us","name":"Big Life TV","aliases":["Big Life TV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -5873,6 +5876,7 @@
 {"id":"Cine21.in","name":"Cine 21","aliases":["Cine 21"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"Cine34.it","name":"Cine34","aliases":["Cine34"],"country":"it","level":"foreign","group":"国外频道 · 意大利"}
 {"id":"Cine35mm.co","name":"Cine35mm","aliases":["Cine35mm"],"country":"co","level":"foreign","group":"国外频道 · 哥伦比亚"}
+{"id":"Cine5TV.tr","name":"Cine 5 TV","aliases":["Cine 5 TV"],"country":"tr","level":"foreign","group":"国外频道 · 土耳其"}
 {"id":"Cine666byPlutoTV.de","name":"Cine 666 by Pluto TV","aliases":["Cine 666 by Pluto TV","Ciné 666 by Pluto TV"],"country":"de","level":"foreign","group":"国外频道 · 德国"}
 {"id":"CineActionbyPlutoTV.de","name":"Cine Action by Pluto TV","aliases":["Cine Action by Pluto TV","Ciné Action by Pluto TV"],"country":"de","level":"foreign","group":"国外频道 · 德国"}
 {"id":"CineAdrenalina.us","name":"Cine Adrenalina","aliases":["Cine Adrenalina"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -7299,6 +7303,7 @@
 {"id":"DiscoveryHistoria.pl","name":"Discovery Historia","aliases":["Discovery Historia"],"country":"pl","level":"foreign","group":"国外频道 · 波兰"}
 {"id":"DiscoveryHistory.uk","name":"Discovery History","aliases":["Discovery History"],"country":"uk","level":"foreign","group":"国外频道 · 英国"}
 {"id":"DiscoveryHomeHealthLatinAmerica.mx","name":"Discovery Home & Health Latin America","aliases":["Discovery Home & Health Latin America"],"country":"mx","level":"foreign","group":"国外频道 · 墨西哥"}
+{"id":"DiscoveryKids.ec","name":"Discovery Kids","aliases":["Discovery Kids"],"country":"ec","level":"foreign","group":"国外频道 · 厄瓜多尔"}
 {"id":"DiscoveryKids.in","name":"Discovery Kids","aliases":["Discovery Kids"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"DiscoveryKidsLatinAmerica.us","name":"Discovery Kids Latin America","aliases":["Discovery Kids Latin America"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"DiscoveryKidsLive.br","name":"Discovery Kids Live","aliases":["Discovery Kids Live"],"country":"br","level":"foreign","group":"国外频道 · 巴西"}
@@ -13747,6 +13752,7 @@
 {"id":"LibyaPanoramaChannel.ly","name":"Libya Panorama Channel","aliases":["Libya Panorama Channel","LPC","قناة ليبيا بانوراما"],"country":"ly","level":"foreign","group":"国外频道 · 利比亚"}
 {"id":"LibyaSportTV1.ly","name":"Libya Sport TV 1","aliases":["Libya Sport TV 1","قناة ليبيا الرياضية"],"country":"ly","level":"foreign","group":"国外频道 · 利比亚"}
 {"id":"LibyaSportTV2.ly","name":"Libya Sport TV 2","aliases":["Libya Sport TV 2","قناة ليبيا الرياضية"],"country":"ly","level":"foreign","group":"国外频道 · 利比亚"}
+{"id":"LibyaTripoly.ly","name":"Libya Tripoly","aliases":["Libya Tripoly"],"country":"ly","level":"foreign","group":"国外频道 · 利比亚"}
 {"id":"LibyanBusinessChannel.us","name":"Libyan Business Channel","aliases":["Libyan Business Channel"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"LibyasChannel.us","name":"Libya's Channel","aliases":["Libya's Channel"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"LiceumTV.hu","name":"Liceum TV","aliases":["Liceum TV","Líceum TV"],"country":"hu","level":"foreign","group":"国外频道 · 匈牙利"}
@@ -13958,6 +13964,7 @@
 {"id":"LongmontPublicMediaChannel14.us","name":"Longmont Public Media Channel 14","aliases":["Longmont Public Media Channel 14"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"LongmontPublicMediaChannel16.us","name":"Longmont Public Media Channel 16","aliases":["Longmont Public Media Channel 16"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"LongmontPublicMediaChannel8880.us","name":"Longmont Public Media Channel 8/880","aliases":["Longmont Public Media Channel 8/880"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"LooLooKidsTV.ro","name":"LooLoo Kids TV","aliases":["LooLoo Kids TV"],"country":"ro","level":"foreign","group":"国外频道 · 罗马尼亚"}
 {"id":"LookMedia.bi","name":"Look Media","aliases":["Look Media"],"country":"bi","level":"foreign","group":"国外频道 · 布隆迪"}
 {"id":"LookTV.tw","name":"Look TV","aliases":["Look TV"],"country":"tw","level":"region","group":"港澳台 · 台湾"}
 {"id":"LookThoongTV.la","name":"Look Thoong TV","aliases":["Look Thoong TV"],"country":"la","level":"foreign","group":"国外频道 · 老挝"}
@@ -15097,6 +15104,7 @@
 {"id":"MediasetItalia.it","name":"Mediaset Italia","aliases":["Mediaset Italia"],"country":"it","level":"foreign","group":"国外频道 · 意大利"}
 {"id":"MediationTV.gh","name":"Mediation TV","aliases":["Mediation TV"],"country":"gh","level":"foreign","group":"国外频道 · 加纳"}
 {"id":"MediavisionTV.in","name":"Mediavision TV","aliases":["Mediavision TV"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
+{"id":"MedikaTV.ro","name":"Medika TV","aliases":["Medika TV"],"country":"ro","level":"foreign","group":"国外频道 · 罗马尼亚"}
 {"id":"MedinaBayeTV.sn","name":"Medina Baye TV","aliases":["Medina Baye TV","Médina Baye TV"],"country":"sn","level":"foreign","group":"国外频道 · 塞内加尔"}
 {"id":"MedinaLive.bd","name":"Medina Live","aliases":["Medina Live"],"country":"bd","level":"foreign","group":"国外频道 · 孟加拉国"}
 {"id":"MediterraniaTV.it","name":"MediterraniaTV","aliases":["MediterraniaTV"],"country":"it","level":"foreign","group":"国外频道 · 意大利"}

@@ -428,7 +428,7 @@
 | 国外频道 · 阿根廷 | — | Telefe Salta | iptv-org | 60 秒解码 |
 | 国外频道 · 阿根廷 | — | Telefe Santa Fe | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Tucuman | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Telemax | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Telemax | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telenord | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telesol | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Teleteatrix | iptv-org | 线路待核 |

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T13:53:49.813621+00:00",
+  "checked_at_utc": "2026-12-23T23:01:45.230811+00:00",
   "sources": {
     "https://iptv-org.github.io/iptv/countries/cn.m3u": 165,
     "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u": 528,
@@ -7,26 +7,26 @@
     "https://iptv-org.github.io/iptv/countries/mo.m3u": 6,
     "https://iptv-org.github.io/iptv/countries/tw.m3u": 32
   },
-  "candidate_lines": 2866,
-  "probe_passed": 135,
-  "probe_not_passed": 469,
+  "candidate_lines": 2850,
+  "probe_passed": 139,
+  "probe_not_passed": 465,
   "note": "One-time video packet probe on GitHub runner; not proof of sustained playback or overseas accessibility.",
   "outputs": {
     "China-Stable.m3u": {
       "status": "updated",
-      "lines": 63
+      "lines": 69
     },
     "China-HD.m3u": {
       "status": "updated",
-      "lines": 54
+      "lines": 60
     },
     "China-Global.m3u": {
       "status": "updated",
-      "lines": 57
+      "lines": 64
     },
     "China-All.m3u": {
       "status": "updated",
-      "lines": 509
+      "lines": 505
     },
     "China-Capital-Direct.m3u": {
       "status": "updated",
@@ -34,7 +34,7 @@
     },
     "World-Sample.m3u": {
       "status": "updated",
-      "lines": 70
+      "lines": 63
     },
     "Local-Recheck.m3u": {
       "status": "updated",
@@ -43,11 +43,11 @@
   },
   "extra_catalogs": {
     "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u": 481,
-    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 306,
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 288,
     "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u": 1166,
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_china.m3u8": 2,
     "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china.m3u8": 26
   },
   "world_rotation_lines": 160,
-  "awaiting_decode": 2262
+  "awaiting_decode": 2246
 }

@@ -181,7 +181,7 @@
 | 国外频道 · 澳大利亚 | — | Travel Channel | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Universal TV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | WWE Channel | iptv-org | 线路待核 |
-| 国外频道 · 澳大利亚 | — | WeatherSpy | iptv-org | 线路待核 |
+| 国外频道 · 澳大利亚 | — | WeatherSpy | iptv-org | 短时快检 |
 | 国外频道 · 澳大利亚 | — | You.tv | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | ticker Docos | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | ticker News | iptv-org | 线路待核 |

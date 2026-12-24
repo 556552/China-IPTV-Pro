@@ -117,9 +117,9 @@
 | 国外频道 · 意大利 | — | Entella TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Epiqa | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Espansione TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Esperia TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Esperia TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Etna Espresso Channel | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Euro Indie Music Chart TV | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Euro Indie Music Chart TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Euro TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Explorer HD Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Extra TV | iptv-org | 线路待核 |
@@ -161,7 +161,7 @@
 | 国外频道 · 意大利 | — | Italia2TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Italian Fishing TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Italiana | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Iunior TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Iunior TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Juwelo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | K2 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Kiss Kiss Napoli TV | iptv-org | 线路待核 |
@@ -317,7 +317,7 @@
 | 国外频道 · 意大利 | — | Rai Italia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Ladinia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Movie | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai News 24 | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | Rai News 24 | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Rai Premium | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Radio 2 Visual | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Sport | iptv-org | 线路待核 |

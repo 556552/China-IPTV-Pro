@@ -233,7 +233,7 @@
 | 国外频道 · 美国 | — | Hastings Community TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Healing Streams TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Health Media TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Heartland | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Heartland | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Helena Civic TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Helene et les garcons | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hell's Kitchen | iptv-org | 线路待核 |
@@ -332,8 +332,8 @@
 | 国外频道 · 美国 | — | IGN1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | INSP | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ION Mystery | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ION Plus | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | ION TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | ION Plus | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ION TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ISD 191 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ISD 194 LETV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ISN | iptv-org | 线路待核 |
@@ -347,7 +347,7 @@
 | 国外频道 · 美国 | — | Impossible Quiz Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | In Country TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | In the Kitchen | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | InTouch+ | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | InTouch+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inazuma Eleven | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ind TV USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | IndiMusic TV | iptv-org | 线路待核 |
@@ -409,7 +409,7 @@
 | 国外频道 · 美国 | — | Journy | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Journy's Bourdain All Day | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Jovem Pan Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Judge Faith | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Judge Faith | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Judge Karen's Court | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Judge Nosey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Juicy | iptv-org | 线路待核 |

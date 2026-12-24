@@ -46,6 +46,7 @@
 | 国外频道 · 厄瓜多尔 | — | Costa TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Curiquingue TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Digital TV | iptv-org | 线路待核 |
+| 国外频道 · 厄瓜多尔 | — | Discovery Kids | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Duende Tv | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Duran TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | ELITE Television | iptv-org | 线路待核 |
