@@ -6,7 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | MMA TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMC TV USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMC-TV | iptv-org | 线路待核 |
@@ -499,10 +498,11 @@
 | 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV Europe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTV-America | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NVCC-TV | iptv-org | 线路待核 |

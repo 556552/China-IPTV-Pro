@@ -145,7 +145,7 @@
 | 国外频道 · 越南 | — | SCTV4 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV5 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV6 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | SCTV7 | iptv-org | 线路待核 |
+| 国外频道 · 越南 | — | SCTV7 | iptv-org | 300 秒解码 |
 | 国外频道 · 越南 | — | SCTV8 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV9 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Shopping 24h | iptv-org | 线路待核 |
@@ -171,7 +171,7 @@
 | 国外频道 · 越南 | — | VITV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | VSBet HD | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | VTV Hyundai Home Shopping | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | VTV1 | iptv-org | 60 秒解码 |
+| 国外频道 · 越南 | — | VTV1 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | VTV10 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | VTV2 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | VTV3 | iptv-org | 线路待核 |

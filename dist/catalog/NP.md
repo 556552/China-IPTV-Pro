@@ -101,7 +101,7 @@
 | 国外频道 · 尼泊尔 | — | RED Television | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Rajya TV | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Rapti Darpan TV | iptv-org | 线路待核 |
-| 国外频道 · 尼泊尔 | — | Ray TV HD | iptv-org | 300 秒解码 |
+| 国外频道 · 尼泊尔 | — | Ray TV HD | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Reality TV | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Rhymes | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Sagarmatha TV | iptv-org | 线路待核 |

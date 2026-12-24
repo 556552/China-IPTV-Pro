@@ -204,7 +204,7 @@
 | 国外频道 · 巴西 | — | TV Tudo BH | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Turfe | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV UFG | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV UFOP | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TV UFOP | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | TV UniSantos | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Uniao Fortaleza | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Uniao Natal | iptv-org | 线路待核 |
@@ -265,9 +265,9 @@
 | 国外频道 · 巴西 | — | Telecine Touch | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Tere TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Terra Viva | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TikTok Radio Brasil | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | TikTok Radio Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Times Brasil | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Tooncast Brasil | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Tooncast Brasil | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | Travel Box Brazil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Trip Brasil Channel | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | UMA TV | iptv-org | 线路待核 |

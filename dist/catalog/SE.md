@@ -44,9 +44,9 @@
 | 国外频道 · 瑞典 | — | Crazy Ex-Girlfriend | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Dalavision | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Dallas Cowboys Cheerleaders | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Dating Naked UK | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Dating Naked UK | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | De unge modre | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Den gule sofa med Allan Sindberg | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Den gule sofa med Allan Sindberg | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Det sene show med Christian Fuhlendorff | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Di TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Discovery Channel | iptv-org | 线路待核 |
@@ -154,8 +154,8 @@
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Handboll Live | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Handboll Live | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorikerho | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 线路待核 |
@@ -176,7 +176,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Palkitut | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Paranormaali | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Romantiikka | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Romantik | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Romantik | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Romantikk | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Snooker 900 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Space | iptv-org | 线路待核 |
@@ -284,7 +284,7 @@
 | 国外频道 · 瑞典 | — | V Sport Ultra HD | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | V Sport Vinter | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Vastmanlands TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Viafree Movies | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Viafree Movies | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Viasat Explore | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Viasat History | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Viasat Nature | iptv-org | 线路待核 |

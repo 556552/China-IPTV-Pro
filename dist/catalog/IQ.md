@@ -99,7 +99,7 @@
 | 国外频道 · 伊拉克 | — | Karbala TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kirkuk TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Korek TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Kurd Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 伊拉克 | — | Kurd Channel | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | KurdMax Kurmanci | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | KurdMax Music | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | KurdMax Show | iptv-org | 线路待核 |
@@ -108,7 +108,7 @@
 | 国外频道 · 伊拉克 | — | Kurdistan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kurdsat | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kurdsat News | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | MBC Iraq | iptv-org | 短时快检 |
+| 国外频道 · 伊拉克 | — | MBC Iraq | iptv-org | 300 秒解码 |
 | 国外频道 · 伊拉克 | — | MahdawiounTV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Manu Chat | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Marjaeyat TV Arabic | iptv-org | 线路待核 |

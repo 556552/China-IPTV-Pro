@@ -59,7 +59,7 @@
 | 国外频道 · 伊朗 | — | Golkhane Tv | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Guilan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Habib TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Hamedan TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Hamedan TV | iptv-org | 短时快检 |
 | 国外频道 · 伊朗 | — | Hamoon TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | HausaTV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Hispan TV | iptv-org | 线路待核 |
@@ -109,7 +109,7 @@
 | 国外频道 · 伊朗 | — | Mahabad TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Maxx | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Meta Film TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Mihan TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Mihan TV | iptv-org | 300 秒解码 |
 | 国外频道 · 伊朗 | — | Mohabat TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nahal TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nama TV | iptv-org | 线路待核 |

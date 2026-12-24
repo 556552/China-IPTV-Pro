@@ -6,7 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Michigan TV | iptv-org | 线路待核 |
@@ -506,3 +505,4 @@
 | 国外频道 · 美国 | — | Tribeca Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TrillerTV 24/7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Trinity Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Troll TV | iptv-org | 线路待核 |

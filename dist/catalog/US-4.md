@@ -6,7 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Futurism | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | G-TV Channel 1020 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | G-TV Channel 1025 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | G-TV Channel 97 | iptv-org | 线路待核 |
@@ -506,3 +505,4 @@
 | 国外频道 · 美国 | — | KGNG-LD 26.2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KGNG-LD 26.5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KGO-DT1 24/7 News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KGOV TV | iptv-org | 线路待核 |

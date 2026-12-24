@@ -198,7 +198,7 @@
 | 国外频道 · 西班牙 | — | Diez TV Ubeda | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Disney Junior | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Distrito TV | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Distrito TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Divinity | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Documentales por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Drama por Movistar Plus+ | iptv-org | 线路待核 |
@@ -464,7 +464,7 @@
 | 国外频道 · 西班牙 | — | Popular TV Melilla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Popular TV Murcia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Punt 3 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV El Vendrell | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Eume | iptv-org | 线路待核 |

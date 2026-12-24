@@ -443,7 +443,7 @@
 | 国外频道 · 英国 | — | STV Central | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | STV North | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Safeer TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Sangat TV | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Sangat TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sawt Alitra TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Setanta Sports | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Setareh TV | iptv-org | 线路待核 |

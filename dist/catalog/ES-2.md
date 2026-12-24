@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 西班牙 | — | STZ Telebista | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | SX3 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Sal Television Cadiz | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Sal Television Cadiz | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Selekt | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Series por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Sevilla FC TV | iptv-org | 线路待核 |
@@ -102,7 +102,7 @@
 | 国外频道 · 西班牙 | — | Telequivir | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Televisio Castello | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Television Aranda de Duero | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Television Canaria | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Television Canaria | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Television Consciente | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Television Extremena | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Television Melilla | iptv-org | 线路待核 |
@@ -143,7 +143,7 @@
 | 国外频道 · 西班牙 | — | Viva Murcia TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viva TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vivamovil | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Voyages &amp; Saveurs | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Voyages &amp; Saveurs | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | Warner TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | XPTV US | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | XPTV1 | iptv-org | 线路待核 |

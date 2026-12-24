@@ -211,7 +211,7 @@
 | 国外频道 · 罗马尼亚 | — | Romantic FM | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Salajeanul INFO | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Sangeorz TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Sens TV | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | Sens TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Shop On TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | SkyShowtime 1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | SkyShowtime 2 | iptv-org | 线路待核 |
@@ -233,8 +233,8 @@
 | 国外频道 · 罗马尼亚 | — | TV1000 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVPlus Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR 1 | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR 3 | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TVR 3 | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TVR Cluj | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Craiova | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Cultural | iptv-org | 线路待核 |
@@ -261,7 +261,7 @@
 | 国外频道 · 罗马尼亚 | — | Traditional TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Travel Mix | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Travel Mix 4K | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Trinitas TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Trinitas TV | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | UTV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | VP TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | VTV | iptv-org | 线路待核 |

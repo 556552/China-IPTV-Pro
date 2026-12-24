@@ -32,7 +32,7 @@
 | 国外频道 · 摩尔多瓦 | — | Mega TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Moldova 1 | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Moldova 2 | iptv-org | 线路待核 |
-| 国外频道 · 摩尔多瓦 | — | Moldova TV | iptv-org | 300 秒解码 |
+| 国外频道 · 摩尔多瓦 | — | Moldova TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | N4 | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | NTS TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | New TV | iptv-org | 线路待核 |
@@ -66,6 +66,6 @@
 | 国外频道 · 摩尔多瓦 | — | Tele M | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Tezaur TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | UNU TV | iptv-org | 线路待核 |
-| 国外频道 · 摩尔多瓦 | — | Vocea Basarabiei TV | iptv-org | 线路待核 |
+| 国外频道 · 摩尔多瓦 | — | Vocea Basarabiei TV | iptv-org | 300 秒解码 |
 | 国外频道 · 摩尔多瓦 | — | We Sport TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Zona M | iptv-org | 线路待核 |

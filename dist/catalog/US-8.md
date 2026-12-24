@@ -6,7 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Pluto TV Retro | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Action Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Crime Action | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Crime Drama | iptv-org | 线路待核 |
@@ -26,14 +25,14 @@
 | 国外频道 · 美国 | — | Pluto TV Series | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series Acao | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series Comedia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Series Criminais | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Series Criminais | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Pluto TV Series Drama | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Series Latinas | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Pluto TV Series Novelescas | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Pluto TV Series Retro | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Pluto TV Series Sci-Fi | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Pluto TV Series de Accion | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Pluto TV Series de Comedia | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Series Latinas | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Series Novelescas | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Series Retro | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Sci-Fi | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Series de Accion | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Series de Comedia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series de Crimen | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Pluto TV Series de Drama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series de Otros Continentes | iptv-org | 线路待核 |
@@ -506,3 +505,4 @@
 | 国外频道 · 美国 | — | Skagit21 Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sketchy AF | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skills + Thrills | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |

@@ -41,7 +41,7 @@
 | 国外频道 · 埃及 | — | Cima | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Cookies Kids | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Coptic TV | iptv-org | 线路待核 |
-| 国外频道 · 埃及 | — | DMC | iptv-org | 300 秒解码 |
+| 国外频道 · 埃及 | — | DMC | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | DMC Drama | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | ERTU 1 | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | ERTU 2 | iptv-org | 线路待核 |

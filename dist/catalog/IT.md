@@ -95,6 +95,7 @@
 | 国外频道 · 意大利 | — | Cinema Segreto | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Class CNBC | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Class TV Moda | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Club TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Comedy Central | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Company TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Corallo Sat | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 意大利 | — | Tele Clusone | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Tele Costa Smeralda | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Tele Dehon | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Tele Liguria Sud | iptv-org | 线路待核 |

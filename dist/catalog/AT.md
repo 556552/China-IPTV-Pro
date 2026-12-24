@@ -84,7 +84,7 @@
 | 国外频道 · 奥地利 | — | SAT.1 Austria | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | SAT.1 Gold Austria | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | STV1 Regionalfernsehen | iptv-org | 线路待核 |
-| 国外频道 · 奥地利 | — | Schladming-Dachstein TV | iptv-org | 300 秒解码 |
+| 国外频道 · 奥地利 | — | Schladming-Dachstein TV | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | ServusTV | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | Sky Sport Austria | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | Sky Sport Austria 1 | iptv-org | 线路待核 |

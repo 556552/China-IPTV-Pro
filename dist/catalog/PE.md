@@ -161,7 +161,7 @@
 | 国外频道 · 秘鲁 | — | Imagen TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Imagen Television Rioja | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Impacto Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Imperial Television | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | Imperial Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Inkavision | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Innova FM TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Intuitiva TV | iptv-org | 线路待核 |
@@ -346,10 +346,10 @@
 | 国外频道 · 秘鲁 | — | TV Mundo Arequipa | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV Norte Chiclayo | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV Palmeras | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | TV Peru | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | TV Peru | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | TV Peru Internacional | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV Peru Noticias | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | TV Peruanisima | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | TV Peruanisima | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | TV Sensacion | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV Sistemas Cuzco | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV Sur Juliaca | iptv-org | 线路待核 |

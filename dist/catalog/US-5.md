@@ -6,7 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | KGOV TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KHFD-LD 16.6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KHLM-LD 12.7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KHPK-LD 28.1 | iptv-org | 线路待核 |
@@ -506,3 +505,4 @@
 | 国外频道 · 美国 | — | MLB Strike Zone | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMA Junkie | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMA TV | iptv-org | 线路待核 |

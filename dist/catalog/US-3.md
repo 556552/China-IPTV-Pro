@@ -134,7 +134,6 @@
 | 国外频道 · 美国 | — | Discovery Family Middle East | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Kids Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Life | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Discovery Science | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Science Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Theater Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Turbo | iptv-org | 线路待核 |
@@ -186,7 +185,7 @@
 | 国外频道 · 美国 | — | Dungeon TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dungeons &amp; Dragons Adventures | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dunya News USA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Dynasty | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Dynasty | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | E! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | E! Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | E! Keeping Up | iptv-org | 线路待核 |
@@ -242,7 +241,7 @@
 | 国外频道 · 美国 | — | EVE | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | EVRGRN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | EVTV Miami | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | EWTN | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | EWTN | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | EXTV-G | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | EYE95 America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Eagle One News | iptv-org | 线路待核 |
@@ -506,3 +505,4 @@
 | 国外频道 · 美国 | — | Funny or Die | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fuse | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fuse Beat | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Futurism | iptv-org | 线路待核 |

@@ -103,7 +103,7 @@
 | 国外频道 · 瑞士 | — | RTS 2 | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | RTS Info | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | RTV Islam | iptv-org | 线路待核 |
-| 国外频道 · 瑞士 | — | RTV Pendimi | iptv-org | 线路待核 |
+| 国外频道 · 瑞士 | — | RTV Pendimi | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞士 | — | Radio 3i | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Radio OneFive | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Radio Pilatus TV | iptv-org | 线路待核 |

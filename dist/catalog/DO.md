@@ -134,7 +134,7 @@
 | 国外频道 · 多米尼加共和国 | — | Imagen Universal TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Infinito TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Informe TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | JARABACOA TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | JARABACOA TV | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | JMTV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | JPD TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Jazmin TV | iptv-org | 线路待核 |
@@ -191,7 +191,7 @@
 | 国外频道 · 多米尼加共和国 | — | Noticias 16 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Notisur TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Nueva Vision 14 | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | OEPM TV | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | OEPM TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | ORBIT TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Onda TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Oriental TV | iptv-org | 线路待核 |
@@ -257,7 +257,7 @@
 | 国外频道 · 多米尼加共和国 | — | TV Daja | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TV Exitos | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TV Higuey Digital | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | TV Luz | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | TV Luz | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TV Montana Canal 10 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TV Plata | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TV Vision | iptv-org | 线路待核 |
@@ -334,7 +334,7 @@
 | 国外频道 · 多米尼加共和国 | — | Urbancrist TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Urbancrist TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | VTV Canal 32 | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Valle Nuevo TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Valle Nuevo TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Vallevision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Vega Teve | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Vegavision Canal 18 | iptv-org | 线路待核 |

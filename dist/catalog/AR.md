@@ -329,7 +329,7 @@
 | 国外频道 · 阿根廷 | — | Multimedios Colonia Avellaneda | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Multivision Federal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | MusicTop | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | NET TV | iptv-org | 短时快检 |
+| 国外频道 · 阿根廷 | — | NET TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | NG Federal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Neo TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Neox TV | iptv-org | 线路待核 |
@@ -450,7 +450,7 @@
 | 国外频道 · 阿根廷 | — | UN3 TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | UNaM TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | UTN TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Unife TV | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Unife TV | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Unirio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Uniteve | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 线路待核 |

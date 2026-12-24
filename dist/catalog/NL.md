@@ -109,7 +109,7 @@
 | 国外频道 · 荷兰 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jenz TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Jin TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | KempenTV | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | KempenTV | iptv-org | 短时快检 |
 | 国外频道 · 荷兰 | — | Kontakt TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | L1 TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | LEO Middelse TV | iptv-org | 线路待核 |
@@ -336,7 +336,7 @@
 | 国外频道 · 荷兰 | — | Visit-X TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | WEEFF TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | WOS | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | WeertFM TV | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | WeertFM TV | iptv-org | 60 秒解码 |
 | 国外频道 · 荷兰 | — | X-MO | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | XITE | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | XITE 60s &amp; 70s Groove | iptv-org | 线路待核 |

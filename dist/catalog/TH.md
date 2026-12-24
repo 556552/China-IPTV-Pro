@@ -117,7 +117,7 @@
 | 国外频道 · 泰国 | — | NBT TV Phitsanulok | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | NBT TV Yala | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | NBT World | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | Nation TV | iptv-org | 线路待核 |
+| 国外频道 · 泰国 | — | Nation TV | iptv-org | 60 秒解码 |
 | 国外频道 · 泰国 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | New Explorer | iptv-org | 线路待核 |

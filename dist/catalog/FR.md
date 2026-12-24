@@ -312,7 +312,7 @@
 | 国外频道 · 法国 | — | MCM Top | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MDL | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | MGG TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | MTV | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | MTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Maison &amp; Travaux TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mandarin TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mangas | iptv-org | 线路待核 |
@@ -382,7 +382,7 @@
 | 国外频道 · 法国 | — | Persiana Junior | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Korea | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Persiana Latino | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Persiana Medical | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Persiana Medical | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Persiana Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Nostalgia | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Persiana Plus | iptv-org | 线路待核 |
@@ -410,7 +410,7 @@
 | 国外频道 · 法国 | — | Pretty TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Proximus TV RegInfo | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Public Senat 24/24 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Puissance TV | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | Puissance TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Punch TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Qwest TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Qwest TV Classical | iptv-org | 线路待核 |
