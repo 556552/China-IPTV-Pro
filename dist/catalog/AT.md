@@ -101,7 +101,7 @@
 | 国外频道 · 奥地利 | — | Swamiji TV Australian | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | Swamiji TV European | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | TLC | iptv-org | 线路待核 |
-| 国外频道 · 奥地利 | — | TV 1 Oberosterreich | iptv-org | 线路待核 |
+| 国外频道 · 奥地利 | — | TV 1 Oberosterreich | iptv-org | 300 秒解码 |
 | 国外频道 · 奥地利 | — | Teins TV | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | The Cycling Channel | iptv-org | 线路待核 |
 | 国外频道 · 奥地利 | — | Tirol TV | iptv-org | 线路待核 |

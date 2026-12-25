@@ -68,10 +68,10 @@
 | 国外频道 · 美国 | — | ABC News Live | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 10 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABC News Live 2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABC News Live 3 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABC News Live 4 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABC News Live 5 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ABC News Live 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | ABC News Live 3 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | ABC News Live 4 | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | ABC News Live 5 | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | ABC News Live 6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 8 | iptv-org | 线路待核 |

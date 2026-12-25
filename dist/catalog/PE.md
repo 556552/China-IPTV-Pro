@@ -10,7 +10,7 @@
 | 国外频道 · 秘鲁 | — | ATL Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATM Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | ATV Sur | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | ATV Sur | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | ATV+ | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Activa TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Agro TV | iptv-org | 线路待核 |
@@ -322,7 +322,7 @@
 | 国外频道 · 秘鲁 | — | Sistema 1 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Sol Stereo TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | SolTV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Solar Television | iptv-org | 短时快检 |
+| 国外频道 · 秘鲁 | — | Solar Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Solnet TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Somos Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | SoriTV | iptv-org | 线路待核 |
@@ -346,7 +346,7 @@
 | 国外频道 · 秘鲁 | — | TV Mundo Arequipa | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV Norte Chiclayo | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV Palmeras | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | TV Peru | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | TV Peru | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV Peru Internacional | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV Peru Noticias | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV Peruanisima | iptv-org | 线路待核 |

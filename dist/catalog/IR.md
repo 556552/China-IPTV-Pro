@@ -59,7 +59,7 @@
 | 国外频道 · 伊朗 | — | Golkhane Tv | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Guilan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Habib TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Hamedan TV | iptv-org | 短时快检 |
+| 国外频道 · 伊朗 | — | Hamedan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Hamoon TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | HausaTV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Hispan TV | iptv-org | 线路待核 |
@@ -139,8 +139,8 @@
 | 国外频道 · 伊朗 | — | RasoulallahTv | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Razavi TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Roya TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | SL 1 | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | SL 2 | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | SL 1 | iptv-org | 300 秒解码 |
+| 国外频道 · 伊朗 | — | SL 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | SNN TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sabalan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sabz TV | iptv-org | 线路待核 |

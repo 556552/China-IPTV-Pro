@@ -117,7 +117,7 @@
 | 国外频道 · 泰国 | — | NBT TV Phitsanulok | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | NBT TV Yala | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | NBT World | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | Nation TV | iptv-org | 300 秒解码 |
+| 国外频道 · 泰国 | — | Nation TV | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | New Explorer | iptv-org | 线路待核 |
@@ -176,7 +176,7 @@
 | 国外频道 · 泰国 | — | TV Direct 8 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TV Direct 9 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TV Market | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | TV Muslim Thailand | iptv-org | 线路待核 |
+| 国外频道 · 泰国 | — | TV Muslim Thailand | iptv-org | 60 秒解码 |
 | 国外频道 · 泰国 | — | TVB Thai | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | TVD Momo 5 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Thai Chaiyo | iptv-org | 线路待核 |

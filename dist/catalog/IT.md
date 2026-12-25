@@ -309,7 +309,7 @@
 | 国外频道 · 意大利 | — | Radiolina TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 1 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 2 | iptv-org | 300 秒解码 |
-| 国外频道 · 意大利 | — | Rai 3 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Rai 3 | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Rai 4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4K | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 5 | iptv-org | 线路待核 |
@@ -318,7 +318,7 @@
 | 国外频道 · 意大利 | — | Rai Italia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Ladinia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Movie | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai News 24 | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | Rai News 24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Premium | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Radio 2 Visual | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai Sport | iptv-org | 线路待核 |

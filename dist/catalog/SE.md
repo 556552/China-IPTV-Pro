@@ -11,7 +11,7 @@
 | 国外频道 · 瑞典 | — | Aftonbladet TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Are You The One? | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aryen TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Avatar | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Awkward | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Axess TV | iptv-org | 线路待核 |
@@ -126,7 +126,7 @@
 | 国外频道 · 瑞典 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Nickelodeon | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | NonStop Kung Fu | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | NonStop Kung Fu | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Nordisk krim fra Viaplay | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Goteborg | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Hoglandet | iptv-org | 线路待核 |
@@ -155,7 +155,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Live | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorikerho | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 线路待核 |
@@ -191,10 +191,10 @@
 | 国外频道 · 瑞典 | — | Pluto TV Varldskrigen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Verdenskrigene | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Vintage | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Wild West | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Wild West | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | PodRadio pa Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | RTV AlbSe | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nya avsnitt | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye afsnit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye episoder | iptv-org | 线路待核 |

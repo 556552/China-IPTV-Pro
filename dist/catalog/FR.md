@@ -22,7 +22,7 @@
 | 国外频道 · 法国 | — | ADN TV+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | AFP TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ASTV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Action | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Action | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Adult Swim | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africa 24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africa 24 English | iptv-org | 线路待核 |
@@ -246,7 +246,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -471,11 +471,11 @@
 | 国外频道 · 法国 | — | TTN TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Alsace | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Alsace International | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TV Breizh | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | TV Breizh | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Erstein | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Finance | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Lourdes | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TV Mulhouse | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | TV Mulhouse | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Pitchoun | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Pitchoun Kids Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Sud Provence | iptv-org | 线路待核 |

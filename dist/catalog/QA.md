@@ -5,11 +5,11 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 卡塔尔 | — | Al Araby TV | iptv-org | 线路待核 |
-| 国外频道 · 卡塔尔 | — | Al Araby TV 2 | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | Al Araby TV 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera 2 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera Documentary | iptv-org | 线路待核 |
-| 国外频道 · 卡塔尔 | — | Al Jazeera Mubasher | iptv-org | 60 秒解码 |
+| 国外频道 · 卡塔尔 | — | Al Jazeera Mubasher | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera Mubasher 24 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Jazeera Mubasher Broadcast 2 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Al Maaref TV | iptv-org | 线路待核 |
@@ -46,8 +46,8 @@
 | 国外频道 · 卡塔尔 | — | beIN Box Office 1 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | beIN Box Office 2 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | beIN Drama 1 | iptv-org | 线路待核 |
-| 国外频道 · 卡塔尔 | — | beIN Gourmet | iptv-org | 300 秒解码 |
-| 国外频道 · 卡塔尔 | — | beIN Movies 1 Premiere | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | beIN Gourmet | iptv-org | 线路待核 |
+| 国外频道 · 卡塔尔 | — | beIN Movies 1 Premiere | iptv-org | 300 秒解码 |
 | 国外频道 · 卡塔尔 | — | beIN Movies 2 Action | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | beIN Movies 3 Drama | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | beIN Movies 4 Family | iptv-org | 线路待核 |

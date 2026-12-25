@@ -7,9 +7,9 @@
 | 中国国际 · 港澳台 · 香港 | — | Ani-One | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | Asian Action Channel | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | BSTV | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | HOY 76 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | HOY 77 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | HOY 78 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | HOY 76 | iptv-org | 300 秒解码 |
+| 港澳台 · 香港 | — | HOY 77 | iptv-org | 300 秒解码 |
+| 港澳台 · 香港 | — | HOY 78 | iptv-org | 60 秒解码 |
 | 港澳台 · 香港 | — | HOY Infotainment | 订阅源名称待核 | 线路待核 |
 | 港澳台 · 香港 | — | HOY TV | 订阅源名称待核 | 线路待核 |
 | 港澳台 · 香港 | — | Hands Up Channel | iptv-org | 线路待核 |
@@ -25,7 +25,7 @@
 | 港澳台 · 香港 | — | TVB戲曲台 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | TVB明珠台 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | TVB星河頻道 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | TVB無綫新聞台 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | TVB無綫新聞台 | iptv-org | 300 秒解码 |
 | 港澳台 · 香港 | — | TVB粵語片台 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | TVB經典台 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | TVB翡翠台 | iptv-org | 线路待核 |

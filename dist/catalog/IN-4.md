@@ -58,7 +58,7 @@
 | 国外频道 · 印度 | — | Z10 TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ZB Bhakti | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ZB Cartoon | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ZB Cinema | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | ZB Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ZB Music | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Zainabia Channel | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Zee 24 Ghanta | iptv-org | 短时快检 |

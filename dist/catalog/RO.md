@@ -22,7 +22,7 @@
 | 国外频道 · 罗马尼亚 | — | Antena 3 Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena International | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena Monden | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Antena Stars | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Antena Stars | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | AntenaPlay Events | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | AntenaSport | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Arcadia Television | iptv-org | 线路待核 |

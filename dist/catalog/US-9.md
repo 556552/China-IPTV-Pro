@@ -433,14 +433,14 @@
 | 国外频道 · 美国 | — | The Ohio Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Outdoor Cooking Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Peninsula Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Pink Panther | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Preview Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Price Is Right | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Price Is Right: The Barker Era | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Price Is Right: The Barker Era | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Q India | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Rifleman | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Rifleman | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Rockville Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Simple Life | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Southeastern Channel | iptv-org | 线路待核 |
@@ -450,28 +450,28 @@
 | 国外频道 · 美国 | — | The Tim Conway Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Titanic Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Ultimate Music Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Walk TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Walk TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Walking Dead en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wall Street Journal Live | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Way TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | The Weather Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Word Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Young Turks | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Word Network | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Young Turks | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | TheGrio TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | This Old House | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | This Old House | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | This TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Thornton 8 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Three's Company | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Three's Company | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Tierra de lobos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Time Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Timeless TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Timeless TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Timeless Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Tin TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Tiny House Nation | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tin TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Tiny House Nation | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Titan TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Today Liberia TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Toku | iptv-org | 线路待核 |
@@ -481,7 +481,7 @@
 | 国外频道 · 美国 | — | Tom Sings TV Mini | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Toon Goggles en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Toon Time | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ToonGoggles | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ToonGoggles | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Toonami Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Toonami Aftermath | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tooncast | iptv-org | 线路待核 |

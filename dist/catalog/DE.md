@@ -26,7 +26,7 @@
 | 国外频道 · 德国 | — | Alarm fur Cobra 11 / Balko | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Alex Berlin | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Alle hassen Chris | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Allgau TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Allgau TV | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Altenburg TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Anixe + | iptv-org | 线路待核 |
@@ -330,8 +330,8 @@
 | 国外频道 · 德国 | — | Pluto TV Cine de autor | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cinema Italiano | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cinema Orientale | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Classic TV | iptv-org | 短时快检 |
-| 国外频道 · 德国 | — | Pluto TV Cocina | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Classic TV | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Cocina | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Comedia made in Spain | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Comedias Romanticas | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Comedie | iptv-org | 线路待核 |
@@ -404,7 +404,7 @@
 | 国外频道 · 德国 | — | Pluto TV Sanfte Beruhrungen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Scherzi e risate | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Sci-fi Series | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Serie | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Serie | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Serie Crime | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Serie Sci-Fi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Series Fantastiques | iptv-org | 线路待核 |

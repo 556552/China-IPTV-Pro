@@ -334,8 +334,8 @@
 | 国外频道 · 印度 | — | NDTV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Good Times | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV India | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | NDTV India | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
@@ -486,7 +486,7 @@
 | 国外频道 · 印度 | — | PTC Punjabi Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | PTC Simran | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Padharo SA | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pankh | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Pankh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Paras Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Paras TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Parvasi TV | iptv-org | 线路待核 |

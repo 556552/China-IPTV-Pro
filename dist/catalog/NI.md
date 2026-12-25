@@ -51,7 +51,7 @@
 | 国外频道 · 尼加拉瓜 | — | Crece TV | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | Cristo TV | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | Ecovision Camoapa | iptv-org | 线路待核 |
-| 国外频道 · 尼加拉瓜 | — | Escuchame Radio TV | iptv-org | 60 秒解码 |
+| 国外频道 · 尼加拉瓜 | — | Escuchame Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | Esteli Vision | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | Fabulosa TV | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | Fe y Esperanza TV | iptv-org | 线路待核 |

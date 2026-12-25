@@ -30,7 +30,7 @@
 | 国外频道 · 叙利亚 | — | Syria Drama 24 | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Syria One | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Syria Sports TV | iptv-org | 线路待核 |
-| 国外频道 · 叙利亚 | — | Syria TV | iptv-org | 300 秒解码 |
+| 国外频道 · 叙利亚 | — | Syria TV | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Syrian Educational TV | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Syrian News Channel | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Ugarit TV | iptv-org | 线路待核 |

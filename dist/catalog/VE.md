@@ -190,7 +190,7 @@
 | 国外频道 · 委内瑞拉 | — | Venevision Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Venezolana de Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Venezuela News | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Vepaco TV | iptv-org | 300 秒解码 |
+| 国外频道 · 委内瑞拉 | — | Vepaco TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Vida TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Vision TV Monagas | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Vive | iptv-org | 线路待核 |

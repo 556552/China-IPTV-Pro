@@ -73,7 +73,7 @@
 | 国外频道 · 加拿大 | — | Afroglobal Television | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | All TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | AllAnal | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Amazing Discoveries TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Amazing Discoveries TV | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | Ameba | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | AnalOnly | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Apna Punjab TV | iptv-org | 线路待核 |
@@ -93,7 +93,7 @@
 | 国外频道 · 加拿大 | — | Bell Fibe TV1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Belmedia TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Boomerang | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Bravo | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Bravo | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | C Malayalam TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CB24TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CBC Kids | iptv-org | 线路待核 |

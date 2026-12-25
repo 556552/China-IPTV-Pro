@@ -417,8 +417,8 @@
 | 国外频道 · 美国 | — | MBC 3 USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MBC America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MBC Drama USA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MBC Masr USA | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | MBTV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | MBC Masr USA | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | MBTV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | MCAET TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MCAM Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MCAM Public Access Channel | iptv-org | 线路待核 |

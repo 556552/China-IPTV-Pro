@@ -475,8 +475,8 @@
 | 国外频道 · 美国 | — | Pluto TV Mi Obsesion Favorita | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Military | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Minha Obsessao Favorita | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Minuto Para Ganar | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Pluto TV Misterios | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Minuto Para Ganar | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Misterios | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Pluto TV Misterios Medicos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Mundo | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Mundo Real | iptv-org | 线路待核 |

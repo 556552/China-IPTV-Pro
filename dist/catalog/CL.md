@@ -15,7 +15,7 @@
 | 国外频道 · 智利 | — | 15.1 BPB | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 38TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | ADA TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | ADA TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | ADN TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AE Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AM Canal | iptv-org | 线路待核 |
@@ -408,7 +408,7 @@
 | 国外频道 · 智利 | — | TV Pulso | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Quinta Region | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Salud | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | TV Senado | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | TV Senado | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV UCT | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Usach | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV+ | iptv-org | 线路待核 |

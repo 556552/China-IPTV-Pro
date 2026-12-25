@@ -120,7 +120,7 @@
 | 国外频道 · 巴拉圭 | — | Radio Colmenar 92.5 FM | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Radio Concierto 89.1 FM | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Radio Coop Online | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | Radio Guaira TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴拉圭 | — | Radio Guaira TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Radio Nacional del Paraguay | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Radio Pykasu TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Radio San Cristobal 88.7 FM | iptv-org | 线路待核 |

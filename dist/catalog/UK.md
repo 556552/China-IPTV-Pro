@@ -52,10 +52,10 @@
 | 国外频道 · 英国 | — | BBC Alba | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Arabic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Brit | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Drama | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | BBC Drama | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | BBC Earth | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC First | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Four | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | BBC Four | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Four/CBeebies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Lifestyle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC News | iptv-org | 线路待核 |

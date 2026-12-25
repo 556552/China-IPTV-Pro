@@ -111,7 +111,7 @@
 | 国外频道 · 南非 | — | Nicktoons Africa | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Nongoma TV | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Novela Magic | iptv-org | 线路待核 |
-| 国外频道 · 南非 | — | NuView TV | iptv-org | 300 秒解码 |
+| 国外频道 · 南非 | — | NuView TV | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | OMEGA Gospel TV | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | One Gospel | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | OneZed | iptv-org | 线路待核 |

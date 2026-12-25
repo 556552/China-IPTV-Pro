@@ -65,7 +65,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC 3 | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC 4 | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC 5 | iptv-org | 300 秒解码 |
-| 国外频道 · 阿拉伯联合酋长国 | — | MBC Action | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | MBC Action | iptv-org | 300 秒解码 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC Bollywood | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC Drama | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | MBC FM | iptv-org | 线路待核 |

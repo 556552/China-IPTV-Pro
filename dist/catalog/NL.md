@@ -240,7 +240,7 @@
 | 国外频道 · 荷兰 | — | RTV Veluwezoom TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RTV Westerwolde | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RTV Zaanstreek | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | RTV Zulthe | iptv-org | 60 秒解码 |
+| 国外频道 · 荷兰 | — | RTV Zulthe | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RTV-7 | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Radio 10 | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Radio 350 | iptv-org | 线路待核 |

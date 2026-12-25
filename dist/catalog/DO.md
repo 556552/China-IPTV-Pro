@@ -147,7 +147,7 @@
 | 国外频道 · 多米尼加共和国 | — | La Descarga TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Hora TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Reina TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | La Ruta TV | iptv-org | 短时快检 |
+| 国外频道 · 多米尼加共和国 | — | La Ruta TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | La Salvacion del Alma TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Sultana del Este TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Voz de Jesus HD | iptv-org | 线路待核 |
@@ -202,9 +202,9 @@
 | 国外频道 · 多米尼加共和国 | — | Pinpon TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Policia TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Portal Digital TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Pronems TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Pronems TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Pula TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Punta Cana TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Punta Cana TV | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Punto TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Punto TV Digital 40 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | R Television | iptv-org | 线路待核 |

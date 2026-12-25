@@ -15,7 +15,7 @@
 | 国外频道 · 沙特阿拉伯 | — | ART Hekayat 2 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | ART Tarab | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Abdulmajeed Abdullah | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Aflam | iptv-org | 线路待核 |
+| 国外频道 · 沙特阿拉伯 | — | Aflam | iptv-org | 短时快检 |
 | 国外频道 · 沙特阿拉伯 | — | Ahl-Alquran TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Ahlu Al Quran TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Alam Al Yawm | iptv-org | 线路待核 |

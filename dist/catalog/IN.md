@@ -40,8 +40,8 @@
 | 国外频道 · 印度 | — | ABP Asmita | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ABP Ganga | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ABP Majha | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ABP News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ABP Sanjha | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | ABP News | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | ABP Sanjha | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | ACV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ACV Jukebox | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ACV News | iptv-org | 线路待核 |
@@ -49,9 +49,9 @@
 | 国外频道 · 印度 | — | ACV Utsav | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ADN Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | AJ Net News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | AKD Calcutta News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | AKD Calcutta News | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | AMN TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ANB News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | ANB News | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | ANN Entertainment | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ANN News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | APN | iptv-org | 线路待核 |

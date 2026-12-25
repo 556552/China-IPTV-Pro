@@ -59,7 +59,7 @@
 | 国外频道 · 韩国 | — | Dramax | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | E Channel | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | EBS 1TV | iptv-org | 线路待核 |
+| 国外频道 · 韩国 | — | EBS 1TV | iptv-org | 60 秒解码 |
 | 国外频道 · 韩国 | — | EBS 2TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS English | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS Kids | iptv-org | 线路待核 |
@@ -86,7 +86,7 @@
 | 国外频道 · 韩国 | — | Fun TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GCN | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GMTV | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | GS My Shop | iptv-org | 60 秒解码 |
+| 国外频道 · 韩国 | — | GS My Shop | iptv-org | 300 秒解码 |
 | 国外频道 · 韩国 | — | GS Shop | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GayoTV | iptv-org | 线路待核 |
