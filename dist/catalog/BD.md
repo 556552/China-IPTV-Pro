@@ -75,7 +75,7 @@
 | 国外频道 · 孟加拉国 | — | QTV Bangla | iptv-org | 线路待核 |
 | 国外频道 · 孟加拉国 | — | RTV | iptv-org | 线路待核 |
 | 国外频道 · 孟加拉国 | — | RTV Music | iptv-org | 线路待核 |
-| 国外频道 · 孟加拉国 | — | Rajdhani TV | iptv-org | 线路待核 |
+| 国外频道 · 孟加拉国 | — | Rajdhani TV | iptv-org | 300 秒解码 |
 | 国外频道 · 孟加拉国 | — | Rupashi Bangla TV | iptv-org | 线路待核 |
 | 国外频道 · 孟加拉国 | — | SA TV | iptv-org | 线路待核 |
 | 国外频道 · 孟加拉国 | — | Sangsad TV | iptv-org | 线路待核 |

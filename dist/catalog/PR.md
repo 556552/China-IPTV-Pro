@@ -22,7 +22,7 @@
 | 国外频道 · 波多黎各 | — | Faro de Santidad TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | La Gran Carpa Catedral TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | La-X | iptv-org | 线路待核 |
-| 国外频道 · 波多黎各 | — | Master Video | iptv-org | 短时快检 |
+| 国外频道 · 波多黎各 | — | Master Video | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | NG Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | NotiUno TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Noticias 24/7 | iptv-org | 线路待核 |
@@ -32,7 +32,7 @@
 | 国外频道 · 波多黎各 | — | Radio Isla TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Radio Sol 98.3 FM | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Radio Yaucana TV | iptv-org | 线路待核 |
-| 国外频道 · 波多黎各 | — | Salvacion TV | iptv-org | 线路待核 |
+| 国外频道 · 波多黎各 | — | Salvacion TV | iptv-org | 60 秒解码 |
 | 国外频道 · 波多黎各 | — | TeleOnce | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Telenorte | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | The Retro Channel | iptv-org | 线路待核 |
@@ -63,4 +63,4 @@
 | 国外频道 · 波多黎各 | — | WUJA 58.2 | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | WVSN 68.1 | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | WWXY-LD 19.3 | iptv-org | 线路待核 |
-| 国外频道 · 波多黎各 | — | WXWZ-LD 23.1 | iptv-org | 300 秒解码 |
+| 国外频道 · 波多黎各 | — | WXWZ-LD 23.1 | iptv-org | 短时快检 |

@@ -107,7 +107,7 @@
 | 国外频道 · 乌干达 | — | U24 Television | iptv-org | 线路待核 |
 | 国外频道 · 乌干达 | — | UBC TV | iptv-org | 线路待核 |
 | 国外频道 · 乌干达 | — | UCTV | iptv-org | 线路待核 |
-| 国外频道 · 乌干达 | — | Wan Luo TV | iptv-org | 短时快检 |
+| 国外频道 · 乌干达 | — | Wan Luo TV | iptv-org | 60 秒解码 |
 | 国外频道 · 乌干达 | — | Westnile TV | iptv-org | 线路待核 |
 | 国外频道 · 乌干达 | — | Worship TV | iptv-org | 线路待核 |
 | 国外频道 · 乌干达 | — | iTV Uganda | iptv-org | 线路待核 |

@@ -143,7 +143,7 @@
 | 国外频道 · 西班牙 | — | Viva Murcia TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Viva TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Vivamovil | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Voyages &amp; Saveurs | iptv-org | 60 秒解码 |
+| 国外频道 · 西班牙 | — | Voyages &amp; Saveurs | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Warner TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | XPTV US | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | XPTV1 | iptv-org | 线路待核 |

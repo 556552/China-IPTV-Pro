@@ -159,7 +159,7 @@
 | 国外频道 · 土耳其 | — | Go2Travel | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Gonca TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Gozde TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Grand Cinema | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Grand Cinema | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Guney TV Tarsus | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Guneydogu TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | HRT Akdeniz TV | iptv-org | 线路待核 |
@@ -232,7 +232,7 @@
 | 国外频道 · 土耳其 | — | Med Muzik | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Medya Haber | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | MedyaEvim TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Mekameleen TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Mekameleen TV | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | Meltem TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Mercan TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Meteoroloji TV | iptv-org | 线路待核 |
@@ -278,6 +278,7 @@
 | 国外频道 · 土耳其 | — | PowerTurk TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk Taptaze | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Qaf TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Radyo Gunes | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Rehber TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Rumeli TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | S Sport | iptv-org | 线路待核 |
@@ -311,7 +312,7 @@
 | 国外频道 · 土耳其 | — | Star TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Sun RTV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TAY TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TBMM TV | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | TBMM TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TGRT | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TGRT Belgesel | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TGRT Europe | iptv-org | 线路待核 |
@@ -391,7 +392,7 @@
 | 国外频道 · 土耳其 | — | Uskudar Universitesi Televizyonu 1 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Uzay Haber | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | V TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Van 65 TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Van 65 TV | iptv-org | 短时快检 |
 | 国外频道 · 土耳其 | — | Vatan TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Vav TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Viasat Explore | iptv-org | 线路待核 |

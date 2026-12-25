@@ -367,7 +367,7 @@
 | 国外频道 · 塞尔维亚 | — | Vesti | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | Vranjska Plus | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | WORLD WIDE MUZZIK | iptv-org | 线路待核 |
-| 国外频道 · 塞尔维亚 | — | ZICO TV | iptv-org | 短时快检 |
+| 国外频道 · 塞尔维亚 | — | ZICO TV | iptv-org | 300 秒解码 |
 | 国外频道 · 塞尔维亚 | — | ZZ TV | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | Zdravlje TV | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | Zelena TV zdravlje | iptv-org | 线路待核 |

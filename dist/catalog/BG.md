@@ -116,7 +116,7 @@
 | 国外频道 · 保加利亚 | — | TV Evropa | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | TV Rodina | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | TV Shumen | iptv-org | 线路待核 |
-| 国外频道 · 保加利亚 | — | TV Spravedliva Bulgariya | iptv-org | 短时快检 |
+| 国外频道 · 保加利亚 | — | TV Spravedliva Bulgariya | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | TV Stara Zagora | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | TV Stoychev | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | TV Vraca | iptv-org | 线路待核 |

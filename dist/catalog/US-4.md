@@ -251,6 +251,7 @@
 | 国外频道 · 美国 | — | Hillsborough TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Hillsong Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | His Glory TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Historia en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | History 2 Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | History 2 Middle East | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | KGNG-LD 26.2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KGNG-LD 26.5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KGO-DT1 24/7 News | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGOV TV | iptv-org | 线路待核 |

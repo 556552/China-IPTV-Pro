@@ -29,14 +29,14 @@
 | 国外频道 · 印度 | — | Pravah Picture | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Pravasi Channel | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Prime Bharat News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Prime News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Prime News | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Prime TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Prime TV Goa | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Prime9 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Propex TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Prudent Media | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Public First | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Public Movies | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Public Movies | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Public Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Public TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Pudhari News | iptv-org | 线路待核 |

@@ -109,7 +109,7 @@
 | 国外频道 · 伊朗 | — | Mahabad TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Maxx | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Meta Film TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Mihan TV | iptv-org | 300 秒解码 |
+| 国外频道 · 伊朗 | — | Mihan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Mohabat TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nahal TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Nama TV | iptv-org | 线路待核 |
@@ -140,7 +140,7 @@
 | 国外频道 · 伊朗 | — | Razavi TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Roya TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | SL 1 | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | SL 2 | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | SL 2 | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | SNN TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sabalan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sabz TV | iptv-org | 线路待核 |

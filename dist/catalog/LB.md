@@ -15,6 +15,7 @@
 | 国外频道 · 黎巴嫩 | — | Al-waad TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Arabica TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Charity TV | iptv-org | 线路待核 |
+| 国外频道 · 黎巴嫩 | — | Dot TV Lebanon | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Falestinona Channel | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Hawacom TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Khaleej Al Arab 1 | iptv-org | 线路待核 |
@@ -36,7 +37,7 @@
 | 国外频道 · 黎巴嫩 | — | Nour Mariam | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Noursat | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Noursat English | iptv-org | 线路待核 |
-| 国外频道 · 黎巴嫩 | — | OTV | iptv-org | 300 秒解码 |
+| 国外频道 · 黎巴嫩 | — | OTV | iptv-org | 60 秒解码 |
 | 国外频道 · 黎巴嫩 | — | One TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | OneFM | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Palestine Al Yawm | iptv-org | 线路待核 |

@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | KGOV TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KHFD-LD 16.6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KHLM-LD 12.7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KHPK-LD 28.1 | iptv-org | 线路待核 |
@@ -416,8 +417,8 @@
 | 国外频道 · 美国 | — | MBC 3 USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MBC America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MBC Drama USA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MBC Masr USA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MBTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MBC Masr USA | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | MBTV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | MCAET TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MCAM Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MCAM Public Access Channel | iptv-org | 线路待核 |
@@ -440,7 +441,7 @@
 | 国外频道 · 美国 | — | MGM+ Marquee | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MGTV 188 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MHz Now | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | MLB Extra Innings 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 10 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 11 | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | MLB Strike Zone | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMA Junkie | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MMA TV | iptv-org | 线路待核 |

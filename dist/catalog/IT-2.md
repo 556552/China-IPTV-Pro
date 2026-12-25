@@ -36,7 +36,7 @@
 | 国外频道 · 意大利 | — | Telebari | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telebelluno | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telecity Liguria | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Telecity Lombardia | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Telecity Lombardia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telecity Piemonte | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telecity Valle d'Aosta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Telecolor Lombardia | iptv-org | 线路待核 |

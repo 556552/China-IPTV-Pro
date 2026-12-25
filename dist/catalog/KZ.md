@@ -87,7 +87,7 @@
 | 国外频道 · 哈萨克斯坦 | — | Semei | iptv-org | 线路待核 |
 | 国外频道 · 哈萨克斯坦 | — | Semejnoe kino | iptv-org | 线路待核 |
 | 国外频道 · 哈萨克斯坦 | — | Setanta Qazaqstan | iptv-org | 线路待核 |
-| 国外频道 · 哈萨克斯坦 | — | Silk Way | iptv-org | 短时快检 |
+| 国外频道 · 哈萨克斯坦 | — | Silk Way | iptv-org | 300 秒解码 |
 | 国外频道 · 哈萨克斯坦 | — | Silk Way Cinema | iptv-org | 线路待核 |
 | 国外频道 · 哈萨克斯坦 | — | Sport+ Qazaqstan | iptv-org | 线路待核 |
 | 国外频道 · 哈萨克斯坦 | — | TDK 42 | iptv-org | 线路待核 |

@@ -329,7 +329,7 @@
 | 国外频道 · 智利 | — | Radio La Senal | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio La Serena TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Las Nieves | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Nuble | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Radio Nuble | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Panoramica | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Popular TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Pudahuel | iptv-org | 线路待核 |
@@ -408,7 +408,7 @@
 | 国外频道 · 智利 | — | TV Pulso | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Quinta Region | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Salud | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | TV Senado | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | TV Senado | iptv-org | 60 秒解码 |
 | 国外频道 · 智利 | — | TV UCT | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Usach | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV+ | iptv-org | 线路待核 |

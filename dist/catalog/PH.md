@@ -9,6 +9,7 @@
 | 国外频道 · 菲律宾 | — | ABS-CBN Sports+Action Global | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | ANC | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | ANC Global | iptv-org | 线路待核 |
+| 国外频道 · 菲律宾 | — | Abante News TV | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Abante TV | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Aksyon TV International | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Aliw Channel 23 | iptv-org | 线路待核 |

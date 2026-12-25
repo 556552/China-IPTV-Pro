@@ -435,7 +435,7 @@
 | 国外频道 · 俄罗斯 | — | Mini Disco | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MiniJam | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ministerstvo idey | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Mir | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Mir | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Mir 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mir Belogorya | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mir Seriala | iptv-org | 线路待核 |

@@ -111,7 +111,7 @@
 | 国外频道 · 危地马拉 | — | Paisaje TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Peniel K&amp;Y | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Peniel Musical | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | Peniel TV Biblia Abierta | iptv-org | 300 秒解码 |
+| 国外频道 · 危地马拉 | — | Peniel TV Biblia Abierta | iptv-org | 短时快检 |
 | 国外频道 · 危地马拉 | — | Pinula TV Canal 42 | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | PlayMedios Digital | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Plenitud TV | iptv-org | 线路待核 |
@@ -149,7 +149,7 @@
 | 国外频道 · 危地马拉 | — | Tele 10 Encuentros | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Tele-Occidente Canal 9 | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Telearte | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | Telecosta | iptv-org | 300 秒解码 |
+| 国外频道 · 危地马拉 | — | Telecosta | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Telemax | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Television del Sur | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Teve Globo | iptv-org | 线路待核 |

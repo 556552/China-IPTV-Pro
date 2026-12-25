@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 港澳台 · 台湾 | — | Beautiful Life TV | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | Buddha Compassion TV Station | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | CGN中文台 | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | CGN中文台 | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | CTS | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | CTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | CTV Bravo | iptv-org | 线路待核 |
@@ -14,7 +14,7 @@
 | 港澳台 · 台湾 | — | Congress Channel 2 | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | DaAi 2 | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | DaAi World | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | Dali TV | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | Dali TV | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | Discovery Asia Taiwan | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | EBC Drama | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | EBC Financial News | iptv-org | 线路待核 |
@@ -72,7 +72,7 @@
 | 港澳台 · 台湾 | — | TVBS Entertainment Channel | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TVBS News | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TVBS-Asia | iptv-org | 300 秒解码 |
-| 港澳台 · 台湾 | — | Taiwan Indigenous TV | iptv-org | 线路待核 |
+| 港澳台 · 台湾 | — | Taiwan Indigenous TV | iptv-org | 60 秒解码 |
 | 中国国际 · 港澳台 · 台湾 | — | Taiwan Plus TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Top TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | UCTV | iptv-org | 线路待核 |
@@ -81,9 +81,9 @@
 | 港澳台 · 台湾 | — | Videoland Drama | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Videoland Japan | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Videoland Max TV | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | Videoland Movie | iptv-org | 线路待核 |
+| 港澳台 · 台湾 | — | Videoland Movie | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | Videoland ONTV | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | Videoland Sports | iptv-org | 线路待核 |
+| 港澳台 · 台湾 | — | Videoland Sports | iptv-org | 300 秒解码 |
 | 港澳台 · 台湾 | — | WXTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Wei Xin TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Wolves Valley TV | iptv-org | 线路待核 |

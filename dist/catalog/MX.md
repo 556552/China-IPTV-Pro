@@ -151,7 +151,7 @@
 | 国外频道 · 墨西哥 | — | D99 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | De Pelicula Clasico | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | De Pelicula Europa | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | De Pelicula Latin America | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | De Pelicula Latin America | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | De Pelicula Plus | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Despierta TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | DiezTV Encarnacion | iptv-org | 线路待核 |

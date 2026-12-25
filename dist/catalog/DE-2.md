@@ -11,7 +11,7 @@
 | 国外频道 · 德国 | — | Seenluft24 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sender Neu Jerusalem | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | SensaCine TV x Pluto | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Series by Pluto TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Series by Pluto TV | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | ServusTV Deutschland | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Shop 24 Direct | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Shop LC Deutschland | iptv-org | 线路待核 |

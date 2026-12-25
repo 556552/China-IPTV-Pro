@@ -134,6 +134,7 @@
 | 国外频道 · 肯尼亚 | — | STN Somali TV | iptv-org | 线路待核 |
 | 国外频道 · 肯尼亚 | — | Sasa TV | iptv-org | 线路待核 |
 | 国外频道 · 肯尼亚 | — | Sayare TV | iptv-org | 线路待核 |
+| 国外频道 · 肯尼亚 | — | Secret Of Future TV | iptv-org | 线路待核 |
 | 国外频道 · 肯尼亚 | — | Shahidi TV | iptv-org | 线路待核 |
 | 国外频道 · 肯尼亚 | — | Shifu TV | iptv-org | 线路待核 |
 | 国外频道 · 肯尼亚 | — | Shiloh TV | iptv-org | 线路待核 |

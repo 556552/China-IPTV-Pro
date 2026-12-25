@@ -211,6 +211,7 @@
 | 国外频道 · 哥伦比亚 | — | DHE | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | DVR Tu Canal Chairense | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Deportes RCN | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Discovery Home &amp; Health | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Donmatias TeVe | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | EDV TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | EMCALI TV | iptv-org | 线路待核 |
@@ -274,7 +275,7 @@
 | 国外频道 · 哥伦比亚 | — | Link TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Lo Nuestro Digital Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Luna Estereo 106.4 FM | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | MCI Television | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | MCI Television | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | MIA TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | MITV Canal 20 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Magazin 7:40 | iptv-org | 线路待核 |
@@ -362,7 +363,7 @@
 | 国外频道 · 哥伦比亚 | — | Raizal TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Ranchenato TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Red Oriente TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Red+ | iptv-org | 短时快检 |
+| 国外频道 · 哥伦比亚 | — | Red+ | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Region TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Reyali | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Rio Television | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 哥伦比亚 | — | Villanueva TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Virgen de Chiquinquira | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Vive TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Vocero Television | iptv-org | 线路待核 |

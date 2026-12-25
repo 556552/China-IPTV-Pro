@@ -22,7 +22,7 @@
 | 国外频道 · 罗马尼亚 | — | Antena 3 Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena International | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena Monden | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Antena Stars | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Antena Stars | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | AntenaPlay Events | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | AntenaSport | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Arcadia Television | iptv-org | 线路待核 |
@@ -104,7 +104,7 @@
 | 国外频道 · 罗马尼亚 | — | HD365 TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | HGTV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Halloween Non Stop | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Happy Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Happy Channel | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Hello Taste | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Hora TV | iptv-org | 线路待核 |
@@ -113,7 +113,7 @@
 | 国外频道 · 罗马尼亚 | — | Impact TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV Dance | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | In Puii Mei | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Inedit TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Info HD | iptv-org | 线路待核 |
@@ -134,7 +134,7 @@
 | 国外频道 · 罗马尼亚 | — | Magic TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Maria TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | MediCOOL TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Medika TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Medika TV | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | MeteoTV.TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Metropola TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Minimax | iptv-org | 线路待核 |
@@ -233,7 +233,7 @@
 | 国外频道 · 罗马尼亚 | — | TV1000 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVPlus Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR 1 | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR 3 | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TVR Cluj | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Craiova | iptv-org | 线路待核 |

@@ -93,7 +93,7 @@
 | 国外频道 · 加拿大 | — | Bell Fibe TV1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Belmedia TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Boomerang | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Bravo | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Bravo | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | C Malayalam TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CB24TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CBC Kids | iptv-org | 线路待核 |
@@ -284,7 +284,7 @@
 | 国外频道 · 加拿大 | — | Miracle Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Momo Kids | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Montreal Greek TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Movie Music by Stingray | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Movie Music by Stingray | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | MovieTime | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Much | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | NACTV | iptv-org | 线路待核 |
@@ -420,7 +420,7 @@
 | 国外频道 · 加拿大 | — | Stingray Cityscapes | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Classic Masters / Grands classiques | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Classic R&amp;B | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Classic Rock | iptv-org | 短时快检 |
+| 国外频道 · 加拿大 | — | Stingray Classic Rock | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Classica | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Country | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Country Classics | iptv-org | 线路待核 |

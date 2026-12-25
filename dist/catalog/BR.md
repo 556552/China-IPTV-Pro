@@ -6,7 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 巴西 | — | +MaisUm | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | +MaisUm | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | +SBT Novelas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | 1001 Noites | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | AWTV | iptv-org | 线路待核 |
@@ -218,7 +218,7 @@
 | 国外频道 · 巴西 | — | Jeannie e um Genio | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Jockey Club de Sao Paulo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Joias VIP | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Jovem Pan News | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Jovem Pan News | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | KpopTV Play | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | L!ke | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Laboral TV | iptv-org | 线路待核 |
@@ -256,7 +256,7 @@
 | 国外频道 · 巴西 | — | NickToons Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Nova Era TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Nova TV Agrotour | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Novo Tempo | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Novo Tempo | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Nuevo Tiempo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | O Caminho Antigo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | O Dia TV | iptv-org | 线路待核 |

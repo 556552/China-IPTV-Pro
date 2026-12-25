@@ -146,7 +146,7 @@
 | 国外频道 · 波兰 | — | Nat Geo People | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | NewTV | iptv-org | 短时快检 |
+| 国外频道 · 波兰 | — | NewTV | iptv-org | 60 秒解码 |
 | 国外频道 · 波兰 | — | News24 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Newsmax Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Nick Jr. | iptv-org | 线路待核 |

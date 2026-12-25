@@ -27,6 +27,7 @@
 | 国外频道 · 法国 | — | Trace Ayiti | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Brazuca | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Caribbean | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Trace Christmas | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Gospel | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Hip-Hop | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Ivoire | iptv-org | 线路待核 |
@@ -53,7 +54,7 @@
 | 国外频道 · 法国 | — | Via93 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ViaGuadeloupe | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ViaGuyane | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | ViaMatele | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | ViaMatele | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ViaOccitanie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ViaOccitanie Montpellier | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ViaOccitanie Pays Catalan | iptv-org | 线路待核 |

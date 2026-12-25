@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | NVCC-TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NYXT | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nacion TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nago TV | iptv-org | 线路待核 |
@@ -318,7 +319,7 @@
 | 国外频道 · 美国 | — | Playboy TV Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Playboy TV Monthly Offer | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Playboy TV en Espanol | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pleasant Programming | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pleasant Programming – The Robot Meditation Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Plex ACTION!!! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Plus Belle La Vie | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto Classic Movie Westerns | iptv-org | 线路待核 |
@@ -370,7 +371,7 @@
 | 国外频道 · 美国 | — | Pluto TV Cine Estelar | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Familia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Inspiracao | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Cine Inspirador | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Pluto TV Cine Inspirador | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Retro | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Romance | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Cine Sucessos | iptv-org | 线路待核 |
@@ -474,8 +475,8 @@
 | 国外频道 · 美国 | — | Pluto TV Mi Obsesion Favorita | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Military | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Minha Obsessao Favorita | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Minuto Para Ganar | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Pluto TV Misterios | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Minuto Para Ganar | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Misterios | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Pluto TV Misterios Medicos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Mundo | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Mundo Real | iptv-org | 线路待核 |
@@ -485,13 +486,13 @@
 | 国外频道 · 美国 | — | Pluto TV Negocio Fechado | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Pluto TV Netmovies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV News | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Novelas | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Novelas | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Pluto TV Novelas Dramas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Novelas Romance | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Novelas Thriller | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Novelas de Mexico | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Novelas de Mexico | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Novelas de Otros Continentes | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Novelas de Venezuela | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Novelas de Venezuela | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Nuestro Cine | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Oh My Pet | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Paisagens por Stingray | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | Pluto TV Realities ESP | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Reality | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Record News | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Retro | iptv-org | 线路待核 |

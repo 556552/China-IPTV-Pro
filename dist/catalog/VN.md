@@ -145,7 +145,7 @@
 | 国外频道 · 越南 | — | SCTV4 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV5 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV6 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | SCTV7 | iptv-org | 300 秒解码 |
+| 国外频道 · 越南 | — | SCTV7 | iptv-org | 60 秒解码 |
 | 国外频道 · 越南 | — | SCTV8 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV9 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Shopping 24h | iptv-org | 线路待核 |

@@ -190,7 +190,7 @@
 | 国外频道 · 玻利维亚 | — | TL Estrella | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Culturas | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV HD Tropical | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | TV Latina | iptv-org | 60 秒解码 |
+| 国外频道 · 玻利维亚 | — | TV Latina | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Municipal Huanuni | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Norte | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV OFF | iptv-org | 线路待核 |

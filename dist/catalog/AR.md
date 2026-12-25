@@ -24,7 +24,7 @@
 | 国外频道 · 阿根廷 | — | Am1020 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | America Internacional | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | America Satellite | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | America Sports | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | America Sports | iptv-org | 60 秒解码 |
 | 国外频道 · 阿根廷 | — | America TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | America Tucuman | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Animal Planet | iptv-org | 线路待核 |

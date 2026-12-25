@@ -210,7 +210,7 @@
 | 国外频道 · 西班牙 | — | ETB 2 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | ETB Events 1 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | ETB1 On | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | ETB2 On | iptv-org | 60 秒解码 |
+| 国外频道 · 西班牙 | — | ETB2 On | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | EWTN Espana | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | EiTB 2 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | El 33 | iptv-org | 线路待核 |
@@ -423,7 +423,7 @@
 | 国外频道 · 西班牙 | — | Neox | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nesting TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nick Jr. | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Nickelodeon | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Nickelodeon | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Noroeste TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nortevision | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nos Television | iptv-org | 线路待核 |
@@ -464,7 +464,7 @@
 | 国外频道 · 西班牙 | — | Popular TV Melilla | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Popular TV Murcia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Punt 3 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | RNE para todos | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | ROTV Valencia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV El Vendrell | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTV Eume | iptv-org | 线路待核 |

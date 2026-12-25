@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | MMA TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMC TV USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMC-TV | iptv-org | 线路待核 |
@@ -16,14 +17,14 @@
 | 国外频道 · 美国 | — | MNN Lifestyle | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MNN Spirit | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MNN-FSTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MNT | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNT | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | MOB TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MPDC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MPS-TV 190 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MPTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MPTV Weather | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MRTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MRVTV Channel 44 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MRVTV Channel 44 | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | MRVTV Channel 45 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MS NOW | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MSG | iptv-org | 线路待核 |
@@ -32,7 +33,7 @@
 | 国外频道 · 美国 | — | MSG Plus 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MSG Western New York | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MSNBC International | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MST3K | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MST3K | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | MSTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MTC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MTN Special Events | iptv-org | 线路待核 |
@@ -498,11 +499,10 @@
 | 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV Europe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTV-America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NVCC-TV | iptv-org | 线路待核 |

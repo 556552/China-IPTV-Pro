@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Michigan TV | iptv-org | 线路待核 |
@@ -411,6 +412,7 @@
 | 国外频道 · 美国 | — | The Groton Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Hill TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Hills / Laguna Beach | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Indie Beat Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Jamie Oliver Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Judge Judy Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Latin Zone TV | iptv-org | 线路待核 |
@@ -431,14 +433,14 @@
 | 国外频道 · 美国 | — | The Ohio Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Outdoor Cooking Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Peninsula Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | The Pink Panther | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Preview Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Price Is Right | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Price Is Right: The Barker Era | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Price Is Right: The Barker Era | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | The Q India | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Rifleman | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Rifleman | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Rockville Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Simple Life | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Southeastern Channel | iptv-org | 线路待核 |
@@ -448,7 +450,7 @@
 | 国外频道 · 美国 | — | The Tim Conway Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Titanic Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Ultimate Music Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Walk TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Walk TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Walking Dead en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wall Street Journal Live | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 美国 | — | Travis County TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tribeca Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TrillerTV 24/7 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Trinity Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Troll TV | iptv-org | 线路待核 |

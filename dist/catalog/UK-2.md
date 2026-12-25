@@ -107,7 +107,7 @@
 | 国外频道 · 英国 | — | VoxAfrica | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Winners Chapel International | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Wisal Hausa TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Wonder | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Wonder | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Wow | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | XXX Girl Girl | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | XYmax | iptv-org | 线路待核 |
