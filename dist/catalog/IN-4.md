@@ -62,8 +62,8 @@
 | 国外频道 · 印度 | — | ZB Music | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Zainabia Channel | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Zee 24 Ghanta | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Zee 24 Kalak | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Zee 24 Taas | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Zee 24 Kalak | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Zee 24 Taas | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Zee Action | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Zee Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Zee Bangla Sonar | iptv-org | 线路待核 |

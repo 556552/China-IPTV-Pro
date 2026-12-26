@@ -9,7 +9,7 @@
 | 国外频道 · 洪都拉斯 | — | AZA TV HD | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Activa TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Alfa &amp; Omega Vision | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | Alsacias Television | iptv-org | 线路待核 |
+| 国外频道 · 洪都拉斯 | — | Alsacias Television | iptv-org | 300 秒解码 |
 | 国外频道 · 洪都拉斯 | — | Avance HD | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Aviva TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Azteca Honduras | iptv-org | 线路待核 |
@@ -54,7 +54,7 @@
 | 国外频道 · 洪都拉斯 | — | GRT Canal 31 | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Galaxia TV Rocas | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Girasol TV | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | Globo TV | iptv-org | 线路待核 |
+| 国外频道 · 洪都拉斯 | — | Globo TV | iptv-org | 300 秒解码 |
 | 国外频道 · 洪都拉斯 | — | Go TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Guaimaca TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Guayape TV | iptv-org | 线路待核 |
@@ -107,7 +107,7 @@
 | 国外频道 · 洪都拉斯 | — | Roatan Travel Network | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | SMY 29 | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | SPDH TV | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | STVE Telebasica | iptv-org | 300 秒解码 |
+| 国外频道 · 洪都拉斯 | — | STVE Telebasica | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | San Ignacio TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Santa Barbara Vision | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Sercano TV | iptv-org | 线路待核 |

@@ -27,7 +27,7 @@
 | 国外频道 · 意大利 | — | Agrigento TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Air Italia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Alma TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | AltoAdige TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | AltoAdige TV | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Antenna 2 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Antenna Sicilia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Antenna Sud | iptv-org | 线路待核 |
@@ -188,7 +188,7 @@
 | 国外频道 · 意大利 | — | Life 120 Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Linea Gem | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Linea Italia | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Lira TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Lira TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Lombardia Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Lombardia TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Love in Venice | iptv-org | 线路待核 |
@@ -308,7 +308,7 @@
 | 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radiolina TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 1 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Rai 2 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 3 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4K | iptv-org | 线路待核 |
@@ -459,7 +459,7 @@
 | 国外频道 · 意大利 | — | Studio 100 Puglia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Studio 7 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super J TV Teramo | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Super Six | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Super Six | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super TV Oristano | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super! | iptv-org | 300 秒解码 |

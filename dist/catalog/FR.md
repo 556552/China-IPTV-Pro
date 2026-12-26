@@ -22,11 +22,11 @@
 | 国外频道 · 法国 | — | ADN TV+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | AFP TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ASTV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Action | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Action | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Adult Swim | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africa 24 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Africa 24 English | iptv-org | 短时快检 |
-| 国外频道 · 法国 | — | Africa 24 Sport | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Africa 24 English | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | Africa 24 Sport | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Africa Sports TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africanews English | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africanews French | iptv-org | 线路待核 |
@@ -246,7 +246,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -315,11 +315,11 @@
 | 国外频道 · 法国 | — | MTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Maison &amp; Travaux TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mandarin TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Mangas | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Mangas | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Maritima TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Marmiton TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Maurienne TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Melody | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Melody | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Melody d'Afrique | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Men's UP TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Mezzo | iptv-org | 线路待核 |

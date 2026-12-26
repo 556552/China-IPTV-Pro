@@ -93,7 +93,7 @@
 | 国外频道 · 斯洛伐克 | — | TV Moldava | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | TV Myjava | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | TV NRSR | iptv-org | 线路待核 |
-| 国外频道 · 斯洛伐克 | — | TV Nitricka | iptv-org | 线路待核 |
+| 国外频道 · 斯洛伐克 | — | TV Nitricka | iptv-org | 300 秒解码 |
 | 国外频道 · 斯洛伐克 | — | TV Oravia | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | TV Panorama | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | TV Pezinok | iptv-org | 线路待核 |

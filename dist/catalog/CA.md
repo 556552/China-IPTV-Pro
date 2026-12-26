@@ -76,7 +76,7 @@
 | 国外频道 · 加拿大 | — | Amazing Discoveries TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ameba | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | AnalOnly | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Apna Punjab TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Apna Punjab TV | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Aquarium Channel English | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Aquarium Channel French | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Assemblee nationale du Quebec | iptv-org | 线路待核 |
@@ -141,7 +141,6 @@
 | 国外频道 · 加拿大 | — | Canal Indigo 6 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Canal M | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Canal Vie | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Canal de l'Assemblee | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Cartoon Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Casa | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Channel Punjabi | iptv-org | 线路待核 |
@@ -232,7 +231,7 @@
 | 国外频道 · 加拿大 | — | Hollywood Suite 70s Movies | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hollywood Suite 80s &amp; 90s | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Home Network | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Homeful | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Homeful | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Hope Channel Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | House Assembly of Newfoundland and Labrador | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hulchul TV Canada | iptv-org | 线路待核 |
@@ -312,12 +311,9 @@
 | 国外频道 · 加拿大 | — | NatureTime | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Natyf TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Neepawa Access TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Newfoundland TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | News 99 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Noovo | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Noovo Estrie | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Noovo Quebec | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | NousTV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Nova Scotia Legislative TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | ONNtv | iptv-org | 线路待核 |
@@ -389,7 +385,7 @@
 | 国外频道 · 加拿大 | — | Skinemax HD | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Slice | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Smithsonian Channel | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Sohail TV | iptv-org | 60 秒解码 |
+| 国外频道 · 加拿大 | — | Sohail TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Sooriyan TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | SportPlus | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Sportsman Channel Canada | iptv-org | 线路待核 |
@@ -506,3 +502,7 @@
 | 国外频道 · 加拿大 | — | Stingray The Spa | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray TikTok Radio | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Today's K-Pop | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Today's Latin Pop | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Treehouse | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Urban Beat | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Vibe | iptv-org | 线路待核 |

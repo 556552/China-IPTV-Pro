@@ -84,7 +84,7 @@
 | 国外频道 · 委内瑞拉 | — | LaPuraCrema Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Lara TVe | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Lara en Redes | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Latina TV | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | Latina TV | iptv-org | 300 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Luz TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | MAX Anime | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | MDA Television | iptv-org | 线路待核 |

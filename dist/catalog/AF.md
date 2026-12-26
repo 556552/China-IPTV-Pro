@@ -25,7 +25,7 @@
 | 国外频道 · 阿富汗 | — | Faza TV | iptv-org | 线路待核 |
 | 国外频道 · 阿富汗 | — | Helal TV | iptv-org | 线路待核 |
 | 国外频道 · 阿富汗 | — | Hewad TV | iptv-org | 线路待核 |
-| 国外频道 · 阿富汗 | — | Kayhan TV | iptv-org | 线路待核 |
+| 国外频道 · 阿富汗 | — | Kayhan TV | iptv-org | 300 秒解码 |
 | 国外频道 · 阿富汗 | — | Khurshid TV | iptv-org | 线路待核 |
 | 国外频道 · 阿富汗 | — | Lemar TV | iptv-org | 线路待核 |
 | 国外频道 · 阿富汗 | — | Maarif TV | iptv-org | 线路待核 |

@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 危地马拉 | — | A+ Guate | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Amigos TV Chiquimula | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | Aurora Media Films | iptv-org | 300 秒解码 |
+| 国外频道 · 危地马拉 | — | Aurora Media Films | iptv-org | 短时快检 |
 | 国外频道 · 危地马拉 | — | Azteca Guatemala | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | BD Television | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Barbe TV | iptv-org | 线路待核 |
@@ -111,7 +111,7 @@
 | 国外频道 · 危地马拉 | — | Paisaje TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Peniel K&amp;Y | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Peniel Musical | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | Peniel TV Biblia Abierta | iptv-org | 短时快检 |
+| 国外频道 · 危地马拉 | — | Peniel TV Biblia Abierta | iptv-org | 300 秒解码 |
 | 国外频道 · 危地马拉 | — | Pinula TV Canal 42 | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | PlayMedios Digital | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Plenitud TV | iptv-org | 线路待核 |
@@ -123,7 +123,7 @@
 | 国外频道 · 危地马拉 | — | Ramaj TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Reu Vision Canal 20 | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Rhema TV | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | SAS TV | iptv-org | 300 秒解码 |
+| 国外频道 · 危地马拉 | — | SAS TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | SIL TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Salama TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Simclar TV | iptv-org | 线路待核 |

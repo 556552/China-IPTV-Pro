@@ -21,7 +21,7 @@
 | 国外频道 · 多米尼加共和国 | — | Altanto TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Ame 47 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Anime Zone TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Antena 21 | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Antena 21 | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Antena 7 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Area 809 El Original | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Atabal TV | iptv-org | 线路待核 |
@@ -102,7 +102,7 @@
 | 国外频道 · 多米尼加共和国 | — | El Nuevo Diario TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | El Pituco TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | El Puerto TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | El Seis 6 | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | El Seis 6 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Elias Pina TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Enntivision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Enterate RD | iptv-org | 线路待核 |
@@ -147,7 +147,7 @@
 | 国外频道 · 多米尼加共和国 | — | La Descarga TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Hora TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Reina TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | La Ruta TV | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | La Ruta TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Salvacion del Alma TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Sultana del Este TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Voz de Jesus HD | iptv-org | 线路待核 |

@@ -52,7 +52,7 @@
 | 国外频道 · 英国 | — | BBC Alba | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Arabic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Brit | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Drama | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | BBC Drama | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Earth | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC First | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Four | iptv-org | 线路待核 |
@@ -293,11 +293,11 @@
 | 国外频道 · 英国 | — | Horn Cable TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | HorrorXtra | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Horse &amp; Country TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | IBC Bakthi | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | IBC Bakthi | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | IBC Comedy | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | IBC Music | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | IBC Siluvai | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | IBC Tamil | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | IBC Tamil | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | IBC Tamil Canada | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | IBC Tamil Sri Lanka | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ITV Quiz | iptv-org | 线路待核 |
@@ -365,7 +365,7 @@
 | 国外频道 · 英国 | — | Melodia RU | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Men Series | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Miracle TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Moonbug Kids | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Moonbug Kids | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | More4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Morphle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Most Haunted | iptv-org | 线路待核 |

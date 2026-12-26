@@ -16,9 +16,9 @@
 | 国外频道 · 西班牙 | — | 12tv Alicante | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 24 Horas Canarias | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 24 Horas Catalunya | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | 24 Horas Catalunya | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | 25 TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 28 Kanala Tolosa | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | 28 Kanala Tolosa | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | 3Cat Cameres del temps | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 3Cat El bunquer | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 3Cat Exclusiu 1 | iptv-org | 线路待核 |
@@ -221,8 +221,8 @@
 | 国外频道 · 西班牙 | — | El Confidencial TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | El Futuro en tu mano | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | El Hormiguero | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | El Mueble | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | El Pais TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | El Mueble | iptv-org | 60 秒解码 |
+| 国外频道 · 西班牙 | — | El Pais TV | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | El Toro TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Elche 7 TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Ellas Vamos por Movistar Plus+ | iptv-org | 线路待核 |

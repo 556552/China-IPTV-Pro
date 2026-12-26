@@ -30,7 +30,7 @@
 | 国外频道 · 阿根廷 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Antena 91 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Argentina/12 | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Argentinisima Satelital | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Argentinisima Satelital | iptv-org | 短时快检 |
 | 国外频道 · 阿根廷 | — | Astro Net | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Atcco Canal 2 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Aunar | iptv-org | 线路待核 |
@@ -450,7 +450,7 @@
 | 国外频道 · 阿根廷 | — | UN3 TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | UNaM TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | UTN TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Unife TV | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Unife TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Unirio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Uniteve | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 线路待核 |

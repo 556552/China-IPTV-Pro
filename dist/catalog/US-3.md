@@ -285,7 +285,7 @@
 | 国外频道 · 美国 | — | Esports TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Estrella Games | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Estrella News | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Estrella TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Estrella TV | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Estudio 5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Eternal Life TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ethio 360 TV | iptv-org | 线路待核 |
@@ -305,7 +305,7 @@
 | 国外频道 · 美国 | — | FATV Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FATV Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FATV Public Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FBI Files | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FBI Files | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | FC Public Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FCPS Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FCS-TV | iptv-org | 线路待核 |

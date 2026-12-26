@@ -12,7 +12,7 @@
 | 国外频道 · 瑞典 | — | Are You The One? | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aryen TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 短时快检 |
-| 国外频道 · 瑞典 | — | Avatar | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Avatar | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Awkward | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Axess TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aznews TV | iptv-org | 线路待核 |
@@ -60,7 +60,7 @@
 | 国外频道 · 瑞典 | — | Discovery+ Extra 8 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Efterlyst | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Eventyrlig Oppussing | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Everybody Hates Chris | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Everybody Hates Chris | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Expressen TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | FBoy Island | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | FCK Lovinderne | iptv-org | 线路待核 |
@@ -126,7 +126,7 @@
 | 国外频道 · 瑞典 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Nickelodeon | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | NonStop Kung Fu | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | NonStop Kung Fu | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Nordisk krim fra Viaplay | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Goteborg | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Hoglandet | iptv-org | 线路待核 |
@@ -135,7 +135,7 @@
 | 国外频道 · 瑞典 | — | Oppna Kanalen Skovde | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Stockholm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paavo Pesusieni | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Paradise | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Paradise | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Paradise Hotel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise Hotel: Under lagnerne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paramount+ Movies | iptv-org | 线路待核 |

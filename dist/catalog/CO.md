@@ -34,7 +34,7 @@
 | 国外频道 · 哥伦比亚 | — | BUM Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Baraji Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Barak TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Bendicion Channel | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Bendicion Channel | iptv-org | 短时快检 |
 | 国外频道 · 哥伦比亚 | — | Bethel Colombia | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Big TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Blu Radio | iptv-org | 线路待核 |
@@ -275,7 +275,7 @@
 | 国外频道 · 哥伦比亚 | — | Link TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Lo Nuestro Digital Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Luna Estereo 106.4 FM | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | MCI Television | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | MCI Television | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | MIA TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | MITV Canal 20 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Magazin 7:40 | iptv-org | 线路待核 |

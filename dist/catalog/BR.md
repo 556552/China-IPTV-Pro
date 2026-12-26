@@ -32,7 +32,7 @@
 | 国外频道 · 巴西 | — | Aula Parana | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Auto TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | BDC TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | BM&amp;C News | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | BM&amp;C News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | BMTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | BR8 TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Band | iptv-org | 线路待核 |
@@ -290,7 +290,7 @@
 | 国外频道 · 巴西 | — | Premiere FC 9 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Prime Box Brazil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Primer TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | RBATV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | RBATV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | RBI TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBS TV Caxias do Sul | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBS TV Pelotas | iptv-org | 线路待核 |

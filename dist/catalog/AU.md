@@ -31,7 +31,7 @@
 | 国外频道 · 澳大利亚 | — | ABC Kids | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | ABC Kids/ABC TV Plus | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | ABC News | iptv-org | 线路待核 |
-| 国外频道 · 澳大利亚 | — | ABC TV | iptv-org | 线路待核 |
+| 国外频道 · 澳大利亚 | — | ABC TV | iptv-org | 60 秒解码 |
 | 国外频道 · 澳大利亚 | — | ABC TV Plus | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | ADH TV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | AUS Tamil TV | iptv-org | 线路待核 |

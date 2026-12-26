@@ -7,7 +7,7 @@
 | 国外频道 · 比利时 | — | AB3 | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | ABXplore | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | ACTV | iptv-org | 线路待核 |
-| 国外频道 · 比利时 | — | ATV | iptv-org | 线路待核 |
+| 国外频道 · 比利时 | — | ATV | iptv-org | 300 秒解码 |
 | 国外频道 · 比利时 | — | AVS | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | Aktif TV | iptv-org | 线路待核 |
 | 国外频道 · 比利时 | — | BAM-TV | iptv-org | 线路待核 |

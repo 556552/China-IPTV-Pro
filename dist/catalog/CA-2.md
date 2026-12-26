@@ -6,10 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 加拿大 | — | Stingray Today's Latin Pop | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Treehouse | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Urban Beat | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Vibe | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Y2K | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray iConcerts | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Super Channel Fuse | iptv-org | 线路待核 |
@@ -120,7 +116,7 @@
 | 国外频道 · 加拿大 | — | Watan-e-Maa TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Water Television Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | WeatherSpy | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Wild TV | iptv-org | 短时快检 |
+| 国外频道 · 加拿大 | — | Wild TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | YTV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Yes TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Yes TV Calgary | iptv-org | 线路待核 |

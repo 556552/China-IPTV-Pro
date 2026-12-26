@@ -7,9 +7,9 @@
 | 中国国际 · 港澳台 · 香港 | — | Ani-One | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | Asian Action Channel | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | BSTV | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | HOY 76 | iptv-org | 300 秒解码 |
-| 港澳台 · 香港 | — | HOY 77 | iptv-org | 300 秒解码 |
-| 港澳台 · 香港 | — | HOY 78 | iptv-org | 300 秒解码 |
+| 港澳台 · 香港 | — | HOY 76 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | HOY 77 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | HOY 78 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | HOY Infotainment | 订阅源名称待核 | 线路待核 |
 | 港澳台 · 香港 | — | HOY TV | 订阅源名称待核 | 线路待核 |
 | 港澳台 · 香港 | — | Hands Up Channel | iptv-org | 线路待核 |
@@ -34,7 +34,7 @@
 | 中国国际 · 港澳台 · 香港 | — | Thrill | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | Viu 頻道 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | ViuTV | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | ViuTVsix | iptv-org | 300 秒解码 |
+| 港澳台 · 香港 | — | ViuTVsix | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | i-CABLE Cine p. | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | i-CABLE Sports Plus 1 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | i-CABLE Sports Plus 2 | iptv-org | 线路待核 |

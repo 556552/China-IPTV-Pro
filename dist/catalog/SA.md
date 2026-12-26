@@ -15,7 +15,7 @@
 | 国外频道 · 沙特阿拉伯 | — | ART Hekayat 2 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | ART Tarab | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Abdulmajeed Abdullah | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Aflam | iptv-org | 短时快检 |
+| 国外频道 · 沙特阿拉伯 | — | Aflam | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Ahl-Alquran TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Ahlu Al Quran TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Alam Al Yawm | iptv-org | 线路待核 |
@@ -33,7 +33,7 @@
 | 国外频道 · 沙特阿拉伯 | — | Al Sahraa TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Saudiya | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Saudiya Alaan | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Al Sunnah Al Nabawiyah TV | iptv-org | 线路待核 |
+| 国外频道 · 沙特阿拉伯 | — | Al Sunnah Al Nabawiyah TV | iptv-org | 300 秒解码 |
 | 国外频道 · 沙特阿拉伯 | — | Al-Majd Al Hadeeth Al Nabawy | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al-Majd Al Tabeeaiyah | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al-Majd Documentary | iptv-org | 线路待核 |
@@ -92,7 +92,7 @@
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros 8 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros 9 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros TV | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Iqraa Africa &amp; Europe | iptv-org | 300 秒解码 |
+| 国外频道 · 沙特阿拉伯 | — | Iqraa Africa &amp; Europe | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Iqraa Arabic | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Iqraa Duea Wabtihal | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Iqraa Mukhtarat 1 | iptv-org | 线路待核 |

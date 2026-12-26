@@ -58,7 +58,7 @@
 | 国外频道 · 哥斯达黎加 | — | La Potente Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Limon TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Los Santos TV | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | Luz Naciente TV | iptv-org | 线路待核 |
+| 国外频道 · 哥斯达黎加 | — | Luz Naciente TV | iptv-org | 300 秒解码 |
 | 国外频道 · 哥斯达黎加 | — | MZ Sports | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Mas Ciclismo TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Mega TV | iptv-org | 线路待核 |

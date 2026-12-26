@@ -35,7 +35,7 @@
 | 国外频道 · 泰国 | — | Chomyut Channel | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Cool Channel | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 1 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | DLTV 10 | iptv-org | 线路待核 |
+| 国外频道 · 泰国 | — | DLTV 10 | iptv-org | 60 秒解码 |
 | 国外频道 · 泰国 | — | DLTV 11 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 12 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | DLTV 13 | iptv-org | 线路待核 |
