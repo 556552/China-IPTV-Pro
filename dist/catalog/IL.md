@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 以色列 | — | 5Gold | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Live | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | 5Max | iptv-org | 300 秒解码 |
+| 国外频道 · 以色列 | — | 5Max | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Plus | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Sport | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Sport 4K | iptv-org | 线路待核 |
@@ -83,7 +83,7 @@
 | 国外频道 · 以色列 | — | Indian Drama 1 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Indian Drama 2 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Israel Pars TV | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Junior | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Junior | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | Kabbalah for the People Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Kan 11 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Kan Educational | iptv-org | 线路待核 |

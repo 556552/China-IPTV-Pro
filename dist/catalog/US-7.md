@@ -118,7 +118,7 @@
 | 国外频道 · 美国 | — | O Encantador de Caes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | O Reino Infantil | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | O'FallonTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | OAN Plus | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | OAN Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OCA Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OCA Government Channel | iptv-org | 线路待核 |

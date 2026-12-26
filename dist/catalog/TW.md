@@ -84,7 +84,7 @@
 | 港澳台 · 台湾 | — | Videoland Movie | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Videoland ONTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Videoland Sports | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | WXTV | iptv-org | 线路待核 |
+| 港澳台 · 台湾 | — | WXTV | iptv-org | 60 秒解码 |
 | 港澳台 · 台湾 | — | Wei Xin TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Wolves Valley TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | World TV | iptv-org | 线路待核 |

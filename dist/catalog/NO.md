@@ -8,7 +8,7 @@
 | 国外频道 · 挪威 | — | Bedehuskanalen | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | Bergen Student-TV | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | Canal Motor | iptv-org | 线路待核 |
-| 国外频道 · 挪威 | — | Discovery Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 挪威 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | EWTN Norway | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | Eurosport | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | FEM | iptv-org | 线路待核 |
@@ -62,7 +62,7 @@
 | 国外频道 · 挪威 | — | TV6 | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | TVL | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | TVModum | iptv-org | 线路待核 |
-| 国外频道 · 挪威 | — | TVNorge | iptv-org | 300 秒解码 |
+| 国外频道 · 挪威 | — | TVNorge | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | Telenor Sports 11 | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | Telenor Sports 12 | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | Telenor Sports 13 | iptv-org | 线路待核 |

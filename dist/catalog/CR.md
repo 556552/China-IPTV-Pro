@@ -58,7 +58,7 @@
 | 国外频道 · 哥斯达黎加 | — | La Potente Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Limon TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Los Santos TV | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | Luz Naciente TV | iptv-org | 300 秒解码 |
+| 国外频道 · 哥斯达黎加 | — | Luz Naciente TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | MZ Sports | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Mas Ciclismo TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Mega TV | iptv-org | 线路待核 |
@@ -88,7 +88,7 @@
 | 国外频道 · 哥斯达黎加 | — | Super Cable | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TD Mas | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TD Mas 2 | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | TDtv | iptv-org | 线路待核 |
+| 国外频道 · 哥斯达黎加 | — | TDtv | iptv-org | 短时快检 |
 | 国外频道 · 哥斯达黎加 | — | TV Atenas | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TV Cachi | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TV Chorotega | iptv-org | 线路待核 |

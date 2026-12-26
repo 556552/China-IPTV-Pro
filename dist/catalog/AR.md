@@ -30,7 +30,7 @@
 | 国外频道 · 阿根廷 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Antena 91 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Argentina/12 | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Argentinisima Satelital | iptv-org | 短时快检 |
+| 国外频道 · 阿根廷 | — | Argentinisima Satelital | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Astro Net | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Atcco Canal 2 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Aunar | iptv-org | 线路待核 |
@@ -322,7 +322,7 @@
 | 国外频道 · 阿根廷 | — | Metropolitana FM | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Milenio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Milenium TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Misiones Cuatro | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Misiones Cuatro | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Monte TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Moreno Vision | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Much | iptv-org | 线路待核 |
@@ -385,10 +385,10 @@
 | 国外频道 · 阿根廷 | — | Somos Rosario | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Somos Uno TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Sony Channel | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Space | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Space | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Super Classics TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Super Kaos TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | T5 Satelital | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | T5 Satelital | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | TDC Online | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | TEC TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | TIV Television | iptv-org | 线路待核 |

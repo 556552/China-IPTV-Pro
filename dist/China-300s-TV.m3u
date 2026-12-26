@@ -1,58 +1,50 @@
 #EXTM3U
 #EXTINF:-1 group-title="央视频道",CCTV-1 综合
-http://204.12.221.218:8181/3m1080p/cctv1.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-1 综合
 http://198.204.228.26/live/cctv1hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-1 综合
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-2 财经
-http://204.12.221.218:8181/3m1080p/cctv2.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-2 财经
-http://107.150.60.122/live/cctv2hd.m3u8
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-1 综合
+http://204.12.221.218:8181/3m1080p/cctv1.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-2 财经
 http://192.151.150.154/live/cctv2hd.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-2 财经
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-3 综艺
-http://69.30.245.50/live/cctv3.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-3 综艺
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-4 中文国际
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-4 中文国际
-http://107.150.60.122/live/cctv4hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-4 中文国际
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-4 中文国际欧洲
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-4 中文国际美洲
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-5 体育
-http://173.208.212.130:8181/720p/cctv5.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-5 体育
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-5+ 体育赛事
-http://107.150.60.122/live/cctv5p.m3u8
+http://45.192.97.170:8880/play/1837.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-6 电影
+http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-6 电影
 http://198.204.240.250:82/live/cctv6.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-6 电影
-http://74.91.26.218:82/live/cctv6hd.m3u8
+http://198.204.228.26/live/cctv6hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-7 国防军事
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+http://45.192.97.170:8880/play/1839.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-7 国防军事
+http://192.151.150.154/live/cctv7hd.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-8 电视剧
+http://69.30.245.50/live/cctv8.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-8 电视剧
+http://74.91.26.218:82/live/cctv8hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-8 电视剧
 http://198.204.228.26/live/cctv8hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-8 电视剧
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-8 电视剧
-http://121.57.88.206:898/hls/8/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-9 纪录
+http://74.91.26.218:82/live/cctv9hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-9 纪录
 http://192.151.150.154/live/cctv9hd.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-9 纪录
+http://107.150.60.122/live/cctv9hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-10 科教
 http://204.12.221.218:8181/3m1080p/cctv10.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-11 戏曲
-http://198.204.228.26/live/cctv11hd.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-11 戏曲
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-#EXTINF:-1 group-title="央视频道",CCTV-12 社会与法
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+http://204.12.221.218:8181/3m1080p/cctv11.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-13 新闻
 http://122.136.195.178:8085/hls/13/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-14 少儿
@@ -60,23 +52,33 @@ http://198.204.228.26/live/cctv14hd.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-14 少儿
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-15 音乐
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+http://204.12.221.218:8181/3m1080p/cctv15.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-15 音乐
+http://198.204.228.26/live/cctv15hd.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV-15 音乐
+http://122.136.195.178:8085/hls/15/index.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-16 奥林匹克
-http://173.208.212.130:8181/1080p/cctv16.m3u8
+http://104.152.209.49:8181/720p/cctv16.m3u8
 #EXTINF:-1 group-title="央视频道",CCTV-17 农业农村
-http://107.150.60.122/live/cctv17hd.m3u8
-#EXTINF:-1 group-title="黑龙江 · 哈尔滨",黑龙江卫视
-http://107.150.60.122/live/hljwshd.m3u8
-#EXTINF:-1 group-title="江苏 · 南京",南京新闻综合
-https://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 group-title="内蒙古 · 呼和浩特",内蒙古卫视
+http://107.150.60.122/live/nmgws.m3u8
+#EXTINF:-1 group-title="辽宁 · 沈阳",辽宁卫视
+http://204.12.221.218:8181/3m1080p/lnws.m3u8
+#EXTINF:-1 group-title="辽宁 · 沈阳",辽宁卫视
+http://107.150.60.122/live/lnwshd.m3u8
+#EXTINF:-1 group-title="吉林 · 长春",吉林市新闻综合
+https://stream2.jlntv.cn/jilin1/sd/live.m3u8
+#EXTINF:-1 group-title="江苏 · 南京",南京教科
+https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
 #EXTINF:-1 group-title="江苏 · 南京",江苏卫视
 http://107.150.60.122/live/jswshd.m3u8
+#EXTINF:-1 group-title="江苏 · 南京",苏州吴江新闻综合
+https://ctlive2.wjdaily.com/wjtv/ch1.m3u8
 #EXTINF:-1 group-title="浙江 · 杭州",嘉兴新闻综合
 http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
 #EXTINF:-1 group-title="浙江 · 杭州",浙江卫视
-https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 group-title="安徽 · 合肥",安徽卫视
-http://107.150.60.122/live/ahwshd.m3u8
+http://107.150.60.122/live/zjwshd.m3u8
 #EXTINF:-1 group-title="安徽 · 合肥",安徽卫视
 http://198.204.228.26/live/ahwshd.m3u8
 #EXTINF:-1 group-title="安徽 · 合肥",安徽卫视
@@ -84,242 +86,258 @@ http://204.12.221.218:8181/3m1080p/ahws.m3u8
 #EXTINF:-1 group-title="福建 · 福州",东南卫视
 http://107.150.60.122/live/dnwshd.m3u8
 #EXTINF:-1 group-title="福建 · 福州",厦门卫视
+http://107.150.60.122/live/xmws.m3u8
+#EXTINF:-1 group-title="福建 · 福州",厦门卫视
+http://198.204.228.26/live/xmws.m3u8
+#EXTINF:-1 group-title="福建 · 福州",厦门卫视
 http://192.151.150.154/live/xmws.m3u8
-#EXTINF:-1 group-title="江西 · 南昌",江西卫视
-http://107.150.60.122/live/jxwshd.m3u8
-#EXTINF:-1 group-title="山东 · 济南",山东卫视
-http://198.204.228.26/live/sdwshd.m3u8
-#EXTINF:-1 group-title="湖北 · 武汉",湖北卫视
-http://107.150.60.122/live/hbwshd.m3u8
 #EXTINF:-1 group-title="湖南 · 长沙",湖南卫视
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
-#EXTINF:-1 group-title="广东 · 广州",东莞新闻综合
-https://iptv-search.com/live/fav/nRyurXbpTLTUgKsknMt92eEGnhEFuz4Y/74fbe13c
-#EXTINF:-1 group-title="广东 · 广州",广东卫视
-http://107.150.60.122/live/gdwshd.m3u8
-#EXTINF:-1 group-title="广西 · 南宁",广西卫视
-http://107.150.60.122/live/gxwshd.m3u8
-#EXTINF:-1 group-title="广西 · 南宁",广西国际
-http://107.150.60.122/live/gxgj.m3u8
-#EXTINF:-1 group-title="广西 · 南宁",广西国际
-http://198.204.228.26/live/gxgj.m3u8
-#EXTINF:-1 group-title="广西 · 南宁",广西新闻
-http://198.204.228.26/live/gxxw.m3u8
-#EXTINF:-1 group-title="四川 · 成都",四川卫视
-http://107.150.60.122/live/scwshd.m3u8
-#EXTINF:-1 group-title="贵州 · 贵阳",贵州卫视
-http://107.150.60.122/live/gzwshd.m3u8
-#EXTINF:-1 group-title="贵州 · 贵阳",贵州卫视
-http://204.12.221.218:8181/3m1080p/gzws.m3u8
+#EXTINF:-1 group-title="广东 · 广州",大湾区卫视
+http://198.204.228.26/live/nfws.m3u8
+#EXTINF:-1 group-title="海南 · 海口",三沙卫视
+http://107.150.60.122/live/ssws.m3u8
 #EXTINF:-1 group-title="云南 · 昆明",云南卫视
 http://192.151.150.154/live/ynwshd.m3u8
+#EXTINF:-1 group-title="云南 · 昆明",云南卫视
+http://107.150.60.122/live/ynwshd.m3u8
+#EXTINF:-1 group-title="陕西 · 西安",陕西卫视
+http://107.150.60.122/live/snwshd.m3u8
+#EXTINF:-1 group-title="甘肃 · 兰州",白银综合
+http://play.kankanlive.com/live/1720408089419110.m3u8
+#EXTINF:-1 group-title="青海 · 西宁",青海卫视
+http://107.150.60.122/live/qhws.m3u8
 #EXTINF:-1 group-title="宁夏 · 银川",宁夏卫视
 http://107.150.60.122/live/nxws.m3u8
 #EXTINF:-1 group-title="新疆 · 乌鲁木齐",新疆卫视
-http://107.150.60.122/live/xjws.m3u8
-#EXTINF:-1 group-title="新疆 · 乌鲁木齐",新疆卫视
 http://198.204.228.26/live/xjws.m3u8
-#EXTINF:-1 group-title="精选30台",无线新闻
-https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
-#EXTINF:-1 group-title="精选30台",MNT · WOIO
-https://live-streaming-mcdn.api.graylive.quickplay.com/woio-xos1-input-1/woio-xos1-input-1.isml/woio-xos1-input-1-audio_eng=96000-video=388000.m3u8
-#EXTINF:-1 group-title="精选30台",NTD TV Asia-Pacific
-https://live.ntdtv.com/aplive200/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN Documentary
+#EXTINF:-1 group-title="北京",北京卫视
+http://107.150.60.122/live/bjwshd.m3u8
+#EXTINF:-1 group-title="天津",天津卫视
+http://107.150.60.122/live/tjwshd.m3u8
+#EXTINF:-1 group-title="上海",东方卫视
+http://107.150.60.122/live/dfwshd.m3u8
+#EXTINF:-1 group-title="重庆",重庆卫视
+http://107.150.60.122/live/cqwshd.m3u8
+#EXTINF:-1 group-title="精选28台",ABN Africa
+https://mediaserver.abnvideos.com/streams/abnafrica.m3u8
+#EXTINF:-1 group-title="精选28台",CGTN Documentary
 https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN Documentary
-https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN Documentary
+#EXTINF:-1 group-title="精选28台",CGTN Documentary
 https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN French
-https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN French
-https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN French
-https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",Mahaa Bhakti
-https://d1msejlow1t3l4.cloudfront.net/fta/mahaabhakti/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN Spanish
-https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN Spanish
-https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN Spanish
-https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN阿语
-https://0472.org/hls/cgtna.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN English
-https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
-#EXTINF:-1 group-title="精选30台",Supreme Master TV
-https://lbs-us1.suprememastertv.com/720p.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN Russian
-https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",CGTN Russian
+#EXTINF:-1 group-title="精选28台",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 group-title="精选28台",NTD TV Asia-Pacific
+https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1 group-title="精选28台",CGTN Russian
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",Salvacion TV
-https://stream.eleden.com/livesalvatv/ngrp:livesalvatv_all/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",Silk Way
-https://dash2.antik.sk/live/test_qazaq_tv_tizen/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",Vocea Basarabiei TV
-https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
-#EXTINF:-1 group-title="精选30台",ADA TV
+#EXTINF:-1 group-title="精选28台",Supreme Master TV
+https://lbs-us1.suprememastertv.com/720p.m3u8
+#EXTINF:-1 group-title="精选28台",CGTN French
+https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8
+#EXTINF:-1 group-title="精选28台",CGTN French
+https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
+#EXTINF:-1 group-title="精选28台",CGTN Spanish
+https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8
+#EXTINF:-1 group-title="精选28台",CGTN English
+https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
+#EXTINF:-1 group-title="精选28台",ADA TV
 https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",三门峡新闻综合
-https://iptv-search.com/live/fav/nRyurXbpTLTUgKsknMt92eEGnhEFuz4Y/17592998
-#EXTINF:-1 group-title="精选30台",人间卫视
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 group-title="精选30台",东营区新闻综合
-https://iptv-search.com/live/fav/nRyurXbpTLTUgKsknMt92eEGnhEFuz4Y/94407807
-#EXTINF:-1 group-title="精选30台",Romantica TV
-https://stream10.xdevel.com/video0s977363-1901/stream/playlist_dvr.m3u8
-#EXTINF:-1 group-title="精选30台",莒南影视
-https://iptv-search.com/live/fav/nRyurXbpTLTUgKsknMt92eEGnhEFuz4Y/4322a88d
-#EXTINF:-1 group-title="精选30台",Ocko Expres
-https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",MBC Iraq
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
-#EXTINF:-1 group-title="精选30台",5Max
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",Al Araby TV 2
-https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",柯桥新闻
-https://play-a2.quklive.com/live/1640945211435051.m3u8
-#EXTINF:-1 group-title="精选30台",Russia-1 · +7
-https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
-#EXTINF:-1 group-title="精选30台",RTV Pendimi
+#EXTINF:-1 group-title="精选28台",RTV Pendimi
 https://www.rtvpendimi.com:19360/tvpendimi/tvpendimi.m3u8
-#EXTINF:-1 group-title="精选30台",威海海洋
-https://v.whnews.cn/hls1/y1Y8U3KWei.m3u8
-#EXTINF:-1 group-title="精选30台",VoA TV China
-https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
-#EXTINF:-1 group-title="精选30台",威海综合
+#EXTINF:-1 group-title="精选28台",昌黎综合
+https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="精选28台",邯郸新闻
+https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="精选28台",Beautiful Life TV
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 group-title="精选28台",Ocko Expres
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
+#EXTINF:-1 group-title="精选28台",TBMM TV
+https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
+#EXTINF:-1 group-title="精选28台",兴隆综合
+https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="精选28台",Al Araby TV 2
+https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
+#EXTINF:-1 group-title="精选28台",柯桥新闻
+https://play-a2.quklive.com/live/1640945211435051.m3u8
+#EXTINF:-1 group-title="精选28台",Al Arabiya Business
+https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
+#EXTINF:-1 group-title="精选28台",人间卫视
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+#EXTINF:-1 group-title="精选28台",Yichang Sanxia Travel & Life Channel
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+#EXTINF:-1 group-title="精选28台",威海综合
 https://v.whnews.cn/hls2/0k9ludd7N4.m3u8
-#EXTINF:-1 group-title="其他已验证",CGTN 纪录频道
-https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
+#EXTINF:-1 group-title="精选28台",邢台综合
+https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="精选28台",威海海洋
+https://v.whnews.cn/hls1/y1Y8U3KWei.m3u8
+#EXTINF:-1 group-title="精选28台",VoA TV China
+https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+#EXTINF:-1 group-title="精选28台",农安新闻综合
+https://stream2.jlntv.cn/naxw/sd/live.m3u8
+#EXTINF:-1 group-title="精选28台",CGTN Arabic
+https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
+#EXTINF:-1 group-title="精选28台",CGTN Arabic
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:-1 group-title="精选28台",通化新闻
+https://stream2.jlntv.cn/tonghua1/sd/live.m3u8
+#EXTINF:-1 group-title="其他已验证",中国国际电视台
+https://0472.org/hls/cgtn.m3u8
 #EXTINF:-1 group-title="其他已验证",中国国际电视台
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 #EXTINF:-1 group-title="其他已验证",中国国际电视台
 https://cdn-6.nxplay.com.br/CGTN/index.m3u8
-#EXTINF:-1 group-title="其他已验证",中国国际电视台
-https://0472.org/hls/cgtn.m3u8
-#EXTINF:-1 group-title="其他已验证",Beautiful Life TV
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",CGTN Arabic
-https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",ABN China
-https://mediaserver.abnvideos.com/streams/abnchina.m3u8
+#EXTINF:-1 group-title="其他已验证",CGTN 纪录频道
+https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
 #EXTINF:-1 group-title="其他已验证",CGTN
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
 #EXTINF:-1 group-title="其他已验证",CGTN
 https://english-livebkali.cgtn.com/live/encgtn.m3u8
-#EXTINF:-1 group-title="其他已验证",延边卫视
-https://srs.iyb983.cn:443/video/CYS/index.m3u8
-#EXTINF:-1 group-title="其他已验证",延边卫视
-https://srs.iyb983.cn/video/CYS/index.m3u8
-#EXTINF:-1 group-title="其他已验证",荥经综合
-https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",集安综合
+https://stream2.jlntv.cn/ja/sd/live.m3u8
+#EXTINF:-1 group-title="其他已验证",CGTN西语
+https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 group-title="其他已验证",TV BRICS Chinese
+https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",邢台生活
+https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="其他已验证",青川综合
+https://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",井研综合
+https://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",名山综合
+https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 #EXTINF:-1 group-title="其他已验证",淮北新闻综合
 https://vms-x.hbnews.net/video/xwzh/index.m3u8
 #EXTINF:-1 group-title="其他已验证",CGTN纪录
 https://0472.org/hls/cgtnd.m3u8
-#EXTINF:-1 group-title="其他已验证",Nea TV
-https://live.neatv.gr:8888/hls/neatv.m3u8
-#EXTINF:-1 group-title="其他已验证",OTV
-https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Yichang Sanxia General Channel
+https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 group-title="其他已验证",En Linea Maule
 https://v2.tustreaming.cl/enlineamauletv/index.m3u8
-#EXTINF:-1 group-title="其他已验证",Moonbug Kids
-https://moonbug-rokuus.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",Impact TV Manele
-https://online.tvimpact.live/hls/impact_tv.m3u8
-#EXTINF:-1 group-title="其他已验证",TBMM TV
-https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-#EXTINF:-1 group-title="其他已验证",MRVTV Channel 44
-https://livestream.telvue.com/madrivervalleytv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",ABN Africa
-https://mediaserver.abnvideos.com/streams/abnafrica.m3u8
 #EXTINF:-1 group-title="其他已验证",Nour Al Sharq
 https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",Alcance TV
-https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",Al Arabiya Business
-https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",Peniel TV Biblia Abierta
-https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
-#EXTINF:-1 group-title="其他已验证",Super!
-https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",Best of Dance TV
-https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
-#EXTINF:-1 group-title="其他已验证",Araruna TV
-https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",Misiones Cuatro
-https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",OAN Plus
-https://oan-plus-tcl.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",Arirang Radio
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",24 Horas Catalunya
+https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
+#EXTINF:-1 group-title="其他已验证",Bacan Te Veo
+https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",辽源新闻综合
+https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
+#EXTINF:-1 group-title="其他已验证",Aaj Tak
+https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_404p/chunks.m3u8
+#EXTINF:-1 group-title="其他已验证",Al Sunnah Al Nabawiyah TV
+https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 #EXTINF:-1 group-title="其他已验证",ATV
 https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
-#EXTINF:-1 group-title="其他已验证",Latina TV
-https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
-#EXTINF:-1 group-title="其他已验证",Globo TV
-https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8
-#EXTINF:-1 group-title="其他已验证",RBATV
-https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",沂南红色影视
-https://iptv-search.com/live/fav/nRyurXbpTLTUgKsknMt92eEGnhEFuz4Y/3e7470cf
-#EXTINF:-1 group-title="其他已验证",Alsacias Television
-https://s.emisoras.tv:8081/atv/index.m3u8
 #EXTINF:-1 group-title="其他已验证",Homeful · US
 https://dn8a6xbnfncub.cloudfront.net/Homeful_US.m3u8
+#EXTINF:-1 group-title="其他已验证",Alsacias Television
+https://s.emisoras.tv:8081/atv/index.m3u8
+#EXTINF:-1 group-title="其他已验证",RBATV
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Kayhan TV
+https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Aurora Media Films
+https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 #EXTINF:-1 group-title="其他已验证",Apna Punjab TV
 https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8
 #EXTINF:-1 group-title="其他已验证",ABHP TV
 https://vietprocast.app/hls/abhp/index.m3u8
+#EXTINF:-1 group-title="其他已验证",AFV
+https://linear-1208.frequency.stream/mt/vizio/1208/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",ANTENNA Cartoons
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 group-title="其他已验证",IBC Bakthi
+https://ibc.massstream.net/IBC2/index.m3u8
+#EXTINF:-1 group-title="其他已验证",Amitel TV
+https://stv2.boliviaplay.com.bo/hls/stream.m3u8
+#EXTINF:-1 group-title="其他已验证",Antena 21
+https://cdn4.wind.do/streams/antena21/antena21_master.m3u8
+#EXTINF:-1 group-title="其他已验证",Estrella TV
+https://estrellatv-glewed.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Estrella TV
+https://jmp2.uk/plu-5cf0622da00ca1e2f6fac712.m3u8
+#EXTINF:-1 group-title="其他已验证",Estrella TV
+https://estrellatv-oando.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="其他已验证",Estrella TV
 https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8
 #EXTINF:-1 group-title="其他已验证",Estrella TV
-https://estrellatv-roku.amagi.tv/playlist.m3u8
+https://estrellatv-plex.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="其他已验证",Estrella TV
-https://estrellatv-oando.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",Antena 21
-https://cdn4.wind.do/streams/antena21/antena21_master.m3u8
-#EXTINF:-1 group-title="其他已验证",Luz Naciente TV
-https://streeming.protoscr.com:3858/live/streeminglive.m3u8
-#EXTINF:-1 group-title="其他已验证",Amitel TV
-https://stv2.boliviaplay.com.bo/hls/stream.m3u8
-#EXTINF:-1 group-title="其他已验证",Il Testimone
-https://jmp2.uk/plu-61fbd3f0733df400076c9a2d.m3u8
-#EXTINF:-1 group-title="其他已验证",FBI Files
-https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8
-#EXTINF:-1 group-title="其他已验证",DD Sports · HD
-https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
-#EXTINF:-1 group-title="其他已验证",DD Sports
-https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
-#EXTINF:-1 group-title="其他已验证",东明新闻综合
-https://iptv-search.com/live/fav/nRyurXbpTLTUgKsknMt92eEGnhEFuz4Y/a9d035c5
-#EXTINF:-1 group-title="其他已验证",Al-Souriya TV
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
-#EXTINF:-1 group-title="其他已验证",Lira TV
-https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8
+https://estrellatv-roku.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="其他已验证",MBC Masr
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
-#EXTINF:-1 group-title="其他已验证",Russia-1 · HD
-https://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="其他已验证",AFV
-https://linear-1208.frequency.stream/mt/vizio/1208/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",Aaj Tak
-https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_404p/chunks.m3u8
+#EXTINF:-1 group-title="其他已验证",DD Sports
+https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8
+#EXTINF:-1 group-title="其他已验证",Lira TV
+https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8
 #EXTINF:-1 group-title="其他已验证",TV Nitricka
 https://dash4.antik.sk/live/test_nitricka/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",Kayhan TV
-https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
-#EXTINF:-1 group-title="其他已验证",IBC Bakthi
-https://ibc.massstream.net/IBC2/index.m3u8
-#EXTINF:-1 group-title="其他已验证",Paradise
-https://jmp2.uk/plu-6380c73f76e43f000721f73b.m3u8
-#EXTINF:-1 group-title="其他已验证",Al Sunnah Al Nabawiyah TV
-https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
-#EXTINF:-1 group-title="其他已验证",Salira TV
-https://live.salira.tv:3870/stream/play.m3u8
-#EXTINF:-1 group-title="其他已验证",IBC Tamil
-https://ibc.massstream.net/IBC/index.m3u8
+#EXTINF:-1 group-title="其他已验证",Junior
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",ABN Afghanistan
+https://mediaserver.abnvideos.com/streams/abnafghanistan.m3u8
+#EXTINF:-1 group-title="其他已验证",World TV Guatemala
+https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Right Now TV
+https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Right Now TV
+https://2-fss-1.streamhoster.com/pl_154/amlst:205448-2145652/rightnowtv.m3u8
+#EXTINF:-1 group-title="其他已验证",UMSA TVU LP
+https://edge.enhdtv.com/8190/index.m3u8
+#EXTINF:-1 group-title="其他已验证",Pluto TV Telenovelas Clasicas
+https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
+#EXTINF:-1 group-title="其他已验证",RiffTrax
+https://wurlrifftrax.global.transmit.live/hls/68222b9cbe836edbe6f39e74/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Red Bull TV · UK
+https://e7c8f7d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVi0xX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Guadalupe Media
+https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8
+#EXTINF:-1 group-title="其他已验证",Pluto TV Telerealite France
+https://jmp2.uk/plu-699865ccac36b147e74619fe.m3u8
+#EXTINF:-1 group-title="其他已验证",三门峡新闻综合
+https://iptv-search.com/live/fav/t4jQ2hBNM75U6LIaUZwSldnELDJ5NnPM/fb602b5a
+#EXTINF:-1 group-title="其他已验证",El Mueble
+https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
+#EXTINF:-1 group-title="其他已验证",莒南影视
+https://iptv-search.com/live/fav/t4jQ2hBNM75U6LIaUZwSldnELDJ5NnPM/99d214d0
+#EXTINF:-1 group-title="其他已验证",Video Mediterraneo
+https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Roar · WTVF
+https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Pluto TV Kultfilm
+https://jmp2.uk/plu-63dbe7ed51f5d000083e9499.m3u8
+#EXTINF:-1 group-title="其他已验证",Argentinisima Satelital
+https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:-1 group-title="其他已验证",Revry
+https://jmp2.uk/plu-674f735a2fb8a100087bf253.m3u8
+#EXTINF:-1 group-title="其他已验证",东明新闻综合
+https://iptv-search.com/live/fav/t4jQ2hBNM75U6LIaUZwSldnELDJ5NnPM/236c9879
+#EXTINF:-1 group-title="其他已验证",T5 Satelital
+https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
+#EXTINF:-1 group-title="其他已验证",VAM TV
+https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
+#EXTINF:-1 group-title="其他已验证",AFTV
+https://livestream.telvue.com/accframingham1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",TVR Info
+https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Africa 24 English
+https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
+#EXTINF:-1 group-title="其他已验证",TVR Iasi
+https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",任丘综合
+https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="其他已验证",SRF info
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",Space
+https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",RMC Decouverte
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="其他已验证",RASD TV
+https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
+#EXTINF:-1 group-title="其他已验证",Auction Hunters
+https://jmp2.uk/plu-62da7380478a5b0007e610d9.m3u8
+#EXTINF:-1 group-title="其他已验证",Red Bull TV
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8

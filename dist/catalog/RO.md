@@ -13,7 +13,7 @@
 | 国外频道 · 罗马尼亚 | — | Agro TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Alba Carolina TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Aleph Business | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Aleph News | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | Aleph News | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Alfa Omega TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Angelus TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena 1 | iptv-org | 线路待核 |
@@ -113,7 +113,7 @@
 | 国外频道 · 罗马尼亚 | — | Impact TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Impact TV Dance | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Impact TV Manele | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | In Puii Mei | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Inedit TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Info HD | iptv-org | 线路待核 |
@@ -239,8 +239,8 @@
 | 国外频道 · 罗马尼亚 | — | TVR Craiova | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Cultural | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Folclor | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR Iasi | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR Info | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | TVR Iasi | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TVR Info | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TVR International | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Sport | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Targu-Mures | iptv-org | 线路待核 |

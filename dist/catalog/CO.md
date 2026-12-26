@@ -34,7 +34,7 @@
 | 国外频道 · 哥伦比亚 | — | BUM Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Baraji Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Barak TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Bendicion Channel | iptv-org | 短时快检 |
+| 国外频道 · 哥伦比亚 | — | Bendicion Channel | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Bethel Colombia | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Big TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Blu Radio | iptv-org | 线路待核 |
@@ -140,7 +140,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal Oracion Con Son | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Puerto Cable | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal PyC | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal RCN | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Canal RCN | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Regional FTV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal SURTV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Salud | iptv-org | 线路待核 |
@@ -177,7 +177,7 @@
 | 国外频道 · 哥伦比亚 | — | Caracol Internacional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Mix | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Movil | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Carare TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Cayavision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Chamorro Television | iptv-org | 线路待核 |

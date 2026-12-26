@@ -68,7 +68,7 @@
 | 国外频道 · 波兰 | — | Disco Polo Music | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Discovery Historia | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Disney Channel | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | Disney Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 波兰 | — | Disney Junior | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Disney XD | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Dr G Medical Examiner | iptv-org | 线路待核 |

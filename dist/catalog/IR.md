@@ -45,7 +45,7 @@
 | 国外频道 · 伊朗 | — | Classic TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Datis TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Dej TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Dena TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Dena TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Doc TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | EBC1 TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | EPlanet TV | iptv-org | 线路待核 |

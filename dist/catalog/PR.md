@@ -32,7 +32,7 @@
 | 国外频道 · 波多黎各 | — | Radio Isla TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Radio Sol 98.3 FM | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Radio Yaucana TV | iptv-org | 线路待核 |
-| 国外频道 · 波多黎各 | — | Salvacion TV | iptv-org | 300 秒解码 |
+| 国外频道 · 波多黎各 | — | Salvacion TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | TeleOnce | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Telenorte | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | The Retro Channel | iptv-org | 线路待核 |

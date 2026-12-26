@@ -40,7 +40,7 @@
 | 国外频道 · 印度尼西亚 | — | Bali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Bali United TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Balikpapan TV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | Bandung TV | iptv-org | 线路待核 |
+| 国外频道 · 印度尼西亚 | — | Bandung TV | iptv-org | 300 秒解码 |
 | 国外频道 · 印度尼西亚 | — | Banjar TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Banten TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Batam TV | iptv-org | 线路待核 |
@@ -277,7 +277,7 @@
 | 国外频道 · 印度尼西亚 | — | Sakti TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Salam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Saling Sapa TV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | Salira TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度尼西亚 | — | Salira TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Sampit TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Samudera TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Sangaji TV | iptv-org | 线路待核 |

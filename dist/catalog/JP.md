@@ -168,7 +168,7 @@
 | 国外频道 · 日本 | — | NHK Kishou-Saigai | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | NHK World Espanol | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | NHK World Premium | iptv-org | 线路待核 |
-| 国外频道 · 日本 | — | NHK World-Japan | iptv-org | 300 秒解码 |
+| 国外频道 · 日本 | — | NHK World-Japan | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | NTV NEWS24 | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | New Japan Pro Wrestling World | iptv-org | 线路待核 |

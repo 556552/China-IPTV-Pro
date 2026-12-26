@@ -69,7 +69,7 @@
 | 国外频道 · 埃及 | — | Koogi TV | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | MBC 1 Egypt | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | MBC Masr | iptv-org | 300 秒解码 |
-| 国外频道 · 埃及 | — | MBC Masr 2 | iptv-org | 线路待核 |
+| 国外频道 · 埃及 | — | MBC Masr 2 | iptv-org | 短时快检 |
 | 国外频道 · 埃及 | — | MESat | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Madrasetna 1 | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Madrasetna 2 | iptv-org | 线路待核 |

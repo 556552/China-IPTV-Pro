@@ -232,7 +232,7 @@
 | 国外频道 · 土耳其 | — | Med Muzik | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Medya Haber | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | MedyaEvim TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Mekameleen TV | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | Mekameleen TV | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | Meltem TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Mercan TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Meteoroloji TV | iptv-org | 线路待核 |
@@ -322,7 +322,7 @@
 | 国外频道 · 土耳其 | — | TLC | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TMB | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TR 35 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TRT 1 | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | TRT 1 | iptv-org | 短时快检 |
 | 国外频道 · 土耳其 | — | TRT 2 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT 3 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT 4K | iptv-org | 线路待核 |

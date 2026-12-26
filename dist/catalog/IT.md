@@ -27,7 +27,7 @@
 | 国外频道 · 意大利 | — | Agrigento TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Air Italia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Alma TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | AltoAdige TV | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | AltoAdige TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Antenna 2 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Antenna Sicilia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Antenna Sud | iptv-org | 线路待核 |
@@ -346,7 +346,7 @@
 | 国外频道 · 意大利 | — | Retesole Lazio | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Reteveneta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Roma TV 82 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Romantica TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Romantica TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rossini TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | S1 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | SCT | iptv-org | 线路待核 |
@@ -462,7 +462,7 @@
 | 国外频道 · 意大利 | — | Super Six | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super TV Oristano | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Super! | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Super! | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | SuperTennis | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | SuperTennis+ | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | T9 | iptv-org | 线路待核 |

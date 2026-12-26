@@ -17,7 +17,7 @@
 | 国外频道 · 秘鲁 | — | Alacocina TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Albricias TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Alto Nivel Radio | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Altura TV | iptv-org | 短时快检 |
+| 国外频道 · 秘鲁 | — | Altura TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Amazonia TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Amazonica TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | America Internacional | iptv-org | 线路待核 |
@@ -309,7 +309,7 @@
 | 国外频道 · 秘鲁 | — | Riku TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Riqsiy Peru TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RumbaMix TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Rumbo Minero TV | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | Rumbo Minero TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Salgalu TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | SanjuaneraTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Santa Rosa Radio TV | iptv-org | 线路待核 |

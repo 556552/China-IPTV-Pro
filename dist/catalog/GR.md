@@ -140,7 +140,7 @@
 | 国外频道 · 希腊 | — | Naftemporiki TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Nea TV | iptv-org | 300 秒解码 |
+| 国外频道 · 希腊 | — | Nea TV | iptv-org | 60 秒解码 |
 | 国外频道 · 希腊 | — | Netmax TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Next TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Nickelodeon Plus | iptv-org | 线路待核 |

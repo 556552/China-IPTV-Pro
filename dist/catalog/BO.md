@@ -220,7 +220,7 @@
 | 国外频道 · 玻利维亚 | — | Tv Carigso | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | UDES TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | UMSA TVU Internacional | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | UMSA TVU LP | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | UMSA TVU LP | iptv-org | 300 秒解码 |
 | 国外频道 · 玻利维亚 | — | UPEA TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Unica TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Unifranz | iptv-org | 线路待核 |

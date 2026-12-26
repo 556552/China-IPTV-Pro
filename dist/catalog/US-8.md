@@ -181,14 +181,14 @@
 | 国外频道 · 美国 | — | Rainbow Squad | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rakuten Viki | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rally TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Rawhide | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Rawhide | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Raymond TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Real Extreme | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Families | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Life | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Real Life Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Real Life Network | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Real Life on Verizon | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Nosey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Time Africa | iptv-org | 线路待核 |
@@ -220,21 +220,21 @@
 | 国外频道 · 美国 | — | Revenue Frontier | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revival TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revolt | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Revry | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Revry | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Revry 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry Brasil | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry Her | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Revry LatinX | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Revry LatinX | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Revry News | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Revry Queer | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Revry Queer | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Rewind TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rey de Salem | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Riah TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rialto Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ride TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Ridiculousness | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | RiffTrax | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Right Now TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Ridiculousness | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | RiffTrax | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Right Now TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Right Side Broadcasting Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ring of Honor Wrestling | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ringwood TV | iptv-org | 线路待核 |
@@ -243,7 +243,7 @@
 | 国外频道 · 美国 | — | Riverside Brookfield High School TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RiversideTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Roanoke Valley Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Roar | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Roar | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Rochester Community TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rochester Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rochester Govt TV | iptv-org | 线路待核 |
@@ -256,7 +256,7 @@
 | 国外频道 · 美国 | — | Root Sports Northwest Seattle | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rowlett Television Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Royal Time Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Rugrats | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Rugrats | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Runtime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Runtime Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Runway TV | iptv-org | 线路待核 |

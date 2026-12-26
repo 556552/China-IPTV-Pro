@@ -72,7 +72,7 @@
 | 国外频道 · 塞浦路斯 | — | Sat 7 Arabic | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Sat 7 Kids | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Sat 7 Pars | iptv-org | 线路待核 |
-| 国外频道 · 塞浦路斯 | — | Sat 7 Turk | iptv-org | 线路待核 |
+| 国外频道 · 塞浦路斯 | — | Sat 7 Turk | iptv-org | 60 秒解码 |
 | 国外频道 · 塞浦路斯 | — | SexArt | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Sigma TV | iptv-org | 线路待核 |
 | 国外频道 · 塞浦路斯 | — | Smile TV Cyprus | iptv-org | 线路待核 |

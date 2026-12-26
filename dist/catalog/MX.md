@@ -16,7 +16,7 @@
 | 国外频道 · 墨西哥 | — | AMX Noticias | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Acatlan TV Canal 23 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Acustik TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Alcance TV | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | Alcance TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Allende TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Anesma TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Animal Planet | iptv-org | 线路待核 |

@@ -117,7 +117,7 @@
 | 国外频道 · 英国 | — | Blaze | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Blippi &amp; Friends | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Bluey | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Boomerang | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Boomerang | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Brit Asia TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | British Muslim TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CBBC | iptv-org | 线路待核 |
@@ -133,7 +133,7 @@
 | 国外频道 · 英国 | — | CNBC UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Canaf54 TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cars &amp; Stars TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Cartoon Network | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Cartoon Network | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Cartoon Network Africa | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoon Network CEE | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoon Network MENA | iptv-org | 线路待核 |
@@ -297,7 +297,7 @@
 | 国外频道 · 英国 | — | IBC Comedy | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | IBC Music | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | IBC Siluvai | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | IBC Tamil | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | IBC Tamil | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | IBC Tamil Canada | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | IBC Tamil Sri Lanka | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ITV Quiz | iptv-org | 线路待核 |
@@ -365,7 +365,7 @@
 | 国外频道 · 英国 | — | Melodia RU | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Men Series | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Miracle TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Moonbug Kids | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Moonbug Kids | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | More4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Morphle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Most Haunted | iptv-org | 线路待核 |

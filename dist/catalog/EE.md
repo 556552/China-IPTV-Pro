@@ -8,7 +8,7 @@
 | 国外频道 · 爱沙尼亚 | — | 7D7 | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | ARU.TV | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | Alo TV | iptv-org | 线路待核 |
-| 国外频道 · 爱沙尼亚 | — | Best of Dance TV | iptv-org | 300 秒解码 |
+| 国外频道 · 爱沙尼亚 | — | Best of Dance TV | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | CTC Estonia | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | CTV Dla Ciebie TV | iptv-org | 线路待核 |
 | 国外频道 · 爱沙尼亚 | — | DanceTV Algorhythm | iptv-org | 线路待核 |

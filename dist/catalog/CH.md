@@ -118,7 +118,7 @@
 | 国外频道 · 瑞士 | — | SAT.1 Schweiz | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | SKI TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | SRF 1 | iptv-org | 线路待核 |
-| 国外频道 · 瑞士 | — | SRF info | iptv-org | 线路待核 |
+| 国外频道 · 瑞士 | — | SRF info | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞士 | — | SRF zwei | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Schaffhauser Fernsehen | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Schweiz 5 | iptv-org | 线路待核 |

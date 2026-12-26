@@ -94,9 +94,9 @@
 | 国外频道 · 印度 | — | Real News Kerala | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Real TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Relax TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Rengoni | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Reporter TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Republic Bangla | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Rengoni | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Reporter TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Republic Bangla | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Republic Bharat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Business | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Kannada | iptv-org | 线路待核 |

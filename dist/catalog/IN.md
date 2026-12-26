@@ -59,7 +59,7 @@
 | 国外频道 · 印度 | — | ATV India News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aadinath TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Aagaaz Times | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Aaj Ki Khabar | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Aaj Ki Khabar | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Aaj Tak | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Aakaash Aath | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aalami Samay | iptv-org | 线路待核 |
@@ -323,8 +323,8 @@
 | 国外频道 · 印度 | — | DD Saptagiri | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Sikkim | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Sports | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 印度 | — | DD Tamil | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | DD Tripura | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | DD Tamil | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | DD Tripura | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Urdu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Uttar Pradesh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Uttarakhand | iptv-org | 线路待核 |

@@ -101,7 +101,7 @@
 | 国外频道 · 意大利 | — | Vera TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Video 33 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Video Calabria | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Video Mediterraneo | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Video Mediterraneo | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Video Rola | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | VideoRegione | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | VideoTouring | iptv-org | 线路待核 |

@@ -112,7 +112,7 @@
 | 国外频道 · 俄罗斯 | — | Romantichnyy serial | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rossiya 1 Vainah | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rus | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russia-24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russia-K | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russian Extreme | iptv-org | 线路待核 |
@@ -358,7 +358,7 @@
 | 国外频道 · 俄罗斯 | — | Vmeste-RF | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Volga | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Volgograd 1 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Volgograd 24 | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | Volgograd 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Volleyball | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Voprosy i Otvety | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Vostok 24 | iptv-org | 线路待核 |

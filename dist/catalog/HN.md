@@ -54,7 +54,7 @@
 | 国外频道 · 洪都拉斯 | — | GRT Canal 31 | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Galaxia TV Rocas | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Girasol TV | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | Globo TV | iptv-org | 300 秒解码 |
+| 国外频道 · 洪都拉斯 | — | Globo TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Go TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Guaimaca TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Guayape TV | iptv-org | 线路待核 |

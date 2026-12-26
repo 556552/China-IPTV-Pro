@@ -52,7 +52,7 @@
 | 国外频道 · 西班牙 | — | TV3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV3CAT | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV4 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | TV4 La Vall | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | TV4 La Vall | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | TVA | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVCS | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVCentro Andalucia | iptv-org | 线路待核 |

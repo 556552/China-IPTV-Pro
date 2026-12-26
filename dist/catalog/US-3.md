@@ -305,7 +305,7 @@
 | 国外频道 · 美国 | — | FATV Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FATV Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FATV Public Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FBI Files | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | FBI Files | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FC Public Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FCPS Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FCS-TV | iptv-org | 线路待核 |

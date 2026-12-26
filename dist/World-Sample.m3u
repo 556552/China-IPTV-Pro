@@ -1,18 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="GuadalupeMedia.bz@SD" tvg-name="Guadalupe Media" group-title="国外频道 · 伯利兹",Guadalupe Media [8秒音视频快检]
+https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNACartoons.ru@HD" tvg-name="ANTENNA Cartoons" group-title="国外频道 · 俄罗斯",ANTENNA Cartoons [8秒音视频快检]
 https://live.antenna-tv.com/multfilmy/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAChinaHongKong.ru@HD" tvg-name="ANTENNA China & Hong Kong" group-title="国外频道 · 俄罗斯",ANTENNA China & Hong Kong [8秒音视频快检]
 https://live.antenna-tv.com/kitay/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNACrime.ru@HD" tvg-name="ANTENNA Crime" group-title="国外频道 · 俄罗斯",ANTENNA Crime [8秒音视频快检]
 https://live.antenna-tv.com/kriminal-film/index.m3u8
-#EXTINF:-1 tvg-id="ANTENNADetective.ru@HD" tvg-name="ANTENNA Detective" group-title="国外频道 · 俄罗斯",ANTENNA Detective [8秒音视频快检]
-https://live.antenna-tv.com/detektivy/index.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus7" tvg-name="Russia-1 · +7" group-title="国外频道 · 俄罗斯",Russia-1 · +7 [8秒音视频快检]
-https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Volgograd24.ru@SD" tvg-name="Volgograd 24" group-title="国外频道 · 俄罗斯",Volgograd 24 [8秒音视频快检]
-https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="ApnaPunjabTV.ca@SD" tvg-name="Apna Punjab TV" group-title="国外频道 · 加拿大",Apna Punjab TV [8秒音视频快检]
 https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8
+#EXTINF:-1 tvg-id="StingrayEverything80s.ca@SD" tvg-name="Stingray Everything '80s" group-title="国外频道 · 加拿大",Stingray Everything '80s [8秒音视频快检]
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="AadinathTV.in@SD" tvg-name="Aadinath TV" group-title="国外频道 · 印度",Aadinath TV [8秒音视频快检]
 https://cdn.pishow.tv/ott/live/252/master.m3u8
 #EXTINF:-1 tvg-id="AadinathTV.in@SD" tvg-name="Aadinath TV" group-title="国外频道 · 印度",Aadinath TV [8秒音视频快检]
@@ -23,60 +21,62 @@ https://indianews-yupp.vgcdn.net/aajkikhabar/index.m3u8
 https://mumt04.tangotv.in/m18aqlK4AAJKIKHABAR/index.m3u8
 #EXTINF:-1 tvg-id="AajTak.in@SD" tvg-name="Aaj Tak" group-title="国外频道 · 印度",Aaj Tak [8秒音视频快检]
 https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_404p/chunks.m3u8
-#EXTINF:-1 tvg-id="AajTak.in@SD" tvg-name="Aaj Tak" group-title="国外频道 · 印度",Aaj Tak [8秒音视频快检]
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7b044d82f0bc462b8be3e2dec0bf2bd2/index.m3u8
-#EXTINF:-1 tvg-id="MahaaMax.in@SD" tvg-name="Mahaa Max" group-title="国外频道 · 印度",Mahaa Max [8秒音视频快检]
-https://cdn.pishow.tv/ott/live/1147/master.m3u8
-#EXTINF:-1 tvg-id="MahaaMax.in@SD" tvg-name="Mahaa Max" group-title="国外频道 · 印度",Mahaa Max [8秒音视频快检]
-https://d1msejlow1t3l4.cloudfront.net/fta/mahaamax/playlist.m3u8
-#EXTINF:-1 tvg-id="ZBMusic.in@HD" tvg-name="ZB Music" group-title="国外频道 · 印度",ZB Music [8秒音视频快检]
-https://server.zillarbarta.com/zbmusic/index.m3u8
+#EXTINF:-1 tvg-id="Rengoni.in@SD" tvg-name="Rengoni" group-title="国外频道 · 印度",Rengoni [8秒音视频快检]
+https://streams.tangotv.in/RENGONI/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="ReporterTV.in@SD" tvg-name="Reporter TV" group-title="国外频道 · 印度",Reporter TV [8秒音视频快检]
+https://cdn.pishow.tv/ott/live/1510/master.m3u8
+#EXTINF:-1 tvg-id="ReporterTV.in@SD" tvg-name="Reporter TV" group-title="国外频道 · 印度",Reporter TV [8秒音视频快检]
+https://segment.yuppcdn.net/050522/reporter/playlist.m3u8
+#EXTINF:-1 tvg-id="RepublicBangla.in@SD" tvg-name="Republic Bangla" group-title="国外频道 · 印度",Republic Bangla [8秒音视频快检]
+https://cdn.pishow.tv/ott/live/270/master.m3u8
+#EXTINF:-1 tvg-id="RepublicBangla.in@SD" tvg-name="Republic Bangla" group-title="国外频道 · 印度",Republic Bangla [8秒音视频快检]
+https://streams.tangotv.in/RBANGLA/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="Zee24Ghanta.in@SD" tvg-name="Zee 24 Ghanta" group-title="国外频道 · 印度",Zee 24 Ghanta [8秒音视频快检]
 https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
 #EXTINF:-1 tvg-id="Zee24Taas.in@SD" tvg-name="Zee 24 Taas" group-title="国外频道 · 印度",Zee 24 Taas [8秒音视频快检]
 https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8
 #EXTINF:-1 tvg-id="AuroraMediaFilms.gt@SD" tvg-name="Aurora Media Films" group-title="国外频道 · 危地马拉",Aurora Media Films [8秒音视频快检]
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
-#EXTINF:-1 tvg-id="PenielTVBibliaAbierta.gt@SD" tvg-name="Peniel TV Biblia Abierta" group-title="国外频道 · 危地马拉",Peniel TV Biblia Abierta [8秒音视频快检]
-https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
-#EXTINF:-1 tvg-id="AlSouriyaTV.sy@HD" tvg-name="Al-Souriya TV" group-title="国外频道 · 叙利亚",Al-Souriya TV [8秒音视频快检]
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
-#EXTINF:-1 tvg-id="BendicionChannel.co@HD" tvg-name="Bendicion Channel" group-title="国外频道 · 哥伦比亚",Bendicion Channel [8秒音视频快检]
-https://s.emisoras.tv:8081/bendicionchannel/index.m3u8
+#EXTINF:-1 tvg-id="TDtv.cr@SD" tvg-name="TDtv" group-title="国外频道 · 哥斯达黎加",TDtv [8秒音视频快检]
+https://cloudvideo.servers10.com:8081/8230/index.m3u8
 #EXTINF:-1 tvg-id="MekameleenTV.tr@SD" tvg-name="Mekameleen TV" group-title="国外频道 · 土耳其",Mekameleen TV [8秒音视频快检]
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TRT1.tr@HD" tvg-name="TRT 1" group-title="国外频道 · 土耳其",TRT 1 [8秒音视频快检]
+https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="Van65TV.tr@SD" tvg-name="Van 65 TV" group-title="国外频道 · 土耳其",Van 65 TV [8秒音视频快检]
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
-#EXTINF:-1 tvg-id="Antena21.do@SD" tvg-name="Antena 21" group-title="国外频道 · 多米尼加共和国",Antena 21 [8秒音视频快检]
-https://cdn4.wind.do/streams/antena21/antena21_master.m3u8
+#EXTINF:-1 tvg-id="MBCMasr2.eg@SD" tvg-name="MBC Masr 2" group-title="国外频道 · 埃及",MBC Masr 2 [8秒音视频快检]
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-name="Sat 7 Turk" group-title="国外频道 · 塞浦路斯",Sat 7 Turk [8秒音视频快检]
+https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br@SD" tvg-name="TV Cultura" group-title="国外频道 · 巴西",TV Cultura [8秒音视频快检]
+https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
+#EXTINF:-1 tvg-id="VAMTV.cw@SD" tvg-name="VAM TV" group-title="国外频道 · 库拉索",VAM TV [8秒音视频快检]
+https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
 #EXTINF:-1 tvg-id="AltenburgTV.de@SD" tvg-name="Altenburg TV" group-title="国外频道 · 德国",Altenburg TV [8秒音视频快检]
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/132661/132661_264_live.m3u8
-#EXTINF:-1 tvg-id="PlutoTVClassicTV.de@GB" tvg-name="Pluto TV Classic TV" group-title="国外频道 · 德国",Pluto TV Classic TV [8秒音视频快检]
-https://jmp2.uk/plu-5d134a74ca91eedee1630faa.m3u8
-#EXTINF:-1 tvg-id="AltoAdigeTV.it@SD" tvg-name="AltoAdige TV" group-title="国外频道 · 意大利",AltoAdige TV [8秒音视频快检]
-https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="RetromusicaTelevision.cl@SD" tvg-name="Retromusica Television" group-title="国外频道 · 智利",Retromusica Television [8秒音视频快检]
+https://vdochile.com:3864/stream/play.m3u8
 #EXTINF:-1 tvg-id="ATV.be@SD" tvg-name="ATV" group-title="国外频道 · 比利时",ATV [8秒音视频快检]
 https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
+#EXTINF:-1 tvg-id="MoviesAction.sa@SD" tvg-name="Movies Action" group-title="国外频道 · 沙特阿拉伯",Movies Action [8秒音视频快检]
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
 #EXTINF:-1 tvg-id="Africa24English.fr@SD" tvg-name="Africa 24 English" group-title="国外频道 · 法国",Africa 24 English [8秒音视频快检]
 https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
-#EXTINF:-1 tvg-id="Africa24Sport.fr@SD" tvg-name="Africa 24 Sport" group-title="国外频道 · 法国",Africa 24 Sport [8秒音视频快检]
-https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 #EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-name="France 24 · Spanish" group-title="国外频道 · 法国",France 24 · Spanish [8秒音视频快检]
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="AlsaciasTelevision.hn@SD" tvg-name="Alsacias Television" group-title="国外频道 · 洪都拉斯",Alsacias Television [8秒音视频快检]
-https://s.emisoras.tv:8081/atv/index.m3u8
+#EXTINF:-1 tvg-id="SciFi.fr@HD" tvg-name="SciFi" group-title="国外频道 · 法国",SciFi [8秒音视频快检]
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AmitelTV.bo@SD" tvg-name="Amitel TV" group-title="国外频道 · 玻利维亚",Amitel TV [8秒音视频快检]
 https://stv2.boliviaplay.com.bo/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AuctionHunters.se@SE" tvg-name="Auction Hunters" group-title="国外频道 · 瑞典",Auction Hunters [8秒音视频快检]
 https://jmp2.uk/plu-62da7380478a5b0007e610d9.m3u8
-#EXTINF:-1 tvg-id="Avatar.se@DK" tvg-name="Avatar" group-title="国外频道 · 瑞典",Avatar [8秒音视频快检]
-https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8
+#EXTINF:-1 tvg-id="PodRadiopaPlutoTV.se@DK" tvg-name="PodRadio pa Pluto TV" group-title="国外频道 · 瑞典",PodRadio pa Pluto TV [8秒音视频快检]
+https://jmp2.uk/plu-67f79fdb3481170e68c0bc38.m3u8
 #EXTINF:-1 tvg-id="ViafreeMovies.se@DK" tvg-name="Viafree Movies · DK" group-title="国外频道 · 瑞典",Viafree Movies · DK [8秒音视频快检]
 https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
-#EXTINF:-1 tvg-id="AlturaTV.pe@SD" tvg-name="Altura TV" group-title="国外频道 · 秘鲁",Altura TV [8秒音视频快检]
-https://play.agenciastreaming.com:8081/tvalturalimalive/video.m3u8
-#EXTINF:-1 tvg-id="AlephNews.ro@SD" tvg-name="Aleph News" group-title="国外频道 · 罗马尼亚",Aleph News [8秒音视频快检]
-https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioMir.by@SD" tvg-name="Radio Mir" group-title="国外频道 · 白俄罗斯",Radio Mir [8秒音视频快检]
+https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive8.us@SD" tvg-name="ABC News Live 8" group-title="国外频道 · 美国",ABC News Live 8 [8秒音视频快检]
 https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive9.us@SD" tvg-name="ABC News Live 9" group-title="国外频道 · 美国",ABC News Live 9 [8秒音视频快检]
@@ -91,18 +91,24 @@ https://mediaserver.abnvideos.com/streams/abnafrica.m3u8
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 #EXTINF:-1 tvg-id="AFTV.us@SD" tvg-name="AFTV" group-title="国外频道 · 美国",AFTV [8秒音视频快检]
 https://livestream.telvue.com/accframingham1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="AFV.us@SD" tvg-name="AFV" group-title="国外频道 · 美国",AFV [8秒音视频快检]
-https://linear-12.frequency.stream/dist/plex/12/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="AFV.us@SD" tvg-name="AFV" group-title="国外频道 · 美国",AFV [8秒音视频快检]
-https://linear-1208.frequency.stream/mt/vizio/1208/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="AKCTV.us@SD" tvg-name="AKC TV" group-title="国外频道 · 美国",AKC TV [8秒音视频快检]
-https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8
-#EXTINF:-1 tvg-id="MNT.us@WOIO" tvg-name="MNT · WOIO" group-title="国外频道 · 美国",MNT · WOIO [8秒音视频快检]
-https://live-streaming-mcdn.api.graylive.quickplay.com/woio-xos1-input-1/woio-xos1-input-1.isml/woio-xos1-input-1-audio_eng=96000-video=388000.m3u8
 #EXTINF:-1 tvg-id="MST3K.us@US" tvg-name="MST3K" group-title="国外频道 · 美国",MST3K [8秒音视频快检]
 https://jmp2.uk/plu-545943f1c9f133a519bbac92.m3u8
-#EXTINF:-1 tvg-id="WorldPokerTour.us@US" tvg-name="World Poker Tour" group-title="国外频道 · 美国",World Poker Tour [8秒音视频快检]
-https://jmp2.uk/plu-6177f8fdef21ab0007332b53.m3u8
+#EXTINF:-1 tvg-id="Rawhide.us@SD" tvg-name="Rawhide" group-title="国外频道 · 美国",Rawhide [8秒音视频快检]
+https://jmp2.uk/plu-634f307c7a068e00072c9982.m3u8
+#EXTINF:-1 tvg-id="Rawhide.us@CA" tvg-name="Rawhide · CA" group-title="国外频道 · 美国",Rawhide · CA [8秒音视频快检]
+https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8
+#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" tvg-name="Real America's Voice" group-title="国外频道 · 美国",Real America's Voice [8秒音视频快检]
+https://a-cdn.klowdtv.com/live2/rav_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" tvg-name="Real America's Voice" group-title="国外频道 · 美国",Real America's Voice [8秒音视频快检]
+https://cba95922.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQW1lcmljYXNWb2ljZV9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" tvg-name="Real America's Voice" group-title="国外频道 · 美国",Real America's Voice [8秒音视频快检]
+https://d2jiqiw4g5lj5k.cloudfront.net/AVSamsung/AVSamsung.m3u8
+#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" tvg-name="Real America's Voice" group-title="国外频道 · 美国",Real America's Voice [8秒音视频快检]
+https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8
+#EXTINF:-1 tvg-id="RealAmericasVoice.us@KPVMLD" tvg-name="Real America's Voice · KPVM-LD" group-title="国外频道 · 美国",Real America's Voice · KPVM-LD [8秒音视频快检]
+https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
+#EXTINF:-1 tvg-id="RealLifeNetwork.us@HD" tvg-name="Real Life Network" group-title="国外频道 · 美国",Real Life Network [8秒音视频快检]
+https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1170-REALLIFENETWORK-FREECAST/mt/freecast/1170/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldPokerTour.us@US" tvg-name="World Poker Tour" group-title="国外频道 · 美国",World Poker Tour [8秒音视频快检]
 https://jmp2.uk/plu-61781254560f2e00071b78ce.m3u8
 #EXTINF:-1 tvg-id="WorldPokerTour.us@US" tvg-name="World Poker Tour" group-title="国外频道 · 美国",World Poker Tour [8秒音视频快检]
@@ -111,13 +117,11 @@ https://jmp2.uk/plu-62ea4b755e8e770007387b79.m3u8
 https://moonbug-rokuus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Wonder.uk@SD" tvg-name="Wonder" group-title="国外频道 · 英国",Wonder [8秒音视频快检]
 https://wonder-samsung-uk.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="BEATTV.nl@SD" tvg-name="BEATTV" group-title="国外频道 · 荷兰",BEATTV [8秒音视频快检]
-https://tv.beatfm.nl/live.m3u8
+#EXTINF:-1 tvg-id="RASDTV.eh@SD" tvg-name="RASD TV" group-title="国外频道 · 西撒哈拉",RASD TV [8秒音视频快检]
+https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8
 #EXTINF:-1 tvg-id="24HorasCatalunya.es@SD" tvg-name="24 Horas Catalunya" group-title="国外频道 · 西班牙",24 Horas Catalunya [8秒音视频快检]
 https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
-#EXTINF:-1 tvg-id="28KanalaTolosa.es@SD" tvg-name="28 Kanala Tolosa" group-title="国外频道 · 西班牙",28 Kanala Tolosa [8秒音视频快检]
-https://streaming.28kanala.eus/hls/z.m3u8
-#EXTINF:-1 tvg-id="CanThoTV.vn@SD" tvg-name="Can Tho TV" group-title="国外频道 · 越南",Can Tho TV [8秒音视频快检]
-https://live.canthotv.vn/live/tv/chunklist.m3u8
+#EXTINF:-1 tvg-id="TV4LaVall.es@SD" tvg-name="TV4 La Vall" group-title="国外频道 · 西班牙",TV4 La Vall [8秒音视频快检]
+https://valldeuxo.gestec-video.com/hls/lavall.m3u8
 #EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" tvg-name="Argentinisima Satelital" group-title="国外频道 · 阿根廷",Argentinisima Satelital [8秒音视频快检]
 https://stream1.sersat.com/hls/argentinisima.m3u8

@@ -17,7 +17,7 @@
 | 国外频道 · 爱尔兰 | — | Drama | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Dublin Community Television | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | E4 | iptv-org | 线路待核 |
-| 国外频道 · 爱尔兰 | — | F1 Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 爱尔兰 | — | F1 Channel | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Film4 | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Food Network | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | GOLD | iptv-org | 线路待核 |

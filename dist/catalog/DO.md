@@ -156,7 +156,7 @@
 | 国外频道 · 多米尼加共和国 | — | Laguna TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Larivision TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Latina TV Internacional | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Lena TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Lena TV | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Linieros TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Luna TV Canal 53 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Luz Divina TV | iptv-org | 线路待核 |

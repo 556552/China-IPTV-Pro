@@ -11,8 +11,8 @@
 | 国外频道 · 瑞典 | — | Aftonbladet TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Are You The One? | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aryen TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 短时快检 |
-| 国外频道 · 瑞典 | — | Avatar | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Avatar | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Awkward | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Axess TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aznews TV | iptv-org | 线路待核 |
@@ -135,7 +135,7 @@
 | 国外频道 · 瑞典 | — | Oppna Kanalen Skovde | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Stockholm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paavo Pesusieni | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Paradise | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Paradise | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise Hotel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise Hotel: Under lagnerne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paramount+ Movies | iptv-org | 线路待核 |
@@ -164,8 +164,8 @@
 | 国外频道 · 瑞典 | — | Pluto TV Klassiske tegnefilmer | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Komedi | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Komedia | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Komedie | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Kultfilm | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Komedie | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Kultfilm | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Kultfilmer | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kulttileffat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Leffat | iptv-org | 线路待核 |
@@ -192,7 +192,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Verdenskrigene | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Vintage | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Wild West | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | PodRadio pa Pluto TV | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | PodRadio pa Pluto TV | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | RTV AlbSe | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nya avsnitt | iptv-org | 线路待核 |

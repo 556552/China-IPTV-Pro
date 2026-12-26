@@ -14,7 +14,7 @@
 | 国外频道 · 科威特 | — | Bahry | iptv-org | 线路待核 |
 | 国外频道 · 科威特 | — | Ch4Teen | iptv-org | 线路待核 |
 | 国外频道 · 科威特 | — | Ch4Teen Clip | iptv-org | 线路待核 |
-| 国外频道 · 科威特 | — | Ch4Teen Documentary | iptv-org | 60 秒解码 |
+| 国外频道 · 科威特 | — | Ch4Teen Documentary | iptv-org | 线路待核 |
 | 国外频道 · 科威特 | — | Funoon TV | iptv-org | 线路待核 |
 | 国外频道 · 科威特 | — | KTV 1 | iptv-org | 线路待核 |
 | 国外频道 · 科威特 | — | KTV 2 | iptv-org | 线路待核 |

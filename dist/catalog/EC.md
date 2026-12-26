@@ -14,7 +14,7 @@
 | 国外频道 · 厄瓜多尔 | — | Arena TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Asomavision | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Austral TV | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Bacan Te Veo | iptv-org | 60 秒解码 |
+| 国外频道 · 厄瓜多尔 | — | Bacan Te Veo | iptv-org | 300 秒解码 |
 | 国外频道 · 厄瓜多尔 | — | Balao TV Canal 2 | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Balsero TV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Brisa TV | iptv-org | 线路待核 |

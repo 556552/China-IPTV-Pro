@@ -74,16 +74,16 @@
 | 国外频道 · 美国 | — | ABC News Live 5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 7 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABC News Live 8 | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | ABC News Live 9 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | ABC News Live 8 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | ABC News Live 9 | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | ABHP TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | ABMI Public Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABN Afghanistan | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | ABN Afghanistan | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | ABN Africa | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | ABN Banghali | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Bible Movies Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABN China | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | ABN China | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | ABN TV India | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Turkey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Urdu | iptv-org | 线路待核 |
@@ -105,13 +105,13 @@
 | 国外频道 · 美国 | — | AFN Spectrum | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AFN Sports | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AFN Sports 2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | AFTV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | AFTV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | AFV | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | AFV Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AFV Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AHSAA TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AISD.TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | AKC TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | AKC TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AKC TV Meet the Breeds | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AKC TV Puppies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ALF | iptv-org | 线路待核 |

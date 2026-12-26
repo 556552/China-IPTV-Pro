@@ -12,7 +12,7 @@
 | 国外频道 · 韩国 | — | Animax | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Anione | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Aniplus | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | Arirang Radio | iptv-org | 300 秒解码 |
+| 国外频道 · 韩国 | — | Arirang Radio | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Arirang TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Art TV Arte | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Asia UHD | iptv-org | 线路待核 |

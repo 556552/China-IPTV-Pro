@@ -38,7 +38,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | CNN Business Arabic | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Cartoon Network Arabic | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | China Arab TV | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | Cinema 1 | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Cinema 1 | iptv-org | 300 秒解码 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Cinema 2 | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Citruss TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | DXB One | iptv-org | 线路待核 |

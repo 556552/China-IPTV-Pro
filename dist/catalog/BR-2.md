@@ -27,7 +27,7 @@
 | 国外频道 · 巴西 | — | TV Comunitaria | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cordeiro | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Correio | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Cultura | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TV Cultura | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | TV Cultura Paulista | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cultura do Para | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Curuca | iptv-org | 线路待核 |

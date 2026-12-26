@@ -164,7 +164,7 @@
 | 国外频道 · 德国 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Hope Channel German | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | How To Use Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Il Testimone | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Il Testimone | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Investigation by Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | JenaTV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Judge Judy | iptv-org | 线路待核 |
@@ -330,7 +330,7 @@
 | 国外频道 · 德国 | — | Pluto TV Cine de autor | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cinema Italiano | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cinema Orientale | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Classic TV | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Classic TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cocina | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Comedia made in Spain | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Comedias Romanticas | iptv-org | 线路待核 |
@@ -421,8 +421,8 @@
 | 国外频道 · 德国 | — | Pluto TV Super Kids | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Teen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Telenovelas | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Telenovelas Clasicas | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Telerealite France | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Telenovelas Clasicas | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Telerealite France | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Toons | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Toto | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Tough Jobs | iptv-org | 线路待核 |

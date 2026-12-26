@@ -18,7 +18,7 @@
 | 国外频道 · 荷兰 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Assen TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | BBC NL | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | BEATTV | iptv-org | 60 秒解码 |
+| 国外频道 · 荷兰 | — | BEATTV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | BNR Nieuwsradio | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | BR6 TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | BTL TV | iptv-org | 线路待核 |
@@ -296,7 +296,7 @@
 | 国外频道 · 荷兰 | — | StreekTV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Streekstad Central | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Studio Alphen TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Studio Rheden | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | Studio Rheden | iptv-org | 60 秒解码 |
 | 国外频道 · 荷兰 | — | Studio040 TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | TLC | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | TMF | iptv-org | 线路待核 |
