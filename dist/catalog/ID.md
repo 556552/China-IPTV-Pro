@@ -16,7 +16,7 @@
 | 国外频道 · 印度尼西亚 | — | Ainos | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Ajwa TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Al Binaa TV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | Al Wafa Tarim | iptv-org | 线路待核 |
+| 国外频道 · 印度尼西亚 | — | Al Wafa Tarim | iptv-org | 短时快检 |
 | 国外频道 · 印度尼西亚 | — | Al-Bahjah TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Al-Furqon TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Al-Iman TV | iptv-org | 线路待核 |

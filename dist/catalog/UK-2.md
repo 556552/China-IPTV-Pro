@@ -47,7 +47,7 @@
 | 国外频道 · 英国 | — | TalkTeesside | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | TalkTyne&amp;Wear | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Talking Pictures TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Teletubbies | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Teletubbies | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Television X | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Thane Direct | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | That's 20th Century | iptv-org | 线路待核 |

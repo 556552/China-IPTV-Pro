@@ -23,7 +23,7 @@
 | 国外频道 · 巴西 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Anime TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Animestation | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Araruna TV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Araruna TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Aratu On | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Arte 1 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Ascame TV | iptv-org | 线路待核 |
@@ -32,7 +32,7 @@
 | 国外频道 · 巴西 | — | Aula Parana | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Auto TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | BDC TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | BM&amp;C News | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | BM&amp;C News | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | BMTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | BR8 TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Band | iptv-org | 线路待核 |
@@ -218,7 +218,7 @@
 | 国外频道 · 巴西 | — | Jeannie e um Genio | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Jockey Club de Sao Paulo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Joias VIP | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Jovem Pan News | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Jovem Pan News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | KpopTV Play | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | L!ke | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Laboral TV | iptv-org | 线路待核 |
@@ -289,7 +289,7 @@
 | 国外频道 · 巴西 | — | Premiere FC 8 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Premiere FC 9 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Prime Box Brazil | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Primer TV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Primer TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBATV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBI TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RBS TV Caxias do Sul | iptv-org | 线路待核 |

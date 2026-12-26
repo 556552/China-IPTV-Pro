@@ -417,7 +417,7 @@
 | 国外频道 · 美国 | — | MBC 3 USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MBC America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MBC Drama USA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MBC Masr USA | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | MBC Masr USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MBTV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | MCAET TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MCAM Government Channel | iptv-org | 线路待核 |
@@ -441,7 +441,7 @@
 | 国外频道 · 美国 | — | MGM+ Marquee | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MGTV 188 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MHz Now | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MLB | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | MLB | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 10 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 11 | iptv-org | 线路待核 |

@@ -12,7 +12,7 @@
 | 国外频道 · 韩国 | — | Animax | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Anione | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Aniplus | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | Arirang Radio | iptv-org | 线路待核 |
+| 国外频道 · 韩国 | — | Arirang Radio | iptv-org | 300 秒解码 |
 | 国外频道 · 韩国 | — | Arirang TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Art TV Arte | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Asia UHD | iptv-org | 线路待核 |
@@ -59,7 +59,7 @@
 | 国外频道 · 韩国 | — | Dramax | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | E Channel | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | EBS 1TV | iptv-org | 60 秒解码 |
+| 国外频道 · 韩国 | — | EBS 1TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS 2TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS English | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | EBS Kids | iptv-org | 线路待核 |
@@ -86,7 +86,7 @@
 | 国外频道 · 韩国 | — | Fun TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GCN | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GMTV | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | GS My Shop | iptv-org | 300 秒解码 |
+| 国外频道 · 韩国 | — | GS My Shop | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GS Shop | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | GayoTV | iptv-org | 线路待核 |
@@ -277,7 +277,7 @@
 | 国外频道 · 韩国 | — | UXN | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Viki | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Vlending | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | W Shopping | iptv-org | 线路待核 |
+| 国外频道 · 韩国 | — | W Shopping | iptv-org | 60 秒解码 |
 | 国外频道 · 韩国 | — | WBC TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | WBS TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | WeLike | iptv-org | 线路待核 |

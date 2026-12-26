@@ -136,7 +136,7 @@
 | 国外频道 · 越南 | — | SCTV16 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV17 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV18 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | SCTV19 | iptv-org | 线路待核 |
+| 国外频道 · 越南 | — | SCTV19 | iptv-org | 60 秒解码 |
 | 国外频道 · 越南 | — | SCTV2 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV20 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV21 | iptv-org | 线路待核 |

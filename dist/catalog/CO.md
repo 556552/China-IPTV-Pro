@@ -140,7 +140,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal Oracion Con Son | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Puerto Cable | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal PyC | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal RCN | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Canal RCN | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Canal Regional FTV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal SURTV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Salud | iptv-org | 线路待核 |
@@ -275,7 +275,7 @@
 | 国外频道 · 哥伦比亚 | — | Link TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Lo Nuestro Digital Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Luna Estereo 106.4 FM | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | MCI Television | iptv-org | 60 秒解码 |
+| 国外频道 · 哥伦比亚 | — | MCI Television | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | MIA TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | MITV Canal 20 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Magazin 7:40 | iptv-org | 线路待核 |

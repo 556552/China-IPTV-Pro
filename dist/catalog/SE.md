@@ -126,7 +126,7 @@
 | 国外频道 · 瑞典 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Nickelodeon | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | NonStop Kung Fu | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | NonStop Kung Fu | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Nordisk krim fra Viaplay | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Goteborg | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Hoglandet | iptv-org | 线路待核 |
@@ -135,7 +135,7 @@
 | 国外频道 · 瑞典 | — | Oppna Kanalen Skovde | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Stockholm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paavo Pesusieni | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Paradise | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Paradise | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Paradise Hotel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise Hotel: Under lagnerne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paramount+ Movies | iptv-org | 线路待核 |
@@ -155,7 +155,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Handbold Live | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Highlights | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Handboll Live | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Harlequin | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV John Wayne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorikerho | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Juniorklubben | iptv-org | 线路待核 |
@@ -194,7 +194,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Wild West | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | PodRadio pa Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | RTV AlbSe | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nya avsnitt | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye afsnit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nye episoder | iptv-org | 线路待核 |

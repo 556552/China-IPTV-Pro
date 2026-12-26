@@ -15,7 +15,7 @@
 | 国外频道 · 土耳其 | — | A Para | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | A Spor | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | A Turk | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | A2TV | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | A2TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | AMC TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | AS TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | ASF TV | iptv-org | 线路待核 |
@@ -232,7 +232,7 @@
 | 国外频道 · 土耳其 | — | Med Muzik | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Medya Haber | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | MedyaEvim TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Mekameleen TV | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | Mekameleen TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Meltem TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Mercan TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Meteoroloji TV | iptv-org | 线路待核 |
@@ -312,7 +312,7 @@
 | 国外频道 · 土耳其 | — | Star TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Sun RTV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TAY TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TBMM TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | TBMM TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | TGRT | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TGRT Belgesel | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TGRT Europe | iptv-org | 线路待核 |
@@ -368,7 +368,7 @@
 | 国外频道 · 土耳其 | — | Tek Rumeli TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Tele 1 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Tempo TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Thaqalayn TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Thaqalayn TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Tivi 6 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Tivibu Spor | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Tivibu Spor 2 | iptv-org | 线路待核 |

@@ -35,11 +35,11 @@
 | 国外频道 · 俄罗斯 | — | ANTENNA 70s Movies | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA 80s Movies | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Action Comedy | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | ANTENNA Adventure | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | ANTENNA Adventure | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Amoral | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Anime | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | ANTENNA Cartoons | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | ANTENNA China &amp; Hong Kong | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | ANTENNA Cartoons | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | ANTENNA China &amp; Hong Kong | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Comedy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Crime | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Detective | iptv-org | 线路待核 |
@@ -435,8 +435,8 @@
 | 国外频道 · 俄罗斯 | — | Mini Disco | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MiniJam | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ministerstvo idey | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Mir | iptv-org | 300 秒解码 |
-| 国外频道 · 俄罗斯 | — | Mir 24 | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Mir | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Mir 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mir Belogorya | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mir Seriala | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mir vokrug | iptv-org | 线路待核 |

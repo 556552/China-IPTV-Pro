@@ -18,7 +18,7 @@
 | 国外频道 · 西班牙 | — | 24 Horas Canarias | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 24 Horas Catalunya | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | 25 TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 28 Kanala Tolosa | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | 28 Kanala Tolosa | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | 3Cat Cameres del temps | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 3Cat El bunquer | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 3Cat Exclusiu 1 | iptv-org | 线路待核 |
@@ -427,7 +427,7 @@
 | 国外频道 · 西班牙 | — | Noroeste TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nortevision | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nos Television | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Nova | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Nova | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nuestra Comarca TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | OcioNews TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Odisea | iptv-org | 线路待核 |

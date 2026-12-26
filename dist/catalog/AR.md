@@ -74,7 +74,7 @@
 | 国外频道 · 阿根廷 | — | Canal 12 Web | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 13 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 13 Jujuy | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 13 La Rioja | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal 13 La Rioja | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 13 San Juan | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 13 San Luis | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 16 Pacifico TV | iptv-org | 线路待核 |
@@ -322,7 +322,7 @@
 | 国外频道 · 阿根廷 | — | Metropolitana FM | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Milenio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Milenium TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Misiones Cuatro | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Misiones Cuatro | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Monte TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Moreno Vision | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Much | iptv-org | 线路待核 |
@@ -450,7 +450,7 @@
 | 国外频道 · 阿根廷 | — | UN3 TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | UNaM TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | UTN TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Unife TV | iptv-org | 60 秒解码 |
+| 国外频道 · 阿根廷 | — | Unife TV | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Unirio TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Uniteve | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Urban Mix | iptv-org | 线路待核 |

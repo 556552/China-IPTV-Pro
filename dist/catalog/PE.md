@@ -10,7 +10,7 @@
 | 国外频道 · 秘鲁 | — | ATL Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATM Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | ATV Sur | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | ATV Sur | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATV+ | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Activa TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Agro TV | iptv-org | 线路待核 |
@@ -309,9 +309,9 @@
 | 国外频道 · 秘鲁 | — | Riku TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Riqsiy Peru TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | RumbaMix TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Rumbo Minero TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Rumbo Minero TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Salgalu TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | SanjuaneraTV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | SanjuaneraTV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Santa Rosa Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | SatelTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | SelvaMia TV | iptv-org | 线路待核 |

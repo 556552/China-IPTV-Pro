@@ -59,7 +59,7 @@
 | 国外频道 · 西班牙 | — | TVE Internacional America | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVE Internacional Asia-Oceania | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVE Internacional Europe | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | TVE Star | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | TVE Star | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | TVG Cativos | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVG Cultural | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVG Evento 1 | iptv-org | 线路待核 |
@@ -102,7 +102,7 @@
 | 国外频道 · 西班牙 | — | Telequivir | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Televisio Castello | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Television Aranda de Duero | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Television Canaria | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Television Canaria | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Television Consciente | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Television Extremena | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Television Melilla | iptv-org | 线路待核 |

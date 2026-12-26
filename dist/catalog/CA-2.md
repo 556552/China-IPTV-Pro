@@ -120,7 +120,7 @@
 | 国外频道 · 加拿大 | — | Watan-e-Maa TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Water Television Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | WeatherSpy | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Wild TV | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Wild TV | iptv-org | 短时快检 |
 | 国外频道 · 加拿大 | — | YTV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Yes TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Yes TV Calgary | iptv-org | 线路待核 |

@@ -245,7 +245,7 @@
 | 国外频道 · 印度 | — | Maha Movie | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Maha Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mahaa Bhakti | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 印度 | — | Mahaa Max | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Mahaa Max | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Mahaa News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mahimai TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mahotsav TV | iptv-org | 线路待核 |
@@ -334,7 +334,7 @@
 | 国外频道 · 印度 | — | NDTV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Good Times | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV India | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | NDTV India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |

@@ -307,7 +307,7 @@
 | 国外频道 · 智利 | — | RDO Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | RTC Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | RTV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | RTV Nuble | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | RTV Nuble | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Radio America TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Ancoa TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Armonia TV | iptv-org | 线路待核 |

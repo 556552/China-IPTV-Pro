@@ -234,7 +234,7 @@
 | 国外频道 · 罗马尼亚 | — | TVPlus Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR 1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR 3 | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TVR 3 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Cluj | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Craiova | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Cultural | iptv-org | 线路待核 |

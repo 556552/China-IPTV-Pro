@@ -16,7 +16,7 @@
 | 国外频道 · 希腊 | — | ART TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Acheloos TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Action 24 | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Aeolos TV | iptv-org | 短时快检 |
+| 国外频道 · 希腊 | — | Aeolos TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Aigaio TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Akritas TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Alert TV | iptv-org | 线路待核 |
@@ -140,7 +140,7 @@
 | 国外频道 · 希腊 | — | Naftemporiki TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Nea TV | iptv-org | 短时快检 |
+| 国外频道 · 希腊 | — | Nea TV | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | Netmax TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Next TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Nickelodeon Plus | iptv-org | 线路待核 |

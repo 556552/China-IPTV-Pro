@@ -73,7 +73,7 @@
 | 国外频道 · 加拿大 | — | Afroglobal Television | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | All TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | AllAnal | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Amazing Discoveries TV | iptv-org | 60 秒解码 |
+| 国外频道 · 加拿大 | — | Amazing Discoveries TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ameba | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | AnalOnly | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Apna Punjab TV | iptv-org | 线路待核 |
@@ -389,7 +389,7 @@
 | 国外频道 · 加拿大 | — | Skinemax HD | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Slice | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Smithsonian Channel | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Sohail TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Sohail TV | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | Sooriyan TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | SportPlus | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Sportsman Channel Canada | iptv-org | 线路待核 |

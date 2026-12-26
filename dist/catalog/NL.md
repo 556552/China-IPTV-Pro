@@ -229,7 +229,7 @@
 | 国外频道 · 荷兰 | — | RTV Oost | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RTV Parkstad | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RTV Purmerend | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | RTV Rijnmond | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | RTV Rijnmond | iptv-org | 300 秒解码 |
 | 国外频道 · 荷兰 | — | RTV Rijnmond Extra | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RTV Rijnstreek TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | RTV SLOS | iptv-org | 线路待核 |
@@ -336,7 +336,7 @@
 | 国外频道 · 荷兰 | — | Visit-X TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | WEEFF TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | WOS | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | WeertFM TV | iptv-org | 300 秒解码 |
+| 国外频道 · 荷兰 | — | WeertFM TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | X-MO | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | XITE | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | XITE 60s &amp; 70s Groove | iptv-org | 线路待核 |

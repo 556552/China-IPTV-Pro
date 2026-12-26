@@ -107,7 +107,7 @@
 | 国外频道 · 洪都拉斯 | — | Roatan Travel Network | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | SMY 29 | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | SPDH TV | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | STVE Telebasica | iptv-org | 线路待核 |
+| 国外频道 · 洪都拉斯 | — | STVE Telebasica | iptv-org | 300 秒解码 |
 | 国外频道 · 洪都拉斯 | — | San Ignacio TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Santa Barbara Vision | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Sercano TV | iptv-org | 线路待核 |

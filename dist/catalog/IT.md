@@ -309,7 +309,7 @@
 | 国外频道 · 意大利 | — | Radiolina TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 1 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 2 | iptv-org | 300 秒解码 |
-| 国外频道 · 意大利 | — | Rai 3 | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Rai 3 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4K | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 5 | iptv-org | 线路待核 |
@@ -459,10 +459,10 @@
 | 国外频道 · 意大利 | — | Studio 100 Puglia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Studio 7 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super J TV Teramo | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Super Six | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Super Six | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Super TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super TV Oristano | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Super! | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Super! | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | SuperTennis | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | SuperTennis+ | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | T9 | iptv-org | 线路待核 |

@@ -37,7 +37,7 @@
 | 国外频道 · 黎巴嫩 | — | Nour Mariam | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Noursat | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Noursat English | iptv-org | 线路待核 |
-| 国外频道 · 黎巴嫩 | — | OTV | iptv-org | 60 秒解码 |
+| 国外频道 · 黎巴嫩 | — | OTV | iptv-org | 300 秒解码 |
 | 国外频道 · 黎巴嫩 | — | One TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | OneFM | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Palestine Al Yawm | iptv-org | 线路待核 |
@@ -50,6 +50,6 @@
 | 国外频道 · 黎巴嫩 | — | TV Seventeen | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Taha TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Tele Liban | iptv-org | 线路待核 |
-| 国外频道 · 黎巴嫩 | — | UNews | iptv-org | 线路待核 |
+| 国外频道 · 黎巴嫩 | — | UNews | iptv-org | 60 秒解码 |
 | 国外频道 · 黎巴嫩 | — | Voice of Lebanon | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | mfm | iptv-org | 线路待核 |

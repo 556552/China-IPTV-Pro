@@ -92,7 +92,7 @@
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros 8 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros 9 | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | IEN Doros TV | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Iqraa Africa &amp; Europe | iptv-org | 线路待核 |
+| 国外频道 · 沙特阿拉伯 | — | Iqraa Africa &amp; Europe | iptv-org | 300 秒解码 |
 | 国外频道 · 沙特阿拉伯 | — | Iqraa Arabic | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Iqraa Duea Wabtihal | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Iqraa Mukhtarat 1 | iptv-org | 线路待核 |

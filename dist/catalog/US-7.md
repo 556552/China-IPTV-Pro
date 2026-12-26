@@ -115,10 +115,10 @@
 | 国外频道 · 美国 | — | Nuestra Vision | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Numbers | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Numeros | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | O Encantador de Caes | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | O Reino Infantil | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | O Encantador de Caes | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | O Reino Infantil | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | O'FallonTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | OAN Plus | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | OAN Plus | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | OBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OCA Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OCA Government Channel | iptv-org | 线路待核 |
@@ -139,9 +139,9 @@
 | 国外频道 · 美国 | — | Olelo 54 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Olelo 55 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Omid Javedan | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Omid e Iran TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | On Patrol: Live | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | On The Case | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Omid e Iran TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | On Patrol: Live | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | On The Case | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | OnDemandChina | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OnDirecTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | OnTV4U | iptv-org | 线路待核 |
@@ -475,18 +475,18 @@
 | 国外频道 · 美国 | — | Pluto TV Mi Obsesion Favorita | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Military | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Minha Obsessao Favorita | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Minuto Para Ganar | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Pluto TV Misterios | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Minuto Para Ganar | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Misterios | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Misterios Medicos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Mundo | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Mundo Real | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV My5 Crime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Naturaleza | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Natureza | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Negocio Fechado | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Negocio Fechado | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Netmovies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV News | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Novelas | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Pluto TV Novelas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Novelas Dramas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Novelas Romance | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Novelas Thriller | iptv-org | 线路待核 |

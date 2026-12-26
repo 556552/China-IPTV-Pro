@@ -1,32 +1,32 @@
 {
-  "checked_at_utc": "2026-12-25T13:51:28.183888+00:00",
+  "checked_at_utc": "2026-12-25T23:00:10.275387+00:00",
   "sources": {
     "https://iptv-org.github.io/iptv/countries/cn.m3u": 165,
-    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u": 528,
+    "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u": 526,
     "https://iptv-org.github.io/iptv/countries/hk.m3u": 25,
     "https://iptv-org.github.io/iptv/countries/mo.m3u": 6,
     "https://iptv-org.github.io/iptv/countries/tw.m3u": 39
   },
   "candidate_lines": 2871,
-  "probe_passed": 149,
+  "probe_passed": 148,
   "probe_not_passed": 469,
   "note": "One-time video packet probe on GitHub runner; not proof of sustained playback or overseas accessibility.",
   "outputs": {
     "China-Stable.m3u": {
       "status": "updated",
-      "lines": 67
+      "lines": 75
     },
     "China-HD.m3u": {
       "status": "updated",
-      "lines": 56
+      "lines": 61
     },
     "China-Global.m3u": {
       "status": "updated",
-      "lines": 60
+      "lines": 66
     },
     "China-All.m3u": {
       "status": "updated",
-      "lines": 503
+      "lines": 500
     },
     "China-Capital-Direct.m3u": {
       "status": "updated",
@@ -34,7 +34,7 @@
     },
     "World-Sample.m3u": {
       "status": "updated",
-      "lines": 65
+      "lines": 67
     },
     "Local-Recheck.m3u": {
       "status": "updated",
@@ -43,11 +43,11 @@
   },
   "extra_catalogs": {
     "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u": 481,
-    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 305,
+    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u": 306,
     "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u": 1158,
     "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_china.m3u8": 2,
     "https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china.m3u8": 25
   },
   "world_rotation_lines": 160,
-  "awaiting_decode": 2253
+  "awaiting_decode": 2254
 }

@@ -190,8 +190,8 @@
 | 国外频道 · 俄罗斯 | — | Smotrim 100% Fakty | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Smotrim 100% Gorkogo | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Smotrim 100% Klassika | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Smotrim 100% Lyubov | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Smotrim 100% Muzhskoe | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Smotrim 100% Lyubov | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Smotrim 100% Muzhskoe | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | Smotrim 100% Prazdnik | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Smotrim 100% Serial | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Smotrim 100% Talk-show | iptv-org | 线路待核 |

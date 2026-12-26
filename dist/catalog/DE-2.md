@@ -75,8 +75,8 @@
 | 国外频道 · 德国 | — | Sonnenklar TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sonus FM | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sophia TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Sophia TV Espanol | iptv-org | 60 秒解码 |
-| 国外频道 · 德国 | — | Sophia TV Francais | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Sophia TV Espanol | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Sophia TV Francais | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sophia TV Portugues | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | South Park Armageddon | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | South Park Rocks! | iptv-org | 线路待核 |

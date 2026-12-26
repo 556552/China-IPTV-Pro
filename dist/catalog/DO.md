@@ -102,7 +102,7 @@
 | 国外频道 · 多米尼加共和国 | — | El Nuevo Diario TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | El Pituco TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | El Puerto TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | El Seis 6 | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | El Seis 6 | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Elias Pina TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Enntivision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Enterate RD | iptv-org | 线路待核 |
@@ -204,7 +204,7 @@
 | 国外频道 · 多米尼加共和国 | — | Portal Digital TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Pronems TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Pula TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Punta Cana TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Punta Cana TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Punto TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Punto TV Digital 40 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | R Television | iptv-org | 线路待核 |
