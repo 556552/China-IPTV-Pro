@@ -27,7 +27,7 @@
 | 国外频道 · 德国 | — | Alex Berlin | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Alle hassen Chris | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Allgau TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Altenburg TV | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Altenburg TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Anixe + | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Anixe HD Serie | iptv-org | 线路待核 |
@@ -421,8 +421,8 @@
 | 国外频道 · 德国 | — | Pluto TV Super Kids | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Teen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Telenovelas | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Telenovelas Clasicas | iptv-org | 300 秒解码 |
-| 国外频道 · 德国 | — | Pluto TV Telerealite France | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Telenovelas Clasicas | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Telerealite France | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Toons | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Toto | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Tough Jobs | iptv-org | 线路待核 |

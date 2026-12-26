@@ -31,7 +31,7 @@
 | 国外频道 · 澳大利亚 | — | ABC Kids | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | ABC Kids/ABC TV Plus | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | ABC News | iptv-org | 线路待核 |
-| 国外频道 · 澳大利亚 | — | ABC TV | iptv-org | 60 秒解码 |
+| 国外频道 · 澳大利亚 | — | ABC TV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | ABC TV Plus | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | ADH TV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | AUS Tamil TV | iptv-org | 线路待核 |
@@ -127,6 +127,9 @@
 | 国外频道 · 澳大利亚 | — | My Nepal TV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | NITV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | News24 | iptv-org | 线路待核 |
+| 国外频道 · 澳大利亚 | — | News24 Online Livestream 1 | iptv-org | 线路待核 |
+| 国外频道 · 澳大利亚 | — | News24 Online Livestream 2 | iptv-org | 线路待核 |
+| 国外频道 · 澳大利亚 | — | News24 Online Livestream 3 | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | News24 Weather | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | News24 World | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Ngaarda TV | iptv-org | 线路待核 |

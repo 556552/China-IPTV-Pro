@@ -33,7 +33,7 @@
 | 国外频道 · 沙特阿拉伯 | — | Al Sahraa TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Saudiya | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Saudiya Alaan | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Al Sunnah Al Nabawiyah TV | iptv-org | 300 秒解码 |
+| 国外频道 · 沙特阿拉伯 | — | Al Sunnah Al Nabawiyah TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al-Majd Al Hadeeth Al Nabawy | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al-Majd Al Tabeeaiyah | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al-Majd Documentary | iptv-org | 线路待核 |
@@ -117,7 +117,7 @@
 | 国外频道 · 沙特阿拉伯 | — | Maraya | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Masah | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Mohammed Abdo | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Movies Action | iptv-org | 短时快检 |
+| 国外频道 · 沙特阿拉伯 | — | Movies Action | iptv-org | 300 秒解码 |
 | 国外频道 · 沙特阿拉伯 | — | Movies Thriller | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Nidae AlIslam Radio | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Oyoun Al-Watan TV | iptv-org | 线路待核 |

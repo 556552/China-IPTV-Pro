@@ -6,10 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | NVCC-TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NYXT | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nacion TV Internacional | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nago TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Napa Valley Channel 27 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Napa Valley Channel 28 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Narcos | iptv-org | 线路待核 |
@@ -506,3 +502,7 @@
 | 国外频道 · 美国 | — | Pluto TV Realities ESP | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Reality | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Record News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Action Movies | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Crime Action | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Crime Drama | iptv-org | 线路待核 |

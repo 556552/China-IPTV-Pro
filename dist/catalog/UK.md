@@ -53,9 +53,9 @@
 | 国外频道 · 英国 | — | BBC Arabic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Brit | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Drama | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Earth | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | BBC Earth | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | BBC First | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Four | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | BBC Four | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | BBC Four/CBeebies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Lifestyle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC News | iptv-org | 线路待核 |
@@ -199,6 +199,7 @@
 | 国外频道 · 英国 | — | DAZN Pro League 2 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN Pro League 3 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DAZN Women's Football | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | DEM TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DM News | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | DP Fanatics | iptv-org | 线路待核 |
@@ -365,7 +366,7 @@
 | 国外频道 · 英国 | — | Melodia RU | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Men Series | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Miracle TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Moonbug Kids | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Moonbug Kids | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | More4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Morphle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Most Haunted | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 英国 | — | Sony Max | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Space Live powered by sen | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Spark TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Speed Factor | iptv-org | 线路待核 |

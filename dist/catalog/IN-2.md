@@ -393,7 +393,7 @@
 | 国外频道 · 印度 | — | NewStar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 1 India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 11 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | News 1st | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | News 1st | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 21 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | News 24 MP &amp; Chhattisgarh | iptv-org | 线路待核 |

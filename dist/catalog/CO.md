@@ -177,8 +177,9 @@
 | 国外频道 · 哥伦比亚 | — | Caracol Internacional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Mix | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Movil | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 60 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Carare TV | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Cartoonito | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Cayavision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Chamorro Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Champion TV | iptv-org | 线路待核 |
@@ -275,7 +276,7 @@
 | 国外频道 · 哥伦比亚 | — | Link TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Lo Nuestro Digital Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Luna Estereo 106.4 FM | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | MCI Television | iptv-org | 60 秒解码 |
+| 国外频道 · 哥伦比亚 | — | MCI Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | MIA TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | MITV Canal 20 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Magazin 7:40 | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 哥伦比亚 | — | Vida Nueva TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Villanueva TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Virgen de Chiquinquira | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Vive TV | iptv-org | 线路待核 |

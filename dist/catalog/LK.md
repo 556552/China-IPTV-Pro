@@ -88,7 +88,7 @@
 | 国外频道 · 斯里兰卡 | — | TV 1 | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | TV Derana | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | TV Didula | iptv-org | 线路待核 |
-| 国外频道 · 斯里兰卡 | — | Talent TV | iptv-org | 线路待核 |
+| 国外频道 · 斯里兰卡 | — | Talent TV | iptv-org | 短时快检 |
 | 国外频道 · 斯里兰卡 | — | The Buddhist | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | ThePapare TV | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | Three Vision TV | iptv-org | 线路待核 |

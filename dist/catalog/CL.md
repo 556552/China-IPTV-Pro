@@ -155,7 +155,7 @@
 | 国外频道 · 智利 | — | Elion Canal Digital | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Elquina TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Emocion TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | En Linea Maule | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | En Linea Maule | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | EnerGeek | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | EnerGeek FAN | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | EnerGeek Radio | iptv-org | 线路待核 |
@@ -345,7 +345,7 @@
 | 国外频道 · 智利 | — | Radio Uniem | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Universal | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Via Libre | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Vida Curico | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | Radio Vida Curico | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Zeta TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Zona 90.3 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radioteca Webstereo | iptv-org | 线路待核 |
@@ -411,7 +411,7 @@
 | 国外频道 · 智利 | — | TV Senado | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV UCT | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Usach | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | TV+ | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | TV+ | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | TV+ 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV2 Choapa | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV4 Television | iptv-org | 线路待核 |

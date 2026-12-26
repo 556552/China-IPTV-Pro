@@ -28,7 +28,7 @@
 | 国外频道 · 摩洛哥 | — | M24 TV | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | Medi1TV Afrique | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | Medi1TV Arabic | iptv-org | 线路待核 |
-| 国外频道 · 摩洛哥 | — | Medi1TV Maghreb | iptv-org | 线路待核 |
+| 国外频道 · 摩洛哥 | — | Medi1TV Maghreb | iptv-org | 短时快检 |
 | 国外频道 · 摩洛哥 | — | Sloog | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | Sorec TV | iptv-org | 线路待核 |
 | 国外频道 · 摩洛哥 | — | StoryChannel TV | iptv-org | 线路待核 |

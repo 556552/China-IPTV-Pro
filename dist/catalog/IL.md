@@ -83,7 +83,7 @@
 | 国外频道 · 以色列 | — | Indian Drama 1 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Indian Drama 2 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Israel Pars TV | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Junior | iptv-org | 300 秒解码 |
+| 国外频道 · 以色列 | — | Junior | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Kabbalah for the People Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Kan 11 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Kan Educational | iptv-org | 线路待核 |
@@ -97,7 +97,7 @@
 | 国外频道 · 以色列 | — | MTV Music Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Makan 33 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Music Box Muzon | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Music IL | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Music IL | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Nick Jr. | iptv-org | 线路待核 |

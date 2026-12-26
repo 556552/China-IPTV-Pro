@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 危地马拉 | — | A+ Guate | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Amigos TV Chiquimula | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | Aurora Media Films | iptv-org | 300 秒解码 |
+| 国外频道 · 危地马拉 | — | Aurora Media Films | iptv-org | 短时快检 |
 | 国外频道 · 危地马拉 | — | Azteca Guatemala | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | BD Television | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Barbe TV | iptv-org | 线路待核 |

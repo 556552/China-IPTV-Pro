@@ -11,7 +11,7 @@
 | 国外频道 · 瑞典 | — | Aftonbladet TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Are You The One? | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aryen TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Avatar | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Awkward | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Axess TV | iptv-org | 线路待核 |
@@ -60,7 +60,7 @@
 | 国外频道 · 瑞典 | — | Discovery+ Extra 8 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Efterlyst | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Eventyrlig Oppussing | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Everybody Hates Chris | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Everybody Hates Chris | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Expressen TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | FBoy Island | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | FCK Lovinderne | iptv-org | 线路待核 |
@@ -164,7 +164,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Klassiske tegnefilmer | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Komedi | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Komedia | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Komedie | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Komedie | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kultfilm | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Kultfilmer | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Kulttileffat | iptv-org | 线路待核 |
@@ -191,8 +191,8 @@
 | 国外频道 · 瑞典 | — | Pluto TV Varldskrigen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Verdenskrigene | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Vintage | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Wild West | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | PodRadio pa Pluto TV | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Pluto TV Wild West | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | PodRadio pa Pluto TV | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | RTV AlbSe | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nya avsnitt | iptv-org | 线路待核 |
@@ -218,7 +218,7 @@
 | 国外频道 · 瑞典 | — | South Park: Butters Collection | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | South Park: Into the Stars | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SportExpressen TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Star Trek Movies | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Star Trek Movies | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Star Trek: The Original Series | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Stugfixarna Norge | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Sundskanalen | iptv-org | 线路待核 |
@@ -284,7 +284,7 @@
 | 国外频道 · 瑞典 | — | V Sport Ultra HD | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | V Sport Vinter | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Vastmanlands TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Viafree Movies | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Viafree Movies | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Viasat Explore | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Viasat History | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Viasat Nature | iptv-org | 线路待核 |

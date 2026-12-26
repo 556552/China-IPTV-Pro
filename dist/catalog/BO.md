@@ -7,6 +7,7 @@
 | 国外频道 · 玻利维亚 | — | 24/7 TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | ABE Educativo | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | ABE TV Internacional | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | AMC | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | ANTv | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | ATB | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | AYNI TV | iptv-org | 线路待核 |
@@ -17,7 +18,7 @@
 | 国外频道 · 玻利维亚 | — | Aiquilena Radio y Television | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Alegria TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | America TV Gigavision Tarija | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Amitel TV | iptv-org | 300 秒解码 |
+| 国外频道 · 玻利维亚 | — | Amitel TV | iptv-org | 短时快检 |
 | 国外频道 · 玻利维亚 | — | Andina TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | As Contenidos | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Asi es mi Pueblo TV | iptv-org | 线路待核 |

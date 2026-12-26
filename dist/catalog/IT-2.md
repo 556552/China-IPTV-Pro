@@ -20,7 +20,7 @@
 | 国外频道 · 意大利 | — | TeleJonio | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TeleMajg | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TeleMia | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TeleMia Extra | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | TeleMia Extra | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | TeleMistretta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TeleNordest | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TelePordenone | iptv-org | 线路待核 |

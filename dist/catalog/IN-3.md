@@ -27,12 +27,12 @@
 | 国外频道 · 印度 | — | Pratham News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Pratidin Time | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Pravah Picture | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Pravasi Channel | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Pravasi Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Prime Bharat News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Prime News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Prime News | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Prime TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Prime TV Goa | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Prime9 News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Prime9 News | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Propex TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Prudent Media | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Public First | iptv-org | 线路待核 |
@@ -95,8 +95,8 @@
 | 国外频道 · 印度 | — | Real TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Relax TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Rengoni | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Reporter TV | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Republic Bangla | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Reporter TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Republic Bangla | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Republic Bharat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Business | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Kannada | iptv-org | 线路待核 |
@@ -333,11 +333,11 @@
 | 国外频道 · 印度 | — | Superfine Films Hindi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Superhitz | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Suriya TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Suriyan TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Suriyan TV | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Surya Bhojpuri | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Surya Cinema | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Surya Samachar | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Suvarna News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Surya Samachar | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Suvarna News | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Swadesh News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Swantham | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Swara Sagar | iptv-org | 线路待核 |

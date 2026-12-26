@@ -6,10 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky Link TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky Michigan TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky TV New York | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skye XIII | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Slightly Off IFC | iptv-org | 线路待核 |
@@ -370,12 +366,12 @@
 | 国外频道 · 美国 | — | Tempo Afric TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tempo Networks | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tennessee Valley Sports Entertainment Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Tennis Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Tennis Channel 2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tennis Channel | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 美国 | — | Tennis Channel 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Teve Vida Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Addams Family | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Addams Family | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Africa Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Amazing Race | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Amazing Race | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | The Andy Griffith Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Archive | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Asylum | iptv-org | 线路待核 |
@@ -438,9 +434,9 @@
 | 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Preview Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Price Is Right | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Price Is Right: The Barker Era | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Price Is Right: The Barker Era | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | The Q India | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Rifleman | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Rifleman | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Rockville Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Simple Life | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Southeastern Channel | iptv-org | 线路待核 |
@@ -450,22 +446,22 @@
 | 国外频道 · 美国 | — | The Tim Conway Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Titanic Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Ultimate Music Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Walk TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Walking Dead en Espanol | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Walk TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | The Walking Dead en Espanol | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Wall Street Journal Live | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Way TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Weather Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Weather Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Word Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Young Turks | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Word Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Young Turks | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | TheGrio TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | This Old House | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | This TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Thornton 8 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Three's Company | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Three's Company | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Tierra de lobos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Time Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Timeless TV | iptv-org | 线路待核 |
@@ -506,3 +502,7 @@
 | 国外频道 · 美国 | — | Travis County TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tribeca Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TrillerTV 24/7 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Trinity Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Troll TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tropical Music TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | True Blue TV | iptv-org | 线路待核 |

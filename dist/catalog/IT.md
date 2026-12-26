@@ -188,7 +188,7 @@
 | 国外频道 · 意大利 | — | Life 120 Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Linea Gem | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Linea Italia | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Lira TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Lira TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Lombardia Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Lombardia TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Love in Venice | iptv-org | 线路待核 |
@@ -308,8 +308,8 @@
 | 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radiolina TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 1 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai 2 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai 3 | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Rai 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Rai 3 | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Rai 4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4K | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 5 | iptv-org | 线路待核 |

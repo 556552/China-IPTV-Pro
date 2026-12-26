@@ -121,7 +121,7 @@
 | 国外频道 · 哥斯达黎加 | — | Urbano TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | VM Latino | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Video Musica TV | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | Video Tour Channel | iptv-org | 线路待核 |
+| 国外频道 · 哥斯达黎加 | — | Video Tour Channel | iptv-org | 短时快检 |
 | 国外频道 · 哥斯达黎加 | — | Vintage Music | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | VoiceOver Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | XperTV | iptv-org | 线路待核 |

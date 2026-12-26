@@ -34,7 +34,7 @@
 | 国外频道 · 巴勒斯坦领土 | — | Palestine TV | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Palestine Today | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Qudsuna TV | iptv-org | 线路待核 |
-| 国外频道 · 巴勒斯坦领土 | — | Radio Albalad TV | iptv-org | 线路待核 |
+| 国外频道 · 巴勒斯坦领土 | — | Radio Albalad TV | iptv-org | 60 秒解码 |
 | 国外频道 · 巴勒斯坦领土 | — | Rajeen TV | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Raya 1 | iptv-org | 线路待核 |
 | 国外频道 · 巴勒斯坦领土 | — | Raya 2 | iptv-org | 线路待核 |

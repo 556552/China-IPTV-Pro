@@ -5,7 +5,6 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 罗马尼亚 | — | 24 Mix Teleshop | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | A7TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | AS TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Acasa | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Acasa Gold | iptv-org | 线路待核 |
@@ -48,6 +47,7 @@
 | 国外频道 · 罗马尼亚 | — | Cardio TV SRC | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Chefi la cutite | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Chefi.ro | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Christmas Magic | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | CineMaraton | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | CineWow | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Cinemaraton Plus | iptv-org | 线路待核 |
@@ -211,6 +211,7 @@
 | 国外频道 · 罗马尼亚 | — | Romantic FM | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Salajeanul INFO | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Sangeorz TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Sapte TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Sens TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Shop On TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | SkyShowtime 1 | iptv-org | 线路待核 |
@@ -239,9 +240,9 @@
 | 国外频道 · 罗马尼亚 | — | TVR Craiova | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Cultural | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Folclor | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR Iasi | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TVR Iasi | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Info | iptv-org | 300 秒解码 |
-| 国外频道 · 罗马尼亚 | — | TVR International | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | TVR International | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TVR Sport | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Targu-Mures | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Timisoara | iptv-org | 线路待核 |

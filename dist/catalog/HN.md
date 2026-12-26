@@ -9,7 +9,7 @@
 | 国外频道 · 洪都拉斯 | — | AZA TV HD | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Activa TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Alfa &amp; Omega Vision | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | Alsacias Television | iptv-org | 300 秒解码 |
+| 国外频道 · 洪都拉斯 | — | Alsacias Television | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Avance HD | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Aviva TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Azteca Honduras | iptv-org | 线路待核 |

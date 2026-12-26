@@ -21,7 +21,7 @@
 | 国外频道 · 多米尼加共和国 | — | Altanto TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Ame 47 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Anime Zone TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Antena 21 | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Antena 21 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Antena 7 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Area 809 El Original | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Atabal TV | iptv-org | 线路待核 |
@@ -156,7 +156,7 @@
 | 国外频道 · 多米尼加共和国 | — | Laguna TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Larivision TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Latina TV Internacional | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Lena TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Lena TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Linieros TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Luna TV Canal 53 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Luz Divina TV | iptv-org | 线路待核 |
@@ -202,7 +202,7 @@
 | 国外频道 · 多米尼加共和国 | — | Pinpon TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Policia TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Portal Digital TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Pronems TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Pronems TV | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Pula TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Punta Cana TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Punto TV | iptv-org | 线路待核 |

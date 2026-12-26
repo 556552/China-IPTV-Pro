@@ -142,5 +142,5 @@
 | 国外频道 · 伊拉克 | — | Turkmeneli TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | UTV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | W.TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Waar TV | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Waar TV | iptv-org | 300 秒解码 |
 | 国外频道 · 伊拉克 | — | Zagros TV | iptv-org | 线路待核 |

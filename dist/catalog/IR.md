@@ -9,7 +9,7 @@
 | 国外频道 · 伊朗 | — | AFN TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | AVA Family | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | AVA Series | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Abadan TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Abadan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Abalfadhl TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Aflak TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Afra Film | iptv-org | 线路待核 |

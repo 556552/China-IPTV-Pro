@@ -42,7 +42,6 @@
 | 国外频道 · 美国 | — | DCAT 22 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | DCC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | DCC: Making the Team | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | DCN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | DCTV Educational Access Channel 9 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | DCTV Government Access Channel 18 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | DCTV Public Access Channel 95 | iptv-org | 线路待核 |
@@ -261,7 +260,6 @@
 | 国外频道 · 美国 | — | El Maqar | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | El Rey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | El Segundo Media | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | El Sembrador Nueva Evangelizacion ESNE | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | El encantador de perros | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Elbeshara GTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Electric Now | iptv-org | 线路待核 |
@@ -285,7 +283,7 @@
 | 国外频道 · 美国 | — | Esports TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Estrella Games | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Estrella News | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Estrella TV | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Estrella TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Estudio 5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Eternal Life TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ethio 360 TV | iptv-org | 线路待核 |
@@ -347,7 +345,6 @@
 | 国外频道 · 美国 | — | Faith TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Faithlife Bible Screen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Faithlife TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Family Entertainment TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Family Movie Classics | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Family Strokes | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Family Swap | iptv-org | 线路待核 |
@@ -506,3 +503,6 @@
 | 国外频道 · 美国 | — | Fuse | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fuse Beat | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Futurism | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G-TV Channel 1020 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G-TV Channel 1025 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G-TV Channel 97 | iptv-org | 线路待核 |

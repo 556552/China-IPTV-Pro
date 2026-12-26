@@ -6,10 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Pluto TV Retro | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Retro Action Movies | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Retro Crime Action | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Retro Crime Drama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Drama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Drama+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Kid | iptv-org | 线路待核 |
@@ -184,7 +180,7 @@
 | 国外频道 · 美国 | — | Rawhide | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Raymond TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Real Extreme | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Families | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Life | iptv-org | 线路待核 |
@@ -233,7 +229,7 @@
 | 国外频道 · 美国 | — | Rialto Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ride TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ridiculousness | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | RiffTrax | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | RiffTrax | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Right Now TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Right Side Broadcasting Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ring of Honor Wrestling | iptv-org | 线路待核 |
@@ -256,7 +252,7 @@
 | 国外频道 · 美国 | — | Root Sports Northwest Seattle | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rowlett Television Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Royal Time Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Rugrats | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Rugrats | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Runtime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Runtime Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Runway TV | iptv-org | 线路待核 |
@@ -506,3 +502,7 @@
 | 国外频道 · 美国 | — | Skagit21 Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sketchy AF | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skills + Thrills | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sky Link TV 2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sky Michigan TV | iptv-org | 线路待核 |

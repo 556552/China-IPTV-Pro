@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 英国 | — | Speed Factor | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sport 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sport 24 Extra | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sports Tonight | iptv-org | 线路待核 |
@@ -63,7 +64,7 @@
 | 国外频道 · 英国 | — | That's TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | The Chat Show Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | The Craft Store | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | The Graham Norton Show | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | The Graham Norton Show | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | The Guardian | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Timeline | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Tiny Pop | iptv-org | 线路待核 |
@@ -107,7 +108,7 @@
 | 国外频道 · 英国 | — | VoxAfrica | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Winners Chapel International | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Wisal Hausa TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Wonder | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Wonder | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Wow | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | XXX Girl Girl | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | XYmax | iptv-org | 线路待核 |
