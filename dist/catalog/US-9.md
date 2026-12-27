@@ -366,12 +366,12 @@
 | 国外频道 · 美国 | — | Tempo Afric TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tempo Networks | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tennessee Valley Sports Entertainment Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Tennis Channel | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Tennis Channel 2 | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Tennis Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Tennis Channel 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Teve Vida Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Addams Family | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Addams Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Africa Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Amazing Race | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Amazing Race | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Andy Griffith Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Archive | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Asylum | iptv-org | 线路待核 |
@@ -446,7 +446,7 @@
 | 国外频道 · 美国 | — | The Tim Conway Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Titanic Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Ultimate Music Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Walk TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Walk TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Walking Dead Universe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Walking Dead en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wall Street Journal Live | iptv-org | 线路待核 |

@@ -135,7 +135,7 @@
 | 国外频道 · 瑞典 | — | Oppna Kanalen Skovde | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Oppna Kanalen Stockholm | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paavo Pesusieni | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Paradise | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Paradise | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Paradise Hotel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paradise Hotel: Under lagnerne | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Paramount+ Movies | iptv-org | 线路待核 |
@@ -218,7 +218,7 @@
 | 国外频道 · 瑞典 | — | South Park: Butters Collection | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | South Park: Into the Stars | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SportExpressen TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Star Trek Movies | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Star Trek Movies | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Star Trek: The Original Series | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Stugfixarna Norge | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Sundskanalen | iptv-org | 线路待核 |

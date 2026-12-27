@@ -133,7 +133,7 @@
 | 国外频道 · 英国 | — | CNBC UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Canaf54 TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cars &amp; Stars TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Cartoon Network | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Cartoon Network | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoon Network Africa | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoon Network CEE | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoon Network MENA | iptv-org | 线路待核 |
@@ -366,14 +366,14 @@
 | 国外频道 · 英国 | — | Melodia RU | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Men Series | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Miracle TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Moonbug Kids | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Moonbug Kids | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | More4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Morphle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Most Haunted | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | MotoGP Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 + | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Mr Bean Live Action | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Music &amp; Memories | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Must Have Ideas | iptv-org | 线路待核 |

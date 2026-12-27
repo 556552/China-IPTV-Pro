@@ -245,7 +245,7 @@
 | 国外频道 · 多米尼加共和国 | — | Super7FM | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Supremateve | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Sur TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | TDN Medios | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | TDN Medios | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TELESIGLO | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TNE Canal 58 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | TNI Canal51 | iptv-org | 线路待核 |

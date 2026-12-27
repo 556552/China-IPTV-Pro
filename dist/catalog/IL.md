@@ -97,7 +97,7 @@
 | 国外频道 · 以色列 | — | MTV Music Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Makan 33 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Music Box Muzon | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Music IL | iptv-org | 300 秒解码 |
+| 国外频道 · 以色列 | — | Music IL | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Nick Jr. | iptv-org | 线路待核 |

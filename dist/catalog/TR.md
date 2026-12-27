@@ -210,7 +210,7 @@
 | 国外频道 · 土耳其 | — | Kay TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kayi TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kent Turk | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Kocaeli TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Kocaeli TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Kon TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Konya Olay TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Koy TV | iptv-org | 线路待核 |
@@ -392,7 +392,7 @@
 | 国外频道 · 土耳其 | — | Uskudar Universitesi Televizyonu 1 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Uzay Haber | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | V TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Van 65 TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Van 65 TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Vatan TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Vav TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Viasat Explore | iptv-org | 线路待核 |

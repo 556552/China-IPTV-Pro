@@ -244,7 +244,7 @@
 | 国外频道 · 加拿大 | — | Ici ARTV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ici Explora | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ici RDI | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Ici Radio-Canada Tele | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Ici Radio-Canada Tele | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | Investigation | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Jess TV | iptv-org | 线路待核 |

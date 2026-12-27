@@ -207,7 +207,7 @@
 | 国外频道 · 塞尔维亚 | — | RTS Trezor | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | RTS Zivot | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | RTV 1 | iptv-org | 线路待核 |
-| 国外频道 · 塞尔维亚 | — | RTV 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 塞尔维亚 | — | RTV 2 | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | RTV 21 Sat | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | RTV Bap | iptv-org | 线路待核 |
 | 国外频道 · 塞尔维亚 | — | RTV Bosphorus | iptv-org | 线路待核 |

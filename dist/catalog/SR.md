@@ -53,10 +53,10 @@
 | 国外频道 · 苏里南 | — | STVS 8.1 | iptv-org | 线路待核 |
 | 国外频道 · 苏里南 | — | Sargam TV 11.1 | iptv-org | 线路待核 |
 | 国外频道 · 苏里南 | — | Sargam TV 32.2 | iptv-org | 线路待核 |
-| 国外频道 · 苏里南 | — | Shalom TV | iptv-org | 线路待核 |
+| 国外频道 · 苏里南 | — | Shalom TV | iptv-org | 60 秒解码 |
 | 国外频道 · 苏里南 | — | StarTV | iptv-org | 线路待核 |
 | 国外频道 · 苏里南 | — | Supreme TV | iptv-org | 线路待核 |
 | 国外频道 · 苏里南 | — | TV Binnenland | iptv-org | 线路待核 |
 | 国外频道 · 苏里南 | — | TV West | iptv-org | 线路待核 |
-| 国外频道 · 苏里南 | — | Trishul Broadcasting Network | iptv-org | 60 秒解码 |
+| 国外频道 · 苏里南 | — | Trishul Broadcasting Network | iptv-org | 线路待核 |
 | 国外频道 · 苏里南 | — | UCB Gospel TV | iptv-org | 线路待核 |

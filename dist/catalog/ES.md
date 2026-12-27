@@ -36,7 +36,7 @@
 | 国外频道 · 西班牙 | — | A Nove TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | A Punt | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AC Principado TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | AMC Break | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | AMC Break | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AMC Crime | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AMC Living | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AMC Western | iptv-org | 线路待核 |
@@ -93,7 +93,7 @@
 | 国外频道 · 西班牙 | — | COSMO | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cacavision | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Caceres TeVe | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Cadena Elite Granada | iptv-org | 60 秒解码 |
+| 国外频道 · 西班牙 | — | Cadena Elite Granada | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Calamocha TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Calle 13 Universal | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Campina Sur TV | iptv-org | 线路待核 |
@@ -288,7 +288,7 @@
 | 国外频道 · 西班牙 | — | Historia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Historia Y Vida | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Huelva Conecta TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Huelva TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Huelva TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Huesca TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | IB3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Iberalia 100% Caza | iptv-org | 线路待核 |
@@ -382,7 +382,7 @@
 | 国外频道 · 西班牙 | — | Liga de Campeones 9 por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Liga de Campeones UHD por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Liga de Campeones por Movistar Plus+ | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | LiraTV | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | LiraTV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Lleida Televisio | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV Estudio | iptv-org | 线路待核 |

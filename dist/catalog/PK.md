@@ -92,7 +92,7 @@
 | 国外频道 · 巴基斯坦 | — | God Stands Kids Club TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | God Stands TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Gourmet News Network | iptv-org | 线路待核 |
-| 国外频道 · 巴基斯坦 | — | Grace Network | iptv-org | 线路待核 |
+| 国外频道 · 巴基斯坦 | — | Grace Network | iptv-org | 300 秒解码 |
 | 国外频道 · 巴基斯坦 | — | Green Entertainment | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | HK TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | HarPal Geo | iptv-org | 线路待核 |

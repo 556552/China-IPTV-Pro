@@ -423,9 +423,9 @@
 | 国外频道 · 印度 | — | ETV Life | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ETV Plus | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ETV Telangana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ETV Telugu | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | ETV Plus | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | ETV Telangana | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | ETV Telugu | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | EZMall | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ekamra Bharat Odia | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Enlight News | iptv-org | 线路待核 |

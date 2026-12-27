@@ -229,14 +229,14 @@
 | 国外频道 · 德国 | — | More TV Sci-fi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | More Than Sports TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Motorvision | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Motorvision+ | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Motorvision+ | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Moviepilot TV mit Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Muldental TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Munchen TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Muxx.tv | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | My Dirty Mobile | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | MyTVplus | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | N24 Doku | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | N24 Doku | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | NDR Fernsehen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | NDR Fernsehen International | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | NRWision | iptv-org | 线路待核 |
@@ -351,7 +351,7 @@
 | 国外频道 · 德国 | — | Pluto TV Eros | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Erotica | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Explore | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Family Movie Club | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Family Movie Club | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Fantasy &amp; Horror | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Ferne Galaxien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film | iptv-org | 线路待核 |

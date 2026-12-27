@@ -65,7 +65,7 @@
 | 国外频道 · 菲律宾 | — | Kool TV | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Lifetime | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Light TV | iptv-org | 线路待核 |
-| 国外频道 · 菲律宾 | — | Living Asia Channel | iptv-org | 线路待核 |
+| 国外频道 · 菲律宾 | — | Living Asia Channel | iptv-org | 短时快检 |
 | 国外频道 · 菲律宾 | — | Magic 89.9 | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Metro Channel | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Mindanow Network | iptv-org | 线路待核 |

@@ -39,7 +39,7 @@
 | 国外频道 · 俄罗斯 | — | ANTENNA Amoral | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Anime | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Cartoons | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | ANTENNA China &amp; Hong Kong | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | ANTENNA China &amp; Hong Kong | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Comedy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Crime | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Detective | iptv-org | 线路待核 |

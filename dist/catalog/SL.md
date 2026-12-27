@@ -14,7 +14,7 @@
 | 国外频道 · 塞拉利昂 | — | Liberty Online TV | iptv-org | 线路待核 |
 | 国外频道 · 塞拉利昂 | — | Living Stone Television | iptv-org | 线路待核 |
 | 国外频道 · 塞拉利昂 | — | Magic TV | iptv-org | 线路待核 |
-| 国外频道 · 塞拉利昂 | — | Mercy TV | iptv-org | 线路待核 |
+| 国外频道 · 塞拉利昂 | — | Mercy TV | iptv-org | 300 秒解码 |
 | 国外频道 · 塞拉利昂 | — | Redeemer Television | iptv-org | 线路待核 |
 | 国外频道 · 塞拉利昂 | — | SLBC TV | iptv-org | 线路待核 |
 | 国外频道 · 塞拉利昂 | — | STAR TV | iptv-org | 线路待核 |

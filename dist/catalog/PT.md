@@ -37,7 +37,7 @@
 | 国外频道 · 葡萄牙 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Disney Channel | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Disney Junior | iptv-org | 线路待核 |
-| 国外频道 · 葡萄牙 | — | FUEL TV | iptv-org | 60 秒解码 |
+| 国外频道 · 葡萄牙 | — | FUEL TV | iptv-org | 300 秒解码 |
 | 国外频道 · 葡萄牙 | — | Famatv | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Fox | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Fox Comedy | iptv-org | 线路待核 |

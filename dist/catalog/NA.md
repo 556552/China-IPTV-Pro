@@ -16,4 +16,4 @@
 | 国外频道 · 纳米比亚 | — | One Africa TV | iptv-org | 线路待核 |
 | 国外频道 · 纳米比亚 | — | Sport Wrap TV | iptv-org | 线路待核 |
 | 国外频道 · 纳米比亚 | — | TBN Namibia | iptv-org | 线路待核 |
-| 国外频道 · 纳米比亚 | — | Tjil TV | iptv-org | 线路待核 |
+| 国外频道 · 纳米比亚 | — | Tjil TV | iptv-org | 300 秒解码 |

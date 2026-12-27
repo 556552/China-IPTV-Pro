@@ -20,7 +20,7 @@
 | 国外频道 · 突尼斯 | — | Jawhara TV | iptv-org | 线路待核 |
 | 国外频道 · 突尼斯 | — | Mosaique FM | iptv-org | 线路待核 |
 | 国外频道 · 突尼斯 | — | Nefzawa TV | iptv-org | 线路待核 |
-| 国外频道 · 突尼斯 | — | Nessma El Jadida | iptv-org | 300 秒解码 |
+| 国外频道 · 突尼斯 | — | Nessma El Jadida | iptv-org | 线路待核 |
 | 国外频道 · 突尼斯 | — | Radio Nationale Visuelle | iptv-org | 线路待核 |
 | 国外频道 · 突尼斯 | — | SPLTV | iptv-org | 线路待核 |
 | 国外频道 · 突尼斯 | — | Sahel TV | iptv-org | 线路待核 |

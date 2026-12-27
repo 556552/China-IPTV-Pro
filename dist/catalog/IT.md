@@ -234,9 +234,9 @@
 | 国外频道 · 意大利 | — | Otto Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Otto FM TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Paci Contemporary Channel | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Padre Pio TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Padre Pio TV | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Paradise TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Parole di Vita | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Parole di Vita | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Partenope TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Passione Lotto | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Peer TV Alto Adige | iptv-org | 线路待核 |
@@ -265,7 +265,7 @@
 | 国外频道 · 意大利 | — | RTL 102.5 Best | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTL 102.5 Bro&amp;Sis | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTL 102.5 Caliente | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | RTL 102.5 Disco | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | RTL 102.5 Disco | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTL 102.5 Napule | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTL 102.5 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTL 102.5 Traffic | iptv-org | 线路待核 |
@@ -308,7 +308,7 @@
 | 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radiolina TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 1 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rai 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Rai 2 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 3 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rai 4K | iptv-org | 线路待核 |
@@ -446,7 +446,7 @@
 | 国外频道 · 意大利 | — | Sky Sport Max | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Sky Sport Moto GP | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Sky Sport Tennis | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Sky Sport Uno | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Sky Sport Uno | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Sky TG24 Primo Piano | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Sky Uno | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Sky Voices | iptv-org | 线路待核 |
@@ -460,7 +460,7 @@
 | 国外频道 · 意大利 | — | Studio 7 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super J TV Teramo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super Six | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Super TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Super TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super TV Oristano | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Super! | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | SuperTennis | iptv-org | 线路待核 |

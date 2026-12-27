@@ -16,7 +16,7 @@
 | 国外频道 · 吉尔吉斯斯坦 | — | ElTR | iptv-org | 线路待核 |
 | 国外频道 · 吉尔吉斯斯坦 | — | Kyrgyz Sport TV | iptv-org | 线路待核 |
 | 国外频道 · 吉尔吉斯斯坦 | — | Lubimyi HD | iptv-org | 线路待核 |
-| 国外频道 · 吉尔吉斯斯坦 | — | Madaniyat | iptv-org | 线路待核 |
+| 国外频道 · 吉尔吉斯斯坦 | — | Madaniyat | iptv-org | 短时快检 |
 | 国外频道 · 吉尔吉斯斯坦 | — | Manas TV | iptv-org | 线路待核 |
 | 国外频道 · 吉尔吉斯斯坦 | — | Music | iptv-org | 线路待核 |
 | 国外频道 · 吉尔吉斯斯坦 | — | NTS | iptv-org | 线路待核 |

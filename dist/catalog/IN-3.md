@@ -29,10 +29,10 @@
 | 国外频道 · 印度 | — | Pravah Picture | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Pravasi Channel | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Prime Bharat News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Prime News | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Prime News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Prime TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Prime TV Goa | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Prime9 News | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | Prime9 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Propex TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Prudent Media | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Public First | iptv-org | 线路待核 |
@@ -94,9 +94,9 @@
 | 国外频道 · 印度 | — | Real News Kerala | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Real TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Relax TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Rengoni | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Rengoni | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Reporter TV | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | Republic Bangla | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Republic Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Bharat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Business | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Kannada | iptv-org | 线路待核 |
@@ -165,10 +165,10 @@
 | 国外频道 · 印度 | — | Sanatan Vedic TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sandesh News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sangamam TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sangeet Bangla | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | Sangeet Bhojpuri | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Sangeet Bangla | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Sangeet Bhojpuri | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sangeet Marathi | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sanjha TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Sanjha TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sankara TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sansad TV 1 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sansad TV 2 | iptv-org | 线路待核 |

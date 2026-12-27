@@ -193,7 +193,7 @@
 | 国外频道 · 智利 | — | Holvoet TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Huasco Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | ISA TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | ITV Patagonia | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | ITV Patagonia | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Interactiva TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Interradio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Iquique TV | iptv-org | 线路待核 |

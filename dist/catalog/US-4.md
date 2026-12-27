@@ -91,17 +91,17 @@
 | 国外频道 · 美国 | — | Global Got Talent | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Global Link Vision | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Global Mall TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GlobalWorldTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Glory Kickboxing | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GlobalWorldTV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Glory Kickboxing | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Go Diego Go! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Go Wild | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Go2Travel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GoTraveler | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GoUSA TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | God's Learning Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | God's Learning Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | GolTV Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GolTV USA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Golazo Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Golazo Network | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | GoldenTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Golf Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Golf Channel Alternate | iptv-org | 线路待核 |
@@ -112,13 +112,13 @@
 | 国外频道 · 美国 | — | Good News TV Music | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GoodLife 45 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gooder Nation Channel 32 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Gordon Ramsay's Hell's Kitchen | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Gordon Ramsay's Hell's Kitchen | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Gospel Broadcasting Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Gospel Truth TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Gospel Truth TV | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | GospelLife TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Government 1085 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Government TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Government TV 16 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Government TV 16 | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Gran Cine | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Grand Island Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Grand Prairie TV | iptv-org | 线路待核 |
@@ -127,34 +127,34 @@
 | 国外频道 · 美国 | — | Graphite HD | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gravitas Adrenaline | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gravitas Documentaries | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Gravitas Movies | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Gravitas Movies | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Great American Faith &amp; Living | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Great American Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Great American Pure Flix | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Great American RomComs | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Great Entertainment Television | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Great Entertainment Television | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Greater Clackamas County Public TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Greater Love TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Greater Love TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Greenbelt Access Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Greenbelt TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Greenburgh Public Access TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Greensboro TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Greensboro TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Greenwich Community Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Grit | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Grit Xtra | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Grit Xtra | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Gross Out TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Groton Government Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Guangdong TV America | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Guangdong TV America | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Guide US TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Guinness World Records | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gulf Coast Sports &amp; Entertainment Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GunAz TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Guns n Roses Fans | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Gunsmoke | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Gunsmoke | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Guy Sports 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GuyBai TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GuyTube TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | HBCU-GO Sports | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | HBCU-GO Sports | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | HBO | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | HBO 2 Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | HBO Comedy | iptv-org | 线路待核 |

@@ -11,7 +11,7 @@
 | 国外频道 · 秘鲁 | — | ATM Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATV Sur | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | ATV+ | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | ATV+ | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Activa TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Agro TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Alacocina TV | iptv-org | 线路待核 |
@@ -201,7 +201,7 @@
 | 国外频道 · 秘鲁 | — | MINEDU IPTV 2 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | MTV Mas Ancash | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Machupicchu Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Master TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Master TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | MaticesTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Media TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Mega TV Arequipa | iptv-org | 线路待核 |
