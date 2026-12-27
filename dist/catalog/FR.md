@@ -439,7 +439,7 @@
 | 国外频道 · 法国 | — | Reveil TV SAT | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RugbyZone.TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | SQOOL TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | SciFi | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | SciFi | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Science &amp; Vie TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ScreamIN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Seasons | iptv-org | 线路待核 |
@@ -475,7 +475,7 @@
 | 国外频道 · 法国 | — | TV Erstein | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Finance | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Lourdes | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | TV Mulhouse | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | TV Mulhouse | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Pitchoun | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Pitchoun Kids Music | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TV Sud Provence | iptv-org | 线路待核 |

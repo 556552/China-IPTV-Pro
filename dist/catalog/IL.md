@@ -110,7 +110,7 @@
 | 国外频道 · 以色列 | — | Patefona TV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Pele | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Ran TV Israel | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Reality Channel | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Reality Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 以色列 | — | Relevant TV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Savri Maranan | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Shelanu.TV | iptv-org | 线路待核 |

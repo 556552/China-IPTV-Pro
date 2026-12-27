@@ -91,7 +91,7 @@
 | 国外频道 · 伊拉克 | — | Iraq Future | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Iraq Kids | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Iraq Now | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Ishtar TV | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Ishtar TV | iptv-org | 短时快检 |
 | 国外频道 · 伊拉克 | — | KNN Channel | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kalimat TV Channel | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Karbala Documentary | iptv-org | 线路待核 |

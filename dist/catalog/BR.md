@@ -23,7 +23,7 @@
 | 国外频道 · 巴西 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Anime TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Animestation | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Araruna TV | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Araruna TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Aratu On | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Arte 1 | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Ascame TV | iptv-org | 线路待核 |
@@ -118,7 +118,6 @@
 | 国外频道 · 巴西 | — | Climatempo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Clubinho Fun | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Combate | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Comedy Central Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ConecTV Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Conecta Mais TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Conexao TV | iptv-org | 线路待核 |
@@ -256,7 +255,7 @@
 | 国外频道 · 巴西 | — | NickToons Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Nova Era TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Nova TV Agrotour | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Novo Tempo | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Novo Tempo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Nuevo Tiempo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | O Caminho Antigo | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | O Dia TV | iptv-org | 线路待核 |
@@ -506,3 +505,4 @@
 | 国外频道 · 巴西 | — | TV Caravelas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Carioca | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Carioca Internacional | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TV Ceara | iptv-org | 线路待核 |

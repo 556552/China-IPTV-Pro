@@ -28,5 +28,5 @@
 | 国外频道 · 卢森堡 | — | Today Radio | iptv-org | 线路待核 |
 | 国外频道 · 卢森堡 | — | UHD 1 | iptv-org | 线路待核 |
 | 国外频道 · 卢森堡 | — | Uelzechtkanal | iptv-org | 线路待核 |
-| 国外频道 · 卢森堡 | — | apart TV | iptv-org | 短时快检 |
+| 国外频道 · 卢森堡 | — | apart TV | iptv-org | 线路待核 |
 | 国外频道 · 卢森堡 | — | eldo.TV | iptv-org | 线路待核 |

@@ -351,8 +351,8 @@
 | 国外频道 · 德国 | — | Pluto TV Eros | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Erotica | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Explore | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Family Movie Club | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Fantasy &amp; Horror | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Family Movie Club | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Pluto TV Fantasy &amp; Horror | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Ferne Galaxien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Ancora Piu Romantici | iptv-org | 线路待核 |

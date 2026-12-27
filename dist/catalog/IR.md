@@ -100,7 +100,7 @@
 | 国外频道 · 伊朗 | — | Khalij-e Fars TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khavaran TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khorasan Razavi TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Khozestan TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Khozestan TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Kish TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Kordestan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | LabbaykTV | iptv-org | 线路待核 |

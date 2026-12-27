@@ -6,7 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 巴西 | — | TV Ceara | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Centro America | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Centro America Cuiaba | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Centro America Rondonopolis | iptv-org | 线路待核 |
@@ -27,7 +26,7 @@
 | 国外频道 · 巴西 | — | TV Comunitaria | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cordeiro | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Correio | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Cultura | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | TV Cultura | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cultura Paulista | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Cultura do Para | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Curuca | iptv-org | 线路待核 |
@@ -138,7 +137,7 @@
 | 国外频道 · 巴西 | — | TV Osasco | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Osorio News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV PE | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Padre Cicero | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | TV Padre Cicero | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Pai Eterno | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Pajucara | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Pampa | iptv-org | 线路待核 |

@@ -177,7 +177,7 @@
 | 国外频道 · 哥伦比亚 | — | Caracol Internacional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Mix | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Caracol Movil | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Caracol TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Carare TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Cartoonito | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Cayavision | iptv-org | 线路待核 |
@@ -350,7 +350,7 @@
 | 国外频道 · 哥伦比亚 | — | RCN HD2 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Mas | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Movil | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | RCN Novelas | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | RCN Novelas | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | RCN Xtra | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RDM Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RTC Television | iptv-org | 线路待核 |

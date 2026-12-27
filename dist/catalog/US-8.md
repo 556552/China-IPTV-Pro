@@ -180,7 +180,7 @@
 | 国外频道 · 美国 | — | Rawhide | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Raymond TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Real Extreme | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Families | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Life | iptv-org | 线路待核 |
@@ -216,11 +216,11 @@
 | 国外频道 · 美国 | — | Revenue Frontier | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revival TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revolt | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Revry | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Revry | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry Brasil | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry Her | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Revry LatinX | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Revry LatinX | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry News | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Revry Queer | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Rewind TV | iptv-org | 线路待核 |
@@ -229,7 +229,7 @@
 | 国外频道 · 美国 | — | Rialto Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ride TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ridiculousness | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | RiffTrax | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | RiffTrax | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Right Now TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Right Side Broadcasting Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ring of Honor Wrestling | iptv-org | 线路待核 |

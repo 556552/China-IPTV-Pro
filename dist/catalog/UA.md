@@ -229,7 +229,7 @@
 | 国外频道 · 乌克兰 | — | NASHE Retro | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | NLO TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | NTA | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | NTK TV | iptv-org | 线路待核 |
+| 国外频道 · 乌克兰 | — | NTK TV | iptv-org | 60 秒解码 |
 | 国外频道 · 乌克兰 | — | NTN | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Nashe Lubimoe Kino Ukraine | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Natali | iptv-org | 线路待核 |

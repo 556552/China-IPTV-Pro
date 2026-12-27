@@ -10,7 +10,7 @@
 | 国外频道 · 德国 | — | Scorpion | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Seenluft24 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sender Neu Jerusalem | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | SensaCine TV x Pluto | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | SensaCine TV x Pluto | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Series by Pluto TV | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | ServusTV Deutschland | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Shop 24 Direct | iptv-org | 线路待核 |
@@ -80,7 +80,7 @@
 | 国外频道 · 德国 | — | Sophia TV Portugues | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | South Park Armageddon | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | South Park Rocks! | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | South Park Version Original | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | South Park Version Original | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | South Park: Butters Collection | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | South Park: Original Version | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | South Park: Stars &amp; Sternchen | iptv-org | 线路待核 |
@@ -168,7 +168,7 @@
 | 国外频道 · 德国 | — | YOL TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ZDF | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | ZDFinfo | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | ZDFneo | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | ZDFneo | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Zwei Music Television | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | arte | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | auto motor und sport channel | iptv-org | 线路待核 |

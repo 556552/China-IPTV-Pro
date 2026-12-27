@@ -39,7 +39,7 @@
 | 国外频道 · 坦桑尼亚 | — | Haleluya TV | iptv-org | 线路待核 |
 | 国外频道 · 坦桑尼亚 | — | Heaven Channel | iptv-org | 线路待核 |
 | 国外频道 · 坦桑尼亚 | — | Hope Channel Tanzania | iptv-org | 线路待核 |
-| 国外频道 · 坦桑尼亚 | — | IBN TV | iptv-org | 线路待核 |
+| 国外频道 · 坦桑尼亚 | — | IBN TV | iptv-org | 300 秒解码 |
 | 国外频道 · 坦桑尼亚 | — | IBN TV Africa | iptv-org | 线路待核 |
 | 国外频道 · 坦桑尼亚 | — | ITV | iptv-org | 线路待核 |
 | 国外频道 · 坦桑尼亚 | — | Inland TV | iptv-org | 线路待核 |

@@ -93,7 +93,7 @@
 | 国外频道 · 西班牙 | — | COSMO | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Cacavision | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Caceres TeVe | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Cadena Elite Granada | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Cadena Elite Granada | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | Calamocha TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Calle 13 Universal | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Campina Sur TV | iptv-org | 线路待核 |
@@ -382,7 +382,7 @@
 | 国外频道 · 西班牙 | — | Liga de Campeones 9 por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Liga de Campeones UHD por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Liga de Campeones por Movistar Plus+ | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | LiraTV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | LiraTV | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Lleida Televisio | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV Estudio | iptv-org | 线路待核 |
@@ -425,7 +425,7 @@
 | 国外频道 · 西班牙 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Noroeste TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Nortevision | iptv-org | 60 秒解码 |
+| 国外频道 · 西班牙 | — | Nortevision | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nos Television | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nova | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Nuestra Comarca TV | iptv-org | 线路待核 |

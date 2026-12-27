@@ -488,7 +488,7 @@
 | 国外频道 · 加拿大 | — | Stingray Rock | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Rock Alternative | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Rock en Espanol | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Romance Latino | iptv-org | 60 秒解码 |
+| 国外频道 · 加拿大 | — | Stingray Romance Latino | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Smooth Jazz | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Smooth Jazz Christmas | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Soul Storm | iptv-org | 线路待核 |

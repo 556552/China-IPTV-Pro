@@ -59,7 +59,7 @@
 | 国外频道 · 澳大利亚 | — | Channel 9 | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Classics | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Comedy Central | iptv-org | 线路待核 |
-| 国外频道 · 澳大利亚 | — | Cricket Gold | iptv-org | 线路待核 |
+| 国外频道 · 澳大利亚 | — | Cricket Gold | iptv-org | 300 秒解码 |
 | 国外频道 · 澳大利亚 | — | Crime | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Crime + Investigation | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | DG:Radio | iptv-org | 线路待核 |

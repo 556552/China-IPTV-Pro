@@ -15,7 +15,7 @@
 | 国外频道 · 智利 | — | 15.1 BPB | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 38TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | ADA TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | ADA TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | ADN TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AE Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AM Canal | iptv-org | 线路待核 |
@@ -359,7 +359,7 @@
 | 国外频道 · 智利 | — | Retro Plus | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Retro Plus 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Retro Plus 3 | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Retromusica Television | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | Retromusica Television | iptv-org | 60 秒解码 |
 | 国外频道 · 智利 | — | Rewind TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Rial TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Riovision | iptv-org | 线路待核 |
@@ -411,7 +411,7 @@
 | 国外频道 · 智利 | — | TV Senado | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV UCT | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Usach | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | TV+ | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | TV+ | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV+ 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV2 Choapa | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV4 Television | iptv-org | 线路待核 |

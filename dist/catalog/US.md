@@ -75,12 +75,12 @@
 | 国外频道 · 美国 | — | ABC News Live 6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 8 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABC News Live 9 | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | ABHP TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | ABC News Live 9 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ABHP TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABMI Public Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABN Afghanistan | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | ABN Africa | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | ABN Afghanistan | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ABN Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Banghali | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Bible Movies Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN China | iptv-org | 60 秒解码 |
@@ -401,7 +401,7 @@
 | 国外频道 · 美国 | — | BATV Government TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BATV Public Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BB&amp;T | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | BBC America | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | BBC America | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | BBC Food | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BBC Home &amp; Garden | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BBC Kids | iptv-org | 线路待核 |

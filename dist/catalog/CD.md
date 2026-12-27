@@ -20,7 +20,7 @@
 | 国外频道 · 刚果（金） | — | BSC TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Backstage TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Balade Monde TV | iptv-org | 线路待核 |
-| 国外频道 · 刚果（金） | — | Baraka Television | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | Baraka Television | iptv-org | 60 秒解码 |
 | 国外频道 · 刚果（金） | — | Biso TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Bosolo Television | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Boss Brothers TV | iptv-org | 线路待核 |

@@ -88,7 +88,7 @@
 | 国外频道 · 哥斯达黎加 | — | Super Cable | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TD Mas | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TD Mas 2 | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | TDtv | iptv-org | 短时快检 |
+| 国外频道 · 哥斯达黎加 | — | TDtv | iptv-org | 300 秒解码 |
 | 国外频道 · 哥斯达黎加 | — | TV Atenas | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TV Cachi | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TV Chorotega | iptv-org | 线路待核 |
@@ -121,7 +121,7 @@
 | 国外频道 · 哥斯达黎加 | — | Urbano TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | VM Latino | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Video Musica TV | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | Video Tour Channel | iptv-org | 短时快检 |
+| 国外频道 · 哥斯达黎加 | — | Video Tour Channel | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Vintage Music | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | VoiceOver Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | XperTV | iptv-org | 线路待核 |

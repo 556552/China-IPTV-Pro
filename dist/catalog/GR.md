@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 希腊 | — | 10 Channel | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | 34100 TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | 4E | iptv-org | 300 秒解码 |
+| 国外频道 · 希腊 | — | 4E | iptv-org | 60 秒解码 |
 | 国外频道 · 希腊 | — | AEK Super League Pass | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | ANT1 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | ANT1 Europe | iptv-org | 线路待核 |

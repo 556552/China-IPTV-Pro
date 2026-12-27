@@ -241,7 +241,7 @@
 | 国外频道 · 罗马尼亚 | — | TVR Cultural | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Folclor | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Iasi | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR Info | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TVR Info | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR International | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TVR Sport | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Targu-Mures | iptv-org | 线路待核 |

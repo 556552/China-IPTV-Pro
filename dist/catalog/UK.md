@@ -53,9 +53,9 @@
 | 国外频道 · 英国 | — | BBC Arabic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Brit | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Drama | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Earth | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | BBC Earth | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC First | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Four | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | BBC Four | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Four/CBeebies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Lifestyle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC News | iptv-org | 线路待核 |
@@ -294,7 +294,7 @@
 | 国外频道 · 英国 | — | Horn Cable TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | HorrorXtra | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Horse &amp; Country TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | IBC Bakthi | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | IBC Bakthi | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | IBC Comedy | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | IBC Music | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | IBC Siluvai | iptv-org | 线路待核 |
@@ -373,7 +373,7 @@
 | 国外频道 · 英国 | — | MotoGP Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 + | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Mr Bean Live Action | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Music &amp; Memories | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Must Have Ideas | iptv-org | 线路待核 |

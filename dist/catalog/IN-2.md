@@ -312,9 +312,9 @@
 | 国外频道 · 印度 | — | Mirror Media | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mirror Now | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mojo TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Moon TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Moon TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Motu Patlu | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Movie Punjab | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Movie Punjab | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Movie on Demand 1 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Movie on Demand 2 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Movie on Demand Non Stop | iptv-org | 线路待核 |
@@ -323,7 +323,7 @@
 | 国外频道 · 印度 | — | Movies Now + | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mtunes Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mu Odia TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Munsif TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Munsif TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Music Fatafati | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Music India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Music Zone | iptv-org | 线路待核 |

@@ -26,7 +26,7 @@
 | 国外频道 · 卡塔尔 | — | Alkass SHOOF 2 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass SHOOF 3 | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass Seven | iptv-org | 线路待核 |
-| 国外频道 · 卡塔尔 | — | Alkass Six | iptv-org | 60 秒解码 |
+| 国外频道 · 卡塔尔 | — | Alkass Six | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass Ten | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass Three | iptv-org | 线路待核 |
 | 国外频道 · 卡塔尔 | — | Alkass Two | iptv-org | 线路待核 |

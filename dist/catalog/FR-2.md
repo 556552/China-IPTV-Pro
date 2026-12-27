@@ -76,5 +76,5 @@
 | 国外频道 · 法国 | — | eCLUTCH Live 1 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | eCLUTCH Live 2 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ici Elsass | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | viaTelePaese | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | viaTelePaese | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | zenith | iptv-org | 线路待核 |

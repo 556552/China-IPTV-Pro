@@ -17,5 +17,5 @@
 | 国外频道 · 马提尼克 | — | TV Famille | iptv-org | 线路待核 |
 | 国外频道 · 马提尼克 | — | Tele Zoukla | iptv-org | 线路待核 |
 | 国外频道 · 马提尼克 | — | ViaATV | iptv-org | 线路待核 |
-| 国外频道 · 马提尼克 | — | Zitata TV | iptv-org | 线路待核 |
+| 国外频道 · 马提尼克 | — | Zitata TV | iptv-org | 300 秒解码 |
 | 国外频道 · 马提尼克 | — | Zouk TV | iptv-org | 线路待核 |
