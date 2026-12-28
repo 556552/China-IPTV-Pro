@@ -346,6 +346,7 @@
 | 国外频道 · 墨西哥 | — | TDN Mexico | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TELE 4 Ojocaliente | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TLN Network | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | TNT Novelas | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TNT Sports | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TRC TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TUDN | iptv-org | 线路待核 |
@@ -494,7 +495,7 @@
 | 国外频道 · 墨西哥 | — | XHBZC-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHCCA-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHDF-TDT | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | XHFGL-TDT | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | XHFGL-TDT | iptv-org | 300 秒解码 |
 | 国外频道 · 墨西哥 | — | XHFN-TDT1 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHG-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHGV-TDT | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 墨西哥 | — | XHKG-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHMNL-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHRIO-TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | XHS-TV | iptv-org | 线路待核 |

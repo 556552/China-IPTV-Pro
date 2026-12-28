@@ -244,7 +244,7 @@
 | 国外频道 · 加拿大 | — | Ici ARTV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ici Explora | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Ici RDI | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Ici Radio-Canada Tele | iptv-org | 60 秒解码 |
+| 国外频道 · 加拿大 | — | Ici Radio-Canada Tele | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Investigation | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Jess TV | iptv-org | 线路待核 |
@@ -308,7 +308,7 @@
 | 国外频道 · 加拿大 | — | Nandan TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Natyf TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Neepawa Access TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | News 99 | iptv-org | 线路待核 |
@@ -427,7 +427,7 @@
 | 国外频道 · 加拿大 | — | Stingray Eclectic Electronic | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray En Marge | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Euro Hits | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Everything '80s | iptv-org | 短时快检 |
+| 国外频道 · 加拿大 | — | Stingray Everything '80s | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | Stingray Exitos del Momento | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Festival 4K | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Flashback 70's | iptv-org | 线路待核 |

@@ -210,7 +210,7 @@
 | 国外频道 · 土耳其 | — | Kay TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kayi TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kent Turk | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Kocaeli TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Kocaeli TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kon TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Konya Olay TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Koy TV | iptv-org | 线路待核 |
@@ -271,7 +271,7 @@
 | 国外频道 · 土耳其 | — | Power Dance | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Power Love | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Power Plus | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Power TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Power TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | PowerTurk Akustik | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk En Iyiler | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk Slow | iptv-org | 线路待核 |
@@ -322,7 +322,7 @@
 | 国外频道 · 土耳其 | — | TLC | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TMB | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TR 35 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TRT 1 | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | TRT 1 | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | TRT 2 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT 3 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT 4K | iptv-org | 线路待核 |

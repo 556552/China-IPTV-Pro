@@ -18,7 +18,7 @@
 | 国外频道 · 玻利维亚 | — | Aiquilena Radio y Television | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Alegria TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | America TV Gigavision Tarija | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | Amitel TV | iptv-org | 短时快检 |
+| 国外频道 · 玻利维亚 | — | Amitel TV | iptv-org | 60 秒解码 |
 | 国外频道 · 玻利维亚 | — | Andina TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | As Contenidos | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Asi es mi Pueblo TV | iptv-org | 线路待核 |
@@ -123,7 +123,7 @@
 | 国外频道 · 玻利维亚 | — | PAT | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | PI MEDIA TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | PLUS Television | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | PTV | iptv-org | 300 秒解码 |
+| 国外频道 · 玻利维亚 | — | PTV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Palenque TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Pando Vision Canal 45 | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Plus TLT | iptv-org | 线路待核 |
@@ -221,7 +221,7 @@
 | 国外频道 · 玻利维亚 | — | Tv Carigso | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | UDES TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | UMSA TVU Internacional | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | UMSA TVU LP | iptv-org | 300 秒解码 |
+| 国外频道 · 玻利维亚 | — | UMSA TVU LP | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | UPEA TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Unica TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Unifranz | iptv-org | 线路待核 |

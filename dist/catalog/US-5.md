@@ -364,10 +364,10 @@
 | 国外频道 · 美国 | — | Local Origination Channel 26 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Localish | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Logo | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Logo Pluto TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Logo Pluto TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Logos TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Logos TV English | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Lone Star | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Lone Star | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Longmont Public Media Channel 14 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Longmont Public Media Channel 16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Longmont Public Media Channel 8/880 | iptv-org | 线路待核 |
@@ -391,19 +391,19 @@
 | 国外频道 · 美国 | — | Loop Trending | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Loop Unwind | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Loop Yacht Rock | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Los Asesinatos de Midsomer | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Los archivos del FBI | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Los Asesinatos de Midsomer | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Los archivos del FBI | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Lost Cartoon Treasures | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Louis La Brocante | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Louis La Brocante | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Loupe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Loupe 4K | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Love &amp; Hip Hop | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Love &amp; Hip Hop | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Love Nature en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Love Thy Neighbor | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Love and Hip Hop | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Lucas &amp; Friends | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Lucha Libre AAA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Lucky Dog | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Lucky Dog | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Lupin the 3rd | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MAC-TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MASN | iptv-org | 线路待核 |

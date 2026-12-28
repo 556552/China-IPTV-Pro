@@ -8,11 +8,11 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 西班牙 | — | STZ Telebista | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | SX3 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Sal Television Cadiz | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Sal Television Cadiz | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Selekt | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Series por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Sevilla FC TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Sol Musica | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Sol Musica | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | Solidaria TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Somos | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Sophia TV | iptv-org | 线路待核 |
@@ -52,7 +52,7 @@
 | 国外频道 · 西班牙 | — | TV3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV3CAT | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV4 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | TV4 La Vall | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | TV4 La Vall | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | TVA | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVCS | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVCentro Andalucia | iptv-org | 线路待核 |

@@ -201,7 +201,7 @@
 | 国外频道 · 秘鲁 | — | MINEDU IPTV 2 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | MTV Mas Ancash | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Machupicchu Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Master TV | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Master TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | MaticesTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Media TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Mega TV Arequipa | iptv-org | 线路待核 |
@@ -287,7 +287,7 @@
 | 国外频道 · 秘鲁 | — | Radio Milenia | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Radio Onda Digital | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Radio Pachatusan | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Radio Rumba TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Radio Rumba TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Radio San Borja TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Radio Sistema | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Radio Stereo TV | iptv-org | 线路待核 |

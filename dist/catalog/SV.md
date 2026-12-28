@@ -53,7 +53,7 @@
 | 国外频道 · 萨尔瓦多 | — | MBN TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Magico TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Megavision Canal 19 | iptv-org | 线路待核 |
-| 国外频道 · 萨尔瓦多 | — | Megavision Canal 21 | iptv-org | 300 秒解码 |
+| 国外频道 · 萨尔瓦多 | — | Megavision Canal 21 | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Mizpa TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Morazan TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Orbita FM | iptv-org | 线路待核 |

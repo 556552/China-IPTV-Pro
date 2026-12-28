@@ -187,7 +187,7 @@
 | 国外频道 · 阿根廷 | — | Canal 9 Chabas | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 9 La Costa | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 9 La Rioja | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 9 Link | iptv-org | 60 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal 9 Link | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 9 Litoral | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 9 Norte Misionero | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 9 Proa Centro | iptv-org | 线路待核 |
@@ -209,7 +209,7 @@
 | 国外频道 · 阿根廷 | — | Canal Pulpo TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Rural | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Santa Maria | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal Showsport | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Canal Showsport | iptv-org | 60 秒解码 |
 | 国外频道 · 阿根廷 | — | Canal Siete | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Siete Colon | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal TDC | iptv-org | 线路待核 |
@@ -231,7 +231,7 @@
 | 国外频道 · 阿根廷 | — | Cine.Ar | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad Magazine | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad Magica | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Ciudad TV Resistencia | iptv-org | 短时快检 |
+| 国外频道 · 阿根廷 | — | Ciudad TV Resistencia | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | CnAr Deportes | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | CnAr Noticias | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Comarca TV | iptv-org | 线路待核 |

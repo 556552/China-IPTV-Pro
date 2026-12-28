@@ -156,10 +156,10 @@
 | 国外频道 · 印度 | — | Kabaddi 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kadak | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kadak Hits | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kairali Arabia | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kairali News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kairali TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Kairali We | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Kairali Arabia | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Kairali News | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Kairali TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Kairali We | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Kalaignar Murasu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalaignar Seithigal | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Kalaignar TV | iptv-org | 线路待核 |
@@ -220,7 +220,7 @@
 | 国外频道 · 印度 | — | Lokshahi News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Lord Buddha TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Lotus News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | M Nadu TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | M Nadu TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | M Sign Media | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | MBC TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | MBO | iptv-org | 线路待核 |
@@ -228,8 +228,8 @@
 | 国外频道 · 印度 | — | MH One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | MH One Dil Se | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | MH One Movies | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | MH One Shraddha | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | MK Six | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | MH One Shraddha | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | MK Six | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | MK TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | MK Tunes | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | MKN Marathi | iptv-org | 线路待核 |
@@ -240,8 +240,8 @@
 | 国外频道 · 印度 | — | MP News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | MP Today | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | MTV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Madha TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Madhimugam TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Madha TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Madhimugam TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Maha Movie | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Maha Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mahaa Bhakti | iptv-org | 线路待核 |
@@ -323,7 +323,7 @@
 | 国外频道 · 印度 | — | Movies Now + | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mtunes Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mu Odia TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Munsif TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Munsif TV | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Music Fatafati | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Music India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Music Zone | iptv-org | 线路待核 |

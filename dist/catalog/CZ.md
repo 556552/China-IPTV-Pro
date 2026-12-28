@@ -127,7 +127,7 @@
 | 国外频道 · 捷克 | — | RTM+ | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Rebel | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Relax | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Retro Music TV | iptv-org | 300 秒解码 |
+| 国外频道 · 捷克 | — | Retro Music TV | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Sex With Muslims | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Slager Muzika | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Slager Original | iptv-org | 线路待核 |

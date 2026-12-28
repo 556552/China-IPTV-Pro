@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Pluto TV Retro Crime Drama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Drama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Drama+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Kid | iptv-org | 线路待核 |
@@ -177,10 +178,10 @@
 | 国外频道 · 美国 | — | Rainbow Squad | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rakuten Viki | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rally TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Rawhide | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Rawhide | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Raymond TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Real Extreme | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Families | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Life | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky Michigan TV | iptv-org | 线路待核 |

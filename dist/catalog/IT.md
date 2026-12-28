@@ -236,10 +236,10 @@
 | 国外频道 · 意大利 | — | Paci Contemporary Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Padre Pio TV | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Paradise TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Parole di Vita | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Parole di Vita | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Partenope TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Passione Lotto | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Peer TV Alto Adige | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Peer TV Alto Adige | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Peer TV South Tyrol | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Peer TV Sudtirol | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Pesca e Caccia | iptv-org | 线路待核 |
@@ -331,8 +331,8 @@
 | 国外频道 · 意大利 | — | ReggioTV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rei TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 4 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rete 55 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rete 8 | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Rete 55 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Rete 8 | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Rete 8 Sport | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 8 VGA | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 82+ | iptv-org | 线路待核 |

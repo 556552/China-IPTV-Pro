@@ -112,12 +112,12 @@
 | 国外频道 · 瑞典 | — | MasterChef Danmarks storste madtalenter | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | McLeods dotre &amp; Grantchester | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Med kniven for struben | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Medium | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Medium | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Merry Christmas from Viafree | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Miracle Channel | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Musik i Syd Channel | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | NCIS: Det bedste med Gibbs | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | NCIS: Det bedste med Gibbs | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | NCIS: Det bedste med Tony &amp; Ziva | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Gibbsin parhaat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Tonyn ja Zivan parhaat | iptv-org | 线路待核 |

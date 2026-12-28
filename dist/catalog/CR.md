@@ -53,7 +53,7 @@
 | 国外频道 · 哥斯达黎加 | — | Guatuso TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Hope Channel PROYECTO JA | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Humor 24-7 | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | IQ Channel | iptv-org | 线路待核 |
+| 国外频道 · 哥斯达黎加 | — | IQ Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 哥斯达黎加 | — | Impact Channel | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | La Potente Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Limon TV | iptv-org | 线路待核 |
@@ -82,13 +82,13 @@
 | 国外频道 · 哥斯达黎加 | — | SMO TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | SOY Plancha TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | San Jose TV | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | San Vito Television | iptv-org | 300 秒解码 |
+| 国外频道 · 哥斯达黎加 | — | San Vito Television | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Sarapiqui TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Somos Caribe TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Super Cable | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TD Mas | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TD Mas 2 | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | TDtv | iptv-org | 300 秒解码 |
+| 国外频道 · 哥斯达黎加 | — | TDtv | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TV Atenas | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TV Cachi | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TV Chorotega | iptv-org | 线路待核 |

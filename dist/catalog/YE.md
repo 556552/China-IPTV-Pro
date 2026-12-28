@@ -18,6 +18,7 @@
 | 国外频道 · 也门 | — | Allahdhah TV | iptv-org | 线路待核 |
 | 国外频道 · 也门 | — | Alqubba Alkhadra | iptv-org | 线路待核 |
 | 国外频道 · 也门 | — | Hadhramaut TV | iptv-org | 线路待核 |
+| 国外频道 · 也门 | — | Reef Alyemen | iptv-org | 线路待核 |
 | 国外频道 · 也门 | — | Saba TV | iptv-org | 线路待核 |
 | 国外频道 · 也门 | — | Sheba TV | iptv-org | 线路待核 |
 | 国外频道 · 也门 | — | Suhail TV | iptv-org | 线路待核 |

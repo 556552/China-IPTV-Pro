@@ -37,7 +37,7 @@
 | 国外频道 · 巴拿马 | — | Nex TV Canal 21 | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | Oye TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | Pindin TV | iptv-org | 线路待核 |
-| 国外频道 · 巴拿马 | — | Planet 100.9 FM | iptv-org | 300 秒解码 |
+| 国外频道 · 巴拿马 | — | Planet 100.9 FM | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | Plus TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | RCTV Digital | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | RPC TV | iptv-org | 线路待核 |

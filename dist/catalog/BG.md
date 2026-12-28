@@ -22,6 +22,7 @@
 | 国外频道 · 保加利亚 | — | BNT 4 | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | BOX TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | BSTV | iptv-org | 线路待核 |
+| 国外频道 · 保加利亚 | — | Balkan Music TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Balkanika TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Bloomberg TV Bulgaria | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Bulgaria 24 | iptv-org | 线路待核 |
@@ -98,7 +99,7 @@
 | 国外频道 · 保加利亚 | — | Planeta TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Plovdiv Orthodox TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | RING | iptv-org | 线路待核 |
-| 国外频道 · 保加利亚 | — | RMTV | iptv-org | 60 秒解码 |
+| 国外频道 · 保加利亚 | — | RMTV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Roma TV | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | SKAT | iptv-org | 线路待核 |
 | 国外频道 · 保加利亚 | — | Soul &amp; Pepper | iptv-org | 线路待核 |

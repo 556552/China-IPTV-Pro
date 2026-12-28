@@ -5,8 +5,25 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 中国国际 · 港澳台 · 香港 | — | Ani-One | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Asia Travel Satellite TV | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | Asian Action Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Asian Drama | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Asian Variety | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | BSTV | iptv-org | 线路待核 |
+| 中国国际 · 港澳台 · 香港 | — | Celestial Classic Movies | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Celestial Movies | iptv-org | 线路待核 |
+| 中国国际 · 港澳台 · 香港 | — | Celestial Movies Pinoy | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Channel Adult | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Channel Blue | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Channel Fire | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Chinese Drama | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Chinese Opera Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Classic Movies | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Creation TV | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Entertainment News | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Golden Jade | iptv-org | 线路待核 |
+| 中国国际 · 港澳台 · 香港 | — | HKI TV | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | HKSTV | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | HOY 76 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | HOY 77 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | HOY 78 | iptv-org | 线路待核 |
@@ -14,41 +31,81 @@
 | 港澳台 · 香港 | — | HOY TV | 订阅源名称待核 | 线路待核 |
 | 港澳台 · 香港 | — | Hands Up Channel | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | Hong Kong International Business Channel | 订阅源名称待核 | 线路待核 |
+| 港澳台 · 香港 | — | Ice Fire | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | J2 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Jade | iptv-org | 线路待核 |
 | 中国国际 · 港澳台 · 香港 | — | KIX | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | MIHK TV | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Mainland News Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Mei Ah Drama Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Mei Ah Movie Channel | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | Miao Mi | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | Movie Movie | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 中国国际 · 港澳台 · 香港 | — | NewsWorld | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | OneTV | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Pearl | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | Pet Club TV | iptv-org | 60 秒解码 |
-| 港澳台 · 香港 | — | TVB戲曲台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | TVB明珠台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | TVB星河頻道 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | TVB無綫新聞台 | iptv-org | 300 秒解码 |
-| 港澳台 · 香港 | — | TVB粵語片台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | TVB經典台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | TVB翡翠台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | TVB華語劇台 | iptv-org | 线路待核 |
+| 中国国际 · 港澳台 · 香港 | — | Phoenix CNE Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Phoenix Chinese Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Phoenix Hong Kong Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Phoenix InfoNews Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Phoenix Movies Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Phoenix North America Chinese Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | RTHK TV 31 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | RTHK TV 32 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | RTHK TV 33 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | RTHK TV 34 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | RTHK TV 35 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Star Chinese Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Star Chinese Movies | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Star Entertainment Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Star Xing Kong | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Sun TV | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | TVB Chinese Drama | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | TVB Chinese Opera Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | TVB Classic | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | TVB Classic Movies | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | TVB Finance Sports &amp; Information Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | TVB News Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | TVB Xing He | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | Taoist TV | iptv-org | 线路待核 |
 | 中国国际 · 港澳台 · 香港 | — | Thrill | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | Viu 頻道 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Universal Television | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Viu Channel | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | ViuTV | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | ViuTVsix | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | i-CABLE Cable Movies | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | i-CABLE Channel 18 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | i-CABLE Cine p. | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | i-CABLE Family Entertainment Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | i-CABLE Finance Info Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | i-CABLE HD 603 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | i-CABLE Horse Racing 1 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | i-CABLE Horse Racing 2 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | i-CABLE Live News Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | i-CABLE Sports Channel | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | i-CABLE Sports Plus 1 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | i-CABLE Sports Plus 2 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | i-CABLE Sports Plus 3 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | myTV SUPER 18台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | myTV SUPER直播足球1台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | myTV SUPER直播足球2台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | myTV SUPER直播足球3台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | myTV SUPER直播足球4台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | myTV SUPER直播足球5台 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | myTV SUPER 18 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | myTV SUPER Live Soccer 1 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | myTV SUPER Live Soccer 2 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | myTV SUPER Live Soccer 3 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | myTV SUPER Live Soccer 4 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | myTV SUPER Live Soccer 5 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | now 668 | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | now Baogu Movies | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | now Baogu Superstars | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | now Business News Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | now Chinese Drama Channel | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | now Data | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | now Direct | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | now Golf 2 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | now Golf 3 | iptv-org | 线路待核 |
 | 中国国际 · 港澳台 · 香港 | — | now International | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | now Jelli | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | now News | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | now Sports | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | now Sports 1 | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | now Sports 2 | iptv-org | 线路待核 |
@@ -76,62 +133,5 @@
 | 港澳台 · 香港 | — | now Sports Premier League TV | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | now Sports Prime | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | now Video Express | iptv-org | 线路待核 |
-| 中国国际 · 港澳台 · 香港 | — | nowJelli紫金國際台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | now報價台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | now新聞台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | now爆谷台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | now爆谷星影台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | now直播台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | now華劇台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | now財經台 | iptv-org | 线路待核 |
 | 中国国际 · 港澳台 · 香港 | — | tvN Asia | iptv-org | 线路待核 |
 | 中国国际 · 港澳台 · 香港 | — | tvN Movies Asia | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 亞旅衛視 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 亞洲劇台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 亞洲綜藝台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 冰火頻道 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 凤凰卫视美洲台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 創世電視 | iptv-org | 线路待核 |
-| 中国国际 · 港澳台 · 香港 | — | 天映經典頻道 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 天映频道 | iptv-org | 线路待核 |
-| 中国国际 · 港澳台 · 香港 | — | 天映频道 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 娛樂新聞台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 惹火台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 成人極品台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 戲曲台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 星空卫视 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 星衛娛樂台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 有線財經資訊台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 有線體育台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 有线18台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 有线电影台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 有线直播新闻台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 有线综合娱乐台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 有线赛马1台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 有线赛马2台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 有线高清603台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 歡樂台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 港台電視31 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 港台電視32 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 港台電視33 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 港台電視34 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 港台電視35 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 無綫財經 體育 資訊台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 環球電視台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 神州新聞台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 粵語片台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 美亞電影台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 美亞電視劇台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 華語劇台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 衛視中文台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 衛視電影台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 陽光衛視 | iptv-org | 线路待核 |
-| 中国国际 · 港澳台 · 香港 | — | 香港國際衛視 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 香港衛視 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 香港製造網絡電視 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 鳳凰衛視中文台 | iptv-org | 线路待核 |
-| 中国国际 · 港澳台 · 香港 | — | 鳳凰衛視歐洲台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 鳳凰衛視資訊台 | iptv-org | 300 秒解码 |
-| 港澳台 · 香港 | — | 鳳凰衛視電影台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 鳳凰衛視香港台 | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | 黃金翡翠台 | iptv-org | 线路待核 |

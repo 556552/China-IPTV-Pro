@@ -13,7 +13,7 @@
 | 国外频道 · 贝宁 | — | CNTV Benin | iptv-org | 线路待核 |
 | 国外频道 · 贝宁 | — | Canal 2 Star TV | iptv-org | 线路待核 |
 | 国外频道 · 贝宁 | — | Canal 3 Benin | iptv-org | 线路待核 |
-| 国外频道 · 贝宁 | — | Daabaaru TV | iptv-org | 60 秒解码 |
+| 国外频道 · 贝宁 | — | Daabaaru TV | iptv-org | 线路待核 |
 | 国外频道 · 贝宁 | — | Decryptage Web TV | iptv-org | 线路待核 |
 | 国外频道 · 贝宁 | — | Digital Channel | iptv-org | 线路待核 |
 | 国外频道 · 贝宁 | — | ESAE-TV | iptv-org | 线路待核 |

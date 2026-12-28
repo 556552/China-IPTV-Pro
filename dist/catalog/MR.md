@@ -18,5 +18,5 @@
 | 国外频道 · 毛里塔尼亚 | — | Elwataniya TV | iptv-org | 线路待核 |
 | 国外频道 · 毛里塔尼亚 | — | Ghimem TV | iptv-org | 线路待核 |
 | 国外频道 · 毛里塔尼亚 | — | HOLPAC TV | iptv-org | 线路待核 |
-| 国外频道 · 毛里塔尼亚 | — | Sahara 24 | iptv-org | 60 秒解码 |
+| 国外频道 · 毛里塔尼亚 | — | Sahara 24 | iptv-org | 线路待核 |
 | 国外频道 · 毛里塔尼亚 | — | Sahel TV | iptv-org | 线路待核 |

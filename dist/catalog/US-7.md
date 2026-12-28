@@ -39,6 +39,7 @@
 | 国外频道 · 美国 | — | News of the World | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Bronx | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Brooklyn | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | News12 Connecticut | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Conneticut | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Hudson Valley | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Long Island | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | Pluto TV Retro | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Action Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Crime Action | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Retro Crime Drama | iptv-org | 线路待核 |

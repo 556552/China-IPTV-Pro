@@ -6,5 +6,5 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 英属维尔京群岛 | — | 284 Media | iptv-org | 线路待核 |
 | 国外频道 · 英属维尔京群岛 | — | CBN Gospel | iptv-org | 线路待核 |
-| 国外频道 · 英属维尔京群岛 | — | CBN TV | iptv-org | 60 秒解码 |
+| 国外频道 · 英属维尔京群岛 | — | CBN TV | iptv-org | 线路待核 |
 | 国外频道 · 英属维尔京群岛 | — | Jahphix Television | iptv-org | 线路待核 |

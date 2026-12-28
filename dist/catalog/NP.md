@@ -37,7 +37,7 @@
 | 国外频道 · 尼泊尔 | — | DishHome Ramailo | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | DishHome Showcase | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | DishHome Showcase 2 | iptv-org | 线路待核 |
-| 国外频道 · 尼泊尔 | — | Divya Darshan TV | iptv-org | 60 秒解码 |
+| 国外频道 · 尼泊尔 | — | Divya Darshan TV | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Education Television | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Everest TV | iptv-org | 线路待核 |
 | 国外频道 · 尼泊尔 | — | Fewa Television | iptv-org | 线路待核 |

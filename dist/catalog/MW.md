@@ -16,7 +16,7 @@
 | 国外频道 · 马拉维 | — | MBC | iptv-org | 线路待核 |
 | 国外频道 · 马拉维 | — | MBC 2 | iptv-org | 线路待核 |
 | 国外频道 · 马拉维 | — | Mibawa TV | iptv-org | 线路待核 |
-| 国外频道 · 马拉维 | — | Mpira TV | iptv-org | 短时快检 |
+| 国外频道 · 马拉维 | — | Mpira TV | iptv-org | 线路待核 |
 | 国外频道 · 马拉维 | — | Mzati TV | iptv-org | 线路待核 |
 | 国外频道 · 马拉维 | — | TV Islam | iptv-org | 线路待核 |
 | 国外频道 · 马拉维 | — | Times TV | iptv-org | 线路待核 |

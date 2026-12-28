@@ -86,7 +86,7 @@
 | 国外频道 · 希腊 | — | Egnatia TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Ellada TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Ellas TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Ellinikos FM | iptv-org | 300 秒解码 |
+| 国外频道 · 希腊 | — | Ellinikos FM | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Epiloges TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Epirus TV1 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Epsilon TV | iptv-org | 线路待核 |
@@ -129,7 +129,7 @@
 | 国外频道 · 希腊 | — | Makedonia TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Maroussiotika TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Mega Channel | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Mega News | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Mega News | iptv-org | 300 秒解码 |
 | 国外频道 · 希腊 | — | Mesogeios TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Messatida TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | My Radio TV | iptv-org | 线路待核 |

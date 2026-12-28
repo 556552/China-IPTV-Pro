@@ -6,6 +6,6 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 摩纳哥 | — | GEM | iptv-org | 线路待核 |
 | 国外频道 · 摩纳哥 | — | Monaco Info | iptv-org | 线路待核 |
-| 国外频道 · 摩纳哥 | — | Superyacht TV | iptv-org | 60 秒解码 |
+| 国外频道 · 摩纳哥 | — | Superyacht TV | iptv-org | 线路待核 |
 | 国外频道 · 摩纳哥 | — | TV Monaco | iptv-org | 线路待核 |
 | 国外频道 · 摩纳哥 | — | Truman TV | iptv-org | 线路待核 |

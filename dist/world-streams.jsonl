@@ -6410,7 +6410,7 @@
 {"id":"KoreanCentralTelevision.kp@HD","url":"https://stream.intchoson.com/kctv/index.m3u8","flags":"Not 24/7"}
 {"id":"KoreanCentralTelevision.kp@HD","url":"https://stream.intchoson.com/kctv/main_stream.m3u8","flags":"Not 24/7"}
 {"id":"KosTV.gr@SD","url":"https://eu1.streams.gr:8081/kostv/index.m3u8"}
-{"id":"KozaTV.tr@SD","url":"https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8"}
+{"id":"KozaTV.tr@SD","url":"https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8","feed_name":"SD"}
 {"id":"KozoomTV.fr@SD","url":"https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8"}
 {"id":"KpopMix.ar@SD","url":"https://cloud.tvomix.com/KPOPMIX/index.m3u8"}
 {"id":"KpopTVPlay.br@SD","url":"https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8"}

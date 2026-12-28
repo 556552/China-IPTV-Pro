@@ -96,7 +96,7 @@
 | 国外频道 · 洪都拉斯 | — | Porvenir TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Puringla TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Q'hubo TV | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | RCV TV | iptv-org | 线路待核 |
+| 国外频道 · 洪都拉斯 | — | RCV TV | iptv-org | 300 秒解码 |
 | 国外频道 · 洪都拉斯 | — | RHC TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | RSV Honduras | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | RTV | iptv-org | 线路待核 |

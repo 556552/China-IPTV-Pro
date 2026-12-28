@@ -133,7 +133,7 @@
 | 国外频道 · 罗马尼亚 | — | MISA TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Magic TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Maria TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | MediCOOL TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | MediCOOL TV | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Medika TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | MeteoTV.TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Metropola TV | iptv-org | 线路待核 |
@@ -192,9 +192,9 @@
 | 国外频道 · 罗马尼亚 | — | Quantum TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Qub TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Radio Fx Net | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Radio Romania 3Net | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Radio Romania 3Net | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Radio Romania Antena Satelor | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Radio Romania Iasi | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Radio Romania Iasi | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Radio Romania Oltenia-Craiova | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Radio Romania Resita | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Radio Romania Targu Mures | iptv-org | 线路待核 |

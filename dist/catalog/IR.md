@@ -79,8 +79,7 @@
 | 国外频道 · 伊朗 | — | IRNA 24 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | ITV Life | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | ITV Persian Music | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Ilam TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Imam Hussein TV 1 | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Ilam TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Iran Beauty | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Iran Jewish TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Iran Press | iptv-org | 线路待核 |
@@ -100,7 +99,7 @@
 | 国外频道 · 伊朗 | — | Khalij-e Fars TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khavaran TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Khorasan Razavi TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Khozestan TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Khozestan TV | iptv-org | 短时快检 |
 | 国外频道 · 伊朗 | — | Kish TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Kordestan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | LabbaykTV | iptv-org | 线路待核 |

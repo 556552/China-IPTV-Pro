@@ -106,7 +106,7 @@
 | 国外频道 · 韩国 | — | HLAV-DTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | HLAW-DTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | HLAY-DTV | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | HLCG-DTV | iptv-org | 60 秒解码 |
+| 国外频道 · 韩国 | — | HLCG-DTV | iptv-org | 短时快检 |
 | 国外频道 · 韩国 | — | HLCH-DTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | HLCJ-DTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | HLCN-DTV | iptv-org | 线路待核 |

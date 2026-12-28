@@ -362,7 +362,7 @@
 | 国外频道 · 英国 | — | MUTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Magnavision TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Manchester TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Master Chefs Academy TV | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Master Chefs Academy TV | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | Melodia RU | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Men Series | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Miracle TV | iptv-org | 线路待核 |
@@ -504,5 +504,5 @@
 | 国外频道 · 英国 | — | Somali Cable TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Songbird | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sony Max | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Space Live powered by sen | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Space Live powered by sen | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | Spark TV | iptv-org | 线路待核 |

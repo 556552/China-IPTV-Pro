@@ -20,7 +20,7 @@
 | 国外频道 · 新西兰 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | JONES! | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | JONES! too | iptv-org | 线路待核 |
-| 国外频道 · 新西兰 | — | Juice TV | iptv-org | 短时快检 |
+| 国外频道 · 新西兰 | — | Juice TV | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | Kordia TV | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | Living | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | Parliament TV | iptv-org | 线路待核 |

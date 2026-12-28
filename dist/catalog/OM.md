@@ -7,6 +7,6 @@
 | 国外频道 · 阿曼 | — | Alistiqama TV | iptv-org | 线路待核 |
 | 国外频道 · 阿曼 | — | Majan TV | iptv-org | 线路待核 |
 | 国外频道 · 阿曼 | — | Oman Sports TV | iptv-org | 线路待核 |
-| 国外频道 · 阿曼 | — | Oman TV | iptv-org | 短时快检 |
+| 国外频道 · 阿曼 | — | Oman TV | iptv-org | 线路待核 |
 | 国外频道 · 阿曼 | — | Oman TV Cultural | iptv-org | 线路待核 |
 | 国外频道 · 阿曼 | — | Oman TV Mubashir | iptv-org | 线路待核 |

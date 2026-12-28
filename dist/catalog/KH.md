@@ -16,7 +16,7 @@
 | 国外频道 · 柬埔寨 | — | D Music | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | EAC News TV | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | EBC General Education | iptv-org | 线路待核 |
-| 国外频道 · 柬埔寨 | — | EBC Lifelong Learning | iptv-org | 300 秒解码 |
+| 国外频道 · 柬埔寨 | — | EBC Lifelong Learning | iptv-org | 短时快检 |
 | 国外频道 · 柬埔寨 | — | ETV | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | Fresh News | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | Hang Meas HDTV | iptv-org | 线路待核 |

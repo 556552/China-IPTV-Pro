@@ -373,7 +373,7 @@
 | 国外频道 · 哥伦比亚 | — | SAN.tv | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | STV Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Safari Television | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Salsa Gorda Television | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Salsa Gorda Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Salsa Latina FM | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | San Alberto TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | San Pedro TV | iptv-org | 线路待核 |

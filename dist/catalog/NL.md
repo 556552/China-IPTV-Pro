@@ -159,7 +159,7 @@
 | 国外频道 · 荷兰 | — | Omroep Best | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep Bollenstreek | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep Brabant | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Omroep Brabant Radio | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | Omroep Brabant Radio | iptv-org | 短时快检 |
 | 国外频道 · 荷兰 | — | Omroep Centraal TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep Dommelland | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep Flevoland | iptv-org | 线路待核 |
