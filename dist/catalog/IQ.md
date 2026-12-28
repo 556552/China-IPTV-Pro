@@ -81,17 +81,17 @@
 | 国外频道 · 伊拉克 | — | I News | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Imam Ali TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Imam Asr TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Imam Hussein TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Imam Hussein TV 3 | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Imam Hussein TV 4 | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Imam Hussein TV 5 | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Imam Hussein TV 6 | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Imam Hussein TV2 Arabic | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Imam Hussein TV3 English | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Imam Hussein TV4 Urdu | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Iraq 24 | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Iraq Educational Sat | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Iraq Future | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Iraq Kids | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Iraq Now | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Ishtar TV | iptv-org | 短时快检 |
+| 国外频道 · 伊拉克 | — | Ishtar TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | KNN Channel | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kalimat TV Channel | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Karbala Documentary | iptv-org | 线路待核 |
@@ -99,7 +99,7 @@
 | 国外频道 · 伊拉克 | — | Karbala TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kirkuk TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Korek TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Kurd Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 伊拉克 | — | Kurd Channel | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | KurdMax Kurmanci | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | KurdMax Music | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | KurdMax Show | iptv-org | 线路待核 |

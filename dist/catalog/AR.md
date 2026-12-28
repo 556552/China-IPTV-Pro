@@ -196,7 +196,7 @@
 | 国外频道 · 阿根廷 | — | Canal 9 Santa Cruz | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 9 Televida | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 907 FM | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 99 Miramar | iptv-org | 60 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal 99 Miramar | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal A | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal AET | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Blu | iptv-org | 线路待核 |
@@ -209,7 +209,7 @@
 | 国外频道 · 阿根廷 | — | Canal Pulpo TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Rural | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Santa Maria | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal Showsport | iptv-org | 60 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal Showsport | iptv-org | 短时快检 |
 | 国外频道 · 阿根廷 | — | Canal Siete | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Siete Colon | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal TDC | iptv-org | 线路待核 |
@@ -423,7 +423,7 @@
 | 国外频道 · 阿根廷 | — | Telefe Buenos Aires | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Cordoba | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Interior | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Telefe Internacional | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Telefe Internacional | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Telefe Rosario | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Salta | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Santa Fe | iptv-org | 线路待核 |

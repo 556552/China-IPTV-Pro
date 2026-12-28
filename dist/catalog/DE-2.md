@@ -116,7 +116,7 @@
 | 国外频道 · 德国 | — | TV Berlin | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TV Bozsike Hamburg HD | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TV Halle | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | TV Ingolstadt | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | TV Ingolstadt | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | TV Mainfranken | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TV Mittelrhein | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TV Oberfranken | iptv-org | 线路待核 |
@@ -127,7 +127,7 @@
 | 国外频道 · 德国 | — | TVA | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TVRUS | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TVRUS+ | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Takeshi's Castle | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Takeshi's Castle | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Teenage Mutant Ninja Turtles | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Teins TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TeleGold | iptv-org | 线路待核 |

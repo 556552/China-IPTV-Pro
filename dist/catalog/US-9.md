@@ -6,11 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Sky Michigan TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky TV New York | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skye XIII | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Slightly Off IFC | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Slopes TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Slow TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smart LifeStyle TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smart Money Culture TV | iptv-org | 线路待核 |
@@ -367,7 +362,7 @@
 | 国外频道 · 美国 | — | Tempo Afric TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tempo Networks | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tennessee Valley Sports Entertainment Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Tennis Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Tennis Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Tennis Channel 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Teve Vida Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Addams Family | iptv-org | 线路待核 |
@@ -430,7 +425,7 @@
 | 国外频道 · 美国 | — | The Ohio Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Outdoor Cooking Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Peninsula Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 美国 | — | The Pink Panther | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Preview Channel | iptv-org | 线路待核 |
@@ -506,3 +501,8 @@
 | 国外频道 · 美国 | — | Trinity Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Troll TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tropical Music TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | True Blue TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | True Crime Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | True Crime Now | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | True History | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Truly | iptv-org | 线路待核 |

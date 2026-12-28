@@ -6,8 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Cozi TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Crackle | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CreaTV Channel 15 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CreaTV Channel 27 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CreaTV Channel 28 | iptv-org | 线路待核 |
@@ -506,3 +504,5 @@
 | 国外频道 · 美国 | — | G-TV Channel 1020 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | G-TV Channel 1025 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | G-TV Channel 97 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G10TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G4 Select | iptv-org | 线路待核 |

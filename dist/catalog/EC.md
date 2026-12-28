@@ -142,7 +142,7 @@
 | 国外频道 · 厄瓜多尔 | — | RTV | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | RTV Naranjal | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Radio Alegria 98.5 FM | iptv-org | 线路待核 |
-| 国外频道 · 厄瓜多尔 | — | Radio America Estereo Guayaquil | iptv-org | 短时快检 |
+| 国外频道 · 厄瓜多尔 | — | Radio America Estereo Guayaquil | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Radio America Estereo Ibarra | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Radio America Estereo Quito | iptv-org | 线路待核 |
 | 国外频道 · 厄瓜多尔 | — | Radio America Estereo Tulcan | iptv-org | 线路待核 |

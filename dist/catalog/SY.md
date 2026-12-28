@@ -17,6 +17,7 @@
 | 国外频道 · 叙利亚 | — | Massaya TV | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Misk Syria | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Nour El-Sham | iptv-org | 线路待核 |
+| 国外频道 · 叙利亚 | — | NuceTV | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Prime | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Radio Alkul TV | iptv-org | 线路待核 |
 | 国外频道 · 叙利亚 | — | Raqqa TV | iptv-org | 线路待核 |

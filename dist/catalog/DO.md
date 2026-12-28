@@ -68,10 +68,10 @@
 | 国外频道 · 多米尼加共和国 | — | Cascara TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Celestial TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Cenovision HD | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Chinola TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Chinola TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Cibaena TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Cielo TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Cinevision Canal 19 | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Cinevision Canal 19 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Citrico TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Claro Television Dominicana | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Claro Vision TV | iptv-org | 线路待核 |
@@ -147,7 +147,7 @@
 | 国外频道 · 多米尼加共和国 | — | La Descarga TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Hora TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Reina TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | La Ruta TV | iptv-org | 短时快检 |
+| 国外频道 · 多米尼加共和国 | — | La Ruta TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Salvacion del Alma TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Sultana del Este TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Voz de Jesus HD | iptv-org | 线路待核 |
@@ -285,10 +285,10 @@
 | 国外频道 · 多米尼加共和国 | — | Telecanal 12 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telecanal 28 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telecentro | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Telecomercio TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Telecomercio TV | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Telecontacto | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telefuturo | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Teleimpacto | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Teleimpacto | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Telemax | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemedio Digital TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemedios Canal 8 | iptv-org | 线路待核 |

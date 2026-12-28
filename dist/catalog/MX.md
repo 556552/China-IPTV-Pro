@@ -477,7 +477,7 @@
 | 国外频道 · 墨西哥 | — | Vibra TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Videa Plataforma | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Video Rola | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Vision Television | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Vision Television | iptv-org | 短时快检 |
 | 国外频道 · 墨西哥 | — | Vix Novelas de Oro | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | WOWmx.TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | WeatherSpy | iptv-org | 线路待核 |
@@ -495,7 +495,7 @@
 | 国外频道 · 墨西哥 | — | XHBZC-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHCCA-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHDF-TDT | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | XHFGL-TDT | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | XHFGL-TDT | iptv-org | 60 秒解码 |
 | 国外频道 · 墨西哥 | — | XHFN-TDT1 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHG-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHGV-TDT | iptv-org | 线路待核 |

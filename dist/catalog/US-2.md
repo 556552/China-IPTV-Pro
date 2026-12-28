@@ -6,8 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Best TV Ever | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Best of BATV Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Best of Dr Phil | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Best of The Drew Barrymore Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Better Health TV | iptv-org | 线路待核 |
@@ -506,3 +504,5 @@
 | 国外频道 · 美国 | — | Cowboy Way | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cox Enfield Public Access | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Coyote Radio | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Cozi TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Crackle | iptv-org | 线路待核 |

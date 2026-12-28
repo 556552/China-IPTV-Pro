@@ -117,7 +117,7 @@
 | 国外频道 · 英国 | — | Blaze | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Blippi &amp; Friends | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Bluey | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Boomerang | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Boomerang | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | Brit Asia TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | British Muslim TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CBBC | iptv-org | 线路待核 |
@@ -366,7 +366,7 @@
 | 国外频道 · 英国 | — | Melodia RU | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Men Series | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Miracle TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Moonbug Kids | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Moonbug Kids | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | More4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Morphle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Most Haunted | iptv-org | 线路待核 |

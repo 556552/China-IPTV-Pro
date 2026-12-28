@@ -112,10 +112,10 @@
 | 国外频道 · 瑞典 | — | MasterChef Danmarks storste madtalenter | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | McLeods dotre &amp; Grantchester | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Med kniven for struben | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Medium | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Medium | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Merry Christmas from Viafree | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Miracle Channel | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Musik i Syd Channel | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Det bedste med Gibbs | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | NCIS: Det bedste med Tony &amp; Ziva | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Alien Invasion | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Britit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Brittisk Crime &amp; Drama | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Bud &amp; Terence | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Pluto TV Bud &amp; Terence | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Buskis | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Danske klassikere | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokkarit | iptv-org | 线路待核 |
@@ -219,13 +219,13 @@
 | 国外频道 · 瑞典 | — | South Park: Into the Stars | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SportExpressen TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Star Trek Movies | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Star Trek: The Original Series | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Star Trek: The Original Series | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Stugfixarna Norge | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Sundskanalen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Suroyo TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Suryoyo Sat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SvampBob Fyrkant | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | SvampeBob Firkant | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | SvampeBob Firkant | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Svenska Hollywoodfruar | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Svenska Truckers | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SverigeKanalen | iptv-org | 线路待核 |

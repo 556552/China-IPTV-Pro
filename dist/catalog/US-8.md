@@ -6,11 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Pluto TV Retro Crime Drama | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Retro Drama | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Retro Drama+ | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Retro Kid | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Rich | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Romance | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Rugrats Crecidos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV SOS | iptv-org | 线路待核 |
@@ -181,7 +176,7 @@
 | 国外频道 · 美国 | — | Rawhide | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Raymond TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Real Extreme | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Families | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Life | iptv-org | 线路待核 |
@@ -231,7 +226,7 @@
 | 国外频道 · 美国 | — | Ride TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ridiculousness | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RiffTrax | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Right Now TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Right Now TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Right Side Broadcasting Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ring of Honor Wrestling | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ringwood TV | iptv-org | 线路待核 |
@@ -506,3 +501,8 @@
 | 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sky Link TV 2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sky Michigan TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sky TV New York | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Skye XIII | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Slightly Off IFC | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Slopes TV | iptv-org | 线路待核 |

@@ -61,6 +61,7 @@
 | 国外频道 · 南非 | — | ITVN | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Ignition | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Jet Mart TV | iptv-org | 线路待核 |
+| 国外频道 · 南非 | — | JustGospel TV | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Kfm 94.5 | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Kiddiwinks | iptv-org | 线路待核 |
 | 国外频道 · 南非 | — | Kingdom Citizens TV | iptv-org | 线路待核 |

@@ -287,7 +287,7 @@
 | 国外频道 · 秘鲁 | — | Radio Milenia | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Radio Onda Digital | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Radio Pachatusan | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Radio Rumba TV | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Radio Rumba TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Radio San Borja TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Radio Sistema | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Radio Stereo TV | iptv-org | 线路待核 |
@@ -389,7 +389,7 @@
 | 国外频道 · 秘鲁 | — | Tropical TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TuSami by Bitel | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Tumpis TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Turbo Mix Radio TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Turbo Mix Radio TV | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | UCI | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | UNC TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | UPAO Television | iptv-org | 线路待核 |

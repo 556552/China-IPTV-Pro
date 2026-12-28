@@ -28,7 +28,7 @@
 | 国外频道 · 巴拿马 | — | Fabulosa Estereo 100.5 FM | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | Hipodromo Presidente Remon | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | Hispania TV | iptv-org | 线路待核 |
-| 国外频道 · 巴拿马 | — | Hosanna Vision | iptv-org | 线路待核 |
+| 国外频道 · 巴拿马 | — | Hosanna Vision | iptv-org | 60 秒解码 |
 | 国外频道 · 巴拿马 | — | Istmo TV Panama | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | LaXitosa Panama | iptv-org | 线路待核 |
 | 国外频道 · 巴拿马 | — | Luar TV | iptv-org | 线路待核 |

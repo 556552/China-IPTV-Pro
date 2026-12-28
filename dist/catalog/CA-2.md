@@ -6,7 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 加拿大 | — | Stingray Y2K | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray iConcerts | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Super Channel Fuse | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Super Channel Heart &amp; Home | iptv-org | 线路待核 |

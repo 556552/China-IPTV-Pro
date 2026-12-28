@@ -193,7 +193,7 @@
 | 国外频道 · 智利 | — | Holvoet TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Huasco Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | ISA TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | ITV Patagonia | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | ITV Patagonia | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Interactiva TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Interradio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Iquique TV | iptv-org | 线路待核 |
@@ -273,7 +273,7 @@
 | 国外频道 · 智利 | — | Oveja TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | PRIDEtv LATAM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Pacifico Television | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | PalMundo FM | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | PalMundo FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Palmira TV 5 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Pandamax Channel | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Patagonia Radio TV | iptv-org | 线路待核 |
@@ -359,7 +359,7 @@
 | 国外频道 · 智利 | — | Retro Plus | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Retro Plus 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Retro Plus 3 | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Retromusica Television | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Retromusica Television | iptv-org | 60 秒解码 |
 | 国外频道 · 智利 | — | Rewind TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Rial TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Riovision | iptv-org | 线路待核 |
@@ -410,7 +410,7 @@
 | 国外频道 · 智利 | — | TV Salud | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Senado | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV UCT | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | TV Usach | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | TV Usach | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | TV+ | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV+ 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV2 Choapa | iptv-org | 线路待核 |

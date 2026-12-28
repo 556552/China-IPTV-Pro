@@ -288,7 +288,7 @@
 | 国外频道 · 西班牙 | — | Historia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Historia Y Vida | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Huelva Conecta TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Huelva TV | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Huelva TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Huesca TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | IB3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Iberalia 100% Caza | iptv-org | 线路待核 |

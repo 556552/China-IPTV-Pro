@@ -230,7 +230,7 @@
 | 国外频道 · 德国 | — | More TV Sci-fi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | More Than Sports TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Motorvision | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Motorvision+ | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Motorvision+ | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Moviepilot TV mit Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Muldental TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Munchen TV | iptv-org | 线路待核 |
@@ -339,9 +339,9 @@
 | 国外频道 · 德国 | — | Pluto TV Comedies Cultes | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Comedy Therapie | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Conspiracy | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Crime | iptv-org | 60 秒解码 |
-| 国外频道 · 德国 | — | Pluto TV Cucina | iptv-org | 300 秒解码 |
-| 国外频道 · 德国 | — | Pluto TV Cuisine | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Crime | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Cucina | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Cuisine | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cult Films | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Dating | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Deutsche Comedy | iptv-org | 线路待核 |
@@ -353,7 +353,7 @@
 | 国外频道 · 德国 | — | Pluto TV Erotica | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Explore | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Family Movie Club | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Fantasy &amp; Horror | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Fantasy &amp; Horror | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Ferne Galaxien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Ancora Piu Romantici | iptv-org | 线路待核 |

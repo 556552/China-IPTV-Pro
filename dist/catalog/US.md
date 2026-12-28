@@ -47,7 +47,7 @@
 | 国外频道 · 美国 | — | 5 Cruising with Jane McDonald | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 5 Destination Britain | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 5 GP's | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 50 Cent Action | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | 50 Cent Action | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | 6 Wise Tv | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 60 Days In by A&amp;E | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 69News Weather Channel | iptv-org | 线路待核 |
@@ -309,8 +309,6 @@
 | 国外频道 · 美国 | — | America's Next Top Model | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | America's Test Kitchen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | America's Value Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | America's Voice | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | America's Voice News | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | American Classics | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | American Country Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | American Gladiators | iptv-org | 线路待核 |
@@ -506,3 +504,5 @@
 | 国外频道 · 美国 | — | Bellingham Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BensenvilleTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Berks Community TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Best TV Ever | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Best of BATV Channel | iptv-org | 线路待核 |

@@ -55,7 +55,7 @@
 | 国外频道 · 葡萄牙 | — | MTV | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Mana Church Online | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Mana Cirkev Online | iptv-org | 线路待核 |
-| 国外频道 · 葡萄牙 | — | Mana Eglise Online | iptv-org | 线路待核 |
+| 国外频道 · 葡萄牙 | — | Mana Eglise Online | iptv-org | 60 秒解码 |
 | 国外频道 · 葡萄牙 | — | Mana Iglesia Online | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Mana Igreja Online | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Mana Tserkov' Onlayn | iptv-org | 线路待核 |

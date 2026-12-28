@@ -6,9 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | MMTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MNN Community | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MNN Culture | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MNN HD | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MNN Lifestyle | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MNN Spirit | iptv-org | 线路待核 |
@@ -227,7 +224,7 @@
 | 国外频道 · 美国 | — | Moviedome | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Movies for Gamers | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Movies on Verizon | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Movies! | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Movies! | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Mt. Blue Public TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mundo Geek | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mundo Paranormal | iptv-org | 线路待核 |
@@ -495,7 +492,7 @@
 | 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |
@@ -506,3 +503,6 @@
 | 国外频道 · 美国 | — | NYXT | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nacion TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Nago TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Napa Valley Channel 27 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Napa Valley Channel 28 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Narcos | iptv-org | 线路待核 |

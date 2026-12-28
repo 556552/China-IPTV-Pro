@@ -6,8 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | G10TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | G4 Select | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GAGO TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GATV 5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GCN America | iptv-org | 线路待核 |
@@ -91,17 +89,16 @@
 | 国外频道 · 美国 | — | Global Got Talent | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Global Link Vision | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Global Mall TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GlobalWorldTV | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Glory Kickboxing | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | GlobalWorldTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Glory Kickboxing | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Go Diego Go! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Go Wild | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Go2Travel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GoTraveler | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GoUSA TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | God's Learning Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | God's Learning Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GolTV Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GolTV USA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Golazo Network | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | GoldenTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Golf Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Golf Channel Alternate | iptv-org | 线路待核 |
@@ -112,13 +109,13 @@
 | 国外频道 · 美国 | — | Good News TV Music | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GoodLife 45 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gooder Nation Channel 32 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Gordon Ramsay's Hell's Kitchen | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Gordon Ramsay's Hell's Kitchen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gospel Broadcasting Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Gospel Truth TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Gospel Truth TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GospelLife TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Government 1085 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Government TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Government TV 16 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Government TV 16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gran Cine | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Grand Island Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Grand Prairie TV | iptv-org | 线路待核 |
@@ -127,7 +124,7 @@
 | 国外频道 · 美国 | — | Graphite HD | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gravitas Adrenaline | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Gravitas Documentaries | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Gravitas Movies | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Gravitas Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Great American Faith &amp; Living | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Great American Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Great American Pure Flix | iptv-org | 线路待核 |
@@ -506,3 +503,6 @@
 | 国外频道 · 美国 | — | KHFD-LD 16.6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KHLM-LD 12.7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KHPK-LD 28.1 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KHSC-LD 32.3 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KHSC-LD 35.4 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KIIO-LD 10.1 | iptv-org | 线路待核 |

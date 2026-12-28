@@ -6,9 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | KHSC-LD 32.3 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHSC-LD 35.4 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KIIO-LD 10.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KIIO-LD 10.4 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KIKU 20.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KIMG-LD 57.8 | iptv-org | 线路待核 |
@@ -394,16 +391,16 @@
 | 国外频道 · 美国 | — | Los Asesinatos de Midsomer | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Los archivos del FBI | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Lost Cartoon Treasures | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Louis La Brocante | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Louis La Brocante | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Loupe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Loupe 4K | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Love &amp; Hip Hop | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Love &amp; Hip Hop | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Love Nature en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Love Thy Neighbor | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Love and Hip Hop | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Lucas &amp; Friends | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Lucha Libre AAA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Lucky Dog | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Lucky Dog | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Lupin the 3rd | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MAC-TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MASN | iptv-org | 线路待核 |
@@ -506,3 +503,6 @@
 | 国外频道 · 美国 | — | MMC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMC TV USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMC-TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNN Community | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNN Culture | iptv-org | 线路待核 |

@@ -234,12 +234,12 @@
 | 国外频道 · 意大利 | — | Otto Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Otto FM TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Paci Contemporary Channel | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Padre Pio TV | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Padre Pio TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Paradise TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Parole di Vita | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Partenope TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Passione Lotto | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Peer TV Alto Adige | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Peer TV Alto Adige | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Peer TV South Tyrol | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Peer TV Sudtirol | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Pesca e Caccia | iptv-org | 线路待核 |
@@ -300,9 +300,9 @@
 | 国外频道 · 意大利 | — | Radio Roma | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Roma News | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Roma Television | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Studio Delta TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Radio Studio Delta TV | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Radio TV Serie A | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Radio Taormina Sicilia | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Radio Taormina Sicilia | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Radio Zeta | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RadioMusica TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radiofreccia | iptv-org | 线路待核 |

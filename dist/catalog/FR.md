@@ -246,7 +246,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -278,7 +278,7 @@
 | 国外频道 · 法国 | — | ILTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | IMEARTH | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Infosport+ | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Into Crime | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | Into Crime | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Iran Nama | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ivoire TV5 | iptv-org | 线路待核 |

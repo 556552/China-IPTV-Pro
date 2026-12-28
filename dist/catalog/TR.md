@@ -30,8 +30,8 @@
 | 国外频道 · 土耳其 | — | Akit TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Aksu TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Al Qanat 9 | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Al Zahra TV Turkish | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Al-Rafidain TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Al-Zahra TV Turkic | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Alanya Posta TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Almahriah TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Altas TV | iptv-org | 线路待核 |
@@ -195,7 +195,7 @@
 | 国外频道 · 土耳其 | — | Kanal 58 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal 68 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal 7 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Kanal 7 Avrupa | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Kanal 7 Avrupa | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | Kanal Avrupa | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal B | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal D | iptv-org | 线路待核 |
@@ -271,7 +271,7 @@
 | 国外频道 · 土耳其 | — | Power Dance | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Power Love | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Power Plus | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Power TV | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Power TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk Akustik | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk En Iyiler | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | PowerTurk Slow | iptv-org | 线路待核 |

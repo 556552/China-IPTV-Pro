@@ -54,7 +54,7 @@
 | 国外频道 · 匈牙利 | — | Globo TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Golya TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Gran TV | iptv-org | 线路待核 |
-| 国外频道 · 匈牙利 | — | Gyongyosi TV | iptv-org | 短时快检 |
+| 国外频道 · 匈牙利 | — | Gyongyosi TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | HGTV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Halom TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Hangulat TV | iptv-org | 线路待核 |

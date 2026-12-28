@@ -352,7 +352,7 @@
 | 国外频道 · 巴西 | — | Rede Familia | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Genesis | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Globo | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Rede Gospel | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Rede Gospel | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Impacto Gospel TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Internacional de TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Mais | iptv-org | 线路待核 |

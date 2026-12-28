@@ -6,9 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Napa Valley Channel 27 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Napa Valley Channel 28 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Narcos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Narcos en espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Naruto | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Naruto Shippuden | iptv-org | 线路待核 |
@@ -40,7 +37,6 @@
 | 国外频道 · 美国 | — | News12 Bronx | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Brooklyn | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Connecticut | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | News12 Conneticut | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Hudson Valley | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Long Island | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 New Jersey | iptv-org | 线路待核 |
@@ -197,7 +193,6 @@
 | 国外频道 · 美国 | — | PBS Retro | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PBS Travel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PBS Wisconsin | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | PBSKI-D | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PCATV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PCC-TV Florida | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | PCCtv | iptv-org | 线路待核 |
@@ -506,3 +501,8 @@
 | 国外频道 · 美国 | — | Pluto TV Retro | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Action Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Retro Crime Action | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Crime Drama | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Drama | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Drama+ | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Kid | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Rich | iptv-org | 线路待核 |

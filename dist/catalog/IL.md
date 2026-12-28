@@ -49,7 +49,7 @@
 | 国外频道 · 以色列 | — | FreeTV Movies Action | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Comedy | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Drama | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | FreeTV Movies Family | iptv-org | 短时快检 |
+| 国外频道 · 以色列 | — | FreeTV Movies Family | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Feel Good | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Horror | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Israeli | iptv-org | 线路待核 |
@@ -141,7 +141,7 @@
 | 国外频道 · 以色列 | — | Wedding at First Sight Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Wiz TV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Yaldut Israelit | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Yalduti | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Yalduti | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | Yalduti Songs | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Yam Tichoni | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Yam Tichoni + | iptv-org | 线路待核 |
