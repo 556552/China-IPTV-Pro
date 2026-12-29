@@ -37,7 +37,7 @@
 | 国外频道 · 智利 | — | Autonoma TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Aysen TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Bajos de Mena TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Bio Bio TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Bio Bio TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Bitred | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Buin Somos Todos | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | CCP Radio | iptv-org | 线路待核 |
@@ -410,7 +410,7 @@
 | 国外频道 · 智利 | — | TV Salud | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Senado | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV UCT | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | TV Usach | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | TV Usach | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | TV+ | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV+ 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV2 Choapa | iptv-org | 线路待核 |
@@ -441,7 +441,7 @@
 | 国外频道 · 智利 | — | Temuco Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tendencias Prime | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Terranova Television | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Tevex | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | Tevex | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Thema Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tres Puntos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tu Canal Colina | iptv-org | 线路待核 |

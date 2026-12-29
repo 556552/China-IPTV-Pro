@@ -228,7 +228,7 @@
 | 国外频道 · 俄罗斯 | — | Surgut 24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Svaty | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Svoboda | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Svoyo TV | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | Svoyo TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | T24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TBN | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TDK | iptv-org | 线路待核 |
@@ -286,7 +286,7 @@
 | 国外频道 · 俄罗斯 | — | Tochka.rf | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Tolk | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Tolyatti 24 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Tonus | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Tonus | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Tooku | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Top Secret | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Top Shop TV | iptv-org | 线路待核 |

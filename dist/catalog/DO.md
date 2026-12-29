@@ -289,7 +289,7 @@
 | 国外频道 · 多米尼加共和国 | — | Telecontacto | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telefuturo | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Teleimpacto | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Telemax | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Telemax | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Telemedio Digital TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemedios Canal 8 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemetro TV | iptv-org | 线路待核 |
@@ -340,9 +340,9 @@
 | 国外频道 · 多米尼加共和国 | — | Vegavision Canal 18 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Villa Altagracia TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Vision 3000 | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Vision NDV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Vision NDV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | WMTI | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Xtra Tv | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Xtra Tv | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Xtremo Channel | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Yunavision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | ZAS TV | iptv-org | 线路待核 |

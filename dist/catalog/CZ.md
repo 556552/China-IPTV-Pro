@@ -133,7 +133,7 @@
 | 国外频道 · 捷克 | — | Slager Original | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Slager Premium | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Spektrum | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Spektrum Home | iptv-org | 线路待核 |
+| 国外频道 · 捷克 | — | Spektrum Home | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | Sport 5 | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Sport1 | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Sport2 | iptv-org | 线路待核 |

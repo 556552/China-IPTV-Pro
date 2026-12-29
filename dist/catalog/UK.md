@@ -59,7 +59,7 @@
 | 国外频道 · 英国 | — | BBC Four/CBeebies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Lifestyle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC News | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC News Pashto | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | BBC News Pashto | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | BBC Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC One | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Parliament | iptv-org | 线路待核 |

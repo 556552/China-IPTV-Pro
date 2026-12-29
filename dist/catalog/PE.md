@@ -27,7 +27,7 @@
 | 国外频道 · 秘鲁 | — | Andina RTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Angienet TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antares Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Antena 1 | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Antena 1 | iptv-org | 短时快检 |
 | 国外频道 · 秘鲁 | — | Antena 2 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena Regional TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena SUR | iptv-org | 线路待核 |
@@ -370,7 +370,7 @@
 | 国外频道 · 秘鲁 | — | TeleStar Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Teleamazonas | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Telecanal | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Telecolor Yurimaguas | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | Telecolor Yurimaguas | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Telelima | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Teleoriente Internacional | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Teleselva | iptv-org | 线路待核 |
@@ -389,7 +389,7 @@
 | 国外频道 · 秘鲁 | — | Tropical TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TuSami by Bitel | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Tumpis TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Turbo Mix Radio TV | iptv-org | 短时快检 |
+| 国外频道 · 秘鲁 | — | Turbo Mix Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | UCI | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | UNC TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | UPAO Television | iptv-org | 线路待核 |

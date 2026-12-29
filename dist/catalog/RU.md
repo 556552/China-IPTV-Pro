@@ -62,9 +62,9 @@
 | 国外频道 · 俄罗斯 | — | ANTENNA Mafia &amp; Gangsters | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Martial Arts | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Monsters &amp; Zombies | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | ANTENNA New Releases | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | ANTENNA New Releases | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | ANTENNA New Year Movies | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | ANTENNA Noir | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | ANTENNA Noir | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Prison &amp; Escape | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Retro | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Retro Sci-Fi | iptv-org | 线路待核 |
@@ -427,7 +427,7 @@
 | 国外频道 · 俄罗斯 | — | Match! Planeta | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Match! Premier | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Match! Strana | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Match! Ultra | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Match! Ultra | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | Matur TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mechta | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mezhdu.net | iptv-org | 线路待核 |

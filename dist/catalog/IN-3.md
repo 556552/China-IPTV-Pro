@@ -94,8 +94,8 @@
 | 国外频道 · 印度 | — | Real News Kerala | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Real TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Relax TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Rengoni | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Reporter TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Rengoni | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Reporter TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Bharat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Business | iptv-org | 线路待核 |
@@ -139,9 +139,9 @@
 | 国外频道 · 印度 | — | Sahana News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sahara One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sai Leela | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sai TV | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Sai TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Sai TV Telugu | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sairam TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Sairam TV | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Sakshi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Salaam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Salvation TV | iptv-org | 线路待核 |
@@ -438,15 +438,15 @@
 | 国外频道 · 印度 | — | Telugu One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ten Cricket | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ten News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Thalaa TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Thanima | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Thalaa TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Thanima | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Thanthi One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Thanthi TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | The Bonus | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | The Bonus | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | The Chanakya TV Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | The Hind24 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | The Jungle Book | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | The Movie Club | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | The Movie Club | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | The News Post | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | The Unmute | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | The Voice TV | iptv-org | 线路待核 |

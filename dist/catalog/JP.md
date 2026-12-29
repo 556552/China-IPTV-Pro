@@ -205,7 +205,7 @@
 | 国外频道 · 日本 | — | Select Shopping | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | Shigeki Strong | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | Shinnyo-en | iptv-org | 线路待核 |
-| 国外频道 · 日本 | — | Shop Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 日本 | — | Shop Channel | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | Shop Channel Plus | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | Sky A | iptv-org | 线路待核 |
 | 国外频道 · 日本 | — | Sky Perfect! Promo 599 | iptv-org | 线路待核 |

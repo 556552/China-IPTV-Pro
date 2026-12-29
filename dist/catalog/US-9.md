@@ -302,7 +302,7 @@
 | 国外频道 · 美国 | — | TVS Select Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Silo Discount Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Soft Winds Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | TVS Sports | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | TVS Sports | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Sports Bureau | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Talk Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Tally Ho | iptv-org | 线路待核 |
@@ -311,7 +311,7 @@
 | 国外频道 · 美国 | — | TVS TeleSports | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Television Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Today Home Entertainment Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | TVS Travel Network | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | TVS Travel Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Turbo | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Variety Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Vintage Network | iptv-org | 线路待核 |
@@ -365,7 +365,7 @@
 | 国外频道 · 美国 | — | Tennessee Valley Sports Entertainment Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tennis Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Tennis Channel 2 | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Teve Vida Network | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Teve Vida Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Addams Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Africa Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Amazing Race | iptv-org | 线路待核 |
@@ -426,7 +426,7 @@
 | 国外频道 · 美国 | — | The Ohio Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Outdoor Cooking Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Peninsula Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 美国 | — | The Pink Panther | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Preview Channel | iptv-org | 线路待核 |

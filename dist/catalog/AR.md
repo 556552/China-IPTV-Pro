@@ -231,7 +231,7 @@
 | 国外频道 · 阿根廷 | — | Cine.Ar | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad Magazine | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad Magica | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Ciudad TV Resistencia | iptv-org | 短时快检 |
+| 国外频道 · 阿根廷 | — | Ciudad TV Resistencia | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | CnAr Deportes | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | CnAr Noticias | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Comarca TV | iptv-org | 线路待核 |

@@ -14,7 +14,7 @@
 | 国外频道 · 危地马拉 | — | Buzzer Toto Canal 10 | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | CNI | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal 1 Retalhuleu | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | Canal 100 Chinique | iptv-org | 线路待核 |
+| 国外频道 · 危地马拉 | — | Canal 100 Chinique | iptv-org | 短时快检 |
 | 国外频道 · 危地马拉 | — | Canal 11 | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal 12 Itza TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal 13 | iptv-org | 线路待核 |

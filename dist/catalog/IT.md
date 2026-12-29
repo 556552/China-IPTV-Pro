@@ -48,7 +48,7 @@
 | 国外频道 · 意大利 | — | Bella Liguria TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Bella TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Bergamo TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Bike Channel | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Bike Channel | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Bizzarro Movies | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Blaze | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Boing | iptv-org | 线路待核 |
@@ -328,11 +328,11 @@
 | 国外频道 · 意大利 | — | Rai Yoyo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rainbow | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Real Time | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | ReggioTV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | ReggioTV | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Rei TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 55 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rete 8 | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Rete 8 | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Rete 8 Sport | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 8 VGA | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 82+ | iptv-org | 线路待核 |

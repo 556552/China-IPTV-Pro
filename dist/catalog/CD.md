@@ -69,7 +69,7 @@
 | 国外频道 · 刚果（金） | — | EGG PRO TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | EMCI TV Afrique | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | ERB TV | iptv-org | 线路待核 |
-| 国外频道 · 刚果（金） | — | EVI TV | iptv-org | 线路待核 |
+| 国外频道 · 刚果（金） | — | EVI TV | iptv-org | 300 秒解码 |
 | 国外频道 · 刚果（金） | — | Ecopolis TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Eden City TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Educ TV | iptv-org | 线路待核 |
@@ -145,7 +145,7 @@
 | 国外频道 · 刚果（金） | — | RCV TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | REB-TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RFMTV | iptv-org | 线路待核 |
-| 国外频道 · 刚果（金） | — | RL PRO TV | iptv-org | 短时快检 |
+| 国外频道 · 刚果（金） | — | RL PRO TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RT Mwangaza | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTCE Monde | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | RTCL | iptv-org | 线路待核 |

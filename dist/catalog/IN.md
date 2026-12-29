@@ -106,7 +106,7 @@
 | 国外频道 · 印度 | — | Anandpur Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anbu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Andy Haryana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Angel TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Angel TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjan TV | iptv-org | 线路待核 |
@@ -133,13 +133,13 @@
 | 国外频道 · 印度 | — | Asianet News Kannada | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Asianet News Tamil | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Asianet Plus | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Asianet Suvarna News | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Asianet Suvarna News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Asom Live 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Assam Talks | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Astroscience | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ate TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Atmadarshan TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Awaaz India TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Awaaz India TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Awakening TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ayush Next Communication Network | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ayush TV | iptv-org | 线路待核 |
@@ -430,7 +430,7 @@
 | 国外频道 · 印度 | — | Ekamra Bharat Odia | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Enlight News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Enrich TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Enterr 10 Bangla | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Enterr 10 Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Enterr 10 Rangeela | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Enterr10 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Epic Bharat | iptv-org | 线路待核 |

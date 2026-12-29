@@ -17,7 +17,7 @@
 | 国外频道 · 喀麦隆 | — | Allo Cine | iptv-org | 线路待核 |
 | 国外频道 · 喀麦隆 | — | Ark of God TV | iptv-org | 线路待核 |
 | 国外频道 · 喀麦隆 | — | BTV | iptv-org | 线路待核 |
-| 国外频道 · 喀麦隆 | — | Balafon TV | iptv-org | 线路待核 |
+| 国外频道 · 喀麦隆 | — | Balafon TV | iptv-org | 300 秒解码 |
 | 国外频道 · 喀麦隆 | — | Bengha TV | iptv-org | 线路待核 |
 | 国外频道 · 喀麦隆 | — | Bnews1 | iptv-org | 线路待核 |
 | 国外频道 · 喀麦隆 | — | Boom TV | iptv-org | 线路待核 |

@@ -42,7 +42,7 @@
 | 国外频道 · 德国 | — | Avatar | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Awkward | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BIG BROTHER CLASSIC | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | BLK Regional TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | BLK Regional TV | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | BR Fernsehen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BW TV Alpha | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BW TV Bravo | iptv-org | 线路待核 |
@@ -234,7 +234,7 @@
 | 国外频道 · 德国 | — | Motorvision+ | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Moviepilot TV mit Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Muldental TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Munchen TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Munchen TV | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Muxx.tv | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | My Dirty Mobile | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | MyTVplus | iptv-org | 线路待核 |
@@ -260,7 +260,7 @@
 | 国外频道 · 德国 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Niederbayern TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Niederbayern TV Deggendorf &amp; Straubing | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Niederbayern TV Landshut | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Niederbayern TV Landshut | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Niederbayern TV Passau | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Niederbayern TV Satellit | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Nitro | iptv-org | 线路待核 |

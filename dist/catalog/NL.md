@@ -175,7 +175,7 @@
 | 国外频道 · 荷兰 | — | Omroep Peelrand | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep RSH | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep Sudwest | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Omroep Tilburg | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | Omroep Tilburg | iptv-org | 60 秒解码 |
 | 国外频道 · 荷兰 | — | Omroep Venlo | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep Venray | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Omroep West | iptv-org | 线路待核 |

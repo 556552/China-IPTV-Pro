@@ -156,7 +156,7 @@
 | 国外频道 · 巴西 | — | TV Ponta do Seixas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Precabura | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Profissao | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Ra Tim Bum | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TV Ra Tim Bum | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | TV Reme | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Rio Grande | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Rio Preto | iptv-org | 线路待核 |

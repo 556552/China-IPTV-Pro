@@ -64,8 +64,8 @@
 | 国外频道 · 美国 | — | A&amp;E Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | A3 Bikini | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AABC TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABC | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABC News Live | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ABC | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | ABC News Live | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | ABC News Live 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 10 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 2 | iptv-org | 线路待核 |
@@ -125,10 +125,10 @@
 | 国外频道 · 美国 | — | AMC Series Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AMC Slightly Off | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AMC Thrillers | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | AMC en Espanol | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | AMC en Espanol | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | AMC+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AMG TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | AMGA TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | AMGA TV | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | AMP 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AMP 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AOC 1 | iptv-org | 线路待核 |
@@ -145,7 +145,7 @@
 | 国外频道 · 美国 | — | ASU-TV 19 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ATD TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ATL 26 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ATVSat | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ATVSat | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | ATXN1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ATXN2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ATXN3 | iptv-org | 线路待核 |
@@ -189,7 +189,7 @@
 | 国外频道 · 美国 | — | Access Tuolumne | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AccessVision Channel 16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AccessVision Channel 17 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | AccuWeather NOW | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | AccuWeather NOW | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | AccuWeather Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ace TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Action Hollywood Movies | iptv-org | 线路待核 |
@@ -339,11 +339,11 @@
 | 国外频道 · 美国 | — | Animax Eastern Europe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Anime 24/7 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Anime Clasico | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Anime x HIDIVE | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Anime x HIDIVE | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Antenna TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Anthony Bourdain: Parts Unknown | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Antiques Road Trip | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Antiques Roadshow UK | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Anthony Bourdain: Parts Unknown | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Antiques Road Trip | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Antiques Roadshow UK | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Apollo Media Center | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Apostolic Oneness Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Apple Valley Channel 180 | iptv-org | 线路待核 |

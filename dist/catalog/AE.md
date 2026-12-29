@@ -81,7 +81,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Narayana TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | National Geographic Abu Dhabi | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Nick Jr. Arabia | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | Nickelodeon Arabia | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Nickelodeon Arabia | iptv-org | 300 秒解码 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Nicktoons Arabia | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Nojoum TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Noor Dubai | iptv-org | 线路待核 |
@@ -121,7 +121,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Radio Quran | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Sports | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sharjah Sports 2 | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | Sharjah TV | iptv-org | 60 秒解码 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Sharjah TV | iptv-org | 300 秒解码 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sky News Arabia | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sky News Arabia Vertical | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Sony Max UAE | iptv-org | 线路待核 |

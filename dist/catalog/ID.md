@@ -269,7 +269,7 @@
 | 国外频道 · 印度尼西亚 | — | Ruai TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Ruang Trampil | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | SCTV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | SMTV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度尼西亚 | — | SMTV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | SPOTV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | SPOTV 2 | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | STV | iptv-org | 线路待核 |

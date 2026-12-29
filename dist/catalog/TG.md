@@ -7,7 +7,7 @@
 | 国外频道 · 多哥 | — | AC TV | iptv-org | 线路待核 |
 | 国外频道 · 多哥 | — | Ados TV | iptv-org | 线路待核 |
 | 国外频道 · 多哥 | — | Al Bayane TV Togo | iptv-org | 线路待核 |
-| 国外频道 · 多哥 | — | Chandel TV | iptv-org | 线路待核 |
+| 国外频道 · 多哥 | — | Chandel TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多哥 | — | Direct 7 TV | iptv-org | 线路待核 |
 | 国外频道 · 多哥 | — | Dynamic Gospel TV | iptv-org | 线路待核 |
 | 国外频道 · 多哥 | — | EPT TV | iptv-org | 线路待核 |
