@@ -14,7 +14,7 @@
 | 国外频道 · 危地马拉 | — | Buzzer Toto Canal 10 | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | CNI | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal 1 Retalhuleu | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | Canal 100 Chinique | iptv-org | 短时快检 |
+| 国外频道 · 危地马拉 | — | Canal 100 Chinique | iptv-org | 300 秒解码 |
 | 国外频道 · 危地马拉 | — | Canal 11 | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal 12 Itza TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Canal 13 | iptv-org | 线路待核 |
@@ -163,6 +163,6 @@
 | 国外频道 · 危地马拉 | — | Vea Canal | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Vision TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Vision TV Canal 99 | iptv-org | 线路待核 |
-| 国外频道 · 危地马拉 | — | World TV Guatemala | iptv-org | 300 秒解码 |
+| 国外频道 · 危地马拉 | — | World TV Guatemala | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | Xetinimit Radio y TV | iptv-org | 线路待核 |
 | 国外频道 · 危地马拉 | — | ZOE Vision TV | iptv-org | 线路待核 |

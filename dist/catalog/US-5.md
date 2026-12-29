@@ -401,7 +401,7 @@
 | 国外频道 · 美国 | — | Love and Hip Hop | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Lucas &amp; Friends | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Lucha Libre AAA | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Lucky Dog | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Lucky Dog | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Lupin the 3rd | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MAC-TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MASN | iptv-org | 线路待核 |

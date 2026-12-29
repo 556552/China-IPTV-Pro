@@ -350,7 +350,7 @@
 | 国外频道 · 哥伦比亚 | — | RCN HD2 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Mas | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Movil | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | RCN Novelas | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | RCN Novelas | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | RCN Xtra | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RDM Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RTC Television | iptv-org | 线路待核 |
@@ -445,7 +445,7 @@
 | 国外频道 · 哥伦比亚 | — | Tele Tatama | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Tele Vid | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TeleAmalfi | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | TeleAndes | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | TeleAndes | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | TeleCesar | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TeleCimitarra | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TeleCucuta | iptv-org | 线路待核 |
@@ -459,7 +459,7 @@
 | 国外频道 · 哥伦比亚 | — | Teleantioquia Plus | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Telebolivar | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Teleboyaca | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Telecafe | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Telecafe | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Telecafe 2 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Telecanal | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Telecaribe | iptv-org | 线路待核 |

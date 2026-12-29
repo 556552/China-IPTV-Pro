@@ -22,7 +22,7 @@
 | 国外频道 · 伊拉克 | — | Al Janoub TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Mawsleya TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Rabiaa TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Al Rasheed TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊拉克 | — | Al Rasheed TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Salam TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Sharqiya | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Sharqiya News | iptv-org | 线路待核 |
@@ -114,7 +114,7 @@
 | 国外频道 · 伊拉克 | — | Marjaeyat TV Arabic | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Marjaeyat TV English | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Marjaeyat TV Persian | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Mixkurdy | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Mixkurdy | iptv-org | 300 秒解码 |
 | 国外频道 · 伊拉克 | — | NRT | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | NRT 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | NRT 3 Kids | iptv-org | 线路待核 |
@@ -142,6 +142,6 @@
 | 国外频道 · 伊拉克 | — | Turkmeneli TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | UTV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | W.TV | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Waar TV | iptv-org | 300 秒解码 |
+| 国外频道 · 伊拉克 | — | Waar TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Zagros 24 | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Zagros TV | iptv-org | 线路待核 |

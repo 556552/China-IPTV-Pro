@@ -37,7 +37,7 @@
 | 国外频道 · 智利 | — | Autonoma TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Aysen TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Bajos de Mena TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Bio Bio TV | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | Bio Bio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Bitred | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Buin Somos Todos | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | CCP Radio | iptv-org | 线路待核 |
@@ -331,7 +331,7 @@
 | 国外频道 · 智利 | — | Radio Las Nieves | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Nuble | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Panoramica | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Popular TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Radio Popular TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Radio Pudahuel | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Q | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Rancagua FM | iptv-org | 线路待核 |
@@ -359,7 +359,7 @@
 | 国外频道 · 智利 | — | Retro Plus | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Retro Plus 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Retro Plus 3 | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Retromusica Television | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | Retromusica Television | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Rewind TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Rial TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Riovision | iptv-org | 线路待核 |
@@ -410,7 +410,7 @@
 | 国外频道 · 智利 | — | TV Salud | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Senado | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV UCT | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | TV Usach | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | TV Usach | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV+ | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV+ 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV2 Choapa | iptv-org | 线路待核 |

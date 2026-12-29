@@ -11,7 +11,7 @@
 | 国外频道 · 秘鲁 | — | ATM Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | ATV Sur | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | ATV+ | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | ATV+ | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Activa TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Agro TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Alacocina TV | iptv-org | 线路待核 |
@@ -356,7 +356,7 @@
 | 国外频道 · 秘鲁 | — | TV Surymar | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV UNA | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV UNSA | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | TV+ Chincha | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | TV+ Chincha | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | TV5 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TVFaces Peru | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TVO Piura | iptv-org | 线路待核 |

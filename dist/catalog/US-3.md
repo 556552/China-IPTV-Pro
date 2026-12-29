@@ -136,6 +136,7 @@
 | 国外频道 · 美国 | — | Discovery Theater Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Turbo | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery Turbo Latin America | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Discovery Turbo TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery World | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Discovery en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dish Business TV | iptv-org | 线路待核 |
@@ -373,9 +374,9 @@
 | 国外频道 · 美国 | — | FanDuel Sports Network South Georgia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network South Kentucky | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network South Mississippi | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South North Carolinas | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FanDuel Sports Network South North Carolina | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network South Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South South Carolinas | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FanDuel Sports Network South South Carolina | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network South Tennessee | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southeast Alabama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Sports Network Southeast Georgia | iptv-org | 线路待核 |
@@ -400,7 +401,6 @@
 | 国外频道 · 美国 | — | Farscape | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Farsi TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fashion Finds | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fast TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fauquier County Public Schools | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fawesome | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FayTV | iptv-org | 线路待核 |

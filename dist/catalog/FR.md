@@ -351,7 +351,7 @@
 | 国外频道 · 法国 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Nickelodeon Junior | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Nicktoons | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Nicktoons | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Nina TV English | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Nina TV French | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Nollywood TV | iptv-org | 线路待核 |
@@ -363,7 +363,7 @@
 | 国外频道 · 法国 | — | OFIVE TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | OLPLAY | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Olympia TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | P2M TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | P2M TV | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Paramount Channel Offset | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Paris Premiere | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Pearl Diffusion | iptv-org | 线路待核 |
@@ -439,7 +439,7 @@
 | 国外频道 · 法国 | — | Reveil TV SAT | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RugbyZone.TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | SQOOL TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | SciFi | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | SciFi | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Science &amp; Vie TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ScreamIN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Seasons | iptv-org | 线路待核 |
@@ -449,7 +449,7 @@
 | 国外频道 · 法国 | — | Sikka TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Blacklist | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Favoris | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Sony One Hits Action | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | Sony One Hits Action | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Sony One Hits Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Thriller | iptv-org | 线路待核 |

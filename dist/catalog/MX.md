@@ -495,7 +495,7 @@
 | 国外频道 · 墨西哥 | — | XHBZC-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHCCA-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHDF-TDT | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | XHFGL-TDT | iptv-org | 60 秒解码 |
+| 国外频道 · 墨西哥 | — | XHFGL-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHFN-TDT1 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHG-TDT | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | XHGV-TDT | iptv-org | 线路待核 |

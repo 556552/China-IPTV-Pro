@@ -10,7 +10,7 @@
 | 国外频道 · 尼加拉瓜 | — | Asuncion TV 15 | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | CDNN 23 | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | Campeones TV | iptv-org | 线路待核 |
-| 国外频道 · 尼加拉瓜 | — | Canal 10 | iptv-org | 300 秒解码 |
+| 国外频道 · 尼加拉瓜 | — | Canal 10 | iptv-org | 短时快检 |
 | 国外频道 · 尼加拉瓜 | — | Canal 11 | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | Canal 12 | iptv-org | 线路待核 |
 | 国外频道 · 尼加拉瓜 | — | Canal 15 | iptv-org | 线路待核 |

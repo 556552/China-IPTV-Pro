@@ -136,9 +136,9 @@
 | 国外频道 · 多米尼加共和国 | — | Informe TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | JARABACOA TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | JMTV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | JPD TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | JPD TV | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Jazmin TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Jimani TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Jimani TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Junior Technologia TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | LA MIA TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | LC Television | iptv-org | 线路待核 |
@@ -289,7 +289,7 @@
 | 国外频道 · 多米尼加共和国 | — | Telecontacto | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telefuturo | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Teleimpacto | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Telemax | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Telemax | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemedio Digital TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemedios Canal 8 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemetro TV | iptv-org | 线路待核 |

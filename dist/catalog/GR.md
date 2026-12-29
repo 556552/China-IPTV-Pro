@@ -205,7 +205,7 @@
 | 国外频道 · 希腊 | — | TOP Music TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TRT | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV 100 | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | TV Creta | iptv-org | 60 秒解码 |
+| 国外频道 · 希腊 | — | TV Creta | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV Filopoli | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV Kosmos | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | TV Rodopi | iptv-org | 线路待核 |

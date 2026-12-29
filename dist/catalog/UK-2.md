@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 英国 | — | Spark TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Speed Factor | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sport 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sport 24 Extra | iptv-org | 线路待核 |
@@ -15,7 +16,7 @@
 | 国外频道 · 英国 | — | Star Bharat | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Star Gold | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | StarPlus | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Strongman Champions League | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | Strongman Champions League | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | TBN UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | TJC | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | TJC Beauty | iptv-org | 线路待核 |

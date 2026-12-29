@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Slightly Off IFC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Slopes TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Slow TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smart LifeStyle TV | iptv-org | 线路待核 |
@@ -426,7 +427,7 @@
 | 国外频道 · 美国 | — | The Ohio Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Outdoor Cooking Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Peninsula Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | The Pink Panther | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Preview Channel | iptv-org | 线路待核 |
@@ -452,18 +453,18 @@
 | 国外频道 · 美国 | — | The Weather Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Word Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Young Turks | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Word Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | The Young Turks | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | TheGrio TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | This Old House | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | This Old House | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | This TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Thornton 8 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Three's Company | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Three's Company | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Tierra de lobos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Time Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Timeless TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Timeless TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Timeless Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Tin TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tin TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Tiny House Nation | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Titan TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Today Liberia TV | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | True Blue TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | True Crime Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | True Crime Now | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | True History | iptv-org | 线路待核 |

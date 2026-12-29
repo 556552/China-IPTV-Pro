@@ -9,15 +9,16 @@
 | 国外频道 · 英国 | — | 40+ | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | 4seven | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | 5Action | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | 5Drama | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | 5SELECT | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | 5STAR | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | 5USA | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | 5STAR | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | 5USA | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | 8 Out Of 10 Cats | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | 92 News UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | A+ Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | A1TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ACTS TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | AMC Europe | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | AMC Europe | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | ARISEPlay | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ATN Bangla UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Aathavan TV | iptv-org | 线路待核 |
@@ -59,7 +60,7 @@
 | 国外频道 · 英国 | — | BBC Four/CBeebies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Lifestyle | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC News | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC News Pashto | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | BBC News Pashto | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC One | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Parliament | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 英国 | — | Songbird | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sony Max | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Space Live powered by sen | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Spark TV | iptv-org | 线路待核 |

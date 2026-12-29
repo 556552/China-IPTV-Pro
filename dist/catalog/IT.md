@@ -48,7 +48,7 @@
 | 国外频道 · 意大利 | — | Bella Liguria TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Bella TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Bergamo TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Bike Channel | iptv-org | 短时快检 |
+| 国外频道 · 意大利 | — | Bike Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Bizzarro Movies | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Blaze | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Boing | iptv-org | 线路待核 |
@@ -202,6 +202,7 @@
 | 国外频道 · 意大利 | — | MadeinBO TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | MarcoPolo Travel TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Maria Vision Italia | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Match Music | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Media TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | MediaText | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Mediaset Italia | iptv-org | 线路待核 |
@@ -222,6 +223,7 @@
 | 国外频道 · 意大利 | — | NewSignal | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Nickelodeon | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | NoKepTV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | NoiTV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Nove | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Nuova TV 1 | iptv-org | 线路待核 |
@@ -328,11 +330,11 @@
 | 国外频道 · 意大利 | — | Rai Yoyo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rainbow | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Real Time | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | ReggioTV | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | ReggioTV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rei TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 4 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 55 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Rete 8 | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Rete 8 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 8 Sport | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 8 VGA | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Rete 82+ | iptv-org | 线路待核 |
@@ -486,7 +488,7 @@
 | 国外频道 · 意大利 | — | TV Campane 1 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Campane 2 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Luna | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TV Prato | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | TV Prato | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | TV Qui Modena | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Sei | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Yes Italia | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 意大利 | — | Tele Abruzzo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Tele Chiara | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Tele Clusone | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Tele Costa Smeralda | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Tele Dehon | iptv-org | 线路待核 |

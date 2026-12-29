@@ -137,7 +137,7 @@
 | 国外频道 · 乌拉圭 | — | TV Ciudad | iptv-org | 线路待核 |
 | 国外频道 · 乌拉圭 | — | TV Libre | iptv-org | 线路待核 |
 | 国外频道 · 乌拉圭 | — | TV Rochense | iptv-org | 线路待核 |
-| 国外频道 · 乌拉圭 | — | TV Universal Uruguay | iptv-org | 线路待核 |
+| 国外频道 · 乌拉圭 | — | TV Universal Uruguay | iptv-org | 短时快检 |
 | 国外频道 · 乌拉圭 | — | TV5 Artigas | iptv-org | 线路待核 |
 | 国外频道 · 乌拉圭 | — | TVEO Dolores | iptv-org | 线路待核 |
 | 国外频道 · 乌拉圭 | — | TVFlorida | iptv-org | 线路待核 |

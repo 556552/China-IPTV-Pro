@@ -240,6 +240,7 @@
 | 国外频道 · 巴西 | — | MyTime Movie Network | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | N Sports | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | NDTV Record TV Criciuma | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | NERY TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | NSC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | NSC TV Blumenau | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | NSC TV Centro-Oeste | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 巴西 | — | TV Caravelas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Carioca | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Carioca Internacional | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Ceara | iptv-org | 线路待核 |

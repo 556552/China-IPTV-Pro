@@ -200,7 +200,7 @@
 | 国外频道 · 土耳其 | — | Kanal B | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal D | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal D Drama | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Kanal Firat | iptv-org | 60 秒解码 |
+| 国外频道 · 土耳其 | — | Kanal Firat | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal S | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal Turk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal Urfa | iptv-org | 线路待核 |
@@ -334,7 +334,7 @@
 | 国外频道 · 土耳其 | — | TRT Diyanet Cocuk | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | TRT EBA | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Genc | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TRT Haber | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | TRT Haber | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | TRT Kurdi | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Muzik | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Spor | iptv-org | 线路待核 |
@@ -349,7 +349,7 @@
 | 国外频道 · 土耳其 | — | TV 38 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 4 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 41 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TV 42 | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | TV 42 | iptv-org | 短时快检 |
 | 国外频道 · 土耳其 | — | TV 5 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 52 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 8.5 | iptv-org | 线路待核 |

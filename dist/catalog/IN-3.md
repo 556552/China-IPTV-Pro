@@ -139,7 +139,7 @@
 | 国外频道 · 印度 | — | Sahana News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sahara One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sai Leela | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sai TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Sai TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Sai TV Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sairam TV | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Sakshi TV | iptv-org | 线路待核 |
@@ -382,7 +382,7 @@
 | 国外频道 · 印度 | — | TV 100 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV 100 National | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV 24 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | TV BRICS English | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | TV BRICS English | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | TV NXT Marathi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV13 Gujarati | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV27 News | iptv-org | 线路待核 |
@@ -400,12 +400,12 @@
 | 国外频道 · 印度 | — | TV9 Punjab/Himachal Pradesh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV9 Tamil | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV9 Telugu | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | TVN News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Taaza TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | TVN News | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Taaza TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Tabbar Hits | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tamil Cinema Club | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Tamil Janam | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Tamilan TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Tamil Janam | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Tamilan TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tar TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tara TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tarang Music | iptv-org | 线路待核 |
@@ -438,15 +438,15 @@
 | 国外频道 · 印度 | — | Telugu One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ten Cricket | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Ten News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Thalaa TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Thalaa TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Thanima | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Thanthi One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Thanthi TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | The Bonus | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | The Bonus | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | The Chanakya TV Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | The Hind24 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | The Jungle Book | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | The Movie Club | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | The Movie Club | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | The News Post | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | The Unmute | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | The Voice TV | iptv-org | 线路待核 |

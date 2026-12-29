@@ -69,7 +69,7 @@
 | 国外频道 · 刚果（金） | — | EGG PRO TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | EMCI TV Afrique | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | ERB TV | iptv-org | 线路待核 |
-| 国外频道 · 刚果（金） | — | EVI TV | iptv-org | 300 秒解码 |
+| 国外频道 · 刚果（金） | — | EVI TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Ecopolis TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Eden City TV | iptv-org | 线路待核 |
 | 国外频道 · 刚果（金） | — | Educ TV | iptv-org | 线路待核 |

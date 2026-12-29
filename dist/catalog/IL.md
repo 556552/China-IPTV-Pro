@@ -55,7 +55,7 @@
 | 国外频道 · 以色列 | — | FreeTV Movies Israeli | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Romantic | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Thriller | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | FreeTV Music | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | FreeTV Music | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | FreeTV Series Global | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | GTV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Good Life | iptv-org | 线路待核 |

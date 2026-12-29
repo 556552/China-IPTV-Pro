@@ -27,7 +27,7 @@
 | 国外频道 · 西班牙 | — | 3Cat Plats bruts | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 3CatInfo | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 7 La Rioja | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 7TV | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | 7TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 8 La Marina TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 8 TV Cadiz | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 8madrid TV | iptv-org | 线路待核 |
@@ -384,7 +384,7 @@
 | 国外频道 · 西班牙 | — | Liga de Campeones por Movistar Plus+ | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | LiraTV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Lleida Televisio | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Logos TV | iptv-org | 60 秒解码 |
+| 国外频道 · 西班牙 | — | Logos TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV Estudio | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV Kids | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Logos TV Salud | iptv-org | 线路待核 |

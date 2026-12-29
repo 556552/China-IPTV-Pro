@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 巴西 | — | TV Ceara | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Centro America | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Centro America Cuiaba | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Centro America Rondonopolis | iptv-org | 线路待核 |
@@ -156,7 +157,7 @@
 | 国外频道 · 巴西 | — | TV Ponta do Seixas | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Precabura | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Profissao | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Ra Tim Bum | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | TV Ra Tim Bum | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Reme | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Rio Grande | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Rio Preto | iptv-org | 线路待核 |
@@ -168,7 +169,7 @@
 | 国外频道 · 巴西 | — | TV Santa Cruz | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Sao Francisco | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Sao Luis | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Sao Raimundo | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | TV Sao Raimundo | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | TV Senado | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Sergipe | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Series | iptv-org | 线路待核 |
@@ -263,8 +264,8 @@
 | 国外频道 · 巴西 | — | Telecine Premium | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Telecine Touch | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Tere TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Terra Viva | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TikTok Radio Brasil | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Terra Viva | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | TikTok Radio Brasil | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Times Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Tooncast Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Travel Box Brazil | iptv-org | 线路待核 |

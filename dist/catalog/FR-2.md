@@ -17,7 +17,7 @@
 | 国外频道 · 法国 | — | Telesud | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Teletoon+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Television Locale du Choletais | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Teva | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Teva | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TiJi | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | TiVi5 Monde | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Top Sante TV | iptv-org | 线路待核 |
@@ -25,7 +25,7 @@
 | 国外频道 · 法国 | — | Trace Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Afrikora | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Ayiti | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Trace Brazuca | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Trace Brazuca | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Trace Caribbean | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Christmas | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Gospel | iptv-org | 线路待核 |

@@ -144,7 +144,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Alien Invasion | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Britit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Brittisk Crime &amp; Drama | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Bud &amp; Terence | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Pluto TV Bud &amp; Terence | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Pluto TV Buskis | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Danske klassikere | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokkarit | iptv-org | 线路待核 |
@@ -218,7 +218,7 @@
 | 国外频道 · 瑞典 | — | South Park: Butters Collection | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | South Park: Into the Stars | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SportExpressen TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Star Trek Movies | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Star Trek Movies | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Star Trek: The Original Series | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Stugfixarna Norge | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Sundskanalen | iptv-org | 线路待核 |
@@ -227,7 +227,7 @@
 | 国外频道 · 瑞典 | — | SvampBob Fyrkant | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SvampeBob Firkant | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Svenska Hollywoodfruar | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Svenska Truckers | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Svenska Truckers | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | SverigeKanalen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | TLC | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | TV Malmo | iptv-org | 线路待核 |

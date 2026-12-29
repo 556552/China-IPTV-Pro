@@ -42,7 +42,7 @@
 | 国外频道 · 德国 | — | Avatar | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Awkward | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BIG BROTHER CLASSIC | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | BLK Regional TV | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | BLK Regional TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BR Fernsehen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BW TV Alpha | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BW TV Bravo | iptv-org | 线路待核 |
@@ -234,7 +234,7 @@
 | 国外频道 · 德国 | — | Motorvision+ | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Moviepilot TV mit Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Muldental TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Munchen TV | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Munchen TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Muxx.tv | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | My Dirty Mobile | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | MyTVplus | iptv-org | 线路待核 |
@@ -260,7 +260,7 @@
 | 国外频道 · 德国 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Niederbayern TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Niederbayern TV Deggendorf &amp; Straubing | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Niederbayern TV Landshut | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Niederbayern TV Landshut | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Niederbayern TV Passau | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Niederbayern TV Satellit | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Nitro | iptv-org | 线路待核 |
@@ -405,8 +405,8 @@
 | 国外频道 · 德国 | — | Pluto TV Retro Toons | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Sanfte Beruhrungen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Scherzi e risate | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Sci-fi Series | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Serie | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Sci-fi Series | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Serie | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Serie Crime | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Serie Sci-Fi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Series Fantastiques | iptv-org | 线路待核 |
@@ -450,7 +450,7 @@
 | 国外频道 · 德国 | — | RNF | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RON TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RT DE | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | RTL | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | RTL | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | RTL Bayern | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RTL Crime | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RTL Hessen | iptv-org | 线路待核 |

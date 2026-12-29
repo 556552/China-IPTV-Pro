@@ -399,7 +399,7 @@
 | 国外频道 · 阿根廷 | — | TV Estacion Mix | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | TV Mana Argentina | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | TV Publica Fueguina | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | TV Publica Marcos Paz | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | TV Publica Marcos Paz | iptv-org | 60 秒解码 |
 | 国外频道 · 阿根廷 | — | TV Sindical | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | TV Solidaria | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | TV Universidad | iptv-org | 线路待核 |
