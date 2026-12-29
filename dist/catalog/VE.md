@@ -137,6 +137,7 @@
 | 国外频道 · 委内瑞拉 | — | Super Trendy Valencia 101.9 FM | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | TAM TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | TNO Radio | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | TNT | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | TRP | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | TRT | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | TRV | iptv-org | 线路待核 |

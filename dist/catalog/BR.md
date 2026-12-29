@@ -25,7 +25,7 @@
 | 国外频道 · 巴西 | — | Animestation | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Araruna TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Aratu On | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Arte 1 | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Arte 1 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Ascame TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Assembleia Legislativa TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Auge TV | iptv-org | 线路待核 |

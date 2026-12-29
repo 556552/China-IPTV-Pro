@@ -237,7 +237,7 @@
 | 国外频道 · 智利 | — | Maulevision | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Maxima FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Maxima FM Chile | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Mega | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | Mega | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Mega 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Mega Ficcion | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Meganoticias Ahora | iptv-org | 线路待核 |
@@ -359,7 +359,7 @@
 | 国外频道 · 智利 | — | Retro Plus | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Retro Plus 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Retro Plus 3 | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Retromusica Television | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | Retromusica Television | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Rewind TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Rial TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Riovision | iptv-org | 线路待核 |
@@ -369,7 +369,7 @@
 | 国外频道 · 智利 | — | Ruidos FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | SB Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | SUR TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Sabor TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Sabor TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Salesianos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | San Nicolas TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Santa Maria Television | iptv-org | 线路待核 |
@@ -410,7 +410,7 @@
 | 国外频道 · 智利 | — | TV Salud | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV Senado | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV UCT | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | TV Usach | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | TV Usach | iptv-org | 60 秒解码 |
 | 国外频道 · 智利 | — | TV+ | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV+ 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | TV2 Choapa | iptv-org | 线路待核 |
@@ -441,7 +441,7 @@
 | 国外频道 · 智利 | — | Temuco Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tendencias Prime | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Terranova Television | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Tevex | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Tevex | iptv-org | 60 秒解码 |
 | 国外频道 · 智利 | — | Thema Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tres Puntos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Tu Canal Colina | iptv-org | 线路待核 |

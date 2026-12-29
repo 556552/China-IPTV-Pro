@@ -259,7 +259,7 @@
 | 国外频道 · 尼日利亚 | — | Superscreen TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Surebet 247 Horse Racing | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Surebet 247 Num Games | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | Synagogue TV | iptv-org | 线路待核 |
+| 国外频道 · 尼日利亚 | — | Synagogue TV | iptv-org | 300 秒解码 |
 | 国外频道 · 尼日利亚 | — | TNT TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | TV Sapientia | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | TV Taraba | iptv-org | 线路待核 |

@@ -347,7 +347,7 @@
 | 国外频道 · 乌克兰 | — | TV21 Ungvar | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | TV7 Kharkiv | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | TV7+ | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | TVA | iptv-org | 300 秒解码 |
+| 国外频道 · 乌克兰 | — | TVA | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | TVIQ | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Telekanal RAI | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Televsesvit | iptv-org | 线路待核 |

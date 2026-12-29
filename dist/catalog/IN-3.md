@@ -94,8 +94,8 @@
 | 国外频道 · 印度 | — | Real News Kerala | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Real TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Relax TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Rengoni | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Reporter TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Rengoni | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Reporter TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Republic Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Bharat | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Republic Business | iptv-org | 线路待核 |
@@ -139,9 +139,9 @@
 | 国外频道 · 印度 | — | Sahana News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sahara One | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Sai Leela | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sai TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Sai TV | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Sai TV Telugu | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Sairam TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Sairam TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Sakshi TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Salaam TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Salvation TV | iptv-org | 线路待核 |
@@ -394,7 +394,7 @@
 | 国外频道 · 印度 | — | TV7 National | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV9 Bangla | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV9 Bharatvarsh | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 印度 | — | TV9 Gujarati | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | TV9 Gujarati | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV9 Kannada | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV9 Marathi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TV9 Punjab/Himachal Pradesh | iptv-org | 线路待核 |
@@ -402,13 +402,13 @@
 | 国外频道 · 印度 | — | TV9 Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | TVN News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Taaza TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Tabbar Hits | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Tabbar Hits | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tamil Cinema Club | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tamil Janam | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Tamilan TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Tar TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Tara TV | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Tarang Music | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Tara TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Tarang Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tarang TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tata Play Bollywood Premiere | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Tata Play Theatre | iptv-org | 线路待核 |

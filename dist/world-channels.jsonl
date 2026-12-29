@@ -4128,6 +4128,7 @@
 {"id":"CNNBusinessArabic.ae","name":"CNN Business Arabic","aliases":["CNN Business Arabic"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
 {"id":"CNNChile.cl","name":"CNN Chile","aliases":["CNN Chile"],"country":"cl","level":"foreign","group":"国外频道 · 智利"}
 {"id":"CNNHeadlines.us","name":"CNN Headlines","aliases":["CNN Headlines"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"CNNHeadlinesInternational.us","name":"CNN Headlines International","aliases":["CNN Headlines International"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"CNNIndonesia.id","name":"CNN Indonesia","aliases":["CNN Indonesia"],"country":"id","level":"foreign","group":"国外频道 · 印度尼西亚"}
 {"id":"CNNInternational.us","name":"CNN International","aliases":["CNN International","CNNi"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"CNNNews18.in","name":"CNN News 18","aliases":["CNN News 18"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
@@ -12560,6 +12561,7 @@
 {"id":"KTVB72.us","name":"KTVB 7.2","aliases":["KTVB 7.2","24/7 NewsChannel","24/7"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KTVBangla.in","name":"KTV Bangla","aliases":["KTV Bangla","Tribe TV"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"KTVChannel8.gy","name":"KTV Channel 8","aliases":["KTV Channel 8"],"country":"gy","level":"foreign","group":"国外频道 · 圭亚那"}
+{"id":"KTVEnglish.de","name":"K-TV English","aliases":["K-TV English"],"country":"de","level":"foreign","group":"国外频道 · 德国"}
 {"id":"KTVEthraa.kw","name":"KTV Ethraa","aliases":["KTV Ethraa"],"country":"kw","level":"foreign","group":"国外频道 · 科威特"}
 {"id":"KTVGlobal.uk","name":"KTV Global","aliases":["KTV Global"],"country":"uk","level":"foreign","group":"国外频道 · 英国"}
 {"id":"KTVGuyane.gf","name":"KTV Guyane","aliases":["KTV Guyane"],"country":"gf","level":"foreign","group":"国外频道 · 法属圭亚那"}
@@ -14934,6 +14936,7 @@
 {"id":"MarmitonTV.fr","name":"Marmiton TV","aliases":["Marmiton TV"],"country":"fr","level":"foreign","group":"国外频道 · 法国"}
 {"id":"MarneuliTV.ge","name":"Marneuli TV","aliases":["Marneuli TV"],"country":"ge","level":"foreign","group":"国外频道 · 格鲁吉亚"}
 {"id":"MaronasEntertainment.uy","name":"Maronas Entertainment","aliases":["Maronas Entertainment"],"country":"uy","level":"foreign","group":"国外频道 · 乌拉圭"}
+{"id":"MarosvasarhelyiRadioRomania.ro","name":"Marosvasarhelyi Radio Romania","aliases":["Marosvasarhelyi Radio Romania","MRR"],"country":"ro","level":"foreign","group":"国外频道 · 罗马尼亚"}
 {"id":"MaroussiotikaTV.gr","name":"Maroussiotika TV","aliases":["Maroussiotika TV"],"country":"gr","level":"foreign","group":"国外频道 · 希腊"}
 {"id":"MarqueeSportsNetwork.us","name":"Marquee Sports Network","aliases":["Marquee Sports Network"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"MarriedwithChildren.us","name":"Married with Children","aliases":["Married with Children"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -15673,7 +15676,6 @@
 {"id":"MtunesPlus.in","name":"Mtunes Plus","aliases":["Mtunes Plus"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"MuOdiaTV.in","name":"Mu Odia TV","aliases":["Mu Odia TV"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"MuadzTV.id","name":"Muadz TV","aliases":["Muadz TV"],"country":"id","level":"foreign","group":"国外频道 · 印度尼西亚"}
-{"id":"Much.ar","name":"Much","aliases":["Much"],"country":"ar","level":"foreign","group":"国外频道 · 阿根廷"}
 {"id":"Much.ca","name":"Much","aliases":["Much","MuchMusic"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"MuganTV.az","name":"Mugan TV","aliases":["Mugan TV"],"country":"az","level":"foreign","group":"国外频道 · 阿塞拜疆"}
 {"id":"MuhasaTV.ng","name":"Muhasa TV","aliases":["Muhasa TV"],"country":"ng","level":"foreign","group":"国外频道 · 尼日利亚"}
@@ -24449,6 +24451,7 @@
 {"id":"TNPNews.in","name":"TNP News","aliases":["TNP News"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"TNT.ru","name":"TNT","aliases":["TNT"],"country":"ru","level":"foreign","group":"国外频道 · 俄罗斯"}
 {"id":"TNT.us","name":"TNT","aliases":["TNT"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"TNT.ve","name":"TNT","aliases":["TNT"],"country":"ve","level":"foreign","group":"国外频道 · 委内瑞拉"}
 {"id":"TNT4.ru","name":"TNT4","aliases":["TNT4"],"country":"ru","level":"foreign","group":"国外频道 · 俄罗斯"}
 {"id":"TNT4International.ru","name":"TNT4 International","aliases":["TNT4 International"],"country":"ru","level":"foreign","group":"国外频道 · 俄罗斯"}
 {"id":"TNTAfrica.uk","name":"TNT Africa","aliases":["TNT Africa","Turner Classic Movies"],"country":"uk","level":"foreign","group":"国外频道 · 英国"}
@@ -24457,7 +24460,7 @@
 {"id":"TNTKidsTV.ba","name":"TNT Kids TV","aliases":["TNT Kids TV"],"country":"ba","level":"foreign","group":"国外频道 · 波斯尼亚和黑塞哥维那"}
 {"id":"TNTLatinAmerica.us","name":"TNT Latin America","aliases":["TNT Latin America"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"TNTNovelas.mx","name":"TNT Novelas","aliases":["TNT Novelas"],"country":"mx","level":"foreign","group":"国外频道 · 墨西哥"}
-{"id":"TNTNovelas.us","name":"TNT Novelas","aliases":["TNT Novelas"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"TNTNovelasLatinAmerica.us","name":"TNT Novelas Latin America","aliases":["TNT Novelas Latin America"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"TNTSeriesLatinAmerica.us","name":"TNT Series Latin America","aliases":["TNT Series Latin America"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"TNTSports.ar","name":"TNT Sports","aliases":["TNT Sports"],"country":"ar","level":"foreign","group":"国外频道 · 阿根廷"}
 {"id":"TNTSports.br","name":"TNT Sports","aliases":["TNT Sports","TNT Sports Brasil"],"country":"br","level":"foreign","group":"国外频道 · 巴西"}

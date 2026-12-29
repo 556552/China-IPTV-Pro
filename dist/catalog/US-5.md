@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | KIIO-LD 10.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KIIO-LD 10.4 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KIKU 20.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KIMG-LD 57.8 | iptv-org | 线路待核 |
@@ -361,10 +362,10 @@
 | 国外频道 · 美国 | — | Local Origination Channel 26 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Localish | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Logo | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Logo Pluto TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Logo Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Logos TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Logos TV English | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Lone Star | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Lone Star | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Longmont Public Media Channel 14 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Longmont Public Media Channel 16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Longmont Public Media Channel 8/880 | iptv-org | 线路待核 |
@@ -388,13 +389,13 @@
 | 国外频道 · 美国 | — | Loop Trending | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Loop Unwind | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Loop Yacht Rock | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Los Asesinatos de Midsomer | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Los archivos del FBI | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Los Asesinatos de Midsomer | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Los archivos del FBI | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Lost Cartoon Treasures | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Louis La Brocante | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Louis La Brocante | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Loupe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Loupe 4K | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Love &amp; Hip Hop | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Love &amp; Hip Hop | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Love Nature en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Love Thy Neighbor | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Love and Hip Hop | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | MMC-TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MMTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MNN Community | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MNN Culture | iptv-org | 线路待核 |

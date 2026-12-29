@@ -117,7 +117,7 @@
 | 国外频道 · 英国 | — | Blaze | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Blippi &amp; Friends | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Bluey | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Boomerang | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | Boomerang | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Brit Asia TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | British Muslim TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CBBC | iptv-org | 线路待核 |
@@ -504,5 +504,5 @@
 | 国外频道 · 英国 | — | Somali Cable TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Songbird | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Sony Max | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Space Live powered by sen | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | Space Live powered by sen | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Spark TV | iptv-org | 线路待核 |

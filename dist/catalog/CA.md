@@ -208,7 +208,7 @@
 | 国外频道 · 加拿大 | — | Global News: BC1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global Television Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Greek Music Channel | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | GurSikh Sabha TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | GurSikh Sabha TV | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | Gusto TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | HBO 1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | HBO 2 | iptv-org | 线路待核 |
@@ -326,7 +326,7 @@
 | 国外频道 · 加拿大 | — | Oxygen True Crime | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | PTC Punjabi Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | PalmaresADISQ par Stingray | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Pamir TV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Pamir TV | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | Pardesi TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Parnian TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Penthouse TV | iptv-org | 线路待核 |

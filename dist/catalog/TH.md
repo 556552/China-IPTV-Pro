@@ -62,7 +62,7 @@
 | 国外频道 · 泰国 | — | Fox Thai | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | GCJ O Shopping | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | GCJ O Shopping 2 | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | GMM 25 | iptv-org | 300 秒解码 |
+| 国外频道 · 泰国 | — | GMM 25 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Golf Channel | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Good Idea TV | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Halal TV | iptv-org | 线路待核 |

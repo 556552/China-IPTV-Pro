@@ -110,7 +110,7 @@
 | 国外频道 · 以色列 | — | Patefona TV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Pele | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Ran TV Israel | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Reality Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 以色列 | — | Reality Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Relevant TV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Savri Maranan | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Shelanu.TV | iptv-org | 线路待核 |
@@ -141,7 +141,7 @@
 | 国外频道 · 以色列 | — | Wedding at First Sight Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Wiz TV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Yaldut Israelit | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Yalduti | iptv-org | 300 秒解码 |
+| 国外频道 · 以色列 | — | Yalduti | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Yalduti Songs | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Yam Tichoni | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Yam Tichoni + | iptv-org | 线路待核 |

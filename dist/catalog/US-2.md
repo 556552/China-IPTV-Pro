@@ -235,6 +235,7 @@
 | 国外频道 · 美国 | — | CNJN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN Headlines | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | CNN Headlines International | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN International | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN Originals | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN RePlay | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | Cox Enfield Public Access | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Coyote Radio | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Cozi TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Crackle | iptv-org | 线路待核 |

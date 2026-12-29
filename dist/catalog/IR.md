@@ -78,7 +78,7 @@
 | 国外频道 · 伊朗 | — | IRNA 24 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | ITV Life | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | ITV Persian Music | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Ilam TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Ilam TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Imam Hussein TV1 Farsi | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Iran Beauty | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Iran Jewish TV | iptv-org | 线路待核 |
@@ -150,7 +150,7 @@
 | 国外频道 · 伊朗 | — | Sahar Kurdi | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sahar Urdu | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Salam TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Salamat TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Salamat TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Sarbedaran TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Semnan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Sepanj TV | iptv-org | 线路待核 |

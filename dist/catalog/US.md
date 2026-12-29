@@ -47,7 +47,7 @@
 | 国外频道 · 美国 | — | 5 Cruising with Jane McDonald | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 5 Destination Britain | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 5 GP's | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | 50 Cent Action | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | 50 Cent Action | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 6 Wise Tv | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 60 Days In by A&amp;E | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | 69News Weather Channel | iptv-org | 线路待核 |
@@ -83,7 +83,7 @@
 | 国外频道 · 美国 | — | ABN Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Banghali | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Bible Movies Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABN China | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | ABN China | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN TV India | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Turkey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Urdu | iptv-org | 线路待核 |

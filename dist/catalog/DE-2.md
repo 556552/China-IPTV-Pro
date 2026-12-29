@@ -6,13 +6,14 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 德国 | — | Schlagerparadies.TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | SchwarzRotGoldTV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Scooore | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Scorpion | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Seenluft24 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Sender Neu Jerusalem | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | SensaCine TV x Pluto | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Series by Pluto TV | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Series by Pluto TV | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | ServusTV Deutschland | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Shop 24 Direct | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Shop LC Deutschland | iptv-org | 线路待核 |
@@ -116,7 +117,7 @@
 | 国外频道 · 德国 | — | TV Berlin | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TV Bozsike Hamburg HD | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TV Halle | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | TV Ingolstadt | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | TV Ingolstadt | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TV Mainfranken | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TV Mittelrhein | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TV Oberfranken | iptv-org | 线路待核 |
@@ -127,7 +128,7 @@
 | 国外频道 · 德国 | — | TVA | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TVRUS | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TVRUS+ | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Takeshi's Castle | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Takeshi's Castle | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Teenage Mutant Ninja Turtles | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Teins TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | TeleGold | iptv-org | 线路待核 |

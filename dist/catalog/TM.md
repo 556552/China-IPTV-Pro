@@ -11,4 +11,4 @@
 | 国外频道 · 土库曼斯坦 | — | Turkmen Owazy | iptv-org | 线路待核 |
 | 国外频道 · 土库曼斯坦 | — | Turkmenistan | iptv-org | 线路待核 |
 | 国外频道 · 土库曼斯坦 | — | Turkmenistan Sport | iptv-org | 线路待核 |
-| 国外频道 · 土库曼斯坦 | — | Yaslyk | iptv-org | 线路待核 |
+| 国外频道 · 土库曼斯坦 | — | Yaslyk | iptv-org | 60 秒解码 |

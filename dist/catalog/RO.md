@@ -133,6 +133,7 @@
 | 国外频道 · 罗马尼亚 | — | MISA TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Magic TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Maria TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Marosvasarhelyi Radio Romania | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | MediCOOL TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Medika TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | MeteoTV.TV | iptv-org | 线路待核 |
@@ -194,7 +195,7 @@
 | 国外频道 · 罗马尼亚 | — | Radio Fx Net | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Radio Romania 3Net | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Radio Romania Antena Satelor | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Radio Romania Iasi | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Radio Romania Iasi | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Radio Romania Oltenia-Craiova | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Radio Romania Resita | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Radio Romania Targu Mures | iptv-org | 线路待核 |
@@ -234,7 +235,7 @@
 | 国外频道 · 罗马尼亚 | — | TV1000 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVPlus Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR 1 | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 60 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TVR 3 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Cluj | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Craiova | iptv-org | 线路待核 |
@@ -242,7 +243,7 @@
 | 国外频道 · 罗马尼亚 | — | TVR Folclor | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Iasi | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Info | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR International | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TVR International | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TVR Sport | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Targu-Mures | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Timisoara | iptv-org | 线路待核 |

@@ -115,9 +115,9 @@
 | 国外频道 · 瑞典 | — | Medium | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Merry Christmas from Viafree | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Miracle Channel | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Mit plastikmareridt | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Musik i Syd Channel | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | NCIS: Det bedste med Gibbs | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | NCIS: Det bedste med Gibbs | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Det bedste med Tony &amp; Ziva | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Gibbsin parhaat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | NCIS: Tonyn ja Zivan parhaat | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Alien Invasion | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Britit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Brittisk Crime &amp; Drama | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Bud &amp; Terence | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Bud &amp; Terence | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Pluto TV Buskis | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Danske klassikere | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokkarit | iptv-org | 线路待核 |
@@ -191,8 +191,8 @@
 | 国外频道 · 瑞典 | — | Pluto TV Varldskrigen | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Verdenskrigene | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Vintage | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Wild West | iptv-org | 60 秒解码 |
-| 国外频道 · 瑞典 | — | PodRadio pa Pluto TV | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Wild West | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | PodRadio pa Pluto TV | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | RTV AlbSe | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Reno 911 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Ridiculousness: Nya avsnitt | iptv-org | 线路待核 |
@@ -205,7 +205,7 @@
 | 国外频道 · 瑞典 | — | SVT1 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SVT2 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SVT24 | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Sabrina the Teenage Witch | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Sabrina the Teenage Witch | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Scorpion | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Sjuan | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Skjonnhetsfellen Danmark | iptv-org | 线路待核 |
@@ -225,7 +225,7 @@
 | 国外频道 · 瑞典 | — | Suroyo TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Suryoyo Sat | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SvampBob Fyrkant | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | SvampeBob Firkant | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | SvampeBob Firkant | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Svenska Hollywoodfruar | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Svenska Truckers | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | SverigeKanalen | iptv-org | 线路待核 |
@@ -284,7 +284,7 @@
 | 国外频道 · 瑞典 | — | V Sport Ultra HD | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | V Sport Vinter | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Vastmanlands TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Viafree Movies | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Viafree Movies | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Viasat Explore | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Viasat History | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Viasat Nature | iptv-org | 线路待核 |

@@ -52,14 +52,14 @@
 | 国外频道 · 西班牙 | — | TV3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV3CAT | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV4 | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | TV4 La Vall | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | TV4 La Vall | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVA | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVCS | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVCentro Andalucia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVE Internacional America | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVE Internacional Asia-Oceania | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVE Internacional Europe | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | TVE Star | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | TVE Star | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | TVG Cativos | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVG Cultural | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVG Evento 1 | iptv-org | 线路待核 |

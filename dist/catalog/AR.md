@@ -209,7 +209,7 @@
 | 国外频道 · 阿根廷 | — | Canal Pulpo TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Rural | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Santa Maria | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal Showsport | iptv-org | 短时快检 |
+| 国外频道 · 阿根廷 | — | Canal Showsport | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Siete | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal Siete Colon | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal TDC | iptv-org | 线路待核 |
@@ -231,7 +231,7 @@
 | 国外频道 · 阿根廷 | — | Cine.Ar | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad Magazine | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Ciudad Magica | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Ciudad TV Resistencia | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Ciudad TV Resistencia | iptv-org | 短时快检 |
 | 国外频道 · 阿根廷 | — | CnAr Deportes | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | CnAr Noticias | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Comarca TV | iptv-org | 线路待核 |
@@ -325,7 +325,6 @@
 | 国外频道 · 阿根廷 | — | Misiones Cuatro | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Monte TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Moreno Vision | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Much | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Multimedios Colonia Avellaneda | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Multivision Federal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | MusicTop | iptv-org | 线路待核 |
@@ -423,7 +422,7 @@
 | 国外频道 · 阿根廷 | — | Telefe Buenos Aires | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Cordoba | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Interior | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Telefe Internacional | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Telefe Internacional | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Rosario | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Salta | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Telefe Santa Fe | iptv-org | 线路待核 |

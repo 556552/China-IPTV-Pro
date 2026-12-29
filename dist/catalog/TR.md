@@ -195,7 +195,7 @@
 | 国外频道 · 土耳其 | — | Kanal 58 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal 68 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal 7 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Kanal 7 Avrupa | iptv-org | 60 秒解码 |
+| 国外频道 · 土耳其 | — | Kanal 7 Avrupa | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal Avrupa | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal B | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Kanal D | iptv-org | 线路待核 |
@@ -322,7 +322,7 @@
 | 国外频道 · 土耳其 | — | TLC | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TMB | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TR 35 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TRT 1 | iptv-org | 60 秒解码 |
+| 国外频道 · 土耳其 | — | TRT 1 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT 2 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT 3 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT 4K | iptv-org | 线路待核 |
@@ -331,7 +331,7 @@
 | 国外频道 · 土耳其 | — | TRT Belgesel | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Cocuk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Cocuk +8 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TRT Diyanet Cocuk | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | TRT Diyanet Cocuk | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | TRT EBA | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Genc | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Haber | iptv-org | 线路待核 |
@@ -348,7 +348,7 @@
 | 国外频道 · 土耳其 | — | TV 35 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 38 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 4 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TV 41 | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | TV 41 | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | TV 42 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 5 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 52 | iptv-org | 线路待核 |

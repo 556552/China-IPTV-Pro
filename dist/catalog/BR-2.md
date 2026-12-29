@@ -138,7 +138,7 @@
 | 国外频道 · 巴西 | — | TV Osorio News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV PE | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Padre Cicero | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | TV Pai Eterno | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | TV Pai Eterno | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | TV Pajucara | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Pampa | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | TV Pampa Norte | iptv-org | 线路待核 |

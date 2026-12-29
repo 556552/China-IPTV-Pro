@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Pluto TV Rich | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Romance | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Rugrats Crecidos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV SOS | iptv-org | 线路待核 |
@@ -173,10 +174,10 @@
 | 国外频道 · 美国 | — | Rainbow Squad | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rakuten Viki | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rally TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Rawhide | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Rawhide | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Raymond TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Real Extreme | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Families | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Life | iptv-org | 线路待核 |
@@ -235,7 +236,7 @@
 | 国外频道 · 美国 | — | Riverside Brookfield High School TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RiversideTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Roanoke Valley Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Roar | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Roar | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Rochester Community TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rochester Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Rochester Govt TV | iptv-org | 线路待核 |
@@ -441,7 +442,7 @@
 | 国外频道 · 美国 | — | Schwab Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sci-Fi 4U | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Science | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Scientology Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Scientology Network | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Scotch Plains TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Scottsdale Channel 11 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Scream Factory TV | iptv-org | 线路待核 |
@@ -451,13 +452,13 @@
 | 国外频道 · 美国 | — | ScreenPix Action | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ScreenPix Voices | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ScreenPix Westerns | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Scripps News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Scripps News | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Scripps Sports Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Searsport Channel 1301 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Searsport Channel 1303 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Seattle Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Secret Dealers | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Semillitas TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Semillitas TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Sensing Murder | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sent TV Global Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Septimo arte | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | Sky TV New York | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Skye XIII | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Slightly Off IFC | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Slopes TV | iptv-org | 线路待核 |

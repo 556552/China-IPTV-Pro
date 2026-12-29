@@ -174,6 +174,7 @@
 | 国外频道 · 德国 | — | Juwelo | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Juwelo Schweiz | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | K-TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | K-TV English | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | KW TV Wildau | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Kanal 13 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Kanal 9 Erzgebirge | iptv-org | 线路待核 |
@@ -353,7 +354,7 @@
 | 国外频道 · 德国 | — | Pluto TV Erotica | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Explore | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Family Movie Club | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Fantasy &amp; Horror | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Fantasy &amp; Horror | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Ferne Galaxien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Ancora Piu Romantici | iptv-org | 线路待核 |
@@ -449,7 +450,7 @@
 | 国外频道 · 德国 | — | RNF | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RON TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RT DE | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | RTL | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | RTL | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | RTL Bayern | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RTL Crime | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | RTL Hessen | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 德国 | — | Santhora Short Film | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Santhora TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Schlager Deluxe | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Schlagerparadies.TV | iptv-org | 线路待核 |

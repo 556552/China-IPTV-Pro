@@ -246,7 +246,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -278,7 +278,7 @@
 | 国外频道 · 法国 | — | ILTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | IMEARTH | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Infosport+ | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Into Crime | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Into Crime | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Investigation Discovery | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Iran Nama | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ivoire TV5 | iptv-org | 线路待核 |
@@ -439,7 +439,7 @@
 | 国外频道 · 法国 | — | Reveil TV SAT | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | RugbyZone.TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | SQOOL TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | SciFi | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | SciFi | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Science &amp; Vie TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ScreamIN | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Seasons | iptv-org | 线路待核 |
@@ -449,7 +449,7 @@
 | 国外频道 · 法国 | — | Sikka TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Blacklist | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Favoris | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Sony One Hits Action | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Sony One Hits Action | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Sony One Hits Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Comedie | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Sony One Series Thriller | iptv-org | 线路待核 |

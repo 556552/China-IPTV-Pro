@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Slopes TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Slow TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smart LifeStyle TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Smart Money Culture TV | iptv-org | 线路待核 |
@@ -223,7 +224,7 @@
 | 国外频道 · 美国 | — | TNC-TV-ED | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TNT | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TNT Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | TNT Novelas | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | TNT Novelas Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TNT Series Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TNT Sports | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TODAY All Day | iptv-org | 线路待核 |
@@ -301,7 +302,7 @@
 | 国外频道 · 美国 | — | TVS Select Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Silo Discount Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Soft Winds Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | TVS Sports | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | TVS Sports | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | TVS Sports Bureau | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Talk Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Tally Ho | iptv-org | 线路待核 |
@@ -310,7 +311,7 @@
 | 国外频道 · 美国 | — | TVS TeleSports | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Television Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Today Home Entertainment Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | TVS Travel Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | TVS Travel Network | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | TVS Turbo | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Variety Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TVS Vintage Network | iptv-org | 线路待核 |
@@ -328,9 +329,9 @@
 | 国外频道 · 美国 | — | Tankee | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tapesh 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Taste It TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Tastemade | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tastemade | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Tastemade Brasil | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Tastemade Travel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tastemade Travel | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Tastemade en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tastytrade | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Team Spirit | iptv-org | 线路待核 |
@@ -364,7 +365,7 @@
 | 国外频道 · 美国 | — | Tennessee Valley Sports Entertainment Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tennis Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Tennis Channel 2 | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | Teve Vida Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Teve Vida Network | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | The Addams Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Africa Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Amazing Race | iptv-org | 线路待核 |
@@ -374,7 +375,7 @@
 | 国外频道 · 美国 | — | The Beach Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Beverly Hillbillies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Boat Show | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Bob Ross Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Bob Ross Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Bob Ross Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Bold &amp; the Beautiful | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Brady Bunch | iptv-org | 线路待核 |
@@ -387,17 +388,17 @@
 | 国外频道 · 美国 | — | The City of Marina | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Coin Valut | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Colony Government Access | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Conners | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Conners | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Country Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Cowboy Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Craftistry | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Cross TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Design Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Design Network | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Doctors | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Elvis Presley Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Family Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Film Detective | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The First TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The First TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | The Florida Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Good Wife | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Grid | iptv-org | 线路待核 |
@@ -425,7 +426,7 @@
 | 国外频道 · 美国 | — | The Ohio Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Outdoor Cooking Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Peninsula Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | The Pink Panther | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Preview Channel | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | True Crime Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | True Crime Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | True History | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Truly | iptv-org | 线路待核 |

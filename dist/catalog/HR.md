@@ -82,7 +82,7 @@
 | 国外频道 · 克罗地亚 | — | STV | iptv-org | 线路待核 |
 | 国外频道 · 克罗地亚 | — | Saborska TV | iptv-org | 线路待核 |
 | 国外频道 · 克罗地亚 | — | Samobor TV | iptv-org | 线路待核 |
-| 国外频道 · 克罗地亚 | — | Shift TV | iptv-org | 线路待核 |
+| 国外频道 · 克罗地亚 | — | Shift TV | iptv-org | 300 秒解码 |
 | 国外频道 · 克罗地亚 | — | Sportska TV | iptv-org | 线路待核 |
 | 国外频道 · 克罗地亚 | — | TV Jadran | iptv-org | 线路待核 |
 | 国外频道 · 克罗地亚 | — | TV Nasice | iptv-org | 线路待核 |
