@@ -283,6 +283,7 @@ CETV4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 安徽卫视,http://204.12.221.218:8181/3m1080p/ahws.m3u8
 安徽卫视,http://198.204.228.26/live/ahwshd.m3u8
 安徽卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd
+东南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 东南卫视,http://192.151.150.154/live/dnwshd.m3u8
 东南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd
 东南卫视,http://198.204.228.26/live/dnwshd.m3u8
@@ -312,11 +313,13 @@ CETV4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 广东卫视,http://198.204.228.26/live/gdwshd.m3u8
 广东卫视,http://107.150.60.122/live/gdwshd.m3u8
 广东卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd
+广西卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
 广西卫视,http://198.204.228.26/live/gxwshd.m3u8
 广西卫视,http://204.12.221.218:8181/3m1080p/gxws.m3u8
 广西卫视,http://192.151.150.154/live/gxwshd.m3u8
 广西卫视,http://107.150.60.122/live/gxwshd.m3u8
 广西卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
+海南卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
 海南卫视,http://204.12.221.218:8181/3m1080p/lyws.m3u8
 海南卫视,http://sagrad.org:8181/3m1080p/lyws.m3u8
 海南卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
@@ -347,6 +350,7 @@ CETV4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 西藏卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
 西藏卫视,http://107.150.60.122/live/xzws.m3u8
 西藏卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws
+陕西卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 陕西卫视,http://192.151.150.154/live/snwshd.m3u8
 陕西卫视,http://198.204.228.26/live/snwshd.m3u8
 陕西卫视,http://8.138.214.88:1905/relay/shaanxi-satellite.m3u8
@@ -414,6 +418,7 @@ CETV4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 海峡卫视,http://192.151.150.154/live/hxws.m3u8
 海峡卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226342/index.m3u8
 海峡卫视,http://cdn5.163189.xyz/163189/hxws2
+厦门卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
 厦门卫视,http://192.151.150.154/live/xmws.m3u8
 厦门卫视,http://198.204.228.26/live/xmws.m3u8
 厦门卫视,http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8
@@ -426,10 +431,11 @@ CETV4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 大湾区卫视,http://173.208.234.146/live/nfws.m3u8
 大湾区卫视,http://107.150.60.122/live/nfws.m3u8
 大湾区卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
+深圳卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 深圳卫视,http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
+深圳卫视,http://107.150.60.122/live/szwshd.m3u8
 深圳卫视,http://192.151.150.154/live/szwshd.m3u8
 深圳卫视,http://198.204.228.26/live/szwshd.m3u8
-深圳卫视,http://107.150.60.122/live/szwshd.m3u8
 深圳卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
 三沙卫视,http://192.151.150.154/live/ssws.m3u8
 三沙卫视,http://198.204.228.26/live/ssws.m3u8
@@ -816,6 +822,7 @@ CCTV+ 国际视频通讯社 2,https://cd-live-stream.news.cctvplus.com/live/smil
 青州综合,http://1.94.31.214/php/qilu.php?id=wfqzzh
 滨州民生,https://lmt.binzhouw.com:8443/live/89874c6170d0.m3u8
 嘉祥综合,https://jsylivealone302.iqilu.com/jiaxiang/jiaxiang_tv01.m3u8
+临沂经济生活,https://m3u8-channel.lytv.tv/nmip-media/channellive/channel113571/playlist.m3u8
 10 天津地方,#genre#
 天津新闻,http://198.204.228.26/live/tjtv1.m3u8
 天津新闻,http://204.12.221.218:8181/3m1080p/tjtv1.m3u8
@@ -1179,6 +1186,7 @@ CCTV+ 国际视频通讯社 2,https://cd-live-stream.news.cctvplus.com/live/smil
 都市剧场,http://192.151.150.154/live/dsjchd.m3u8
 都市剧场,http://sagrad.org:8181/3m1080p/dsjchd.m3u8
 乐游,http://198.204.228.26/live/qjshd.m3u8
+上海金山电视台,http://pili-live-hls.wdit.com.cn/wditlive/8818dfe5f4df45ba9a3f32964d172fb2b6d3.m3u8
 20 江苏省市,#genre#
 江苏城市,http://8.138.7.223/so/tool/live/20261205081440_00011.m3u8
 江苏综艺,http://8.138.7.223/so/tool/live/20261205081440_00012.m3u8
@@ -1602,6 +1610,7 @@ Hunan Economy Channel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 长沙新闻综合,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226308/index.m3u8
 湖南快乐垂钓,http://173.208.212.130:8181/720p/hnklcd.m3u8
 湖南快乐垂钓,http://198.204.228.26/live/hnklcd.m3u8
+衡阳新闻综合,https://liveplay-srs.voc.com.cn/hls/tv/183_554704.m3u8
 30 广东地方,#genre#
 广东珠江,http://192.151.150.154/live/gdzj.m3u8
 广东珠江,http://204.12.221.218:8181/3m1080p/gdzj.m3u8
@@ -1709,6 +1718,9 @@ Dongguan Comprehensive News Channel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500
 潮州民生,http://113.64.146.48:1688/hls/4/index.m3u8
 广东移动,https://tv.ygo233.top/relay/gdtv-74.m3u8
 佛山城市生活,http://xhyx.gz.cn:1698/hls/23/index.m3u8
+潮州综合,http://xhyx.gz.cn:1698/hls/57/index.m3u8
+汕尾经济生活,http://xhyx.gz.cn:1698/hls/60/index.m3u8
+惠来综合,http://xhyx.gz.cn:1698/hls/7/index.m3u8
 31 广西地方,#genre#
 广西综艺旅游,http://192.151.150.154/live/gxzy.m3u8
 广西综艺旅游,http://8.138.7.223/so/tool/live/20261205081917_00018.m3u8
@@ -1889,6 +1901,7 @@ Dongguan Comprehensive News Channel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500
 37 云南市台,#genre#
 昭通新闻综合,http://hwapi.yntv.net/ew265l/5fkqnm.m3u8
 楚雄新闻信息,http://hwapi.yntv.net/ew265l/848y54.m3u8
+丽江新闻综合,https://live3f.lijiang.cn/live/tvzh_720p.m3u8
 38 西藏地方,#genre#
 西藏影视文化,http://8.138.7.223/so/tool/live/20261205082325_00020.m3u8
 那曲综合,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
