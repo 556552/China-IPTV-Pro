@@ -109,7 +109,7 @@
 | 国外频道 · 巴基斯坦 | — | JNN News | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Jalwa TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Jeejal News HD | iptv-org | 线路待核 |
-| 国外频道 · 巴基斯坦 | — | Jeremiah TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴基斯坦 | — | Jeremiah TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Jesus Christ TV Pakistan | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | JooMusic | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Joshua TV | iptv-org | 线路待核 |

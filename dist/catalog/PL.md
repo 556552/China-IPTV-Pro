@@ -321,7 +321,7 @@
 | 国外频道 · 波兰 | — | Telewizja Wabrzezno | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Telewizja Wolomin | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Telewizja Zabrze | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Telewizja iTTV | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | Telewizja iTTV | iptv-org | 短时快检 |
 | 国外频道 · 波兰 | — | The Reuters 60 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Timeless Dizi Channel | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Top Kids | iptv-org | 线路待核 |

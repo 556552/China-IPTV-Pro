@@ -15,7 +15,7 @@
 | 国外频道 · 匈牙利 | — | Arena4 | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | BTV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Bajai TV | iptv-org | 线路待核 |
-| 国外频道 · 匈牙利 | — | Balaton TV | iptv-org | 线路待核 |
+| 国外频道 · 匈牙利 | — | Balaton TV | iptv-org | 60 秒解码 |
 | 国外频道 · 匈牙利 | — | Bartok Radio | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Berente TV | iptv-org | 线路待核 |
 | 国外频道 · 匈牙利 | — | Budapest Europa Televizio | iptv-org | 线路待核 |

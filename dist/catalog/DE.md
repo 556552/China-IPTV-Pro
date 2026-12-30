@@ -60,9 +60,9 @@
 | 国外频道 · 德国 | — | Bjgtjme Free Movies | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Bob Esponja | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BonGusto | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | CC Pluto TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | CC Pluto TV | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | CNBC DACH | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | CSI: Crime Scene Investigation | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | CSI: Crime Scene Investigation | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Cagney &amp; Lacey | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Channel 21 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cin Cin | iptv-org | 线路待核 |
@@ -405,8 +405,8 @@
 | 国外频道 · 德国 | — | Pluto TV Retro Toons | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Sanfte Beruhrungen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Scherzi e risate | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Sci-fi Series | iptv-org | 300 秒解码 |
-| 国外频道 · 德国 | — | Pluto TV Serie | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Sci-fi Series | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Serie | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Serie Crime | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Serie Sci-Fi | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Series Fantastiques | iptv-org | 线路待核 |

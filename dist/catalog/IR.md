@@ -18,7 +18,7 @@
 | 国外频道 · 伊朗 | — | Aio Sport 1 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Aio Sport 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al Alam | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Al Wilayah | iptv-org | 300 秒解码 |
+| 国外频道 · 伊朗 | — | Al Wilayah | iptv-org | 短时快检 |
 | 国外频道 · 伊朗 | — | Al Zahra TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al-Ahvaz TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al-Kawthar TV | iptv-org | 线路待核 |

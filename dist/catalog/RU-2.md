@@ -246,7 +246,7 @@
 | 国外频道 · 俄罗斯 | — | TV 21 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV 21 International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV BRICS Russian | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | TV Centr | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 俄罗斯 | — | TV Centr | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | TV Centr International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV Extra | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV Guberniya | iptv-org | 线路待核 |
@@ -261,7 +261,7 @@
 | 国外频道 · 俄罗斯 | — | TVR24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TVTUR.TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Takt 24 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Tamyr | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Tamyr | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | Tansuj! | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Tararam! | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Tatarstan 24 | iptv-org | 线路待核 |
@@ -356,7 +356,7 @@
 | 国外频道 · 俄罗斯 | — | Vitrina TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Vkus | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Vkusnoe TV | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Vmeste-RF | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Vmeste-RF | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Volga | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Volgograd 1 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Volgograd 24 | iptv-org | 线路待核 |

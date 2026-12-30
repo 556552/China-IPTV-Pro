@@ -20,7 +20,7 @@
 | 国外频道 · 泰国 | — | Baan Baan TV 73 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Bangkok Channel | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Bluesky Channel | iptv-org | 线路待核 |
-| 国外频道 · 泰国 | — | Boom | iptv-org | 线路待核 |
+| 国外频道 · 泰国 | — | Boom | iptv-org | 300 秒解码 |
 | 国外频道 · 泰国 | — | Boonjan Pannee TV 123 | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Boonma TV | iptv-org | 线路待核 |
 | 国外频道 · 泰国 | — | Boonniyom TV | iptv-org | 线路待核 |

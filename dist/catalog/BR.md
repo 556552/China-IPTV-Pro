@@ -89,7 +89,7 @@
 | 国外频道 · 巴西 | — | Canal Saude | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Sete | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal TV Rio | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal UOL | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Canal UOL | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | Canal Viva | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal da Juventude Crista | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 线路待核 |

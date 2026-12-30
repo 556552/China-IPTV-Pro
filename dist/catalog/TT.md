@@ -9,7 +9,7 @@
 | 国外频道 · 特立尼达和多巴哥 | — | ACTN The Voice | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Atlantic TV | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Bhakti TV | iptv-org | 线路待核 |
-| 国外频道 · 特立尼达和多巴哥 | — | Bizz TV | iptv-org | 300 秒解码 |
+| 国外频道 · 特立尼达和多巴哥 | — | Bizz TV | iptv-org | 短时快检 |
 | 国外频道 · 特立尼达和多巴哥 | — | CCN TV6 | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | CNC3 | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Education Channel TV4 | iptv-org | 线路待核 |
@@ -38,7 +38,7 @@
 | 国外频道 · 特立尼达和多巴哥 | — | Synergy TV | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | TTT | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | TV Jaagriti | iptv-org | 线路待核 |
-| 国外频道 · 特立尼达和多巴哥 | — | The Islamic Network | iptv-org | 短时快检 |
+| 国外频道 · 特立尼达和多巴哥 | — | The Islamic Network | iptv-org | 300 秒解码 |
 | 国外频道 · 特立尼达和多巴哥 | — | The Parliament Channel | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Tobago Channel 5 | iptv-org | 线路待核 |
 | 国外频道 · 特立尼达和多巴哥 | — | Tobago Inspirational Network | iptv-org | 线路待核 |

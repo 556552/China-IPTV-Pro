@@ -60,7 +60,7 @@
 | 国外频道 · 智利 | — | CampusTV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 1 Nuble | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 11 Aysen | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Canal 13 | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Canal 13 | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Canal 2 Linares | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 2 Quellon | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 2 San Antonio | iptv-org | 线路待核 |
@@ -331,7 +331,7 @@
 | 国外频道 · 智利 | — | Radio Las Nieves | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Nuble | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Panoramica | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Popular TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Radio Popular TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Pudahuel | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Q | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Rancagua FM | iptv-org | 线路待核 |

@@ -13,7 +13,7 @@
 | 国外频道 · 波多黎各 | — | CDM Internacional | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Camarero Television | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | Canal 85 de Liberty | iptv-org | 线路待核 |
-| 国外频道 · 波多黎各 | — | Candelita TV | iptv-org | 线路待核 |
+| 国外频道 · 波多黎各 | — | Candelita TV | iptv-org | 300 秒解码 |
 | 国外频道 · 波多黎各 | — | Conectate TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | DNJ TV | iptv-org | 线路待核 |
 | 国外频道 · 波多黎各 | — | DeFiance Media | iptv-org | 线路待核 |

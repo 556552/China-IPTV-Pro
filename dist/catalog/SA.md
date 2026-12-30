@@ -140,7 +140,7 @@
 | 国外频道 · 沙特阿拉伯 | — | Rotana FM KSA | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Rotana Khalijia | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Rotana Kids | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Rotana Music | iptv-org | 短时快检 |
+| 国外频道 · 沙特阿拉伯 | — | Rotana Music | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Rotana Sydtelshasha | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Rotana+ | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | SBC | iptv-org | 线路待核 |

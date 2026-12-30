@@ -20,7 +20,7 @@
 | 国外频道 · 罗马尼亚 | — | Antena 3 Constanta | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena 3 Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena International | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Antena Monden | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Antena Monden | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Antena Stars | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | AntenaPlay Events | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | AntenaSport | iptv-org | 线路待核 |
@@ -31,7 +31,7 @@
 | 国外频道 · 罗马尼亚 | — | Asia TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Atlas TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Atomic Academy TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Atomic TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Atomic TV | iptv-org | 60 秒解码 |
 | 国外频道 · 罗马尼亚 | — | B1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Balcan Music TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Banat TV | iptv-org | 线路待核 |
@@ -225,7 +225,7 @@
 | 国外频道 · 罗马尼亚 | — | Sport Total FM | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Super TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TLC | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TV AS | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TV AS | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TV Arad | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV Buzau | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV Paprika | iptv-org | 线路待核 |
@@ -246,7 +246,7 @@
 | 国外频道 · 罗马尼亚 | — | TVR International | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Sport | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Targu-Mures | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR Timisoara | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TVR Timisoara | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVSat | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Taraf TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Tele7ABC HD | iptv-org | 线路待核 |

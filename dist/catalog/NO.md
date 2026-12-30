@@ -50,7 +50,7 @@
 | 国外频道 · 挪威 | — | TV Agder | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | TV Haugaland | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | TV Nord | iptv-org | 线路待核 |
-| 国外频道 · 挪威 | — | TV Ostfold | iptv-org | 短时快检 |
+| 国外频道 · 挪威 | — | TV Ostfold | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | TV Vest Rogaland | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | TV Vest Vestland | iptv-org | 线路待核 |
 | 国外频道 · 挪威 | — | TV Vision Heaven | iptv-org | 线路待核 |

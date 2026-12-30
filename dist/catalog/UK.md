@@ -18,7 +18,7 @@
 | 国外频道 · 英国 | — | A+ Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | A1TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ACTS TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | AMC Europe | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | AMC Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ARISEPlay | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ATN Bangla UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Aathavan TV | iptv-org | 线路待核 |
@@ -132,7 +132,7 @@
 | 国外频道 · 英国 | — | CGTN Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CNBC Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CNBC UK | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Canaf54 TV | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Canaf54 TV | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Cars &amp; Stars TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoon Network | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoon Network Africa | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 英国 | — | Cartoonito MENA | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito Western Europe | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Celeb TV UK | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Celeb TV UK | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Challenge | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Channel 4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Channel 5 | iptv-org | 线路待核 |

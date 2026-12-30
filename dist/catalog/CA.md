@@ -147,7 +147,7 @@
 | 国外频道 · 加拿大 | — | Channel Y | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Cinepop | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Calgary | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | CityNews Edmonton | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | CityNews Edmonton | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | CityNews Toronto | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Vancouver | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Winnipeg | iptv-org | 线路待核 |

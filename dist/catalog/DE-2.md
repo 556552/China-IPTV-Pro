@@ -137,12 +137,12 @@
 | 国外频道 · 德国 | — | Teledom | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Terra Mater WILD | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Tesas TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | The L Word – Wenn Frauen lieben | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | The L Word – Wenn Frauen lieben | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | The Yellow Couch with Jeremy Lynch | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Tide TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Torgau-TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Tout le monde deteste Chris | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | True Crime by Pluto TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | True Crime by Pluto TV | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Turbo | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Universal TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Unserding | iptv-org | 线路待核 |

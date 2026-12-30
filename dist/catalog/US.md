@@ -189,7 +189,7 @@
 | 国外频道 · 美国 | — | Access Tuolumne | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AccessVision Channel 16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AccessVision Channel 17 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | AccuWeather NOW | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | AccuWeather NOW | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | AccuWeather Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ace TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Action Hollywood Movies | iptv-org | 线路待核 |
@@ -462,13 +462,13 @@
 | 国外频道 · 美国 | — | BX Inform | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BX Inspire | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BX Omni | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | BYU TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | BYU TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | BYU TV Global | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BYU TV Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Babes TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Baby Shark TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | BabyFirst | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Backstage | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Baby Shark TV | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | BabyFirst | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Backstage | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Badass novelas | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Baeble Music | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Banana Fever | iptv-org | 线路待核 |
@@ -480,14 +480,14 @@
 | 国外频道 · 美国 | — | Banning CityTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bar Rescue | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Barely Legal TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bark TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Bark TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Barkat TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Battery Pop XUMO | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Battlestar Galactica | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bay Voice TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Baywatch | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Beach TV CSULB | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Beach TV Florida &amp; Alabama | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Beach TV Florida &amp; Alabama | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Beach TV Key West &amp; Florida Keys | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Beach TV Myrtle Beach &amp; The Grand Strand | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Beach TV Panama City | iptv-org | 线路待核 |

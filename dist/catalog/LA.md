@@ -7,7 +7,7 @@
 | 国外频道 · 老挝 | — | Brian TV | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | Champasack TV | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | Dao Lane Xang TV | iptv-org | 线路待核 |
-| 国外频道 · 老挝 | — | ISTV | iptv-org | 短时快检 |
+| 国外频道 · 老挝 | — | ISTV | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | LATV | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | LNTV 1 | iptv-org | 线路待核 |
 | 国外频道 · 老挝 | — | LNTV 3 | iptv-org | 线路待核 |

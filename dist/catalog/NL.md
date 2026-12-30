@@ -69,7 +69,7 @@
 | 国外频道 · 荷兰 | — | Fast&amp;FunBox | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Faststream | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Feel Good TV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | FightBox | iptv-org | 线路待核 |
+| 国外频道 · 荷兰 | — | FightBox | iptv-org | 300 秒解码 |
 | 国外频道 · 荷兰 | — | Fightstream | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Film1 Action | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Film1 Drama | iptv-org | 线路待核 |
@@ -294,7 +294,7 @@
 | 国外频道 · 荷兰 | — | Sport Klub Golf | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Sport Klub Start | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | StreekTV | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | Streekstad Central | iptv-org | 短时快检 |
+| 国外频道 · 荷兰 | — | Streekstad Central | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Studio Alphen TV | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Studio Rheden | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Studio040 TV | iptv-org | 线路待核 |

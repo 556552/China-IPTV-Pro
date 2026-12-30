@@ -225,7 +225,7 @@
 | 国外频道 · 美国 | — | Moviedome | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Movies for Gamers | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Movies on Verizon | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Movies! | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Movies! | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Mt. Blue Public TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mundo Geek | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mundo Paranormal | iptv-org | 线路待核 |
@@ -331,25 +331,6 @@
 | 国外频道 · 美国 | — | NBA League Pass 5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA League Pass 6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA League Pass 7 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 750 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 751 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 752 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 753 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 754 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 755 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 756 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 757 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 758 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 759 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 760 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 761 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 762 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 763 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 764 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 765 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 766 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 767 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NBA League Pass 768 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA League Pass 8 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA League Pass 9 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA TV | iptv-org | 线路待核 |
@@ -493,7 +474,7 @@
 | 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |
@@ -506,3 +487,22 @@
 | 国外频道 · 美国 | — | Nago TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Napa Valley Channel 27 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Napa Valley Channel 28 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Narcos | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Narcos en espanol | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Naruto | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Naruto Shippuden | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Naruto en espanol | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Nash Bridges | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Nashua ETV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Nashville | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Nat Geo Mundo | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Natick Education Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Natick Government Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Natick Public Access Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | National Black TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | National Geographic | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | National Geographic Latin America | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | National Geographic Wild | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | National Iranian Congress TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Neshaminy School Distrct TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Neural Focused | iptv-org | 线路待核 |

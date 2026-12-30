@@ -27,7 +27,7 @@
 | 国外频道 · 秘鲁 | — | Andina RTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Angienet TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antares Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Antena 1 | iptv-org | 短时快检 |
+| 国外频道 · 秘鲁 | — | Antena 1 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena 2 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena Regional TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antena SUR | iptv-org | 线路待核 |
@@ -50,7 +50,7 @@
 | 国外频道 · 秘鲁 | — | Best Cable Peru | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Best Cable Sports Peru | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bethel Plus | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Bethel TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Bethel TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Bicolor+ | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bicolor+ Premium | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Bicolor+ Premium 2 | iptv-org | 线路待核 |
@@ -356,7 +356,7 @@
 | 国外频道 · 秘鲁 | — | TV Surymar | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV UNA | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV UNSA | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | TV+ Chincha | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | TV+ Chincha | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TV5 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TVFaces Peru | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | TVO Piura | iptv-org | 线路待核 |
@@ -399,7 +399,7 @@
 | 国外频道 · 秘鲁 | — | Uchu TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Unicentro TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Unife TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Unitel | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Unitel | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Universitaria TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Universitario TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Uranio TV | iptv-org | 线路待核 |

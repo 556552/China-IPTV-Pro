@@ -48,7 +48,7 @@
 | 国外频道 · 意大利 | — | Bella Liguria TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Bella TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Bergamo TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Bike Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Bike Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Bizzarro Movies | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Blaze | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Boing | iptv-org | 线路待核 |
@@ -97,7 +97,7 @@
 | 国外频道 · 意大利 | — | Class TV Moda | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Club TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Comedy Central | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Company TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Company TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Corallo Sat | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Cusano Italia TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | DI.TV 80 | iptv-org | 线路待核 |

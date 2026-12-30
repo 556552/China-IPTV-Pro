@@ -125,7 +125,7 @@
 | 国外频道 · 墨西哥 | — | Canal Doce Tantoyuca | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal Iberoamericano | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal Ocho TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Canal Once | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Canal Once | iptv-org | 300 秒解码 |
 | 国外频道 · 墨西哥 | — | Canal Parlamento del Congreso de Jalisco | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal del Congreso 45.1 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal del Congreso 45.2 | iptv-org | 线路待核 |

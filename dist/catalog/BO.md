@@ -194,7 +194,7 @@
 | 国外频道 · 玻利维亚 | — | TV Latina | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Municipal Huanuni | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Norte | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | TV OFF | iptv-org | 300 秒解码 |
+| 国外频道 · 玻利维亚 | — | TV OFF | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Show Oruro | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TV Universitaria | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | TVA | iptv-org | 线路待核 |
@@ -221,7 +221,7 @@
 | 国外频道 · 玻利维亚 | — | Tv Carigso | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | UDES TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | UMSA TVU Internacional | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | UMSA TVU LP | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | UMSA TVU LP | iptv-org | 300 秒解码 |
 | 国外频道 · 玻利维亚 | — | UPEA TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Unica TV | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Unifranz | iptv-org | 线路待核 |

@@ -323,7 +323,7 @@
 | 国外频道 · 印度 | — | Movies Now + | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mtunes Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mu Odia TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Munsif TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Munsif TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Music Fatafati | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Music India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Music Zone | iptv-org | 线路待核 |
@@ -338,16 +338,16 @@
 | 国外频道 · 印度 | — | NDTV Madhya Pradesh Chhattisgarh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Marathi | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NDTV Profit | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | NDTV Rajasthan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NE Bharat24 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NE News | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | NE News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyFlix | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH BollyGold | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NH BollyRaga | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | NH BollyRaga | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NH Tamil Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NK TV 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NK TV Bangla | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | NKR TV Kannada | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | NKR TV Kannada | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NM Media Channel HD | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NSC9 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | NT 1 | iptv-org | 线路待核 |

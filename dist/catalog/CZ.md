@@ -44,7 +44,7 @@
 | 国外频道 · 捷克 | — | Film Europe + | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Film+ | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Food Network | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Golf Channel | iptv-org | 线路待核 |
+| 国外频道 · 捷克 | — | Golf Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | HBO | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | HBO 2 | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | HBO 3 | iptv-org | 线路待核 |
