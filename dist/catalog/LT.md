@@ -28,7 +28,7 @@
 | 国外频道 · 立陶宛 | — | LRT Lituanica | iptv-org | 线路待核 |
 | 国外频道 · 立陶宛 | — | LRT Opus | iptv-org | 线路待核 |
 | 国外频道 · 立陶宛 | — | LRT Plius | iptv-org | 线路待核 |
-| 国外频道 · 立陶宛 | — | LRT Radijas | iptv-org | 线路待核 |
+| 国外频道 · 立陶宛 | — | LRT Radijas | iptv-org | 60 秒解码 |
 | 国外频道 · 立陶宛 | — | LRT TV | iptv-org | 线路待核 |
 | 国外频道 · 立陶宛 | — | Laisves TV | iptv-org | 线路待核 |
 | 国外频道 · 立陶宛 | — | Lietuvos Rytas TV | iptv-org | 线路待核 |

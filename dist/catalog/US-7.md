@@ -112,14 +112,14 @@
 | 国外频道 · 美国 | — | One Albuquerque Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | One America News Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | One Caribbean Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | One Piece | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | One Piece | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | Ontario Public Access Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Oorah TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Opcion TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Open Stage Media Arts and Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Open Stage Media Government | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Open Stage Media Public Access | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Orange Government Access TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Orange Government Access TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Orange TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Orange TV3 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Orange Television Network | iptv-org | 线路待核 |
@@ -130,12 +130,12 @@
 | 国外频道 · 美国 | — | Oromia Media Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Oromia News Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Our City TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Outdoor America | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Outdoor America | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Outdoor Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Outdoor Channel International | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | OuterSphere | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Outlaw | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Outside TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | OuterSphere | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Outlaw | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Outside TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Outside TV+ | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ovation | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Overcomers TV | iptv-org | 线路待核 |

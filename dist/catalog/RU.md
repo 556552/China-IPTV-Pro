@@ -39,9 +39,9 @@
 | 国外频道 · 俄罗斯 | — | ANTENNA Amoral | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Anime | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Cartoons | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | ANTENNA China &amp; Hong Kong | iptv-org | 60 秒解码 |
-| 国外频道 · 俄罗斯 | — | ANTENNA Comedy | iptv-org | 300 秒解码 |
-| 国外频道 · 俄罗斯 | — | ANTENNA Crime | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | ANTENNA China &amp; Hong Kong | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | ANTENNA Comedy | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | ANTENNA Crime | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Detective | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Disaster Movies | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Eastern Europe | iptv-org | 线路待核 |
@@ -501,7 +501,7 @@
 | 国外频道 · 俄罗斯 | — | Nashe rodnoye kino | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nauka | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Neizvestnaya planeta | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Nevskiy | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Nevskiy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nicktoons | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Nika TV | iptv-org | 线路待核 |

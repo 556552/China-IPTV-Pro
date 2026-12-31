@@ -125,7 +125,7 @@
 | 国外频道 · 墨西哥 | — | Canal Doce Tantoyuca | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal Iberoamericano | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal Ocho TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Canal Once | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | Canal Once | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal Parlamento del Congreso de Jalisco | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal del Congreso 45.1 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Canal del Congreso 45.2 | iptv-org | 线路待核 |
@@ -195,7 +195,7 @@
 | 国外频道 · 墨西哥 | — | Hi! Sports TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Hidalgo TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Hipodromo de las Americas | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | History | iptv-org | 300 秒解码 |
+| 国外频道 · 墨西哥 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Hola!13 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | IERTBCS Canal 8.2 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | ILCE Canal 13 Innova Conocimiento | iptv-org | 线路待核 |

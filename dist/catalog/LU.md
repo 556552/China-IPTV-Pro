@@ -19,7 +19,7 @@
 | 国外频道 · 卢森堡 | — | Nordliicht TV | iptv-org | 线路待核 |
 | 国外频道 · 卢森堡 | — | Petange Info TV | iptv-org | 线路待核 |
 | 国外频道 · 卢森堡 | — | RTL Gold | iptv-org | 线路待核 |
-| 国外频道 · 卢森堡 | — | RTL Tele Letzebuerg | iptv-org | 线路待核 |
+| 国外频道 · 卢森堡 | — | RTL Tele Letzebuerg | iptv-org | 300 秒解码 |
 | 国外频道 · 卢森堡 | — | RTL Web Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 卢森堡 | — | RTL Zwee | iptv-org | 线路待核 |
 | 国外频道 · 卢森堡 | — | RTL9 | iptv-org | 线路待核 |

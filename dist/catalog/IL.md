@@ -16,7 +16,7 @@
 | 国外频道 · 以色列 | — | Arutz HaTeva | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Arutz HaYeladim | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Baby | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Beautyz | iptv-org | 300 秒解码 |
+| 国外频道 · 以色列 | — | Beautyz | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Big Brother Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Bollyshow | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Bollywood | iptv-org | 线路待核 |

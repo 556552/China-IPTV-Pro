@@ -203,7 +203,7 @@
 | 国外频道 · 加拿大 | — | GH Canada TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | GTN Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Game TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Game+ | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Game+ | iptv-org | 短时快检 |
 | 国外频道 · 加拿大 | — | Gaunda Punjab TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global News | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global News Calgary | iptv-org | 线路待核 |
@@ -234,7 +234,7 @@
 | 国外频道 · 加拿大 | — | Halla Bol! Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hamdard TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hard Knocks | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | HauntTV | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | HauntTV | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Hay River TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Historia | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | History | iptv-org | 线路待核 |
@@ -428,7 +428,7 @@
 | 国外频道 · 加拿大 | — | Stingray Cityscapes | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Classic Masters / Grands classiques | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Classic R&amp;B | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Classic Rock | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Classic Rock | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | Stingray Classica | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Country | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Country Classics | iptv-org | 线路待核 |

@@ -30,7 +30,7 @@
 | 国外频道 · 瑞典 | — | Breinholts | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Brhan TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Britain's Next Top Model | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Broad City | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Broad City | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Bull | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Buying Blind Denmark | iptv-org | 线路待核 |
@@ -64,7 +64,7 @@
 | 国外频道 · 瑞典 | — | Expressen TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | FBoy Island | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | FCK Lovinderne | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Familien fra Bryggen | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Familien fra Bryggen | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | For laekker til love | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Forsidefruer | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Frasier: Nilesin parhaat | iptv-org | 线路待核 |

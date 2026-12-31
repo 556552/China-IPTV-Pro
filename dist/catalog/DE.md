@@ -37,7 +37,7 @@
 | 国外频道 · 德国 | — | AstroTV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Auction Hunters | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Augsburg TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Autentic History | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Autentic History | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Autentic Travel | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Avatar | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Awkward | iptv-org | 线路待核 |
@@ -94,7 +94,7 @@
 | 国外频道 · 德国 | — | DFB.TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMF | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | DW | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | DW | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Da Vinci | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Da Vinci Asia | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Das Erste | iptv-org | 线路待核 |
@@ -375,9 +375,9 @@
 | 国外频道 · 德国 | — | Pluto TV Histoire | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Historia | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Historische Serien | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Horror-Serien | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Horror-Serien | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Impacto | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Inside | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Inside | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Invasion Alien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Investigation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV K-Drama | iptv-org | 线路待核 |

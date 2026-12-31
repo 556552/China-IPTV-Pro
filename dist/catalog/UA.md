@@ -73,7 +73,7 @@
 | 国外频道 · 乌克兰 | — | Fauna | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Film TV Kinder | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | FilmUA Live | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | FilmUADrama | iptv-org | 300 秒解码 |
+| 国外频道 · 乌克兰 | — | FilmUADrama | iptv-org | 60 秒解码 |
 | 国外频道 · 乌克兰 | — | Football Hub | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | GIT | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Galychyna TV | iptv-org | 线路待核 |

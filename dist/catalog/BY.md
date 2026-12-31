@@ -25,7 +25,7 @@
 | 国外频道 · 白俄罗斯 | — | Perviy Informationniy | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | RTR-Belarus | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | Radio Mir | iptv-org | 线路待核 |
-| 国外频道 · 白俄罗斯 | — | STV | iptv-org | 300 秒解码 |
+| 国外频道 · 白俄罗斯 | — | STV | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | Sluhay.by | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | Sluhay.by Aillion | iptv-org | 线路待核 |
 | 国外频道 · 白俄罗斯 | — | Sluhay.by Among Your God | iptv-org | 线路待核 |

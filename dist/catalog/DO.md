@@ -28,7 +28,7 @@
 | 国外频道 · 多米尼加共和国 | — | Avivamiento TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Bajo Techo TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Bani Vision | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Bebeto TV | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Bebeto TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Bellavision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | BizTV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Boca Chica TV | iptv-org | 线路待核 |
@@ -106,7 +106,7 @@
 | 国外频道 · 多米尼加共和国 | — | Elias Pina TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Enntivision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Enterate RD | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Entuno TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Entuno TV | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Explosion TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Extra 86 TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | FRATA TV | iptv-org | 线路待核 |

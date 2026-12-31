@@ -26,7 +26,7 @@
 | 国外频道 · 俄罗斯 | — | OTV Chelyabinsk | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | OTV Odintsovo | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | OTV Sakhalin | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | OTV-Prim | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | OTV-Prim | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | OX-AH HD | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ocean-TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ohotnik i rybolov | iptv-org | 线路待核 |
@@ -43,7 +43,7 @@
 | 国外频道 · 俄罗斯 | — | Osetiya-Iryston | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ostrosyuzhetnoye | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Otchizna | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Otkritiy mir. Zdorove | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Otkritiy mir. Zdorove | iptv-org | 短时快检 |
 | 国外频道 · 俄罗斯 | — | Patriot | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Peretz International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Perviy Krymskiy | iptv-org | 线路待核 |
@@ -215,7 +215,7 @@
 | 国外频道 · 俄罗斯 | — | Sportivnyy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Sreda | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Stal | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Star Cinema | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Star Cinema | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Star Family | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Starcius Cinema TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Start | iptv-org | 线路待核 |

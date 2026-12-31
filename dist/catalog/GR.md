@@ -39,7 +39,7 @@
 | 国外频道 · 希腊 | — | Center TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Channel 8 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Choice | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Corfu Channel | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Corfu Channel | iptv-org | 短时快检 |
 | 国外频道 · 希腊 | — | Cosmote Cinema 1 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Cosmote Cinema 2 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Cosmote Cinema 3 | iptv-org | 线路待核 |

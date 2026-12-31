@@ -85,7 +85,7 @@
 | 国外频道 · 哥斯达黎加 | — | San Vito Television | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Sarapiqui TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Somos Caribe TV | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | Super Cable | iptv-org | 300 秒解码 |
+| 国外频道 · 哥斯达黎加 | — | Super Cable | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TD Mas | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TD Mas 2 | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | TDtv | iptv-org | 线路待核 |

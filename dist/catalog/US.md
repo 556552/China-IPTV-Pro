@@ -83,7 +83,7 @@
 | 国外频道 · 美国 | — | ABN Africa | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Banghali | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Bible Movies Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABN China | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | ABN China | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | ABN TV India | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Turkey | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABN Urdu | iptv-org | 线路待核 |
@@ -187,11 +187,11 @@
 | 国外频道 · 美国 | — | Access Sacramento Channel 18 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Access Sarasota | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Access Tuolumne | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | AccessVision Channel 16 | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | AccessVision Channel 17 | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | AccuWeather NOW | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | AccessVision Channel 16 | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | AccessVision Channel 17 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | AccuWeather NOW | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AccuWeather Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Ace TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Ace TV | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Action Hollywood Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Action News Jax Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Action Sports | iptv-org | 线路待核 |
@@ -200,7 +200,7 @@
 | 国外频道 · 美国 | — | Acton Public TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Addison Community TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Adoracion Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Adrenalina Pura TV | iptv-org | 60 秒解码、短时快检 |
+| 国外频道 · 美国 | — | Adrenalina Pura TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Adrenalina Sports Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Adult Swim | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Adult Swim Aqua Teen Hunger Force | iptv-org | 线路待核 |

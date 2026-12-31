@@ -68,7 +68,7 @@
 | 国外频道 · 阿根廷 | — | Canal 11 La Cumbre | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 11 La Rioja | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 11 Machagai | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 11 de la Costa | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal 11 de la Costa | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 12 Trenque Lauquen | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 12 Venado Tuerto | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 12 Web | iptv-org | 线路待核 |
@@ -103,7 +103,7 @@
 | 国外频道 · 阿根廷 | — | Canal 20 Villa Maria | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 21 TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 22 | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 26 | iptv-org | 短时快检 |
+| 国外频道 · 阿根廷 | — | Canal 26 | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Canal 29 Ensenada | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Arroyito | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Formosa | iptv-org | 线路待核 |
@@ -329,7 +329,7 @@
 | 国外频道 · 阿根廷 | — | Multivision Federal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | MusicTop | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | NET TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | NG Federal | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | NG Federal | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Neo TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Neox TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Norte TV | iptv-org | 线路待核 |

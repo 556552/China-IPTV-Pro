@@ -23,7 +23,7 @@
 | 国外频道 · 黎巴嫩 | — | LB2 International | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | LBC Europe | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | LBC International | iptv-org | 线路待核 |
-| 国外频道 · 黎巴嫩 | — | Lana TV | iptv-org | 300 秒解码 |
+| 国外频道 · 黎巴嫩 | — | Lana TV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Lana TV Plus | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | MTV Lebanon | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Mariam TV | iptv-org | 线路待核 |

@@ -9,7 +9,7 @@
 | 国外频道 · 摩尔多瓦 | — | ATV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | AVA TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Acasa TV | iptv-org | 线路待核 |
-| 国外频道 · 摩尔多瓦 | — | Agro TV Moldova | iptv-org | 300 秒解码 |
+| 国外频道 · 摩尔多瓦 | — | Agro TV Moldova | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Albasat TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Axial TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | BAS-TV | iptv-org | 线路待核 |
@@ -32,7 +32,7 @@
 | 国外频道 · 摩尔多瓦 | — | Mega TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Moldova 1 | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | Moldova 2 | iptv-org | 线路待核 |
-| 国外频道 · 摩尔多瓦 | — | Moldova TV | iptv-org | 线路待核 |
+| 国外频道 · 摩尔多瓦 | — | Moldova TV | iptv-org | 短时快检 |
 | 国外频道 · 摩尔多瓦 | — | N4 | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | NTS TV | iptv-org | 线路待核 |
 | 国外频道 · 摩尔多瓦 | — | New TV | iptv-org | 线路待核 |

@@ -235,12 +235,12 @@
 | 国外频道 · 美国 | — | CNJN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN Headlines | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | CNN Headlines International | iptv-org | 300 秒解码、60 秒解码、短时快检 |
-| 国外频道 · 美国 | — | CNN International | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | CNN Headlines International | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | CNN International | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | CNN Originals | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN RePlay | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN Xpress | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | CNN en Espanol | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | CNN en Espanol | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | COA-TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | COE-TV Channel 19 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | COE-TV Channel 2 | iptv-org | 线路待核 |
@@ -281,7 +281,7 @@
 | 国外频道 · 美国 | — | CURRENTTV-Education | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CURRENTTV-Government | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CVA Hmong Fresno | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | CVC Education | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | CVC Education | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CVC Government | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CVC Public | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CVTV | iptv-org | 线路待核 |

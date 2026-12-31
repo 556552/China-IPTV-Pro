@@ -16,7 +16,7 @@
 | 国外频道 · 英国 | — | Star Bharat | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Star Gold | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | StarPlus | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Strongman Champions League | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Strongman Champions League | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | TBN UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | TJC | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | TJC Beauty | iptv-org | 线路待核 |
@@ -72,7 +72,7 @@
 | 国外频道 · 英国 | — | Tiny4K | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Together TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | ToonLore TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Top Gear | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Top Gear | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | Totalmusic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Totalmusic 2000s | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Totalmusic 80s | iptv-org | 线路待核 |

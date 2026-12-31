@@ -168,7 +168,7 @@
 | 国外频道 · 巴西 | — | Fala Litoral | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | FashionTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Fish TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Fonte TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Fonte TV | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | Fora Tedio TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Fox Box Web | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Futura | iptv-org | 线路待核 |

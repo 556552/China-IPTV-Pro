@@ -15,7 +15,7 @@
 | 国外频道 · 智利 | — | 15.1 BPB | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 38TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | ADA TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | ADA TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | ADN TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AE Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AM Canal | iptv-org | 线路待核 |
@@ -109,7 +109,7 @@
 | 国外频道 · 智利 | — | Chile Informa | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | ChileVision | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Chiloe Red 25 | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | China Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | China Channel | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Chocolate FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Ciudadano Radio | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Claro Sports Chile | iptv-org | 线路待核 |
@@ -149,7 +149,7 @@
 | 国外频道 · 智利 | — | El 3 de Conce | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | El Canal Feliz | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | El Centro TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | El Pinguino TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | El Pinguino TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | El Radar | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | El Tipografo | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Elion Canal Digital | iptv-org | 线路待核 |
@@ -311,7 +311,7 @@
 | 国外频道 · 智利 | — | Radio America TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Ancoa TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Armonia TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Bohemia TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Radio Bohemia TV | iptv-org | 60 秒解码 |
 | 国外频道 · 智利 | — | Radio Camila TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Chiloe | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Contemporanea Coihueco | iptv-org | 线路待核 |

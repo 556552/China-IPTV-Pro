@@ -31,7 +31,7 @@
 | 国外频道 · 爱尔兰 | — | Nick Jr. Too | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Nicktoons | iptv-org | 线路待核 |
-| 国外频道 · 爱尔兰 | — | Oireachtas TV | iptv-org | 60 秒解码 |
+| 国外频道 · 爱尔兰 | — | Oireachtas TV | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Oireachtas TV Committee Room 1 | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Oireachtas TV Committee Room 2 | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Oireachtas TV Committee Room 3 | iptv-org | 线路待核 |

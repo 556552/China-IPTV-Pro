@@ -38,7 +38,7 @@
 | 国外频道 · 法国 | — | Alsace 20 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Amuse Animation | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Angers Tele | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | AnimationVideoPhoto WebTV | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | AnimationVideoPhoto WebTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Animaux | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Antenne Reunion | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | AraBel | iptv-org | 线路待核 |
@@ -190,7 +190,7 @@
 | 国外频道 · 法国 | — | Equidia Pro 2 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ere TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euromed TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews English | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 法国 | — | Euronews English | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Euronews French | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews German | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Greek | iptv-org | 线路待核 |
@@ -199,7 +199,7 @@
 | 国外频道 · 法国 | — | Euronews Portuguese | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Russian | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Spanish | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Europe 1 TV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Europe 1 TV | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Europe2 Pop TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Eurosport | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Eurosport 1 | iptv-org | 线路待核 |
@@ -299,7 +299,7 @@
 | 国外频道 · 法国 | — | La Chaine FreeTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | La Chaine Meteo | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Le Figaro Live | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Le Figaro TV Ile-de-France | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Le Media TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ligue 1+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Littoral FM TV | iptv-org | 线路待核 |

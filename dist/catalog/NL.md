@@ -97,7 +97,7 @@
 | 国外频道 · 荷兰 | — | Hustler HD | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Hustler TV Europe | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | Hype Visual Radio | iptv-org | 线路待核 |
-| 国外频道 · 荷兰 | — | INFAST | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 荷兰 | — | INFAST | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 荷兰 | — | INPLUS | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INTRAVEL | iptv-org | 线路待核 |
 | 国外频道 · 荷兰 | — | INULTRA | iptv-org | 线路待核 |

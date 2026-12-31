@@ -9809,9 +9809,9 @@
 {"id":"GlobalLinkVision.us","name":"Global Link Vision","aliases":["Global Link Vision","GLV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"GlobalMallTV.us","name":"Global Mall TV","aliases":["Global Mall TV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"GlobalMediaTV.mx","name":"Global Media TV","aliases":["Global Media TV"],"country":"mx","level":"foreign","group":"国外频道 · 墨西哥"}
-{"id":"GlobalNews.ca","name":"Global News","aliases":["Global News"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNews.ca","name":"Global News","aliases":["Global News","Global News National"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"GlobalNews.tw","name":"Global News","aliases":["Global News"],"country":"tw","level":"region","group":"港澳台 · 台湾"}
-{"id":"GlobalNewsBC1.ca","name":"Global News: BC1","aliases":["Global News: BC1"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsBC1.ca","name":"Global News: BC1","aliases":["Global News: BC1","Global News BC","Global News BC 1"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"GlobalNewsCalgary.ca","name":"Global News Calgary","aliases":["Global News Calgary"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"GlobalNewsEdmonton.ca","name":"Global News Edmonton","aliases":["Global News Edmonton"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"GlobalNewsHalifax.ca","name":"Global News Halifax","aliases":["Global News Halifax"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
@@ -22227,7 +22227,7 @@
 {"id":"SerieMax.ci","name":"Serie Max","aliases":["Serie Max"],"country":"ci","level":"foreign","group":"国外频道 · 科特迪瓦"}
 {"id":"SerieTeen.us","name":"Serie Teen","aliases":["Serie Teen"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"SeriesClassic.br","name":"Series Classic","aliases":["Series Classic"],"country":"br","level":"foreign","group":"国外频道 · 巴西"}
-{"id":"SeriesPlus.ca","name":"Series Plus","aliases":["Series Plus"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"SeriesPlus.ca","name":"Series Plus","aliases":["Series Plus","Series+"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"SeriesPlusHD.th","name":"Series + HD","aliases":["Series + HD"],"country":"th","level":"foreign","group":"国外频道 · 泰国"}
 {"id":"SeriesbyPlutoTV.de","name":"Series by Pluto TV","aliases":["Series by Pluto TV"],"country":"de","level":"foreign","group":"国外频道 · 德国"}
 {"id":"SeriesconN.us","name":"Series con N","aliases":["Series con N"],"country":"us","level":"foreign","group":"国外频道 · 美国"}

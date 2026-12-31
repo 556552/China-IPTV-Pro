@@ -16,7 +16,7 @@
 | 国外频道 · 西班牙 | — | 12tv Alicante | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 24 Horas Canarias | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 24 Horas Catalunya | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | 24 Horas Catalunya | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 25 TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 28 Kanala Tolosa | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 3Cat Cameres del temps | iptv-org | 线路待核 |
@@ -66,7 +66,7 @@
 | 国外频道 · 西班牙 | — | Aragon TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aragon TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AstroShow | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | Atrescine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 线路待核 |

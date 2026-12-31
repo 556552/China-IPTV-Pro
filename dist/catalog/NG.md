@@ -12,7 +12,7 @@
 | 国外频道 · 尼日利亚 | — | AIT Lagos | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | AIT National | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | AIT Partners | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | AMusic Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 尼日利亚 | — | AMusic Channel | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | APTIM TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | ARCN TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | ARTV Kano | iptv-org | 线路待核 |
@@ -115,7 +115,7 @@
 | 国外频道 · 尼日利亚 | — | Free Indeed TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Full Life TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | GMTV | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | Galaxy TV | iptv-org | 线路待核 |
+| 国外频道 · 尼日利亚 | — | Galaxy TV | iptv-org | 60 秒解码 |
 | 国外频道 · 尼日利亚 | — | Galaxy TV Lagos | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Gibet Dog Racing | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Gibet EPL | iptv-org | 线路待核 |
