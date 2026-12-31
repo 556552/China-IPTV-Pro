@@ -6,6 +6,19 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 加拿大 | — | Stingray Stargaze | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Swingin' Standards | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray The Beat | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray The Blues | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray The Edge | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray The Spa | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray TikTok Radio | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Today's K-Pop | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Today's Latin Pop | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Treehouse | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Urban Beat | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Vibe | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Stingray Y2K | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray iConcerts | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Super Channel Fuse | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Super Channel Heart &amp; Home | iptv-org | 线路待核 |

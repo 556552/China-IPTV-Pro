@@ -246,7 +246,7 @@
 | 国外频道 · 俄罗斯 | — | TV 21 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV 21 International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV BRICS Russian | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | TV Centr | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | TV Centr | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV Centr International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV Extra | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TV Guberniya | iptv-org | 线路待核 |
@@ -379,7 +379,7 @@
 | 国外频道 · 俄罗斯 | — | YuTV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Yurgan | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Yuvelir Treyd | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Yuvelirochka | iptv-org | 60 秒解码 |
+| 国外频道 · 俄罗斯 | — | Yuvelirochka | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Yuvelirochka Moda | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Za! TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Zagorodnaya Zhizn | iptv-org | 线路待核 |

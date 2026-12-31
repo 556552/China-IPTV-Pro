@@ -11,8 +11,8 @@
 | 国外频道 · 英国 | — | 5Action | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | 5Drama | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | 5SELECT | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | 5STAR | iptv-org | 300 秒解码 |
-| 国外频道 · 英国 | — | 5USA | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | 5STAR | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | 5USA | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | 8 Out Of 10 Cats | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | 92 News UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | A+ Kids TV | iptv-org | 线路待核 |
@@ -51,7 +51,7 @@
 | 国外频道 · 英国 | — | Awraas TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Ayozat TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Alba | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Arabic | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | BBC Arabic | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 英国 | — | BBC Brit | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Drama | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Earth | iptv-org | 线路待核 |
@@ -59,7 +59,7 @@
 | 国外频道 · 英国 | — | BBC Four | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Four/CBeebies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Lifestyle | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC News | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | BBC News | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | BBC News Pashto | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC One | iptv-org | 线路待核 |
@@ -132,7 +132,7 @@
 | 国外频道 · 英国 | — | CGTN Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CNBC Europe | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | CNBC UK | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Canaf54 TV | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Canaf54 TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cars &amp; Stars TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoon Network | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoon Network Africa | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 英国 | — | Cartoonito MENA | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Cartoonito Western Europe | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Celeb TV UK | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | Celeb TV UK | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Challenge | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Channel 4 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Channel 5 | iptv-org | 线路待核 |

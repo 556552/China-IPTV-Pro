@@ -6087,6 +6087,7 @@
 {"id":"CityHallTV.us","name":"City Hall TV","aliases":["City Hall TV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"CityLink.us","name":"CityLink","aliases":["CityLink"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"CityMusicTV.be","name":"City Music TV","aliases":["City Music TV"],"country":"be","level":"foreign","group":"国外频道 · 比利时"}
+{"id":"CityNews247.ca","name":"CityNews 24/7","aliases":["CityNews 24/7"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"CityNewsCalgary.ca","name":"CityNews Calgary","aliases":["CityNews Calgary"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"CityNewsEdmonton.ca","name":"CityNews Edmonton","aliases":["CityNews Edmonton"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"CityNewsHD.pk","name":"City News HD","aliases":["City News HD"],"country":"pk","level":"foreign","group":"国外频道 · 巴基斯坦"}
@@ -8695,8 +8696,25 @@
 {"id":"FORMediaTV.gr","name":"FORMedia TV","aliases":["FORMedia TV"],"country":"gr","level":"foreign","group":"国外频道 · 希腊"}
 {"id":"FORTTV.ug","name":"FORT TV","aliases":["FORT TV"],"country":"ug","level":"foreign","group":"国外频道 · 乌干达"}
 {"id":"FOX.mx","name":"FOX","aliases":["FOX"],"country":"mx","level":"foreign","group":"国外频道 · 墨西哥"}
+{"id":"FOX10LocalPhoenix.us","name":"FOX 10 Local Phoenix","aliases":["FOX 10 Local Phoenix"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX11LocalLosAngeles.us","name":"FOX 11 Local Los Angeles","aliases":["FOX 11 Local Los Angeles"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX13LocalSeattle.us","name":"FOX 13 Local Seattle","aliases":["FOX 13 Local Seattle"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX13LocalTampaBay.us","name":"FOX 13 Local Tampa Bay","aliases":["FOX 13 Local Tampa Bay"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FOX13MemphisNow.us","name":"FOX13 Memphis Now","aliases":["FOX13 Memphis Now"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FOX23TulsaNow.us","name":"FOX23 Tulsa Now","aliases":["FOX23 Tulsa Now"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX26LocalHouston.us","name":"FOX 26 Local Houston","aliases":["FOX 26 Local Houston"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX29LocalPhiladelphia.us","name":"FOX 29 Local Philadelphia","aliases":["FOX 29 Local Philadelphia"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX2LocalDetroit.us","name":"FOX 2 Local Detroit","aliases":["FOX 2 Local Detroit"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX2LocalSanFrancisco.us","name":"FOX 2 Local San Francisco","aliases":["FOX 2 Local San Francisco","FOX 2 Local Bay Area","FOX 2 KTVU Local"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX32LocalChicago.us","name":"FOX 32 Local Chicago","aliases":["FOX 32 Local Chicago"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX35LocalOrlando.us","name":"FOX 35 Local Orlando","aliases":["FOX 35 Local Orlando"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX4LocalDallasFortWorth.us","name":"FOX 4 Local Dallas-Fort Worth","aliases":["FOX 4 Local Dallas-Fort Worth","FOX 4 Local Dallas | Fort Worth","FOX 4 Local Dallas/Ft. Worth"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX5LocalAtlanta.us","name":"FOX 5 Local Atlanta","aliases":["FOX 5 Local Atlanta"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX5LocalNewYork.us","name":"FOX 5 Local New York","aliases":["FOX 5 Local New York"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX5LocalWashingtonDC.us","name":"FOX 5 Local Washington DC","aliases":["FOX 5 Local Washington DC","FOX 5 Local Washington D.C."],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX6LocalMilwaukee.us","name":"FOX 6 Local Milwaukee","aliases":["FOX 6 Local Milwaukee"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX7LocalAustin.us","name":"FOX 7 Local Austin","aliases":["FOX 7 Local Austin"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"FOX9LocalMinneapolis.us","name":"FOX 9 Local Minneapolis","aliases":["FOX 9 Local Minneapolis","FOX 9 Local Minnesota"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"FOXCentral.mx","name":"FOX Central","aliases":["FOX Central"],"country":"mx","level":"foreign","group":"国外频道 · 墨西哥"}
 {"id":"FPTV.ca","name":"FPTV","aliases":["FPTV"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"FPTV.us","name":"FPTV","aliases":["FPTV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -9836,6 +9854,18 @@
 {"id":"GlobalNews.ca","name":"Global News","aliases":["Global News"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"GlobalNews.tw","name":"Global News","aliases":["Global News"],"country":"tw","level":"region","group":"港澳台 · 台湾"}
 {"id":"GlobalNewsBC1.ca","name":"Global News: BC1","aliases":["Global News: BC1"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsCalgary.ca","name":"Global News Calgary","aliases":["Global News Calgary"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsEdmonton.ca","name":"Global News Edmonton","aliases":["Global News Edmonton"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsHalifax.ca","name":"Global News Halifax","aliases":["Global News Halifax"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsKingston.ca","name":"Global News Kingston","aliases":["Global News Kingston"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsLethbridge.ca","name":"Global News Lethbridge","aliases":["Global News Lethbridge"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsMontreal.ca","name":"Global News Montreal","aliases":["Global News Montreal"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsOkanagan.ca","name":"Global News Okanagan","aliases":["Global News Okanagan"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsPeterborough.ca","name":"Global News Peterborough","aliases":["Global News Peterborough"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsRegina.ca","name":"Global News Regina","aliases":["Global News Regina"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsSaskatoon.ca","name":"Global News Saskatoon","aliases":["Global News Saskatoon"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsToronto.ca","name":"Global News Toronto","aliases":["Global News Toronto"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
+{"id":"GlobalNewsWinnipeg.ca","name":"Global News Winnipeg","aliases":["Global News Winnipeg"],"country":"ca","level":"foreign","group":"国外频道 · 加拿大"}
 {"id":"GlobalPunjab.in","name":"Global Punjab","aliases":["Global Punjab"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"GlobalSanjh.in","name":"Global Sanjh","aliases":["Global Sanjh"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"GlobalSocialTV.do","name":"Global Social TV","aliases":["Global Social TV"],"country":"do","level":"foreign","group":"国外频道 · 多米尼加共和国"}
@@ -12140,6 +12170,7 @@
 {"id":"K6.cn","name":"K6","aliases":["K6"],"country":"cn","level":"unassigned","group":"国内 · 层级待核实"}
 {"id":"K7KeralamChannel.in","name":"K7 Keralam Channel","aliases":["K7 Keralam Channel","K7 Keralam HD"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"KAAPLD305.us","name":"KAAP-LD 30.5","aliases":["KAAP-LD 30.5"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"KABCDT1247News.us","name":"KABC-DT1 24/7 News","aliases":["KABC-DT1 24/7 News","ABC7 Los Angeles 24/7","Eyewitness News Los Angeles 24/7"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KAFTANTV.ng","name":"KAFTAN TV","aliases":["KAFTAN TV"],"country":"ng","level":"foreign","group":"国外频道 · 尼日利亚"}
 {"id":"KAFTANTVHausa.ng","name":"KAFTAN TV Hausa","aliases":["KAFTAN TV Hausa"],"country":"ng","level":"foreign","group":"国外频道 · 尼日利亚"}
 {"id":"KAFTANTVYoruba.ng","name":"KAFTAN TV Yoruba","aliases":["KAFTAN TV Yoruba"],"country":"ng","level":"foreign","group":"国外频道 · 尼日利亚"}
@@ -12240,6 +12271,7 @@
 {"id":"KFNTV.kr","name":"KFN TV","aliases":["KFN TV"],"country":"kr","level":"foreign","group":"国外频道 · 韩国"}
 {"id":"KFOLCD301.us","name":"KFOL-CD 30.1","aliases":["KFOL-CD 30.1","HTV","HTV 10","HTV10HD"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KFONTV.us","name":"KFON TV","aliases":["KFON TV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"KFSNDT1247News.us","name":"KFSN-DT1 24/7 News","aliases":["KFSN-DT1 24/7 News","ABC30 Fresno 24/7"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KFTVDT214.us","name":"KFTV-DT 21.4","aliases":["KFTV-DT 21.4","Confess"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KFTYLD451.us","name":"KFTY-LD 45.1","aliases":["KFTY-LD 45.1","KFTY-LD"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KG9Blu.us","name":"KG9Blu","aliases":["KG9Blu"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -12540,6 +12572,7 @@
 {"id":"KTOP.us","name":"KTOP","aliases":["KTOP"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KTOULD221.us","name":"KTOU-LD 22.1","aliases":["KTOU-LD 22.1","KTOU-LD"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KTPSTV.us","name":"KTPS-TV","aliases":["KTPS-TV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"KTRKDT1247News.us","name":"KTRK-DT1 24/7 News","aliases":["KTRK-DT1 24/7 News","ABC13 Houston 24/7"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KTSF261.us","name":"KTSF 26.1","aliases":["KTSF 26.1","KTSF 26","KTSF-DT"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KTSF265.us","name":"KTSF 26.5","aliases":["KTSF 26.5","Vietoday","Vietday"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"KTSF266.us","name":"KTSF 26.6","aliases":["KTSF 26.6","VSTV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -13359,7 +13392,6 @@
 {"id":"LUTV.us","name":"LUTV","aliases":["LUTV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"LUXETV.in","name":"LUXE TV","aliases":["LUXE TV"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"LUXTV.cg","name":"LUX TV","aliases":["LUX TV"],"country":"cg","level":"foreign","group":"国外频道 · 刚果（布）"}
-{"id":"LVM.do","name":"LVM","aliases":["LVM","La Voz de Maria"],"country":"do","level":"foreign","group":"国外频道 · 多米尼加共和国"}
 {"id":"LVPRadioTV.ni","name":"LVP Radio TV","aliases":["LVP Radio TV","La Verdad Presente Radio TV"],"country":"ni","level":"foreign","group":"国外频道 · 尼加拉瓜"}
 {"id":"LWDTV.us","name":"LWD-TV","aliases":["LWD-TV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"LYTV1.cn","name":"LYTV-1","aliases":["LYTV-1"],"country":"cn","level":"unassigned","group":"国内 · 层级待核实"}
@@ -16027,11 +16059,22 @@
 {"id":"NBATVPhilippines.ph","name":"NBA TV Philippines","aliases":["NBA TV Philippines","NBA Premium TV"],"country":"ph","level":"foreign","group":"国外频道 · 菲律宾"}
 {"id":"NBC.us","name":"NBC","aliases":["NBC"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"NBC1.na","name":"NBC 1","aliases":["NBC 1"],"country":"na","level":"foreign","group":"国外频道 · 纳米比亚"}
+{"id":"NBC10BostonNews.us","name":"NBC 10 Boston News","aliases":["NBC 10 Boston News","NBC Boston News","NBC10 Boston News","WBTS 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"NBC10PhiladelphiaNews.us","name":"NBC 10 Philadelphia News","aliases":["NBC 10 Philadelphia News","NBC Philadelphia News","NBC10 Philadelphia News","WCAU 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"NBC2.na","name":"NBC 2","aliases":["NBC 2"],"country":"na","level":"foreign","group":"国外频道 · 纳米比亚"}
 {"id":"NBC24News.in","name":"NBC24 News","aliases":["NBC24 News"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"NBC3.na","name":"NBC 3","aliases":["NBC 3"],"country":"na","level":"foreign","group":"国外频道 · 纳米比亚"}
+{"id":"NBC4LosAngelesNews.us","name":"NBC 4 Los Angeles News","aliases":["NBC 4 Los Angeles News","NBC Los Angeles News","NBC4 Los Angeles News","KNBC 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"NBC4NewYorkNews.us","name":"NBC 4 New York News","aliases":["NBC 4 New York News","NBC New York News","WNBC 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"NBC4WashingtonNews.us","name":"NBC 4 Washington News","aliases":["NBC 4 Washington News","NBC Washington News","WRC 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"NBC5ChicagoNews.us","name":"NBC 5 Chicago News","aliases":["NBC 5 Chicago News","NBC Chicago News","WMAQ 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"NBC5DallasFortWorthNews.us","name":"NBC 5 Dallas-Fort Worth News","aliases":["NBC 5 Dallas-Fort Worth News","NBC DFW News","NBC 5 DFW News","KXAS 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"NBC6SouthFloridaNews.us","name":"NBC 6 South Florida News","aliases":["NBC 6 South Florida News","NBC South Florida News","NBC Miami News","WTVJ 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"NBC7SanDiegoNews.us","name":"NBC 7 San Diego News","aliases":["NBC 7 San Diego News","NBC San Diego News","KNSD 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"NBCAmericanCrimes.us","name":"NBC American Crimes","aliases":["NBC American Crimes"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"NBCBayAreaNews.us","name":"NBC Bay Area News","aliases":["NBC Bay Area News","NBC SF Bay Area News","KNTV 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"NBCComedyVault.us","name":"NBC Comedy Vault","aliases":["NBC Comedy Vault"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"NBCConnecticutNews.us","name":"NBC Connecticut News","aliases":["NBC Connecticut News","NBC 30 Connecticut News","WVIT 24/7 News"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"NBCEthiopia.et","name":"NBC Ethiopia","aliases":["NBC Ethiopia"],"country":"et","level":"foreign","group":"国外频道 · 埃塞俄比亚"}
 {"id":"NBCLXHome.us","name":"NBC LX Home","aliases":["NBC LX Home"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"NBCNagasaki.jp","name":"NBC Nagasaki","aliases":["NBC Nagasaki"],"country":"jp","level":"foreign","group":"国外频道 · 日本"}
@@ -20160,11 +20203,16 @@
 {"id":"RTVDrenthe.nl","name":"RTV Drenthe","aliases":["RTV Drenthe"],"country":"nl","level":"foreign","group":"国外频道 · 荷兰"}
 {"id":"RTVDukagjini.xk","name":"RTV Dukagjini","aliases":["RTV Dukagjini"],"country":"xk","level":"foreign","group":"国外频道 · 科索沃"}
 {"id":"RTVECC.cd","name":"RTVECC","aliases":["RTVECC"],"country":"cd","level":"foreign","group":"国外频道 · 刚果（金）"}
+{"id":"RTVECocina.es","name":"RTVE Cocina","aliases":["RTVE Cocina"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
+{"id":"RTVELaModerna.es","name":"RTVE La Moderna","aliases":["RTVE La Moderna"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
+{"id":"RTVELaPromesa.es","name":"RTVE La Promesa","aliases":["RTVE La Promesa"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
 {"id":"RTVELaRevuelta.es","name":"RTVE La Revuelta","aliases":["RTVE La Revuelta"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
 {"id":"RTVEPlayevent1.es","name":"RTVE Play event 1","aliases":["RTVE Play event 1"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
 {"id":"RTVEPlayevent2.es","name":"RTVE Play event 2","aliases":["RTVE Play event 2"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
 {"id":"RTVEPlayevent3.es","name":"RTVE Play event 3","aliases":["RTVE Play event 3"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
 {"id":"RTVEPlayevent4.es","name":"RTVE Play event 4","aliases":["RTVE Play event 4"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
+{"id":"RTVESaberyGanar.es","name":"RTVE Saber y Ganar","aliases":["RTVE Saber y Ganar"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
+{"id":"RTVESomosCine.es","name":"RTVE Somos Cine","aliases":["RTVE Somos Cine"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
 {"id":"RTVElDiario.pe","name":"RTV El Diario","aliases":["RTV El Diario"],"country":"pe","level":"foreign","group":"国外频道 · 秘鲁"}
 {"id":"RTVElVendrell.es","name":"RTV El Vendrell","aliases":["RTV El Vendrell"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
 {"id":"RTVEume.es","name":"RTV Eume","aliases":["RTV Eume"],"country":"es","level":"foreign","group":"国外频道 · 西班牙"}
@@ -23245,7 +23293,25 @@
 {"id":"Spas.ru","name":"Spas","aliases":["Spas"],"country":"ru","level":"foreign","group":"国外频道 · 俄罗斯"}
 {"id":"SpectrumBayNews9.us","name":"Spectrum Bay News 9","aliases":["Spectrum Bay News 9"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"SpectrumNews13.us","name":"Spectrum News 13","aliases":["Spectrum News 13"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1Austin.us","name":"Spectrum News 1 Austin","aliases":["Spectrum News 1 Austin","Spectrum News Austin"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1Buffalo.us","name":"Spectrum News 1 Buffalo","aliases":["Spectrum News 1 Buffalo"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1CapitalRegion.us","name":"Spectrum News 1 Capital Region","aliases":["Spectrum News 1 Capital Region","Spectrum News 1 Albany"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1CentralNewYork.us","name":"Spectrum News 1 Central New York","aliases":["Spectrum News 1 Central New York","Spectrum News 1 Central NY","Spectrum News 1 Syracuse"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1DallasFortWorth.us","name":"Spectrum News 1 Dallas-Fort Worth","aliases":["Spectrum News 1 Dallas-Fort Worth","Spectrum News 1 DFW","Spectrum News 1 Dallas"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1ElPaso.us","name":"Spectrum News 1 El Paso","aliases":["Spectrum News 1 El Paso"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1HudsonValley.us","name":"Spectrum News 1 Hudson Valley","aliases":["Spectrum News 1 Hudson Valley"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1KansasCity.us","name":"Spectrum News 1 Kansas City","aliases":["Spectrum News 1 Kansas City"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1Kentucky.us","name":"Spectrum News 1 Kentucky","aliases":["Spectrum News 1 Kentucky"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1Massachusetts.us","name":"Spectrum News 1 Massachusetts","aliases":["Spectrum News 1 Massachusetts"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1NorthCarolina.us","name":"Spectrum News 1 North Carolina","aliases":["Spectrum News 1 North Carolina","Spectrum News 1 Carolinas","Spectrum News 1 Charlotte","Spectrum News 1 Raleigh"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1Ohio.us","name":"Spectrum News 1 Ohio","aliases":["Spectrum News 1 Ohio"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1Rochester.us","name":"Spectrum News 1 Rochester","aliases":["Spectrum News 1 Rochester"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1SanAntonio.us","name":"Spectrum News 1 San Antonio","aliases":["Spectrum News 1 San Antonio","Spectrum News San Antonio"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1SouthernCalifornia.us","name":"Spectrum News 1 Southern California","aliases":["Spectrum News 1 Southern California","Spectrum News 1 SoCal"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNews1Wisconsin.us","name":"Spectrum News 1 Wisconsin","aliases":["Spectrum News 1 Wisconsin"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"SpectrumNewsNY1.us","name":"Spectrum News NY1","aliases":["Spectrum News NY1"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNewsPlus.us","name":"Spectrum News+","aliases":["Spectrum News+"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"SpectrumNewsStLouis.us","name":"Spectrum News St. Louis","aliases":["Spectrum News St. Louis"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"SpectrumOC16.us","name":"Spectrum OC16","aliases":["Spectrum OC16"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"SpectrumSportsNet.us","name":"Spectrum SportsNet","aliases":["Spectrum SportsNet"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"SpectrumSportsNetLA.us","name":"Spectrum SportsNet LA","aliases":["Spectrum SportsNet LA","SportsNet LA"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -23611,6 +23677,14 @@
 {"id":"StarzEncoreWesterns.us","name":"Starz Encore Westerns","aliases":["Starz Encore Westerns"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"StarzInBlack.us","name":"Starz In Black","aliases":["Starz In Black"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"StarzKidsFamily.us","name":"Starz Kids & Family","aliases":["Starz Kids & Family"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"StarzplayAction.ae","name":"Starzplay Action","aliases":["Starzplay Action"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
+{"id":"StarzplayComedy.ae","name":"Starzplay Comedy","aliases":["Starzplay Comedy"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
+{"id":"StarzplayCricket.ae","name":"Starzplay Cricket","aliases":["Starzplay Cricket"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
+{"id":"StarzplayMovies.ae","name":"Starzplay Movies","aliases":["Starzplay Movies"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
+{"id":"StarzplaySeries.ae","name":"Starzplay Series","aliases":["Starzplay Series"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
+{"id":"StarzplaySports1.ae","name":"Starzplay Sports 1","aliases":["Starzplay Sports 1"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
+{"id":"StarzplaySports2.ae","name":"Starzplay Sports 2","aliases":["Starzplay Sports 2"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
+{"id":"StarzplaySports3.ae","name":"Starzplay Sports 3","aliases":["Starzplay Sports 3"],"country":"ae","level":"foreign","group":"国外频道 · 阿拉伯联合酋长国"}
 {"id":"SteelbirdMusic.in","name":"Steelbird Music","aliases":["Steelbird Music"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"SteiermarkTV.at","name":"Steiermark TV","aliases":["Steiermark TV"],"country":"at","level":"foreign","group":"国外频道 · 奥地利"}
 {"id":"StellaMarisTV.gt","name":"Stella Maris TV","aliases":["Stella Maris TV"],"country":"gt","level":"foreign","group":"国外频道 · 危地马拉"}
@@ -27246,6 +27320,7 @@
 {"id":"TheMentorChannel.us","name":"The Mentor Channel","aliases":["The Mentor Channel"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"TheMillers.se","name":"The Millers","aliases":["The Millers","CBS The Millers"],"country":"se","level":"foreign","group":"国外频道 · 瑞典"}
 {"id":"TheMontereyChannel.us","name":"The Monterey Channel","aliases":["The Monterey Channel"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"TheMorningShowTV.mt","name":"The Morning Show TV","aliases":["The Morning Show TV"],"country":"mt","level":"foreign","group":"国外频道 · 马耳他"}
 {"id":"TheMovie.kr","name":"The Movie","aliases":["The Movie"],"country":"kr","level":"foreign","group":"国外频道 · 韩国"}
 {"id":"TheMovieChannel.us","name":"The Movie Channel","aliases":["The Movie Channel"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"TheMovieChannelXtra.us","name":"The Movie Channel Xtra","aliases":["The Movie Channel Xtra"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -28519,6 +28594,7 @@
 {"id":"VaticanNewsFrancais.va","name":"Vatican News Francais","aliases":["Vatican News Francais"],"country":"va","level":"foreign","group":"国外频道 · 梵蒂冈"}
 {"id":"VaticanNewsItaliano.va","name":"Vatican News Italiano","aliases":["Vatican News Italiano"],"country":"va","level":"foreign","group":"国外频道 · 梵蒂冈"}
 {"id":"VaticanNewsPortugues.va","name":"Vatican News Portugues","aliases":["Vatican News Portugues"],"country":"va","level":"foreign","group":"国外频道 · 梵蒂冈"}
+{"id":"VatraTV.ro","name":"Vatra TV","aliases":["Vatra TV"],"country":"ro","level":"foreign","group":"国外频道 · 罗马尼亚"}
 {"id":"VavTV.tr","name":"Vav TV","aliases":["Vav TV"],"country":"tr","level":"foreign","group":"国外频道 · 土耳其"}
 {"id":"Vayasemanita.us","name":"Vaya semanita","aliases":["Vaya semanita"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"VePlus.ve","name":"Ve Plus","aliases":["Ve Plus"],"country":"ve","level":"foreign","group":"国外频道 · 委内瑞拉"}
@@ -28987,6 +29063,7 @@
 {"id":"W9.fr","name":"W9","aliases":["W9"],"country":"fr","level":"foreign","group":"国外频道 · 法国"}
 {"id":"W9Switzerland.ch","name":"W9 Switzerland","aliases":["W9 Switzerland"],"country":"ch","level":"foreign","group":"国外频道 · 瑞士"}
 {"id":"WAAYTV316.us","name":"WAAY-TV 31.6","aliases":["WAAY-TV 31.6","MORE"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"WABCDT1247News.us","name":"WABC-DT1 24/7 News","aliases":["WABC-DT1 24/7 News","ABC7 New York 24/7","Eyewitness News New York 24/7"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WABM683.us","name":"WABM 68.3","aliases":["WABM 68.3","James Spann 24/7 Weather","Weather"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WACX551.us","name":"WACX 55.1","aliases":["WACX 55.1","SuperChannel","WACX-D1"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WACX5510.us","name":"WACX 55.10","aliases":["WACX 55.10","WACXD10"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -29242,6 +29319,7 @@
 {"id":"WPSTV.us","name":"WPS-TV","aliases":["WPS-TV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WPTV.pl","name":"WP TV","aliases":["WP TV"],"country":"pl","level":"foreign","group":"国外频道 · 波兰"}
 {"id":"WPTV.us","name":"WPTV","aliases":["WPTV"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
+{"id":"WPVIDT1247News.us","name":"WPVI-DT1 24/7 News","aliases":["WPVI-DT1 24/7 News","6abc Philadelphia 24/7","6abc Action News 24/7"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WPVNCD241.us","name":"WPVN-CD 24.1","aliases":["WPVN-CD 24.1","WIN TV","WPVN-CD"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WPVNCD242.us","name":"WPVN-CD 24.2","aliases":["WPVN-CD 24.2","WPVN-CD"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WPVNCD243.us","name":"WPVN-CD 24.3","aliases":["WPVN-CD 24.3","Swaag TV","WPVN-CD"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -29296,6 +29374,7 @@
 {"id":"WTV10.us","name":"WTV-10","aliases":["WTV-10"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WTVBrasil.br","name":"WTV Brasil","aliases":["WTV Brasil"],"country":"br","level":"foreign","group":"国外频道 · 巴西"}
 {"id":"WTVCanal20.ni","name":"WTV Canal 20","aliases":["WTV Canal 20"],"country":"ni","level":"foreign","group":"国外频道 · 尼加拉瓜"}
+{"id":"WTVDDT1247News.us","name":"WTVD-DT1 24/7 News","aliases":["WTVD-DT1 24/7 News","ABC11 North Carolina 24/7"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WTVE512.us","name":"WTVE 51.2","aliases":["WTVE 51.2","INFO"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WTVEducationChannel.us","name":"WTV Education Channel","aliases":["WTV Education Channel"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
 {"id":"WTVGovernmentChannel.us","name":"WTV Government Channel","aliases":["WTV Government Channel"],"country":"us","level":"foreign","group":"国外频道 · 美国"}
@@ -30244,6 +30323,7 @@
 {"id":"ZiggoSport5.nl","name":"Ziggo Sport 5","aliases":["Ziggo Sport 5","Ziggo Sport Docu"],"country":"nl","level":"foreign","group":"国外频道 · 荷兰"}
 {"id":"ZiggoSport6.nl","name":"Ziggo Sport 6","aliases":["Ziggo Sport 6","Ziggo Sport Golf"],"country":"nl","level":"foreign","group":"国外频道 · 荷兰"}
 {"id":"ZiggoSportExtra.nl","name":"Ziggo Sport Extra","aliases":["Ziggo Sport Extra"],"country":"nl","level":"foreign","group":"国外频道 · 荷兰"}
+{"id":"ZikaTV.fr","name":"ZikaTV","aliases":["ZikaTV","ZikaMansleTV"],"country":"fr","level":"foreign","group":"国外频道 · 法国"}
 {"id":"ZillarBartaNews.in","name":"ZillarBarta News","aliases":["ZillarBarta News"],"country":"in","level":"foreign","group":"国外频道 · 印度"}
 {"id":"ZilzalClassic.eg","name":"Zilzal Classic","aliases":["Zilzal Classic"],"country":"eg","level":"foreign","group":"国外频道 · 埃及"}
 {"id":"ZincNombreTV.do","name":"Zinc Nombre TV","aliases":["Zinc Nombre TV"],"country":"do","level":"foreign","group":"国外频道 · 多米尼加共和国"}
@@ -30697,4 +30777,4 @@
 {"id":"wedotvSports.ch","name":"wedotv Sports","aliases":["wedotv Sports"],"country":"ch","level":"foreign","group":"国外频道 · 瑞士"}
 {"id":"wedotvTrueStories.ch","name":"wedotv True Stories","aliases":["wedotv True Stories"],"country":"ch","level":"foreign","group":"国外频道 · 瑞士"}
 {"id":"wedotvamorPielSalvaje.ch","name":"wedotv amor: Piel Salvaje","aliases":["wedotv amor: Piel Salvaje"],"country":"ch","level":"foreign","group":"国外频道 · 瑞士"}
-{"id":"zenith.fr","name":"zenith","aliases":["zenith"],"country":"fr","level":"foreign","group":"国外频道 · 法国"}
+{"id":"zenth.fr","name":"zen!th","aliases":["zen!th","zenith"],"country":"fr","level":"foreign","group":"国外频道 · 法国"}

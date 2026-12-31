@@ -97,7 +97,7 @@
 | 国外频道 · 加拿大 | — | C Malayalam TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CB24TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CBC Kids | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | CBC News Network | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | CBC News Network | iptv-org | 短时快检 |
 | 国外频道 · 加拿大 | — | CBC Television | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CBN | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CBS Sports Network Canada | iptv-org | 线路待核 |
@@ -146,6 +146,7 @@
 | 国外频道 · 加拿大 | — | Channel Punjabi | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Channel Y | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Cinepop | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | CityNews 24/7 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Calgary | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Edmonton | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | CityNews Toronto | iptv-org | 线路待核 |
@@ -205,6 +206,18 @@
 | 国外频道 · 加拿大 | — | Game+ | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Gaunda Punjab TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global News | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Calgary | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Edmonton | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Halifax | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Kingston | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Lethbridge | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Montreal | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Okanagan | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Peterborough | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Regina | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Saskatoon | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Toronto | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Global News Winnipeg | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global News: BC1 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global Television Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Greek Music Channel | iptv-org | 线路待核 |
@@ -448,7 +461,7 @@
 | 国外频道 · 加拿大 | — | Stingray Hits | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Holiday Favourites | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Holiday Hits | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Holidayscapes | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Stingray Holidayscapes | iptv-org | 60 秒解码 |
 | 国外频道 · 加拿大 | — | Stingray Hooked | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Hot Country | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Jammin' | iptv-org | 线路待核 |
@@ -493,16 +506,3 @@
 | 国外频道 · 加拿大 | — | Stingray Soul Storm | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Souln R&amp;B | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Souvenirs | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Stargaze | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Swingin' Standards | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray The Beat | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray The Blues | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray The Edge | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray The Spa | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray TikTok Radio | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Today's K-Pop | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Today's Latin Pop | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Treehouse | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Urban Beat | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Vibe | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Y2K | iptv-org | 线路待核 |

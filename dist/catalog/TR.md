@@ -30,7 +30,7 @@
 | 国外频道 · 土耳其 | — | Akit TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Aksu TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Al Qanat 9 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Al Zahra TV Turkish | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Al Zahra TV Turkish | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Al-Rafidain TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Alanya Posta TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Almahriah TV | iptv-org | 线路待核 |
@@ -331,7 +331,7 @@
 | 国外频道 · 土耳其 | — | TRT Belgesel | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Cocuk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Cocuk +8 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TRT Diyanet Cocuk | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | TRT Diyanet Cocuk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT EBA | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Genc | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Haber | iptv-org | 60 秒解码 |
@@ -349,7 +349,7 @@
 | 国外频道 · 土耳其 | — | TV 38 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 4 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 41 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TV 42 | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | TV 42 | iptv-org | 短时快检 |
 | 国外频道 · 土耳其 | — | TV 5 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 52 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 8.5 | iptv-org | 线路待核 |

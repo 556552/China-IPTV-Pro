@@ -6,6 +6,23 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Front Royal Channel 7 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Froot TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network 2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network 3 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network 4 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Full Custom Garage | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fun Roads | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Funny AF | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Funny or Die | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fuse | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fuse Beat | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Futurism | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G-TV Channel 1020 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G-TV Channel 1025 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G-TV Channel 97 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G10TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | G4 Select | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GAGO TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GATV 5 | iptv-org | 线路待核 |
@@ -439,6 +456,7 @@
 | 国外频道 · 美国 | — | K47KJ-D3 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | K5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KAAP-LD 30.5 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KABC-DT1 24/7 News | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KAHC-LD 43.6 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KALB | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KALO TV | iptv-org | 线路待核 |
@@ -488,21 +506,3 @@
 | 国外频道 · 美国 | — | KFAA 29.5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFDA-TV 10.2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFKZ-LD 35.6 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFMS-LD 47.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFMS-LD 47.5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFOL-CD 30.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFON TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFTV-DT 21.4 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFTY-LD 45.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KG9Blu | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGBS-CD 19.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGBS-CD 19.5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGNG-LD 26.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGNG-LD 26.5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGO-DT1 24/7 News | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGOV TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHFD-LD 16.6 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHLM-LD 12.7 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHPK-LD 28.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHSC-LD 32.3 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHSC-LD 35.4 | iptv-org | 线路待核 |

@@ -6,6 +6,26 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | MLB Extra Innings 743 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 744 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 745 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 746 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 747 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 748 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 749 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 8 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 9 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Network Alternate | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Strike Zone | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLS | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMA Junkie | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMA TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMC | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMC TV USA | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMC-TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNN Community | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MNN Culture | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MNN HD | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MNN Lifestyle | iptv-org | 线路待核 |
@@ -225,7 +245,7 @@
 | 国外频道 · 美国 | — | Moviedome | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Movies for Gamers | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Movies on Verizon | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Movies! | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Movies! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mt. Blue Public TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mundo Geek | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mundo Paranormal | iptv-org | 线路待核 |
@@ -337,8 +357,19 @@
 | 国外频道 · 美国 | — | NBA TV International | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBA TV Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC 10 Boston News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC 10 Philadelphia News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC 4 Los Angeles News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC 4 New York News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC 4 Washington News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC 5 Chicago News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC 5 Dallas-Fort Worth News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC 6 South Florida News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC 7 San Diego News | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC American Crimes | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC Bay Area News | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Comedy Vault | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NBC Connecticut News | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC LX Home | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC News NOW | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NBC Sports Bay Area | iptv-org | 线路待核 |
@@ -475,34 +506,3 @@
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Europe | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTV-America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NVCC-TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NYXT | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nacion TV Internacional | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nago TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Napa Valley Channel 27 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Napa Valley Channel 28 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Narcos | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Narcos en espanol | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Naruto | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Naruto Shippuden | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Naruto en espanol | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nash Bridges | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nashua ETV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nashville | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Nat Geo Mundo | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Natick Education Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Natick Government Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Natick Public Access Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | National Black TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | National Geographic | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | National Geographic Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | National Iranian Congress TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Neshaminy School Distrct TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Neural Focused | iptv-org | 线路待核 |

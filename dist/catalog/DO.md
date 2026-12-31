@@ -22,13 +22,13 @@
 | 国外频道 · 多米尼加共和国 | — | Ame 47 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Anime Zone TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Antena 21 | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Antena 7 | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Antena 7 | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Area 809 El Original | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Atabal TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Avivamiento TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Bajo Techo TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Bani Vision | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Bebeto TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Bebeto TV | iptv-org | 60 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Bellavision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | BizTV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Boca Chica TV | iptv-org | 线路待核 |
@@ -86,7 +86,7 @@
 | 国外频道 · 多米尼加共和国 | — | CromTV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Cutupu TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | DAN TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | De Ultimo Minuto TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | De Ultimo Minuto TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Del Pueblo TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Delta TV Canal 50 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Digital 15 | iptv-org | 线路待核 |
@@ -138,11 +138,10 @@
 | 国外频道 · 多米尼加共和国 | — | JMTV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | JPD TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Jazmin TV | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Jimani TV | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Jimani TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Junior Technologia TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | LA MIA TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | LC Television | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | LVM | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Caleta TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Descarga TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | La Hora TV | iptv-org | 线路待核 |
@@ -296,7 +295,7 @@
 | 国外频道 · 多米尼加共和国 | — | Telemicro | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemicro Internacional | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemilenio | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Telenews TV | iptv-org | 短时快检 |
+| 国外频道 · 多米尼加共和国 | — | Telenews TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Telenord 10 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telenord 12 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telenord 14 | iptv-org | 线路待核 |

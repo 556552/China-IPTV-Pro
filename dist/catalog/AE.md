@@ -16,7 +16,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Ajman TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Aan TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Arabiya Business | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | Al Arabiya Programs | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Al Arabiya Programs | iptv-org | 短时快检 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Dafrah TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Mashhad | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Qamar TV | iptv-org | 线路待核 |
@@ -128,6 +128,14 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Spacetoon Arabic | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Star Movies Middle East | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Star World Middle East | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Starzplay Action | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Starzplay Comedy | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Starzplay Cricket | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Starzplay Movies | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Starzplay Series | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Starzplay Sports 1 | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Starzplay Sports 2 | iptv-org | 线路待核 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Starzplay Sports 3 | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | TeenNick Arabia | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Towheed TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Turcorama | iptv-org | 线路待核 |

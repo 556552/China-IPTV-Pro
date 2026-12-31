@@ -37,7 +37,7 @@
 | 国外频道 · 德国 | — | AstroTV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Auction Hunters | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Augsburg TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Autentic History | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Autentic History | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Autentic Travel | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Avatar | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Awkward | iptv-org | 线路待核 |
@@ -60,9 +60,9 @@
 | 国外频道 · 德国 | — | Bjgtjme Free Movies | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Bob Esponja | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | BonGusto | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | CC Pluto TV | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | CC Pluto TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | CNBC DACH | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | CSI: Crime Scene Investigation | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | CSI: Crime Scene Investigation | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Cagney &amp; Lacey | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Channel 21 | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Cin Cin | iptv-org | 线路待核 |

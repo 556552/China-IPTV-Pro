@@ -23,7 +23,7 @@
 | 国外频道 · 秘鲁 | — | America Internacional | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | America Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Anas Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Andes Television | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Andes Television | iptv-org | 短时快检 |
 | 国外频道 · 秘鲁 | — | Andina RTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Angienet TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antares Television | iptv-org | 线路待核 |

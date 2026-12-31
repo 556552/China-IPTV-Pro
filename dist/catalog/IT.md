@@ -22,7 +22,7 @@
 | 国外频道 · 意大利 | — | A3 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | AB Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | ABC TV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | ACI Sport TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | ACI Sport TV | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Adnkronos | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Agrigento TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Air Italia | iptv-org | 线路待核 |
@@ -40,7 +40,7 @@
 | 国外频道 · 意大利 | — | Arte Investimenti | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Arte Network Orler Canale Due | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Arte Network Orler Canale Uno | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Aurora Arte | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Aurora Arte | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Azzurra TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | BFC Forbes | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Babayaga TV | iptv-org | 线路待核 |
@@ -97,7 +97,7 @@
 | 国外频道 · 意大利 | — | Class TV Moda | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Club TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Comedy Central | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Company TV | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | Company TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Corallo Sat | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Cusano Italia TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | DI.TV 80 | iptv-org | 线路待核 |
@@ -488,7 +488,7 @@
 | 国外频道 · 意大利 | — | TV Campane 1 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Campane 2 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Luna | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | TV Prato | iptv-org | 300 秒解码 |
+| 国外频道 · 意大利 | — | TV Prato | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | TV Qui Modena | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Sei | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | TV Yes Italia | iptv-org | 线路待核 |

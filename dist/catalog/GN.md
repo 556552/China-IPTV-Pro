@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 几内亚 | — | ATV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | Africasport TV | iptv-org | 线路待核 |
-| 国外频道 · 几内亚 | — | Afrik Info TV | iptv-org | 线路待核 |
+| 国外频道 · 几内亚 | — | Afrik Info TV | iptv-org | 300 秒解码 |
 | 国外频道 · 几内亚 | — | BTA TV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | Bauxite TV | iptv-org | 线路待核 |
 | 国外频道 · 几内亚 | — | CIS TV | iptv-org | 线路待核 |

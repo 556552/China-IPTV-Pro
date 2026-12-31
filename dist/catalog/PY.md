@@ -10,7 +10,7 @@
 | 国外频道 · 巴拉圭 | — | ABC-TV Paraguay | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | AGR FM TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | AlberdiNET TV | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | Alcance FM PLAY TV | iptv-org | 线路待核 |
+| 国外频道 · 巴拉圭 | — | Alcance FM PLAY TV | iptv-org | 短时快检 |
 | 国外频道 · 巴拉圭 | — | Almaya TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Alt Media TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Alto Parana TV | iptv-org | 线路待核 |

@@ -324,6 +324,23 @@
 | 国外频道 · 美国 | — | FMH Kids | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FMH Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FNX | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 10 Local Phoenix | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 11 Local Los Angeles | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 13 Local Seattle | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 13 Local Tampa Bay | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 2 Local Detroit | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 2 Local San Francisco | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 26 Local Houston | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 29 Local Philadelphia | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 32 Local Chicago | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 35 Local Orlando | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 4 Local Dallas-Fort Worth | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 5 Local Atlanta | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 5 Local New York | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 5 Local Washington DC | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 6 Local Milwaukee | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 7 Local Austin | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FOX 9 Local Minneapolis | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FOX13 Memphis Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FOX23 Tulsa Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FPTV | iptv-org | 线路待核 |
@@ -489,20 +506,3 @@
 | 国外频道 · 美国 | — | FrightFlix | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Frisco Television Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Front Royal Channel 16 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Front Royal Channel 7 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Froot TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fubo Sports Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fubo Sports Network 2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fubo Sports Network 3 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fubo Sports Network 4 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Full Custom Garage | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fun Roads | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Funny AF | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Funny or Die | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fuse | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fuse Beat | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Futurism | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | G-TV Channel 1020 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | G-TV Channel 1025 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | G-TV Channel 97 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | G10TV | iptv-org | 线路待核 |

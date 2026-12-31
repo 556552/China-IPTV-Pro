@@ -12,7 +12,7 @@
 | 国外频道 · 尼日利亚 | — | AIT Lagos | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | AIT National | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | AIT Partners | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | AMusic Channel | iptv-org | 线路待核 |
+| 国外频道 · 尼日利亚 | — | AMusic Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 尼日利亚 | — | APTIM TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | ARCN TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | ARTV Kano | iptv-org | 线路待核 |

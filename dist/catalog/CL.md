@@ -12,10 +12,10 @@
 | 国外频道 · 智利 | — | 13C | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 13Rec | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 13T | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | 15.1 BPB | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | 15.1 BPB | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 38TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | ADA TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | ADA TV | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | ADN TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AE Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AM Canal | iptv-org | 线路待核 |
@@ -60,7 +60,7 @@
 | 国外频道 · 智利 | — | CampusTV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 1 Nuble | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 11 Aysen | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Canal 13 | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Canal 13 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 2 Linares | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 2 Quellon | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal 2 San Antonio | iptv-org | 线路待核 |

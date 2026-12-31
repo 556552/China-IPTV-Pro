@@ -323,7 +323,7 @@
 | 国外频道 · 印度 | — | Movies Now + | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mtunes Plus | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mu Odia TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Munsif TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Munsif TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Music Fatafati | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Music India | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Music Zone | iptv-org | 线路待核 |

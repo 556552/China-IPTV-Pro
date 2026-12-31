@@ -44,7 +44,7 @@
 | 港澳台 · 香港 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 中国国际 · 港澳台 · 香港 | — | NewsWorld | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | OneTV | iptv-org | 线路待核 |
-| 港澳台 · 香港 | — | Pearl | iptv-org | 线路待核 |
+| 港澳台 · 香港 | — | Pearl | iptv-org | 300 秒解码 |
 | 港澳台 · 香港 | — | Pet Club TV | iptv-org | 60 秒解码 |
 | 中国国际 · 港澳台 · 香港 | — | Phoenix CNE Channel | iptv-org | 线路待核 |
 | 港澳台 · 香港 | — | Phoenix Chinese Channel | iptv-org | 线路待核 |

@@ -37,12 +37,12 @@
 | 国外频道 · 哥伦比亚 | — | Bendicion Channel | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Bethel Colombia | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Big TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Blu Radio | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Buenisima Radio TV | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Blu Radio | iptv-org | 60 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Buenisima Radio TV | iptv-org | 短时快检 |
 | 国外频道 · 哥伦比亚 | — | C4 Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | CCM Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | CDB Radio y TV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | CMB Television | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | CMB Television | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | CNC Arauca | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | CNC Boyaca | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | CNC Bugavision | iptv-org | 线路待核 |
@@ -113,7 +113,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal Antiestres | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Boyaca de Claro | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal C | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal CHD | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Canal CHD | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal CNM | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Cable Vision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Calima TV | iptv-org | 线路待核 |
@@ -350,7 +350,7 @@
 | 国外频道 · 哥伦比亚 | — | RCN HD2 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Mas | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Movil | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | RCN Novelas | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | RCN Novelas | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RCN Xtra | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RDM Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | RTC Television | iptv-org | 线路待核 |
@@ -445,7 +445,7 @@
 | 国外频道 · 哥伦比亚 | — | Tele Tatama | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Tele Vid | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TeleAmalfi | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | TeleAndes | iptv-org | 短时快检 |
+| 国外频道 · 哥伦比亚 | — | TeleAndes | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | TeleCesar | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TeleCimitarra | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TeleCucuta | iptv-org | 线路待核 |

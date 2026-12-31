@@ -6,6 +6,37 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Pluto TV Pro Wrestling | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Reaction | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Realities ESP | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Reality | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Record News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Action Movies | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Crime Action | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Crime Drama | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Drama | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Drama+ | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Retro Kid | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Rich | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Romance | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Rugrats Crecidos | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV SOS | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV SOS Secours | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Sabrina | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Sanctuary | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Sci-Fi | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Science | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Serie+ | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Acao | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Comedia | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Criminais | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Drama | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Latinas | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Novelescas | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Retro | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Pluto TV Series Sci-Fi | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series de Accion | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series de Comedia | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Series de Crimen | iptv-org | 线路待核 |
@@ -158,7 +189,7 @@
 | 国外频道 · 美国 | — | Rawhide | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Raymond TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Real America's Voice | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Extreme | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Families | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Real Life | iptv-org | 线路待核 |
@@ -423,7 +454,7 @@
 | 国外频道 · 美国 | — | Schwab Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sci-Fi 4U | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Science | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Scientology Network | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Scientology Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Scotch Plains TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Scottsdale Channel 11 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Scream Factory TV | iptv-org | 线路待核 |
@@ -434,7 +465,7 @@
 | 国外频道 · 美国 | — | ScreenPix Action | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ScreenPix Voices | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ScreenPix Westerns | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Scripps News | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Scripps News | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Scripps Sports Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Searsport Channel 1301 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Searsport Channel 1303 | iptv-org | 线路待核 |
@@ -475,34 +506,3 @@
 | 国外频道 · 美国 | — | Showtime at the Apollo | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | SilverSpur TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Simsalabim Sabrina | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sin tetas no hay paraiso | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sino TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sitcom Legends | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skagit21 Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sketchy AF | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skills + Thrills | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky Link TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky Michigan TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky TV New York | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skye XIII | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Slightly Off IFC | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Slopes TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Slow TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smart LifeStyle TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smart Money Culture TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel Asia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel Selects | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smurf TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smyrna TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | So Yummy! | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | So... Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sodere TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Somerville GovTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Song TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sonic TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sonideros TV | iptv-org | 线路待核 |

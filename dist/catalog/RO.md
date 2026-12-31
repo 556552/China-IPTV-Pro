@@ -12,12 +12,12 @@
 | 国外频道 · 罗马尼亚 | — | Agro TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Alba Carolina TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Aleph Business | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Aleph News | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Aleph News | iptv-org | 60 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Alfa Omega TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Angelus TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena 1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena 3 CNN | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Antena 3 Constanta | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Antena 3 Constanta | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Antena 3 Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena International | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena Monden | iptv-org | 短时快检 |
@@ -31,7 +31,7 @@
 | 国外频道 · 罗马尼亚 | — | Asia TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Atlas TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Atomic Academy TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Atomic TV | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Atomic TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | B1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Balcan Music TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Banat TV | iptv-org | 线路待核 |
@@ -225,7 +225,7 @@
 | 国外频道 · 罗马尼亚 | — | Sport Total FM | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Super TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TLC | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TV AS | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TV AS | iptv-org | 60 秒解码 |
 | 国外频道 · 罗马尼亚 | — | TV Arad | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV Buzau | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV Paprika | iptv-org | 线路待核 |
@@ -235,7 +235,7 @@
 | 国外频道 · 罗马尼亚 | — | TV1000 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVPlus Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR 1 | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TVR 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR 3 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Cluj | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TVR Craiova | iptv-org | 线路待核 |
@@ -267,6 +267,7 @@
 | 国外频道 · 罗马尼亚 | — | UTV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | VP TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | VTV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Vatra TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Viasat Explore | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Viasat History | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Viasat Kino | iptv-org | 线路待核 |

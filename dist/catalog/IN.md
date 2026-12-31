@@ -35,10 +35,10 @@
 | 国外频道 · 印度 | — | AB News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | AB Star News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ABC News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ABN Andhra Jyoti | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ABP Ananda | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | ABN Andhra Jyoti | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | ABP Ananda | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | ABP Asmita | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ABP Ganga | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | ABP Ganga | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | ABP Majha | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ABP News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ABP Sanjha | iptv-org | 线路待核 |
@@ -71,11 +71,11 @@
 | 国外频道 · 印度 | — | Aastha Bhajan | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha Gujarati | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha International | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Aastha Kannada | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Aastha Prime 1 | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Aastha Kannada | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Aastha Prime 1 | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Aastha Prime 2 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Aastha Tamil | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Aastha Telugu | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Aastha Tamil | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Aastha Telugu | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Abzy Cool | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Dhakad | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Movies | iptv-org | 线路待核 |
@@ -106,15 +106,15 @@
 | 国外频道 · 印度 | — | Anandpur Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anbu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Andy Haryana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Angel TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Angel TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Animal Planet | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Anjali TV | iptv-org | 300 秒解码 |
+| 国外频道 · 印度 | — | Anjali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjan TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anmol Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anmol Cinema 2 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anmol TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Apna Punjab TV | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Aradana TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Apna Punjab TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Aradana TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Argus News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Arihant TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Arputhar Yesu TV | iptv-org | 线路待核 |

@@ -19,7 +19,7 @@
 | 国外频道 · 葡萄牙 | — | Body Sex | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Bom Som TV | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | CM TV | iptv-org | 线路待核 |
-| 国外频道 · 葡萄牙 | — | CNN Portugal | iptv-org | 线路待核 |
+| 国外频道 · 葡萄牙 | — | CNN Portugal | iptv-org | 300 秒解码 |
 | 国外频道 · 葡萄牙 | — | Campo Pequeno TV | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Canal 11 | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | Canal Blast | iptv-org | 线路待核 |

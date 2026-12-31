@@ -24,7 +24,7 @@
 | 国外频道 · 巴西 | — | Anime TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Animestation | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Araruna TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Aratu On | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Aratu On | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Arte 1 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Ascame TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Assembleia Legislativa TV | iptv-org | 线路待核 |
@@ -89,7 +89,7 @@
 | 国外频道 · 巴西 | — | Canal Saude | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Sete | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal TV Rio | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Canal UOL | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | Canal UOL | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal Viva | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal da Juventude Crista | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Canal do Boi | iptv-org | 线路待核 |

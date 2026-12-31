@@ -6,6 +6,11 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 西班牙 | — | Runtime Comedia | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Runtime Crimen | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Runtime Romance | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Runtime Series | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Runtime Thriller | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | STZ Telebista | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | SX3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Sal Television Cadiz | iptv-org | 线路待核 |

@@ -16,7 +16,7 @@
 | 国外频道 · 西班牙 | — | 12tv Alicante | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 24 Horas Canarias | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | 24 Horas Catalunya | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | 24 Horas Catalunya | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | 25 TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 28 Kanala Tolosa | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | 3Cat Cameres del temps | iptv-org | 线路待核 |
@@ -473,11 +473,16 @@
 | 国外频道 · 西班牙 | — | RTV Vida | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTVC | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTVC Cardedeu | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | RTVE Cocina | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | RTVE La Moderna | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | RTVE La Promesa | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTVE La Revuelta | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTVE Play event 1 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTVE Play event 2 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTVE Play event 3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | RTVE Play event 4 | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | RTVE Saber y Ganar | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | RTVE Somos Cine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Radio 3 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Radio 4 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Radio Bocairent TV | iptv-org | 线路待核 |
@@ -501,8 +506,3 @@
 | 国外频道 · 西班牙 | — | Runtime Accion | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Runtime Cine Series | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Runtime Clasicos | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Runtime Comedia | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Runtime Crimen | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Runtime Romance | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Runtime Series | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Runtime Thriller | iptv-org | 线路待核 |

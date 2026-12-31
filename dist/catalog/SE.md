@@ -18,7 +18,7 @@
 | 国外频道 · 瑞典 | — | Aznews TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | BET | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Beavis and Butt-Head | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Becker | iptv-org | 60 秒解码 |
+| 国外频道 · 瑞典 | — | Becker | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of MTV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Finalveckan | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Best of Paradise Hotel: Kyssar &amp; karlek | iptv-org | 线路待核 |
@@ -254,7 +254,7 @@
 | 国外频道 · 瑞典 | — | TV4 Tennis | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | TV6 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | TV8 | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | The Daily Show | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 瑞典 | — | The Daily Show | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | The L Word | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The Millers | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The Twilight Zone | iptv-org | 线路待核 |

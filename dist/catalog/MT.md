@@ -25,6 +25,7 @@
 | 国外频道 · 马耳他 | — | TVM | iptv-org | 线路待核 |
 | 国外频道 · 马耳他 | — | TVMnews+ | iptv-org | 线路待核 |
 | 国外频道 · 马耳他 | — | TVMsport+ | iptv-org | 线路待核 |
+| 国外频道 · 马耳他 | — | The Morning Show TV | iptv-org | 线路待核 |
 | 国外频道 · 马耳他 | — | Tokis | iptv-org | 线路待核 |
 | 国外频道 · 马耳他 | — | UTV | iptv-org | 线路待核 |
 | 国外频道 · 马耳他 | — | Xejk | iptv-org | 线路待核 |

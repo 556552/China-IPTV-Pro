@@ -7,7 +7,7 @@
 | 国外频道 · 伊朗 | — | 1TV Persian | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | 247 Box TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | AFN TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | AVA Family | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | AVA Family | iptv-org | 300 秒解码 |
 | 国外频道 · 伊朗 | — | AVA Series | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Abadan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Abalfadhl TV | iptv-org | 线路待核 |

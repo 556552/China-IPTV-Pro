@@ -114,7 +114,7 @@
 | 国外频道 · 伊拉克 | — | Marjaeyat TV Arabic | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Marjaeyat TV English | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Marjaeyat TV Persian | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Mixkurdy | iptv-org | 300 秒解码 |
+| 国外频道 · 伊拉克 | — | Mixkurdy | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | NRT | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | NRT 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | NRT 3 Kids | iptv-org | 线路待核 |
