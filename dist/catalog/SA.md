@@ -31,7 +31,7 @@
 | 国外频道 · 沙特阿拉伯 | — | Al Resalah International | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Riyadh Radio | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Sahraa TV | iptv-org | 线路待核 |
-| 国外频道 · 沙特阿拉伯 | — | Al Saudiya | iptv-org | 线路待核 |
+| 国外频道 · 沙特阿拉伯 | — | Al Saudiya | iptv-org | 300 秒解码 |
 | 国外频道 · 沙特阿拉伯 | — | Al Saudiya Alaan | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al Sunnah Al Nabawiyah TV | iptv-org | 线路待核 |
 | 国外频道 · 沙特阿拉伯 | — | Al-Majd Al Hadeeth Al Nabawy | iptv-org | 线路待核 |

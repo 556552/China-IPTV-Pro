@@ -26,7 +26,7 @@
 | 国外频道 · 俄罗斯 | — | OTV Chelyabinsk | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | OTV Odintsovo | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | OTV Sakhalin | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | OTV-Prim | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | OTV-Prim | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | OX-AH HD | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ocean-TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ohotnik i rybolov | iptv-org | 线路待核 |
@@ -43,7 +43,7 @@
 | 国外频道 · 俄罗斯 | — | Osetiya-Iryston | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ostrosyuzhetnoye | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Otchizna | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Otkritiy mir. Zdorove | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Otkritiy mir. Zdorove | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Patriot | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Peretz International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Perviy Krymskiy | iptv-org | 线路待核 |
@@ -261,7 +261,7 @@
 | 国外频道 · 俄罗斯 | — | TVR24 | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | TVTUR.TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Takt 24 | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Tamyr | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | Tamyr | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Tansuj! | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Tararam! | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Tatarstan 24 | iptv-org | 线路待核 |
@@ -379,7 +379,7 @@
 | 国外频道 · 俄罗斯 | — | YuTV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Yurgan | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Yuvelir Treyd | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Yuvelirochka | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Yuvelirochka | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Yuvelirochka Moda | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Za! TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Zagorodnaya Zhizn | iptv-org | 线路待核 |

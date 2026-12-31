@@ -20,7 +20,7 @@
 | 国外频道 · 捷克 | — | CT art | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | CT1 | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | CT2 | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | CT24 | iptv-org | 300 秒解码 |
+| 国外频道 · 捷克 | — | CT24 | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Canal+ Cesko | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Canal+ Classics | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Canal+ Crime | iptv-org | 线路待核 |
@@ -105,7 +105,7 @@
 | 国外频道 · 捷克 | — | O2 TV Tenis | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | OIK TV | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | OK TV | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Ocko | iptv-org | 线路待核 |
+| 国外频道 · 捷克 | — | Ocko | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | Ocko Black | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Ocko Expres | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Ocko Gold | iptv-org | 线路待核 |
@@ -133,7 +133,7 @@
 | 国外频道 · 捷克 | — | Slager Original | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Slager Premium | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Spektrum | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Spektrum Home | iptv-org | 300 秒解码 |
+| 国外频道 · 捷克 | — | Spektrum Home | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Sport 5 | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Sport1 | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Sport2 | iptv-org | 线路待核 |

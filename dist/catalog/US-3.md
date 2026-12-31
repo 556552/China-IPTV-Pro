@@ -115,6 +115,7 @@
 | 国外频道 · 美国 | — | Detroit Channel 21 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Detroit Channel 22 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Detroit Channel 68 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Detroit SportsNet | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Diagnosis Murder | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dick Cavett | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Didar Global TV | iptv-org | 线路待核 |
@@ -368,49 +369,6 @@
 | 国外频道 · 美国 | — | Family Ties | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FamilyTime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel Racing | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Detroit Extra | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Florida Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Indiana Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Kansas City Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Midwest Central &amp; Downstate Illinois | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Midwest Iowa | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Midwest Nebraska | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Midwest Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Midwest Southeast Missouri | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Midwest Southwest &amp; Mid-Missouri | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Midwest St Louis | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network North Extra | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network North Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Ohio Cincinnati | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Ohio Cleveland | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Ohio Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Oklahoma Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network SoCal Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South Alabama | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South Georgia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South Kentucky | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South Mississippi | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South North Carolina | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South South Carolina | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network South Tennessee | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southeast Alabama | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southeast Georgia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southeast Kentucky | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southeast Mississippi | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southeast North Carolina | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southeast Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southeast South Carolina | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southeast Tennessee | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southwest Arkansas | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southwest Houston | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southwest Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southwest San Antonio | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Southwest/Dallas Fort Worth | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Sun Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network West Plus | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FanDuel Sports Network Wisconsin Plus | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FanDuel TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fanatiz 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Faribault Community Television | iptv-org | 线路待核 |
@@ -506,3 +464,45 @@
 | 国外频道 · 美国 | — | FrightFlix | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Frisco Television Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Front Royal Channel 16 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Front Royal Channel 7 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Froot TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network 2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network 3 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fubo Sports Network 4 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Full Custom Garage | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fun Roads | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Funny AF | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Funny or Die | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fuse | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Fuse Beat | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Futurism | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G-TV Channel 1020 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G-TV Channel 1025 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G-TV Channel 97 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G10TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | G4 Select | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GAGO TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GATV 5 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GCN America | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GCN Empower TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GCO.tv | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GCPS TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GCSC HD-TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GCTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GCTV Community Television | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GCTV2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GEB Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GETV Education Television | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GFN TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GGETV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GGTV Government Television | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GGTV3 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GHS-TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GISD-TV Channel 17 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GMM TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GMTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GNAT Education | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GNAT Government | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GNAT Public | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | GNC Ukraine | iptv-org | 线路待核 |

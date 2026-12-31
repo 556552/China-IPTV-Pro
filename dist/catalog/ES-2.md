@@ -64,7 +64,7 @@
 | 国外频道 · 西班牙 | — | TVE Internacional America | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVE Internacional Asia-Oceania | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVE Internacional Europe | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | TVE Star | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | TVE Star | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVG Cativos | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVG Cultural | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TVG Evento 1 | iptv-org | 线路待核 |
@@ -101,7 +101,7 @@
 | 国外频道 · 西班牙 | — | Teleganes | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Telemadrid | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Telemadrid INT | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Telemino | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Telemino | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Telemotril | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Teleonuba | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Telequivir | iptv-org | 线路待核 |

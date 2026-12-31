@@ -64,11 +64,11 @@
 | 国外频道 · 美国 | — | A&amp;E Latin America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | A3 Bikini | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | AABC TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | ABC | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 美国 | — | ABC News Live | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | ABC News Live 1 | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | ABC News Live 10 | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | ABC News Live 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | ABC | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ABC News Live | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ABC News Live 1 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ABC News Live 10 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | ABC News Live 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 3 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 4 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ABC News Live 5 | iptv-org | 线路待核 |
@@ -187,11 +187,11 @@
 | 国外频道 · 美国 | — | Access Sacramento Channel 18 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Access Sarasota | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Access Tuolumne | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | AccessVision Channel 16 | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | AccessVision Channel 17 | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | AccessVision Channel 16 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | AccessVision Channel 17 | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | AccuWeather NOW | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | AccuWeather Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Ace TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Ace TV | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Action Hollywood Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Action News Jax Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Action Sports | iptv-org | 线路待核 |
@@ -200,7 +200,7 @@
 | 国外频道 · 美国 | — | Acton Public TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Addison Community TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Adoracion Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Adrenalina Pura TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Adrenalina Pura TV | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Adrenalina Sports Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Adult Swim | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Adult Swim Aqua Teen Hunger Force | iptv-org | 线路待核 |

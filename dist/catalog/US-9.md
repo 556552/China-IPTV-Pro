@@ -6,47 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Sin tetas no hay paraiso | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sino TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sitcom Legends | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skagit21 Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sketchy AF | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skills + Thrills | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skwad Play | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky Link TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky Link TV 2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky Michigan TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sky TV New York | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Skye XIII | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Slightly Off IFC | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Slopes TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Slow TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smart LifeStyle TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smart Money Culture TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel Asia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel Pluto TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smithsonian Channel Selects | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smurf TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Smyrna TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | So Yummy! | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | So... Real | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sodere TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Somerville GovTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Song TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sonic TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sonideros TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony Canal Comedias | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony Canal Competencias | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony Canal Escape Perfecto | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony Canal Novelas | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony Channel Andes | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony KAL Hindi | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony Max US | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony Movies | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony Movies Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony SAB USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sophie Braut wider Willen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sorpresa! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Soul of the South Television | iptv-org | 线路待核 |
@@ -394,8 +353,8 @@
 | 国外频道 · 美国 | — | Tempo Afric TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tempo Networks | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tennessee Valley Sports Entertainment Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Tennis Channel | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Tennis Channel 2 | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Tennis Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tennis Channel 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Teve Vida Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Addams Family | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Africa Channel | iptv-org | 线路待核 |
@@ -457,7 +416,7 @@
 | 国外频道 · 美国 | — | The Ohio Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Outdoor Cooking Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Peninsula Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Pet Collective | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Pink Panther | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Point Televsion Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Preview Channel | iptv-org | 线路待核 |
@@ -483,16 +442,16 @@
 | 国外频道 · 美国 | — | The Weather Channel en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wendy Williams Show | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | The Wild Wild West | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | The Word Network | iptv-org | 300 秒解码 |
-| 国外频道 · 美国 | — | The Young Turks | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | The Word Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | The Young Turks | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | TheGrio TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | This Old House | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | This Old House | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | This TV Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Thornton 8 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Three's Company | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Three's Company | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Tierra de lobos | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Time Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Timeless TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Timeless TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Timeless Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tin TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Tiny House Nation | iptv-org | 线路待核 |
@@ -506,3 +465,44 @@
 | 国外频道 · 美国 | — | Toon Goggles en Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Toon Time | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ToonGoggles | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Toonami Africa | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Toonami Aftermath | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tooncast | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Toosheh TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Top Cine | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Top Gear en Espanol | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Top Stories by Newsy | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Torah TV Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tortues Ninja TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tosh.0 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Totally Turtles | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Totally Turtles OV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tough Jobs | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Town Meeting TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Town of Florence Channel 11 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Township of Marlboro | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Trailer Park Boys: The SwearNet Show | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Trailers From Hell | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Transformers TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Travel Adventures With Jeff Swan | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Travel Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Travis County TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tribeca Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | TrillerTV 24/7 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Trinity Channel | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Troll TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tropical Music TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | True Blue TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | True Crime Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | True Crime Now | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | True History | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Truly | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Truro TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tu Cine | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tulalip TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tulsa Public Schools | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tumwater TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Tuning | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Turma da Monica | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | UALR TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | UCTV | iptv-org | 线路待核 |

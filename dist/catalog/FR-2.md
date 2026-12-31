@@ -25,7 +25,7 @@
 | 国外频道 · 法国 | — | Trace Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Afrikora | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Ayiti | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Trace Brazuca | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | Trace Brazuca | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Caribbean | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Christmas | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Trace Gospel | iptv-org | 线路待核 |

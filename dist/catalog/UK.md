@@ -51,7 +51,7 @@
 | 国外频道 · 英国 | — | Awraas TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Ayozat TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Alba | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Arabic | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 英国 | — | BBC Arabic | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | BBC Brit | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Drama | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Earth | iptv-org | 线路待核 |
@@ -59,7 +59,7 @@
 | 国外频道 · 英国 | — | BBC Four | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Four/CBeebies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Lifestyle | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC News | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | BBC News | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | BBC News Pashto | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Nordic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC One | iptv-org | 线路待核 |
@@ -246,7 +246,7 @@
 | 国外频道 · 英国 | — | European Racing Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Eurovision Sport | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Exotic 4K | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | FIFA+ | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | FIFA+ | iptv-org | 300 秒解码、60 秒解码、短时快检 |
 | 国外频道 · 英国 | — | FIFA+ Women | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | FMTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Fadak TV | iptv-org | 线路待核 |
@@ -363,7 +363,7 @@
 | 国外频道 · 英国 | — | MUTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Magnavision TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Manchester TV | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Master Chefs Academy TV | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | Master Chefs Academy TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Melodia RU | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Men Series | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Miracle TV | iptv-org | 线路待核 |

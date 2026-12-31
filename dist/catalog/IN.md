@@ -35,10 +35,10 @@
 | 国外频道 · 印度 | — | AB News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | AB Star News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ABC News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ABN Andhra Jyoti | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | ABP Ananda | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | ABN Andhra Jyoti | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | ABP Ananda | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ABP Asmita | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ABP Ganga | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | ABP Ganga | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ABP Majha | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ABP News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ABP Sanjha | iptv-org | 线路待核 |
@@ -75,7 +75,7 @@
 | 国外频道 · 印度 | — | Aastha Prime 1 | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Aastha Prime 2 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha Tamil | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Aastha Telugu | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Aastha Telugu | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Abzy Cool | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Dhakad | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Movies | iptv-org | 线路待核 |
@@ -106,7 +106,7 @@
 | 国外频道 · 印度 | — | Anandpur Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anbu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Andy Haryana | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Angel TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Angel TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjali TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Anjan TV | iptv-org | 线路待核 |
@@ -181,10 +181,10 @@
 | 国外频道 · 印度 | — | Bhakti Play | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bhakti Sagar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bharat AtoZ | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Bharat Express | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Bharat Express | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Bharat Nation | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bharat News TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Bharat Samachar | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Bharat Samachar | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Bharat Samachar TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bharat TV24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Bharat Today | iptv-org | 线路待核 |
@@ -243,10 +243,10 @@
 | 国外频道 · 印度 | — | Channel Vision | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Channel WIN | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chardikla Gurbaani TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Chardikla Time TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Chardikla Time TV North America | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Chardikla Time TV | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 印度 | — | Chardikla Time TV North America | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Chaukas TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Chhaya Chitram Telugu | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Chhaya Chitram Telugu | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Chintpurni Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chintu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chithiram | iptv-org | 线路待核 |

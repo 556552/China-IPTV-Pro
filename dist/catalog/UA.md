@@ -11,7 +11,7 @@
 | 国外频道 · 乌克兰 | — | 100% NEWS | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 2+2 | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 2+2 Marathon | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | 24 Kanal | iptv-org | 60 秒解码 |
+| 国外频道 · 乌克兰 | — | 24 Kanal | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 36.6 TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 4ever Cinema | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | 4ever Drama | iptv-org | 线路待核 |
@@ -50,7 +50,7 @@
 | 国外频道 · 乌克兰 | — | Cine+ Legend | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Comedy Central | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Continent E | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | DIM | iptv-org | 300 秒解码 |
+| 国外频道 · 乌克兰 | — | DIM | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Dacha | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | DiviSport | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Dnipro TV | iptv-org | 线路待核 |
@@ -73,7 +73,7 @@
 | 国外频道 · 乌克兰 | — | Fauna | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Film TV Kinder | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | FilmUA Live | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | FilmUADrama | iptv-org | 线路待核 |
+| 国外频道 · 乌克兰 | — | FilmUADrama | iptv-org | 300 秒解码 |
 | 国外频道 · 乌克兰 | — | Football Hub | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | GIT | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Galychyna TV | iptv-org | 线路待核 |

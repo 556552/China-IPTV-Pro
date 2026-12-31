@@ -44,4 +44,4 @@
 | 国外频道 · 多哥 | — | TVT | iptv-org | 线路待核 |
 | 国外频道 · 多哥 | — | TVT International | iptv-org | 线路待核 |
 | 国外频道 · 多哥 | — | Tele Bonne Nouvelle | iptv-org | 线路待核 |
-| 国外频道 · 多哥 | — | Television Espoir 47 | iptv-org | 60 秒解码 |
+| 国外频道 · 多哥 | — | Television Espoir 47 | iptv-org | 线路待核 |

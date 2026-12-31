@@ -12,7 +12,7 @@
 | 国外频道 · 罗马尼亚 | — | Agro TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Alba Carolina TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Aleph Business | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Aleph News | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Aleph News | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Alfa Omega TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Angelus TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena 1 | iptv-org | 线路待核 |
@@ -20,7 +20,7 @@
 | 国外频道 · 罗马尼亚 | — | Antena 3 Constanta | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Antena 3 Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena International | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Antena Monden | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | Antena Monden | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Antena Stars | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | AntenaPlay Events | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | AntenaSport | iptv-org | 线路待核 |
@@ -50,7 +50,7 @@
 | 国外频道 · 罗马尼亚 | — | Christmas Magic | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | CineMaraton | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | CineWow | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Cinemaraton Plus | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Cinemaraton Plus | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Cinethronix | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Columna TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Comedy Central | iptv-org | 线路待核 |
@@ -225,7 +225,7 @@
 | 国外频道 · 罗马尼亚 | — | Sport Total FM | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Super TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TLC | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | TV AS | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | TV AS | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV Arad | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV Buzau | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | TV Paprika | iptv-org | 线路待核 |

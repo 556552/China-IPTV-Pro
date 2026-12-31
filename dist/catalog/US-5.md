@@ -6,48 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | KFMS-LD 47.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFMS-LD 47.5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFOL-CD 30.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFON TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFSN-DT1 24/7 News | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFTV-DT 21.4 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KFTY-LD 45.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KG9Blu | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGBS-CD 19.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGBS-CD 19.5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGNG-LD 26.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGNG-LD 26.5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGO-DT1 24/7 News | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KGOV TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHFD-LD 16.6 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHLM-LD 12.7 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHPK-LD 28.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHSC-LD 32.3 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KHSC-LD 35.4 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KIIO-LD 10.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KIIO-LD 10.4 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KIKU 20.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KIMG-LD 57.8 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KIMG-LD 57.9 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KIRO 7 Now | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KISD-TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KITV 4.3 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KIVI-TV 6.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJEO-LD 32.13 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJEO-LD 32.14 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJEO-LD 32.4 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJJM-LD 34.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJJM-LD 34.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJJM-LD 34.3 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJKZ-LD 27.2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJLA 57.1 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJLA 57.11 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJLA 57.14 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJLA 57.15 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJLA 57.16 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJLA 57.9 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJNK-LD 25.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KJNK-LD 25.5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KJNP-TV 4.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KJTV-CD 32.1 | iptv-org | 线路待核 |
@@ -506,3 +464,45 @@
 | 国外频道 · 美国 | — | MLB Extra Innings 740 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 741 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MLB Extra Innings 742 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 743 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 744 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 745 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 746 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 747 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 748 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 749 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 8 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Extra Innings 9 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Network | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Network Alternate | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLB Strike Zone | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MLS | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMA Junkie | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMA TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMC | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMC TV USA | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMC-TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MMTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNN Community | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNN Culture | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNN HD | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNN Lifestyle | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNN Spirit | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNN-FSTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MNT | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MOB TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MPDC | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MPS-TV 190 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MPTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MPTV Weather | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MRTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MRVTV Channel 44 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MRVTV Channel 45 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MS NOW | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MSG | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MSG 2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MSG Plus | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MSG Plus 2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MSG Western New York | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MSNBC International | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | MST3K | iptv-org | 线路待核 |

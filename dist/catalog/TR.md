@@ -72,7 +72,7 @@
 | 国外频道 · 土耳其 | — | Cem TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Ciftci TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Cine 1 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Cine 5 TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Cine 5 TV | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Cocuk Smart | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Cosmo EN | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | DHA | iptv-org | 线路待核 |
@@ -349,7 +349,7 @@
 | 国外频道 · 土耳其 | — | TV 38 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 4 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 41 | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TV 42 | iptv-org | 短时快检 |
+| 国外频道 · 土耳其 | — | TV 42 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 5 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 52 | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TV 8.5 | iptv-org | 线路待核 |

@@ -89,7 +89,7 @@
 | 国外频道 · 尼日利亚 | — | Chosen Testimonies TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Christian Reformed TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Core TV News | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | Coza TV | iptv-org | 线路待核 |
+| 国外频道 · 尼日利亚 | — | Coza TV | iptv-org | 300 秒解码 |
 | 国外频道 · 尼日利亚 | — | DBN World TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | DRTV Warri | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Deeper Christian Life Ministry | iptv-org | 线路待核 |

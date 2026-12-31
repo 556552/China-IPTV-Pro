@@ -92,7 +92,7 @@
 | 国外频道 · 秘鲁 | — | Caribe Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Casma TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Central TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Charapa TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Charapa TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Chicos IPe | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Chikitoonz | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Chincha TV | iptv-org | 线路待核 |
@@ -109,7 +109,7 @@
 | 国外频道 · 秘鲁 | — | Cosmos TV Puno | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CreoTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cuba TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Cultura 24 | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Cultura 24 | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Cultural RTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cumbia TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cumo TV | iptv-org | 线路待核 |
@@ -399,7 +399,7 @@
 | 国外频道 · 秘鲁 | — | Uchu TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Unicentro TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Unife TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Unitel | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Unitel | iptv-org | 短时快检 |
 | 国外频道 · 秘鲁 | — | Universitaria TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Universitario TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Uranio TV | iptv-org | 线路待核 |

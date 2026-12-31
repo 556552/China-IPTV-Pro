@@ -7,7 +7,7 @@
 | 国外频道 · 伊朗 | — | 1TV Persian | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | 247 Box TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | AFN TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | AVA Family | iptv-org | 300 秒解码 |
+| 国外频道 · 伊朗 | — | AVA Family | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | AVA Series | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Abadan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Abalfadhl TV | iptv-org | 线路待核 |
@@ -18,7 +18,7 @@
 | 国外频道 · 伊朗 | — | Aio Sport 1 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Aio Sport 2 | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al Alam | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Al Wilayah | iptv-org | 短时快检 |
+| 国外频道 · 伊朗 | — | Al Wilayah | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al Zahra TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al-Ahvaz TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Al-Kawthar TV | iptv-org | 线路待核 |
@@ -36,7 +36,7 @@
 | 国外频道 · 伊朗 | — | Ayeneh TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Azerbaijan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Baran TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Boushehr TV | iptv-org | 线路待核 |
+| 国外频道 · 伊朗 | — | Boushehr TV | iptv-org | 60 秒解码 |
 | 国外频道 · 伊朗 | — | Bravo Farsi TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Cafe Film | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Cafe Trade TV | iptv-org | 线路待核 |
@@ -102,7 +102,7 @@
 | 国外频道 · 伊朗 | — | Khozestan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Kish TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Kordestan TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | LabbaykTV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | LabbaykTV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Lenz Animation | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Lenz Film | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Mahabad TV | iptv-org | 线路待核 |
@@ -184,7 +184,7 @@
 | 国外频道 · 伊朗 | — | Varzesh TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Varzesh TV Farsi | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Velayat TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | West Azerbaijan TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | West Azerbaijan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | WiseHumanTv | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Yazd TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | YourTime TV | iptv-org | 线路待核 |

@@ -22,13 +22,13 @@
 | 国外频道 · 多米尼加共和国 | — | Ame 47 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Anime Zone TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Antena 21 | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Antena 7 | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Antena 7 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Area 809 El Original | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Atabal TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Avivamiento TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Bajo Techo TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Bani Vision | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Bebeto TV | iptv-org | 60 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Bebeto TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | Bellavision | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | BizTV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Boca Chica TV | iptv-org | 线路待核 |
@@ -168,7 +168,7 @@
 | 国外频道 · 多米尼加共和国 | — | Maniel TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Marka TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Marla Vision | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Mega Cine TV | iptv-org | 线路待核 |
+| 国外频道 · 多米尼加共和国 | — | Mega Cine TV | iptv-org | 300 秒解码 |
 | 国外频道 · 多米尼加共和国 | — | MegaVision TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Mi Pueblo Tv | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | MiTV | iptv-org | 线路待核 |
@@ -295,7 +295,7 @@
 | 国外频道 · 多米尼加共和国 | — | Telemicro | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemicro Internacional | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telemilenio | iptv-org | 线路待核 |
-| 国外频道 · 多米尼加共和国 | — | Telenews TV | iptv-org | 300 秒解码 |
+| 国外频道 · 多米尼加共和国 | — | Telenews TV | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telenord 10 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telenord 12 | iptv-org | 线路待核 |
 | 国外频道 · 多米尼加共和国 | — | Telenord 14 | iptv-org | 线路待核 |

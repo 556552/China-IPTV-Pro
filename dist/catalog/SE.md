@@ -30,7 +30,7 @@
 | 国外频道 · 瑞典 | — | Breinholts | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Brhan TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Britain's Next Top Model | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Broad City | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Broad City | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Brondby TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Bull | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Buying Blind Denmark | iptv-org | 线路待核 |
@@ -254,7 +254,7 @@
 | 国外频道 · 瑞典 | — | TV4 Tennis | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | TV6 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | TV8 | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | The Daily Show | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | The Daily Show | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The L Word | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The Millers | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | The Twilight Zone | iptv-org | 线路待核 |

@@ -10,7 +10,7 @@
 | 国外频道 · 巴拉圭 | — | ABC-TV Paraguay | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | AGR FM TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | AlberdiNET TV | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | Alcance FM PLAY TV | iptv-org | 短时快检 |
+| 国外频道 · 巴拉圭 | — | Alcance FM PLAY TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Almaya TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Alt Media TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Alto Parana TV | iptv-org | 线路待核 |
@@ -35,7 +35,7 @@
 | 国外频道 · 巴拉圭 | — | Canal 4 TVCSA | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Canal 40 TV Concepcion | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Canal 41 TV Cable Color Caaguazu | iptv-org | 线路待核 |
-| 国外频道 · 巴拉圭 | — | Canal 5 TV Max | iptv-org | 线路待核 |
+| 国外频道 · 巴拉圭 | — | Canal 5 TV Max | iptv-org | 60 秒解码 |
 | 国外频道 · 巴拉圭 | — | Canal 8 C&amp;C Producciones | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Canal 8 Vision TV | iptv-org | 线路待核 |
 | 国外频道 · 巴拉圭 | — | Canal Guapa | iptv-org | 线路待核 |

@@ -5,7 +5,7 @@
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
 | 国外频道 · 以色列 | — | 5Gold | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | 5Live | iptv-org | 60 秒解码 |
+| 国外频道 · 以色列 | — | 5Live | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Max | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Plus | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | 5Sport | iptv-org | 线路待核 |
@@ -16,7 +16,7 @@
 | 国外频道 · 以色列 | — | Arutz HaTeva | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Arutz HaYeladim | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Baby | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | Beautyz | iptv-org | 线路待核 |
+| 国外频道 · 以色列 | — | Beautyz | iptv-org | 300 秒解码 |
 | 国外频道 · 以色列 | — | Big Brother Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Bollyshow | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Bollywood | iptv-org | 线路待核 |
@@ -55,7 +55,7 @@
 | 国外频道 · 以色列 | — | FreeTV Movies Israeli | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Romantic | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Movies Thriller | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | FreeTV Music | iptv-org | 300 秒解码 |
+| 国外频道 · 以色列 | — | FreeTV Music | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | FreeTV Series Global | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | GTV | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Good Life | iptv-org | 线路待核 |

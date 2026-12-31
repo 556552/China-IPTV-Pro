@@ -6,48 +6,6 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
-| 国外频道 · 美国 | — | Front Royal Channel 7 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Froot TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fubo Sports Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fubo Sports Network 2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fubo Sports Network 3 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fubo Sports Network 4 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Full Custom Garage | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fun Roads | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Funny AF | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Funny or Die | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fuse | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Fuse Beat | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Futurism | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | G-TV Channel 1020 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | G-TV Channel 1025 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | G-TV Channel 97 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | G10TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | G4 Select | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GAGO TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GATV 5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GCN America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GCN Empower TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GCO.tv | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GCPS TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GCSC HD-TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GCTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GCTV Community Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GCTV2 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GEB Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GETV Education Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GFN TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GGETV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GGTV Government Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GGTV3 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GHS-TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GISD-TV Channel 17 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GMM TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GMTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GNAT Education | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GNAT Government | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GNAT Public | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | GNC Ukraine | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GNTV Kids | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GNTV Latino | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | GOV Channel | iptv-org | 线路待核 |
@@ -506,3 +464,45 @@
 | 国外频道 · 美国 | — | KFAA 29.5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFDA-TV 10.2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KFKZ-LD 35.6 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KFMS-LD 47.1 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KFMS-LD 47.5 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KFOL-CD 30.1 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KFON TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KFSN-DT1 24/7 News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KFTV-DT 21.4 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KFTY-LD 45.1 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KG9Blu | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KGBS-CD 19.2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KGBS-CD 19.5 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KGNG-LD 26.2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KGNG-LD 26.5 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KGO-DT1 24/7 News | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KGOV TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KHFD-LD 16.6 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KHLM-LD 12.7 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KHPK-LD 28.1 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KHSC-LD 32.3 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KHSC-LD 35.4 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KIIO-LD 10.1 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KIIO-LD 10.4 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KIKU 20.1 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KIMG-LD 57.8 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KIMG-LD 57.9 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KIRO 7 Now | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KISD-TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KITV 4.3 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KIVI-TV 6.2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJEO-LD 32.13 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJEO-LD 32.14 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJEO-LD 32.4 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJJM-LD 34.1 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJJM-LD 34.2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJJM-LD 34.3 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJKZ-LD 27.2 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJLA 57.1 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJLA 57.11 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJLA 57.14 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJLA 57.15 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJLA 57.16 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJLA 57.9 | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | KJNK-LD 25.1 | iptv-org | 线路待核 |

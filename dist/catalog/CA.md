@@ -97,7 +97,7 @@
 | 国外频道 · 加拿大 | — | C Malayalam TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CB24TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CBC Kids | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | CBC News Network | iptv-org | 短时快检 |
+| 国外频道 · 加拿大 | — | CBC News Network | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CBC Television | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CBN | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CBS Sports Network Canada | iptv-org | 线路待核 |
@@ -148,7 +148,7 @@
 | 国外频道 · 加拿大 | — | Cinepop | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews 24/7 | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Calgary | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | CityNews Edmonton | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | CityNews Edmonton | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Toronto | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Vancouver | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | CityNews Winnipeg | iptv-org | 线路待核 |
@@ -203,7 +203,7 @@
 | 国外频道 · 加拿大 | — | GH Canada TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | GTN Canada | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Game TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Game+ | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | Game+ | iptv-org | 300 秒解码 |
 | 国外频道 · 加拿大 | — | Gaunda Punjab TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global News | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Global News Calgary | iptv-org | 线路待核 |
@@ -461,7 +461,7 @@
 | 国外频道 · 加拿大 | — | Stingray Hits | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Holiday Favourites | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Holiday Hits | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Stingray Holidayscapes | iptv-org | 60 秒解码 |
+| 国外频道 · 加拿大 | — | Stingray Holidayscapes | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Hooked | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Hot Country | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Stingray Jammin' | iptv-org | 线路待核 |

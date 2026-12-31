@@ -44,7 +44,7 @@
 | 国外频道 · 越南 | — | Dhammasapha TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Dien Bien TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Dong Nai TV 1 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | Dong Nai TV 2 | iptv-org | 线路待核 |
+| 国外频道 · 越南 | — | Dong Nai TV 2 | iptv-org | 60 秒解码 |
 | 国外频道 · 越南 | — | Dong Nai TV 3 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Dong Thap TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | GS Shop | iptv-org | 线路待核 |

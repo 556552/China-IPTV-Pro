@@ -21,7 +21,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Mashhad | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Qamar TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Safwa | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | Al Shallal TV | iptv-org | 300 秒解码 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Al Shallal TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Sharqiya Min Kabla | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Wousta TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Yaum TV | iptv-org | 线路待核 |

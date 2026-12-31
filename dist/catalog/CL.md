@@ -12,7 +12,7 @@
 | 国外频道 · 智利 | — | 13C | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 13Rec | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 13T | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | 15.1 BPB | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | 15.1 BPB | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 38TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | ADA TV | iptv-org | 300 秒解码 |
@@ -109,7 +109,7 @@
 | 国外频道 · 智利 | — | Chile Informa | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | ChileVision | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Chiloe Red 25 | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | China Channel | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | China Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 智利 | — | Chocolate FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Ciudadano Radio | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Claro Sports Chile | iptv-org | 线路待核 |
@@ -359,7 +359,7 @@
 | 国外频道 · 智利 | — | Retro Plus | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Retro Plus 2 | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Retro Plus 3 | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Retromusica Television | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Retromusica Television | iptv-org | 60 秒解码 |
 | 国外频道 · 智利 | — | Rewind TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Rial TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Riovision | iptv-org | 线路待核 |
@@ -369,7 +369,7 @@
 | 国外频道 · 智利 | — | Ruidos FM | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | SB Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | SUR TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Sabor TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Sabor TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Salesianos TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | San Nicolas TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Santa Maria Television | iptv-org | 线路待核 |

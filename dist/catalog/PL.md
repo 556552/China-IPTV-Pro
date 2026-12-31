@@ -10,7 +10,7 @@
 | 国外频道 · 波兰 | — | 4 Fun Dance | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | 4 Fun Kids | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | 4 Fun TV | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | ATM Rozrywka | iptv-org | 300 秒解码 |
+| 国外频道 · 波兰 | — | ATM Rozrywka | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | ATM Rozrywka REWORK | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | AXN Black | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | AXN Poland | iptv-org | 线路待核 |
@@ -321,7 +321,7 @@
 | 国外频道 · 波兰 | — | Telewizja Wabrzezno | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Telewizja Wolomin | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Telewizja Zabrze | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Telewizja iTTV | iptv-org | 60 秒解码 |
+| 国外频道 · 波兰 | — | Telewizja iTTV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | The Reuters 60 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Timeless Dizi Channel | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Top Kids | iptv-org | 线路待核 |
