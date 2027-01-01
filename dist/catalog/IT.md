@@ -106,9 +106,9 @@
 | 国外频道 · 意大利 | — | DeA Kids | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Deejay TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | DellaTV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Deluxe 139 | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Deluxe 139 | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Di.TV 92 | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Discovery Channel | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | Discovery Channel | iptv-org | 300 秒解码 |
 | 国外频道 · 意大利 | — | Discovery Turbo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Donna Shopping | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Donna TV | iptv-org | 线路待核 |
@@ -134,7 +134,7 @@
 | 国外频道 · 意大利 | — | GM24 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | GO-TV Canale 163 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | GRP VERATV | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Gambero Rosso Channel | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Gambero Rosso Channel | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Genius 240 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Giallo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Giornale Radio News TV | iptv-org | 线路待核 |

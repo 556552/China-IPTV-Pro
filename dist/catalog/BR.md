@@ -23,7 +23,7 @@
 | 国外频道 · 巴西 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Anime TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Animestation | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Araruna TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Araruna TV | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | Aratu On | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Arte 1 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Ascame TV | iptv-org | 线路待核 |
@@ -120,7 +120,7 @@
 | 国外频道 · 巴西 | — | Combate | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | ConecTV Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Conecta Mais TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Conexao TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Conexao TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Costa Verde TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Creu Cat TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Cultura Fast | iptv-org | 线路待核 |
@@ -303,7 +303,7 @@
 | 国外频道 · 巴西 | — | RDTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | REDE SBC | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RIT Noticias | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | RIT TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | RIT TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RPC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RPC TV Curitiba | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RPC TV Foz do Iguacu | iptv-org | 线路待核 |
@@ -384,7 +384,7 @@
 | 国外频道 · 巴西 | — | Rede Vida Educacao | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Vida Educacao 2 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Web TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | RedeTV! Parana | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | RedeTV! Parana | iptv-org | 60 秒解码 |
 | 国外频道 · 巴西 | — | RedeTV! Tocantins | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Residencia Saude | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Retro Cartoon | iptv-org | 线路待核 |

@@ -86,6 +86,7 @@
 | 国外频道 · 埃及 | — | Mix Bel Araby | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Mix Hollywood | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Mix One | iptv-org | 线路待核 |
+| 国外频道 · 埃及 | — | Modern mti TV | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Nile Cinema | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Nile Comedy | iptv-org | 线路待核 |
 | 国外频道 · 埃及 | — | Nile Culture | iptv-org | 线路待核 |

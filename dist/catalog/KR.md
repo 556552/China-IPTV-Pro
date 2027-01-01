@@ -13,7 +13,7 @@
 | 国外频道 · 韩国 | — | Anione | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Aniplus | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Arirang Radio | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | Arirang TV | iptv-org | 300 秒解码 |
+| 国外频道 · 韩国 | — | Arirang TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Art TV Arte | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Asia UHD | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | AsiaM | iptv-org | 线路待核 |
@@ -30,7 +30,7 @@
 | 国外频道 · 韩国 | — | CGNTV South Korea | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | CH.WIDE | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | CHING | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | CJ OnStyle | iptv-org | 线路待核 |
+| 国外频道 · 韩国 | — | CJ OnStyle | iptv-org | 60 秒解码 |
 | 国外频道 · 韩国 | — | CJ OnStyle+ | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | CPBC TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | CTS TV | iptv-org | 线路待核 |

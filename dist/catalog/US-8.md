@@ -426,7 +426,7 @@
 | 国外频道 · 美国 | — | ScreenPix Action | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ScreenPix Voices | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | ScreenPix Westerns | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Scripps News | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Scripps News | iptv-org | 300 秒解码、短时快检 |
 | 国外频道 · 美国 | — | Scripps Sports Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Searsport Channel 1301 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Searsport Channel 1303 | iptv-org | 线路待核 |

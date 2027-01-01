@@ -167,7 +167,7 @@
 | 国外频道 · 印度尼西亚 | — | Kebumen TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Khazanah | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Kids TV | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | Kilisuci TV | iptv-org | 线路待核 |
+| 国外频道 · 印度尼西亚 | — | Kilisuci TV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度尼西亚 | — | Kompas TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Kresna TV | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Lejel Home Shopping | iptv-org | 线路待核 |
@@ -319,7 +319,7 @@
 | 国外频道 · 印度尼西亚 | — | TVKU | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVM | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVR Parlemen | iptv-org | 线路待核 |
-| 国外频道 · 印度尼西亚 | — | TVRI | iptv-org | 线路待核 |
+| 国外频道 · 印度尼西亚 | — | TVRI | iptv-org | 短时快检 |
 | 国外频道 · 印度尼西亚 | — | TVRI Sport | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | TVRI World | iptv-org | 线路待核 |
 | 国外频道 · 印度尼西亚 | — | Tanjungpinang TV | iptv-org | 线路待核 |

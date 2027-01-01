@@ -36,7 +36,7 @@
 | 国外频道 · 伊朗 | — | Ayeneh TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Azerbaijan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Baran TV | iptv-org | 线路待核 |
-| 国外频道 · 伊朗 | — | Boushehr TV | iptv-org | 60 秒解码 |
+| 国外频道 · 伊朗 | — | Boushehr TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Bravo Farsi TV | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Cafe Film | iptv-org | 线路待核 |
 | 国外频道 · 伊朗 | — | Cafe Trade TV | iptv-org | 线路待核 |

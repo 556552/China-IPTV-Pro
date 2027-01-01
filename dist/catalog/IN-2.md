@@ -305,9 +305,9 @@
 | 国外频道 · 印度 | — | Mei Alai TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Merchant Records | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mercy TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Metro TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Mh 1 Music | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Mh 1 News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Metro TV | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Mh 1 Music | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Mh 1 News | iptv-org | 300 秒解码、60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | Mh 1 Prime | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mirror Media | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mirror Now | iptv-org | 线路待核 |

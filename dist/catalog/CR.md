@@ -55,7 +55,7 @@
 | 国外频道 · 哥斯达黎加 | — | Humor 24-7 | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | IQ Channel | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Impact Channel | iptv-org | 线路待核 |
-| 国外频道 · 哥斯达黎加 | — | La Potente Radio TV | iptv-org | 线路待核 |
+| 国外频道 · 哥斯达黎加 | — | La Potente Radio TV | iptv-org | 短时快检 |
 | 国外频道 · 哥斯达黎加 | — | Limon TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Los Santos TV | iptv-org | 线路待核 |
 | 国外频道 · 哥斯达黎加 | — | Luz Naciente TV | iptv-org | 线路待核 |

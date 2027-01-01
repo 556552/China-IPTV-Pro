@@ -72,17 +72,17 @@
 | 国外频道 · 美国 | — | Boonie Cubs TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Boston 25 Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Boston City TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Botflix Kids | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Botflix News Network | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Botflix Radioo | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Botflix TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Botflix Kids | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Botflix News Network | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Botflix Radioo | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Botflix TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Bounce | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Bounce XL | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Bounce XL | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Bowie State University TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bowie TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Boxing Spotlight | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Brand New Amateurs | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Brat TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Brat TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Bratty Sis | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | BravesVision | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Bravo | iptv-org | 线路待核 |
@@ -95,7 +95,7 @@
 | 国外频道 · 美国 | — | Bridge 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Brimfield Public Access | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Brimfield Town Government | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | BritBox Mysteries | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | BritBox Mysteries | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | British Comedy | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | British Drama | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Brooklyn Free Speech TV | iptv-org | 线路待核 |
@@ -143,7 +143,7 @@
 | 国外频道 · 美国 | — | Busted TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Butaca TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Buy TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Buzzr | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Buzzr | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | C Sat | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | C-SPAN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | C-SPAN 2 | iptv-org | 线路待核 |
@@ -236,7 +236,7 @@
 | 国外频道 · 美国 | — | CNN | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN Headlines | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN Headlines International | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | CNN International | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | CNN International | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN Originals | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN RePlay | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | CNN Xpress | iptv-org | 线路待核 |

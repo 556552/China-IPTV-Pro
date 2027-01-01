@@ -37,7 +37,7 @@
 | 国外频道 · 罗马尼亚 | — | Banat TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Beauty ON | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Bihor TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Bollywood Classic | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Bollywood Classic | iptv-org | 60 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Bollywood Film | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Bollywood HD | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Bollywood TV | iptv-org | 线路待核 |
@@ -50,7 +50,7 @@
 | 国外频道 · 罗马尼亚 | — | Christmas Magic | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | CineMaraton | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | CineWow | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Cinemaraton Plus | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Cinemaraton Plus | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Cinethronix | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Columna TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Comedy Central | iptv-org | 线路待核 |
@@ -81,7 +81,7 @@
 | 国外频道 · 罗马尼亚 | — | EMI TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Erdely TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Etno TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Euronews Romania | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | Euronews Romania | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Exclusiv DIGI TV 1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Exclusiv DIGI TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Exclusiv DIGI TV 3 | iptv-org | 线路待核 |
@@ -151,7 +151,7 @@
 | 国外频道 · 罗马尼亚 | — | Muscel TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Music Channel | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | NBA AntenaPlay | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | NCN | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | NCN | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | NHL AntenaPlay | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Nasul TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | National 24 Plus | iptv-org | 线路待核 |
@@ -159,6 +159,7 @@
 | 国外频道 · 罗马尼亚 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | National TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | National TV2 | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Netergy Info | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Nick Jr. | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Nickelodeon | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Nicktoons | iptv-org | 线路待核 |

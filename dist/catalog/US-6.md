@@ -164,19 +164,19 @@
 | 国外频道 · 美国 | — | Minneapolis City Council TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Minnesota Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Miramar TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Mission Impossible | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Mission Impossible | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Mission TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Missouri City TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Misterios sin resolver | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mixible | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mobcrush | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Moconomy Economy &amp; Finance Infotainment | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Mohabat TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Mohabat TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Monarch Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Monroe Community Media Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Monroe Community Media Public Access Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Monroe County TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Monster Jam | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Monroe County TV | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Monster Jam | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Monster Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Montana PBS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Montgomery Channel | iptv-org | 线路待核 |

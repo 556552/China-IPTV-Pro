@@ -17,7 +17,7 @@
 | 国外频道 · 伊拉克 | — | Al Forat TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Iraqia | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Iraqia Kurdish | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | Al Iraqia News | iptv-org | 线路待核 |
+| 国外频道 · 伊拉克 | — | Al Iraqia News | iptv-org | 300 秒解码 |
 | 国外频道 · 伊拉克 | — | Al Iraqia Sport | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Janoub TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Al Mawsleya TV | iptv-org | 线路待核 |
@@ -108,7 +108,7 @@
 | 国外频道 · 伊拉克 | — | Kurdistan TV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kurdsat | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Kurdsat News | iptv-org | 线路待核 |
-| 国外频道 · 伊拉克 | — | MBC Iraq | iptv-org | 300 秒解码 |
+| 国外频道 · 伊拉克 | — | MBC Iraq | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | MahdawiounTV | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Manu Chat | iptv-org | 线路待核 |
 | 国外频道 · 伊拉克 | — | Marjaeyat TV Arabic | iptv-org | 线路待核 |

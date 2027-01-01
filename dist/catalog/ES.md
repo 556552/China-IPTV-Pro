@@ -66,7 +66,7 @@
 | 国外频道 · 西班牙 | — | Aragon TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aragon TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AstroShow | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Atrescine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 线路待核 |
@@ -76,7 +76,7 @@
 | 国外频道 · 西班牙 | — | Atresplayer Multicine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Auria TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Axarquia TV | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | BCN Gospel TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | BCN Gospel TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | BDN Badalona | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Bailen TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Banyoles Televisio | iptv-org | 线路待核 |
@@ -318,7 +318,7 @@
 | 国外频道 · 西班牙 | — | La 8 Bierzo | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | La 8 Burgos | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | La 8 Leon | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | La 8 Mediterraneo | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | La 8 Mediterraneo | iptv-org | 短时快检 |
 | 国外频道 · 西班牙 | — | La 8 Palencia | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | La 8 Salamanca | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | La 8 Segovia | iptv-org | 线路待核 |

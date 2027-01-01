@@ -128,7 +128,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal INFO TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Institucional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal JMTV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal Mas Television | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Canal Mas Television | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Canal Metropolitano | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Monteria | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Mundo Vision | iptv-org | 线路待核 |
@@ -220,7 +220,7 @@
 | 国外频道 · 哥伦比亚 | — | Edupol 2 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Edupol 3 | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Edupol 4 | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Eduvision | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Eduvision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Gen Caribe | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Kanal Tunja Oficial | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | El Mundo del Campo | iptv-org | 线路待核 |

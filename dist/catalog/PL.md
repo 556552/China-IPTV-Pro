@@ -10,7 +10,7 @@
 | 国外频道 · 波兰 | — | 4 Fun Dance | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | 4 Fun Kids | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | 4 Fun TV | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | ATM Rozrywka | iptv-org | 60 秒解码 |
+| 国外频道 · 波兰 | — | ATM Rozrywka | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | ATM Rozrywka REWORK | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | AXN Black | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | AXN Poland | iptv-org | 线路待核 |
@@ -86,7 +86,7 @@
 | 国外频道 · 波兰 | — | Eska Rock TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eska TV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eska TV Extra | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Euronews | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | Euronews | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | Eurosport 1 Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eurosport 2 Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Eurosport 3 Polska | iptv-org | 线路待核 |
@@ -105,7 +105,7 @@
 | 国外频道 · 波兰 | — | Fox | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Golf Zone | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | Gramy Dalej | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | Grjngo | iptv-org | 短时快检 |
+| 国外频道 · 波兰 | — | Grjngo | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | HBO | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | HBO 2 | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | HGTV | iptv-org | 线路待核 |
@@ -226,7 +226,7 @@
 | 国外频道 · 波兰 | — | TBN Polska | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TLC | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TNA Wrestling Channel | iptv-org | 线路待核 |
-| 国外频道 · 波兰 | — | TOP Barca | iptv-org | 线路待核 |
+| 国外频道 · 波兰 | — | TOP Barca | iptv-org | 300 秒解码 |
 | 国外频道 · 波兰 | — | TTV | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TV ASTA | iptv-org | 线路待核 |
 | 国外频道 · 波兰 | — | TV Dami | iptv-org | 线路待核 |

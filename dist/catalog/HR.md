@@ -27,7 +27,7 @@
 | 国外频道 · 克罗地亚 | — | CineStar TV Premiere 2 | iptv-org | 线路待核 |
 | 国外频道 · 克罗地亚 | — | DMC Televizija | iptv-org | 线路待核 |
 | 国外频道 · 克罗地亚 | — | DUTV | iptv-org | 线路待核 |
-| 国外频道 · 克罗地亚 | — | Diadora TV | iptv-org | 线路待核 |
+| 国外频道 · 克罗地亚 | — | Diadora TV | iptv-org | 300 秒解码 |
 | 国外频道 · 克罗地亚 | — | Doku TV | iptv-org | 线路待核 |
 | 国外频道 · 克罗地亚 | — | Doma TV | iptv-org | 线路待核 |
 | 国外频道 · 克罗地亚 | — | Dox TV | iptv-org | 线路待核 |

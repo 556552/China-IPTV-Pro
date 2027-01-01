@@ -67,7 +67,7 @@
 | 国外频道 · 秘鲁 | — | CTV Qollasuyo | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CUTERVO TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | CVM TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | CVN TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | CVN TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Cable Andino Canal 3 | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cadena TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Cajamarca TV | iptv-org | 线路待核 |
@@ -92,7 +92,7 @@
 | 国外频道 · 秘鲁 | — | Caribe Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Casma TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Central TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Charapa TV | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Charapa TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Chicos IPe | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Chikitoonz | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Chincha TV | iptv-org | 线路待核 |
@@ -241,7 +241,7 @@
 | 国外频道 · 秘鲁 | — | Onda TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Oriental TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Ovacion TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Ozono TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Ozono TV | iptv-org | 60 秒解码 |
 | 国外频道 · 秘鲁 | — | PBO | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Panamericana TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Panc TV Peru | iptv-org | 线路待核 |

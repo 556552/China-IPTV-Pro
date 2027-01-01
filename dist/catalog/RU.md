@@ -36,7 +36,7 @@
 | 国外频道 · 俄罗斯 | — | ANTENNA 80s Movies | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Action Comedy | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Adventure | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | ANTENNA Amoral | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | ANTENNA Amoral | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Anime | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA Cartoons | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | ANTENNA China &amp; Hong Kong | iptv-org | 线路待核 |
@@ -407,13 +407,13 @@
 | 国外频道 · 俄罗斯 | — | Lyubimoe Indijskoe Kino | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Lyubimoe.TV | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MCM Top | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | MMA-TV.com | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | MMA-TV.com | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | MTV Volgograd | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MTVmix | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | MY | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Magas | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Magnat | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Maidan | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Magnat | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Maidan | iptv-org | 300 秒解码 |
 | 国外频道 · 俄罗斯 | — | Malder Megahit | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mama | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mamont | iptv-org | 线路待核 |

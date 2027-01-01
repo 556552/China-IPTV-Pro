@@ -22,9 +22,9 @@
 | 国外频道 · 法国 | — | ADN TV+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | AFP TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ASTV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Action | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Action | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Adult Swim | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Africa 24 | iptv-org | 60 秒解码 |
+| 国外频道 · 法国 | — | Africa 24 | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Africa 24 English | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africa 24 Sport | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africa Sports TV | iptv-org | 线路待核 |
@@ -153,9 +153,9 @@
 | 国外频道 · 法国 | — | Canal+ Top 14 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cannes Lerins TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Central TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Chasse &amp; Peche | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Chasse &amp; Peche | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Chretiens TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Cine Nanar | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Cine Nanar | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Cine Western | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cine+ Classic | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Cine+ Emotion | iptv-org | 线路待核 |
@@ -263,7 +263,7 @@
 | 国外频道 · 法国 | — | Gong | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gong Max | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Grand Geneve TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Gulli | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Gulli | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Gulli Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gulli Bil Arabi | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | HANDICAP TV | iptv-org | 线路待核 |

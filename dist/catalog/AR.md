@@ -101,9 +101,9 @@
 | 国外频道 · 阿根廷 | — | Canal 2 de Ushuaia | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 20 Ceres | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 20 Villa Maria | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 21 TV | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Canal 21 TV | iptv-org | 300 秒解码 |
 | 国外频道 · 阿根廷 | — | Canal 22 | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 26 | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal 26 | iptv-org | 短时快检 |
 | 国外频道 · 阿根廷 | — | Canal 29 Ensenada | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Arroyito | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 3 Formosa | iptv-org | 线路待核 |

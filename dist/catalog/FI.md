@@ -10,7 +10,7 @@
 | 国外频道 · 芬兰 | — | Fox | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | Frii | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | Hero | iptv-org | 线路待核 |
-| 国外频道 · 芬兰 | — | Himlen TV7 | iptv-org | 300 秒解码 |
+| 国外频道 · 芬兰 | — | Himlen TV7 | iptv-org | 短时快检 |
 | 国外频道 · 芬兰 | — | Hope Channel Finland | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | INEZ | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | IRR-TV | iptv-org | 线路待核 |
@@ -24,7 +24,7 @@
 | 国外频道 · 芬兰 | — | Larsmo Nar-TV | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | Liv | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | MTV Aitio | iptv-org | 线路待核 |
-| 国外频道 · 芬兰 | — | MTV Ava | iptv-org | 线路待核 |
+| 国外频道 · 芬兰 | — | MTV Ava | iptv-org | 300 秒解码 |
 | 国外频道 · 芬兰 | — | MTV Juniori | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | MTV Sub | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | MTV Urheilu 1 | iptv-org | 线路待核 |

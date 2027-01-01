@@ -157,7 +157,7 @@
 | 国外频道 · 墨西哥 | — | DiezTV Encarnacion | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Discovery Home &amp; Health Latin America | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Distrito Comedia | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Eclipse TV | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Eclipse TV | iptv-org | 300 秒解码 |
 | 国外频道 · 墨西哥 | — | Ecovision 27 TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Efekto TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Efeso Television | iptv-org | 线路待核 |
@@ -279,7 +279,7 @@
 | 国外频道 · 墨西哥 | — | Once Internacional | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Once Ninas y Ninos | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | PSN | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | PSN Canal 45.2 | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | PSN Canal 45.2 | iptv-org | 短时快检 |
 | 国外频道 · 墨西哥 | — | PX Sports | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Panico | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Paralelo 20 650 AM | iptv-org | 线路待核 |

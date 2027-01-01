@@ -22,7 +22,7 @@
 | 国外频道 · 拉脱维亚 | — | Multimania | iptv-org | 线路待核 |
 | 国外频道 · 拉脱维亚 | — | Muzikas Video Kanals | iptv-org | 线路待核 |
 | 国外频道 · 拉脱维亚 | — | Pingviins | iptv-org | 线路待核 |
-| 国外频道 · 拉脱维亚 | — | Radio SWH TV | iptv-org | 300 秒解码 |
+| 国外频道 · 拉脱维亚 | — | Radio SWH TV | iptv-org | 线路待核 |
 | 国外频道 · 拉脱维亚 | — | Re TV | iptv-org | 线路待核 |
 | 国外频道 · 拉脱维亚 | — | STV Pirma | iptv-org | 线路待核 |
 | 国外频道 · 拉脱维亚 | — | Sea TV | iptv-org | 线路待核 |

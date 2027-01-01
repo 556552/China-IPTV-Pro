@@ -63,7 +63,7 @@
 | 国外频道 · 澳大利亚 | — | Crime | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Crime + Investigation | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | DG:Radio | iptv-org | 线路待核 |
-| 国外频道 · 澳大利亚 | — | DG:TV | iptv-org | 300 秒解码 |
+| 国外频道 · 澳大利亚 | — | DG:TV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Darwin TV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Dedebit TV | iptv-org | 线路待核 |
 | 国外频道 · 澳大利亚 | — | Discovery Channel | iptv-org | 线路待核 |

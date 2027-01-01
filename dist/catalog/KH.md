@@ -39,7 +39,7 @@
 | 国外频道 · 柬埔寨 | — | PNN | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | Rasmey Hang Meas HDTV | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | SBM News | iptv-org | 线路待核 |
-| 国外频道 · 柬埔寨 | — | SEA TV | iptv-org | 300 秒解码 |
+| 国外频道 · 柬埔寨 | — | SEA TV | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | Sangkem TV | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | Sastra Film | iptv-org | 线路待核 |
 | 国外频道 · 柬埔寨 | — | TV 3 | iptv-org | 线路待核 |

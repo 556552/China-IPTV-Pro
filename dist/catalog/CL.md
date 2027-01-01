@@ -15,7 +15,7 @@
 | 国外频道 · 智利 | — | 15.1 BPB | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 38TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | ADA TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | ADA TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | ADN TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AE Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AM Canal | iptv-org | 线路待核 |
@@ -84,7 +84,7 @@
 | 国外频道 · 智利 | — | Canal DOS Kids | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal Ecool | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal ISB | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Canal Latino 54 | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Canal Latino 54 | iptv-org | 300 秒解码 |
 | 国外频道 · 智利 | — | Canal Local | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal MASTV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Canal Mundo TV | iptv-org | 线路待核 |
@@ -160,7 +160,7 @@
 | 国外频道 · 智利 | — | EnerGeek FAN | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | EnerGeek Radio | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Enfoque Digital TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Estacion Limache TV | iptv-org | 300 秒解码 |
+| 国外频道 · 智利 | — | Estacion Limache TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Estacion TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Estudio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Eva Retro | iptv-org | 线路待核 |

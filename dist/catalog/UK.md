@@ -51,9 +51,9 @@
 | 国外频道 · 英国 | — | Awraas TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Ayozat TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Alba | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Arabic | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | BBC Arabic | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Brit | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Drama | iptv-org | 60 秒解码 |
+| 国外频道 · 英国 | — | BBC Drama | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Earth | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC First | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Four | iptv-org | 线路待核 |
@@ -262,7 +262,7 @@
 | 国外频道 · 英国 | — | Food Network | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Foodies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Foodxp | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | GB News | iptv-org | 短时快检 |
+| 国外频道 · 英国 | — | GB News | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | GINX TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | GOD TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | GREAT! action | iptv-org | 线路待核 |
@@ -374,7 +374,7 @@
 | 国外频道 · 英国 | — | MotoGP Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Movies 24 + | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Mr Bean Animated | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Mr Bean Live Action | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Music &amp; Memories | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Must Have Ideas | iptv-org | 线路待核 |
