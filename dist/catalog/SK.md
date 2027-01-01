@@ -24,7 +24,7 @@
 | 国外频道 · 斯洛伐克 | — | DTV | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | Folklorika | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | GutaTV | iptv-org | 线路待核 |
-| 国外频道 · 斯洛伐克 | — | HAHA TV | iptv-org | 300 秒解码 |
+| 国外频道 · 斯洛伐克 | — | HAHA TV | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | HNTV | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | Hlohovska televizia | iptv-org | 线路待核 |
 | 国外频道 · 斯洛伐克 | — | JOJ 24 | iptv-org | 线路待核 |

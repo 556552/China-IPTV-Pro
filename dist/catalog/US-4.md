@@ -327,6 +327,7 @@
 | 国外频道 · 美国 | — | Inside Edition | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Insomniac TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inspector Gadget | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Inspiranime | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Inspiration TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Instant Saga | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Intrigue TV | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | KJLA 57.15 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KJLA 57.16 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KJLA 57.9 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | KJNK-LD 25.1 | iptv-org | 线路待核 |

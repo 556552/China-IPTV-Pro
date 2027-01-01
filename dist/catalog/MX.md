@@ -16,7 +16,7 @@
 | 国外频道 · 墨西哥 | — | AMX Noticias | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Acatlan TV Canal 23 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Acustik TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Alcance TV | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Alcance TV | iptv-org | 短时快检 |
 | 国外频道 · 墨西哥 | — | Allende TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Anesma TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Animal Planet | iptv-org | 线路待核 |
@@ -283,7 +283,7 @@
 | 国外频道 · 墨西哥 | — | PX Sports | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Panico | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Paralelo 20 650 AM | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Popcorn Central | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | Popcorn Central | iptv-org | 300 秒解码 |
 | 国外频道 · 墨西哥 | — | Presumiendo Mexico | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Queretaro Femenil TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Quiero TV | iptv-org | 线路待核 |

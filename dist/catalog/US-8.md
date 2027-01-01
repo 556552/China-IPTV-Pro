@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Pluto TV Sports | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Spotlight | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Staff Picks | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Stand Up | iptv-org | 线路待核 |
@@ -93,6 +94,7 @@
 | 国外频道 · 美国 | — | Quest | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Quicktake | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Quinnly TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | RAINPORT | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RAV Espanol | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | RCTV | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 美国 | — | Sony KAL Hindi | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sony Max US | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sony Movies | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony Movies Latin America | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Sony SAB USA | iptv-org | 线路待核 |

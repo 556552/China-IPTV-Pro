@@ -17,7 +17,7 @@
 | 国外频道 · 罗马尼亚 | — | Angelus TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena 1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena 3 CNN | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Antena 3 Constanta | iptv-org | 短时快检 |
+| 国外频道 · 罗马尼亚 | — | Antena 3 Constanta | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena 3 Suceava | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena International | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Antena Monden | iptv-org | 线路待核 |
@@ -81,7 +81,7 @@
 | 国外频道 · 罗马尼亚 | — | EMI TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Erdely TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Etno TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Euronews Romania | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Euronews Romania | iptv-org | 短时快检 |
 | 国外频道 · 罗马尼亚 | — | Exclusiv DIGI TV 1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Exclusiv DIGI TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Exclusiv DIGI TV 3 | iptv-org | 线路待核 |
@@ -208,7 +208,7 @@
 | 国外频道 · 罗马尼亚 | — | RepublikaNews TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Rock TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Roman TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Romania TV | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Romania TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Romantic FM | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Salajeanul INFO | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Sangeorz TV | iptv-org | 线路待核 |

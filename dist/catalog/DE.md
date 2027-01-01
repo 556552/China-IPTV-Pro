@@ -27,7 +27,7 @@
 | 国外频道 · 德国 | — | Alarm fur Cobra 11 / Balko | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Alex Berlin | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Alle hassen Chris | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Allgau TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Allgau TV | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Altenburg TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Anixe + | iptv-org | 线路待核 |
@@ -94,7 +94,7 @@
 | 国外频道 · 德国 | — | DFB.TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMAX | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | DMF | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | DW | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | DW | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Da Vinci | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Da Vinci Asia | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Das Erste | iptv-org | 线路待核 |
@@ -106,7 +106,6 @@
 | 国外频道 · 德国 | — | Der Aktionaer TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Deutschlands GayChat | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Discovery Channel | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Disney Channel | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Disney TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Dokusat | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Drake &amp; Josh | iptv-org | 线路待核 |
@@ -171,9 +170,9 @@
 | 国外频道 · 德国 | — | Judge Judy | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Jukebox | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Just Tattoo of Us | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Juwelo | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Juwelo | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Juwelo Schweiz | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | K-TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | K-TV | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | K-TV English | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | KW TV Wildau | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Kanal 13 | iptv-org | 线路待核 |
@@ -377,7 +376,7 @@
 | 国外频道 · 德国 | — | Pluto TV Historische Serien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Horror-Serien | iptv-org | 60 秒解码 |
 | 国外频道 · 德国 | — | Pluto TV Impacto | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Inside | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Inside | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Invasion Alien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Investigation | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV K-Drama | iptv-org | 线路待核 |
@@ -505,4 +504,5 @@
 | 国外频道 · 德国 | — | Salve TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Santhora Short Film | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Santhora TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Sat.1 AD Filme | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Schlager Deluxe | iptv-org | 线路待核 |

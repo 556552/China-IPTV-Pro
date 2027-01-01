@@ -6,6 +6,8 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | Sony Movies Latin America | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Sony SAB USA | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sophie Braut wider Willen | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Sorpresa! | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Soul of the South Television | iptv-org | 线路待核 |
@@ -504,5 +506,3 @@
 | 国外频道 · 美国 | — | Tumwater TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Tuning | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Turma da Monica | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | UALR TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | UCTV | iptv-org | 线路待核 |

@@ -33,7 +33,7 @@
 | 国外频道 · 科索沃 | — | RTK 1 | iptv-org | 线路待核 |
 | 国外频道 · 科索沃 | — | RTK 1 Sat | iptv-org | 线路待核 |
 | 国外频道 · 科索沃 | — | RTK 2 | iptv-org | 线路待核 |
-| 国外频道 · 科索沃 | — | RTK 3 | iptv-org | 300 秒解码 |
+| 国外频道 · 科索沃 | — | RTK 3 | iptv-org | 线路待核 |
 | 国外频道 · 科索沃 | — | RTK 4 | iptv-org | 线路待核 |
 | 国外频道 · 科索沃 | — | RTV Besa | iptv-org | 线路待核 |
 | 国外频道 · 科索沃 | — | RTV Dukagjini | iptv-org | 线路待核 |

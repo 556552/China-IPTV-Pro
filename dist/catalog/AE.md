@@ -16,7 +16,7 @@
 | 国外频道 · 阿拉伯联合酋长国 | — | Ajman TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Aan TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Arabiya Business | iptv-org | 线路待核 |
-| 国外频道 · 阿拉伯联合酋长国 | — | Al Arabiya Programs | iptv-org | 短时快检 |
+| 国外频道 · 阿拉伯联合酋长国 | — | Al Arabiya Programs | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Dafrah TV | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Mashhad | iptv-org | 线路待核 |
 | 国外频道 · 阿拉伯联合酋长国 | — | Al Qamar TV | iptv-org | 线路待核 |

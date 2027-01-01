@@ -111,7 +111,7 @@
 | 国外频道 · 捷克 | — | Ocko Gold | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Ocko Star | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Plzen TV | iptv-org | 线路待核 |
-| 国外频道 · 捷克 | — | Polar TV | iptv-org | 线路待核 |
+| 国外频道 · 捷克 | — | Polar TV | iptv-org | 300 秒解码 |
 | 国外频道 · 捷克 | — | Polar2 | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Praha TV | iptv-org | 线路待核 |
 | 国外频道 · 捷克 | — | Prima | iptv-org | 线路待核 |

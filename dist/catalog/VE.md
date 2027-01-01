@@ -39,7 +39,7 @@
 | 国外频道 · 委内瑞拉 | — | Canal Once | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Canal V | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Cantina TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Catatumbo TV | iptv-org | 短时快检 |
+| 国外频道 · 委内瑞拉 | — | Catatumbo TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Chivacoa TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Colombeia | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Colonesa Television | iptv-org | 线路待核 |
@@ -73,7 +73,7 @@
 | 国外频道 · 委内瑞拉 | — | IVC Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Imparcial TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Inter TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Isla TV | iptv-org | 短时快检 |
+| 国外频道 · 委内瑞拉 | — | Isla TV | iptv-org | 300 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Italianissimo | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Kaina TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Kairos TV | iptv-org | 线路待核 |
@@ -92,7 +92,7 @@
 | 国外频道 · 委内瑞拉 | — | MagicaTVKids | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | ManamoTV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Margarita TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Mas Network Television | iptv-org | 线路待核 |
+| 国外频道 · 委内瑞拉 | — | Mas Network Television | iptv-org | 300 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Mas Talk | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Maxima TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Meridiano TV | iptv-org | 线路待核 |
@@ -172,7 +172,7 @@
 | 国外频道 · 委内瑞拉 | — | Televen | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Televisa Canal 7 del Zulia | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Televisora Falcon | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Televisora de Oriente | iptv-org | 300 秒解码 |
+| 国外频道 · 委内瑞拉 | — | Televisora de Oriente | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Tic Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Tiuna FM TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Torococo TV | iptv-org | 线路待核 |

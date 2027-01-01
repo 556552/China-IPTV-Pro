@@ -70,6 +70,7 @@
 | 国外频道 · 法国 | — | Wild Side TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | XXL | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | XilamTV | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Zenith | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ZikaTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | arte | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | eCLUTCH Acesss | iptv-org | 线路待核 |
@@ -78,4 +79,3 @@
 | 国外频道 · 法国 | — | eCLUTCH Live 2 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ici Elsass | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | viaTelePaese | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | zen!th | iptv-org | 线路待核 |

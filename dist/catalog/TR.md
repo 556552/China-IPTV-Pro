@@ -159,7 +159,7 @@
 | 国外频道 · 土耳其 | — | Go2Travel | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Gonca TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Gozde TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Grand Cinema | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Grand Cinema | iptv-org | 300 秒解码 |
 | 国外频道 · 土耳其 | — | Guney TV Tarsus | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Guneydogu TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | HRT Akdeniz TV | iptv-org | 线路待核 |
@@ -334,7 +334,7 @@
 | 国外频道 · 土耳其 | — | TRT Diyanet Cocuk | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT EBA | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Genc | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | TRT Haber | iptv-org | 60 秒解码 |
+| 国外频道 · 土耳其 | — | TRT Haber | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Kurdi | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Muzik | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | TRT Spor | iptv-org | 线路待核 |

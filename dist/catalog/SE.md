@@ -11,7 +11,7 @@
 | 国外频道 · 瑞典 | — | Aftonbladet TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Are You The One? | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aryen TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 60 秒解码、短时快检 |
 | 国外频道 · 瑞典 | — | Avatar | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Awkward | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Axess TV | iptv-org | 线路待核 |
@@ -46,7 +46,7 @@
 | 国外频道 · 瑞典 | — | Dallas Cowboys Cheerleaders | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Dating Naked UK | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | De unge modre | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Den gule sofa med Allan Sindberg | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Den gule sofa med Allan Sindberg | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Det sene show med Christian Fuhlendorff | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Di TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Discovery Channel | iptv-org | 线路待核 |

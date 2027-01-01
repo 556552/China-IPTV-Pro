@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | News12 Bronx | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Brooklyn | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Connecticut | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News12 Hudson Valley | iptv-org | 线路待核 |
@@ -112,14 +113,14 @@
 | 国外频道 · 美国 | — | One Albuquerque Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | One America News Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | One Caribbean Television | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | One Piece | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | One Piece | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Ontario Public Access Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Oorah TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Opcion TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Open Stage Media Arts and Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Open Stage Media Government | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Open Stage Media Public Access | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Orange Government Access TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Orange Government Access TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Orange TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Orange TV3 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Orange Television Network | iptv-org | 线路待核 |
@@ -130,10 +131,10 @@
 | 国外频道 · 美国 | — | Oromia Media Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Oromia News Network | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Our City TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Outdoor America | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | Outdoor America | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Outdoor Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Outdoor Channel International | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | OuterSphere | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | OuterSphere | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Outlaw | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Outside TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | Outside TV+ | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | Pluto TV Snooker 900 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Soaps | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Pluto TV Spike Aventura | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Pluto TV Sports | iptv-org | 线路待核 |

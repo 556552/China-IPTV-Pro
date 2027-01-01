@@ -115,7 +115,7 @@
 | 国外频道 · 尼日利亚 | — | Free Indeed TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Full Life TV | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | GMTV | iptv-org | 线路待核 |
-| 国外频道 · 尼日利亚 | — | Galaxy TV | iptv-org | 60 秒解码 |
+| 国外频道 · 尼日利亚 | — | Galaxy TV | iptv-org | 短时快检 |
 | 国外频道 · 尼日利亚 | — | Galaxy TV Lagos | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Gibet Dog Racing | iptv-org | 线路待核 |
 | 国外频道 · 尼日利亚 | — | Gibet EPL | iptv-org | 线路待核 |

@@ -40,7 +40,7 @@
 | 国外频道 · 瑞士 | — | Carac 2 | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Carac 3 | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Carac 4 | iptv-org | 线路待核 |
-| 国外频道 · 瑞士 | — | Carac 5 | iptv-org | 短时快检 |
+| 国外频道 · 瑞士 | — | Carac 5 | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Couleur 3 | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Diaspora-TV Switzerland | iptv-org | 线路待核 |
 | 国外频道 · 瑞士 | — | Die Neue Zeit TV | iptv-org | 线路待核 |

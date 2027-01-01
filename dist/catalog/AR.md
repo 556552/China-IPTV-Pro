@@ -38,7 +38,7 @@
 | 国外频道 · 阿根廷 | — | Azahares Radiovisual Multimedia | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | BVC | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Barricada TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Bayres TV | iptv-org | 短时快检 |
+| 国外频道 · 阿根廷 | — | Bayres TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Beats Radio | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Bolivar TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Bragado TV | iptv-org | 线路待核 |
@@ -176,7 +176,7 @@
 | 国外频道 · 阿根廷 | — | Canal 79 Mar del Plata | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 79 Puan | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 79 San Juan | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 79 Santa Clara del Mar | iptv-org | 线路待核 |
+| 国外频道 · 阿根廷 | — | Canal 79 Santa Clara del Mar | iptv-org | 60 秒解码 |
 | 国外频道 · 阿根廷 | — | Canal 79 Villa Maza | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 8 Catamarca | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 8 Mar del Plata | iptv-org | 线路待核 |
@@ -329,7 +329,7 @@
 | 国外频道 · 阿根廷 | — | Multivision Federal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | MusicTop | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | NET TV | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | NG Federal | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | NG Federal | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Neo TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Neox TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Norte TV | iptv-org | 线路待核 |

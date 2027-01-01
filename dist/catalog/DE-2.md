@@ -184,6 +184,7 @@
 | 国外频道 · 德国 | — | hundkatzemaus | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | iSTUFF | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | kabel eins | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | kabel eins AD Filme | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | kabel eins Classics | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | kabel eins Doku | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | labor14 | iptv-org | 线路待核 |

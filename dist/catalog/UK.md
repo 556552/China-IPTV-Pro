@@ -53,7 +53,7 @@
 | 国外频道 · 英国 | — | BBC Alba | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Arabic | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | BBC Brit | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | BBC Drama | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | BBC Drama | iptv-org | 60 秒解码 |
 | 国外频道 · 英国 | — | BBC Earth | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC First | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | BBC Four | iptv-org | 线路待核 |
@@ -246,7 +246,7 @@
 | 国外频道 · 英国 | — | European Racing Channel | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Eurovision Sport | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Exotic 4K | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | FIFA+ | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 英国 | — | FIFA+ | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | FIFA+ Women | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | FMTV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Fadak TV | iptv-org | 线路待核 |
@@ -262,7 +262,7 @@
 | 国外频道 · 英国 | — | Food Network | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Foodies | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Foodxp | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | GB News | iptv-org | 300 秒解码 |
+| 国外频道 · 英国 | — | GB News | iptv-org | 短时快检 |
 | 国外频道 · 英国 | — | GINX TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | GOD TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | GREAT! action | iptv-org | 线路待核 |
@@ -331,7 +331,7 @@
 | 国外频道 · 英国 | — | Kalemeh TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kalsan TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kanal Hayat International | iptv-org | 线路待核 |
-| 国外频道 · 英国 | — | Kanal Jadid | iptv-org | 线路待核 |
+| 国外频道 · 英国 | — | Kanal Jadid | iptv-org | 300 秒解码 |
 | 国外频道 · 英国 | — | Kanshi TV | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kick | iptv-org | 线路待核 |
 | 国外频道 · 英国 | — | Kids Series | iptv-org | 线路待核 |

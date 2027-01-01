@@ -23,7 +23,7 @@
 | 国外频道 · 巴西 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Anime TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Animestation | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Araruna TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Araruna TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Aratu On | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Arte 1 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Ascame TV | iptv-org | 线路待核 |
@@ -168,7 +168,7 @@
 | 国外频道 · 巴西 | — | Fala Litoral | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | FashionTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Fish TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Fonte TV | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | Fonte TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Fora Tedio TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Fox Box Web | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Futura | iptv-org | 线路待核 |
@@ -303,7 +303,7 @@
 | 国外频道 · 巴西 | — | RDTV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | REDE SBC | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RIT Noticias | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | RIT TV | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | RIT TV | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | RPC TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RPC TV Curitiba | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | RPC TV Foz do Iguacu | iptv-org | 线路待核 |
@@ -312,7 +312,7 @@
 | 国外频道 · 巴西 | — | RPC TV Ponta Grossa | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Racer Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Receitas Fast | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Record | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | Record | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | Record Interior RJ | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Record News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Record RS | iptv-org | 线路待核 |

@@ -49,9 +49,9 @@
 | 国外频道 · 印度 | — | ACV Utsav | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ADN Gold | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | AJ Net News | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | AKD Calcutta News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | AKD Calcutta News | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | AMN TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | ANB News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | ANB News | iptv-org | 300 秒解码、60 秒解码、短时快检 |
 | 国外频道 · 印度 | — | ANN Entertainment | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ANN News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | APN | iptv-org | 线路待核 |
@@ -75,7 +75,7 @@
 | 国外频道 · 印度 | — | Aastha Prime 1 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha Prime 2 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Aastha Tamil | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | Aastha Telugu | iptv-org | 300 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Aastha Telugu | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Abzy Cool | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Dhakad | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Abzy Movies | iptv-org | 线路待核 |
@@ -243,10 +243,10 @@
 | 国外频道 · 印度 | — | Channel Vision | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Channel WIN | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chardikla Gurbaani TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Chardikla Time TV | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Chardikla Time TV North America | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Chardikla Time TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Chardikla Time TV North America | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chaukas TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Chhaya Chitram Telugu | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Chhaya Chitram Telugu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chintpurni Live | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chintu TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Chithiram | iptv-org | 线路待核 |
@@ -328,17 +328,17 @@
 | 国外频道 · 印度 | — | DD Urdu | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Uttar Pradesh | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DD Uttarakhand | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DD Yadagiri | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | DD Yadagiri | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | DK 24x7 News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DNN | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | DTamil | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | DY 365 | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | DY 365 | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Da Vinci Learning | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Dabangg | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Daijiworld TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Daily Post TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Daily Post TV | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 印度 | — | Damdama Sahib | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Dangal 2 | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Dangal 2 | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Dangal TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Darshan 24 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Darshana TV | iptv-org | 线路待核 |
@@ -419,8 +419,8 @@
 | 国外频道 · 印度 | — | ETV Beats | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Cinema | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Comedy | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | ETV Josh | iptv-org | 300 秒解码 |
-| 国外频道 · 印度 | — | ETV Life | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | ETV Josh | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | ETV Life | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | ETV Music | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | ETV Plus | iptv-org | 线路待核 |

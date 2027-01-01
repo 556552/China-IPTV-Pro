@@ -245,7 +245,7 @@
 {"id":"A2iTV.it@SD","url":"https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8"}
 {"id":"A7TV.do@HD","url":"https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8","flags":"Not 24/7"}
 {"id":"AB1.fr@SD","url":"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8"}
-{"id":"ABC.us@East","url":"http://23.237.104.27:8080/USA_ABC/index.m3u8"}
+{"id":"ABC.us@East","url":"http://23.237.104.27:8080/USA_ABC/index.m3u8","flags":"Not 24/7"}
 {"id":"ABC.us@KAAL","url":"https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8","feed_name":"KAAL"}
 {"id":"ABC.us@KATC","url":"https://amg01438-amg01438c4-vizio-us-10920.playouts.now.amagi.tv/playlist.m3u8","feed_name":"KATC"}
 {"id":"ABC.us@KEROTV","url":"https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8","feed_name":"KERO-TV"}
@@ -743,7 +743,6 @@
 {"id":"AlArabyTV2.qa@SD","url":"https://origin-cae-t482536.cdn.nextologies.com/63d8c759c5db83b4/25c4f89d27a79014ALA2306/playlist.m3u8"}
 {"id":"AlBahjahTV.id@SD","url":"http://202.150.161.117:8000/play/AlBahjahTV"}
 {"id":"AlEkhbariya.sa@SD","url":"https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8"}
-{"id":"AlEkhbariya.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/4.m3u8"}
 {"id":"AlEkhbariya.sa@SD","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8"}
 {"id":"AlFadyTV.us@SD","url":"https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8","flags":"Not 24/7"}
 {"id":"AlGhadTV.eg@SD","url":"https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8"}
@@ -776,7 +775,6 @@
 {"id":"AlJazeera.qa@Arabic","url":"https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_arabic/live.livx/playlist.m3u8"}
 {"id":"AlJazeera.qa@English","url":"http://170.83.16.50/ALJAZEERA/index.m3u8","feed_name":"English"}
 {"id":"AlJazeera.qa@English","url":"https://amg00222-amg00222c4-amgplt0002.playout.now3.amagi.tv/aljazeera-noscte/playlist.m3u8","feed_name":"English"}
-{"id":"AlJazeera.qa@English","url":"https://cdn-7.pishow.tv/live/429/master.m3u8","feed_name":"English"}
 {"id":"AlJazeera.qa@English","url":"https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8","feed_name":"English"}
 {"id":"AlJazeera.qa@English","url":"https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8","feed_name":"English"}
 {"id":"AlJazeera.qa@English","url":"https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8","feed_name":"English"}
@@ -814,20 +812,15 @@
 {"id":"AlQuranAlKareemTV.sa@SD","url":"http://m.live.net.sa:1935/live/quran/gmswf.m3u8"}
 {"id":"AlQuranAlKareemTV.sa@SD","url":"http://m.live.net.sa:1935/live/quran/playlist.m3u8"}
 {"id":"AlQuranAlKareemTV.sa@SD","url":"https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8","flags":"Not 24/7"}
-{"id":"AlQuranAlKareemTV.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/7.m3u8"}
 {"id":"AlRafidainTV.tr@SD","url":"https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8","flags":"Not 24/7"}
 {"id":"AlRasheedTV.iq@SD","url":"https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8","flags":"Not 24/7"}
 {"id":"AlRayyanOldTV.qa@SD","url":"https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8"}
-{"id":"AlRayyanOldTV.qa@SD","url":"https://streamer7.qna.org.qa/148136781_live/148136781_63.sdp/playlist.m3u8"}
 {"id":"AlRayyanTV.qa@SD","url":"https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8"}
-{"id":"AlRayyanTV.qa@SD","url":"https://streamer7.qna.org.qa/148136749_live/148136749_296.sdp/playlist.m3u8"}
 {"id":"AlRiyadhRadio.sa@SD","url":"https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8"}
-{"id":"AlRiyadhRadio.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/12.m3u8"}
 {"id":"AlSahatTV.ye@SD","url":"https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8"}
 {"id":"AlSaudiya.sa@SD","url":"https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8"}
 {"id":"AlSaudiya.sa@SD","url":"https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8"}
 {"id":"AlSaudiya.sa@SD","url":"https://live.msnetworks.net/saudi-tv/master.m3u8"}
-{"id":"AlSaudiya.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/2.m3u8"}
 {"id":"AlSaudiya.sa@SD","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8"}
 {"id":"AlSaudiyaAlaan.sa@SD","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8"}
 {"id":"AlShallalTV.ae@SD","url":"https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8"}
@@ -839,7 +832,6 @@
 {"id":"AlSunnahAlNabawiyahTV.sa@SD","url":"http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8"}
 {"id":"AlSunnahAlNabawiyahTV.sa@SD","url":"http://m.live.net.sa:1935/live/sunnah/playlist.m3u8"}
 {"id":"AlSunnahAlNabawiyahTV.sa@SD","url":"https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8"}
-{"id":"AlSunnahAlNabawiyahTV.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/6.m3u8"}
 {"id":"AlWafaTarim.id@SD","url":"https://ammedia.siar.us/ammedia/live/playlist.m3u8"}
 {"id":"AlWilayah.ir@SD","url":"https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8"}
 {"id":"AlWoustaTV.ae@SD","url":"https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8"}
@@ -895,7 +887,6 @@
 {"id":"AlkarmaTVTalmazaDiscipleship.us@SD","url":"https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8","flags":"Not 24/7"}
 {"id":"AlkarmaTVYouthEnglish.us@SD","url":"https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8","flags":"Not 24/7"}
 {"id":"AlkhuzamaRadio.sa@SD","url":"https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8"}
-{"id":"AlkhuzamaRadio.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/18.m3u8"}
 {"id":"AllRealitybyWEtv.us@SD","url":"https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8"}
 {"id":"AllRealitybyWEtv.us@SD","url":"https://jmp2.uk/plu-5e82530945600e0007ca076c.m3u8"}
 {"id":"AllRealitybyWEtv.us@SD","url":"https://pb-6pmy4e08w6rny.akamaized.net/playlist.m3u8","flags":"Geo-blocked"}
@@ -1378,6 +1369,7 @@
 {"id":"BBCDrama.uk@Spain","url":"https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8"}
 {"id":"BBCDrama.uk@US","url":"https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8","feed_name":"US"}
 {"id":"BBCEarth.uk@Czechia","url":"http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8","feed_name":"Czechia"}
+{"id":"BBCEarth.uk@Turkiye","url":"https://one.st23.lol/hls/bbc/index.m3u8","feed_name":"Turkiye"}
 {"id":"BBCEarth.uk@US","url":"https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8","feed_name":"US","flags":"Geo-blocked"}
 {"id":"BBCEarth.uk@US","url":"https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8","feed_name":"US"}
 {"id":"BBCEarth.uk@US","url":"https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8","feed_name":"US"}
@@ -1631,7 +1623,6 @@
 {"id":"BSFilm.pk@SD","url":"https://live20.bozztv.com/akamaissh101/ssh101/bsfilm/playlist.m3u8"}
 {"id":"BST.ru@SD","url":"http://bst.bratsk.ru/hls/bst2/index.m3u8"}
 {"id":"BST.ru@SD","url":"https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8"}
-{"id":"BSTV.ci@SD","url":"https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8","flags":"Not 24/7"}
 {"id":"BSTV.hk@SD","url":"http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8"}
 {"id":"BSTV.in@SD","url":"https://mumt07.tangotv.in/zHjX9OFlBSTV/index.m3u8"}
 {"id":"BSTV.in@SD","url":"https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8"}
@@ -2019,7 +2010,6 @@
 {"id":"BounceXL.us@SD","url":"https://jmp2.uk/plu-6176fd25e83a5f0007a464c9.m3u8"}
 {"id":"BounceXL.us@SD","url":"https://pb-xp0ozx9lyqeiv.akamaized.net/BounceXL_US.m3u8","flags":"Geo-blocked"}
 {"id":"BoushehrTV.ir@SD","url":"https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8"}
-{"id":"BoxHits.vn@SD","url":"http://antm.dynu.net:14285/rtp/232.84.1.10:8034"}
 {"id":"BragadoTV.ar@SD","url":"https://mp.panelchs.com:1936/8028/ngrp:8028_all/playlist.m3u8"}
 {"id":"BragadoTV.ar@SD","url":"https://vivo.solumedia.com:19360/bragadato/bragadato.m3u8"}
 {"id":"BratTV.us@SD","url":"https://brat-samsung-us.amagi.tv/playlist.m3u8"}
@@ -2874,6 +2864,7 @@
 {"id":"CartoonClassics.ru@SD","url":"http://88.218.242.237:8001/Cartoon_Classics"}
 {"id":"CartoonNetwork.pk@SD","url":"https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8"}
 {"id":"CartoonNetwork.tr@SD","url":"http://176.65.153.40:6002/play/a013/index.m3u8"}
+{"id":"CartoonNetwork.tr@SD","url":"https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8"}
 {"id":"CartoonNetwork.uk@SD","url":"http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"}
 {"id":"CartoonNetwork.us@East","url":"https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8","flags":"Not 24/7 Geo-blocked"}
 {"id":"CartoonNetwork.us@East","url":"https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8","flags":"Not 24/7 Geo-blocked"}
@@ -3769,6 +3760,7 @@
 {"id":"DismarRadioTV.py@SD","url":"https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8"}
 {"id":"DisneyChannel.bg@SD","url":"http://87.120.179.187:8000/play/a010"}
 {"id":"DisneyChannel.cz@SD","url":"http://88.212.15.50/live/test_disney/playlist.m3u8"}
+{"id":"DisneyChannel.il@SD","url":"http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-disney-il-hd/video.m3u8"}
 {"id":"DisneyChannel.pl@HD","url":"http://185.227.34.179:8080/disney-channel-hd/index.m3u8","feed_name":"HD"}
 {"id":"DisneyChannel.pt@SD","url":"http://151.80.18.177:86/Disney_Channel_HD/index.m3u8"}
 {"id":"DisneyChannel.us@East","url":"http://212.5.144.156:8080/disney/index.m3u8","flags":"Geo-blocked"}
@@ -3786,6 +3778,7 @@
 {"id":"DisneyJrLatinAmerica.ar@Panregional","url":"http://190.93.224.42/DISNEY-JR/index.m3u8","feed_name":"Panregional"}
 {"id":"DisneyJrLatinAmerica.ar@South","url":"http://45.185.163.75:8000/play/a016/index.m3u8","feed_name":"South"}
 {"id":"DisneyJrLatinAmerica.ar@SouthHD","url":"http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8","feed_name":"South HD"}
+{"id":"DisneyJunior.il@SD","url":"http://bethoven.af-stream.com:8080/s/jus4m2r6/disney-jr-il/video.m3u8"}
 {"id":"DisneyJunior.pl@SD","url":"http://111.88.7.92:8000/play/a00o/index.m3u8"}
 {"id":"DisneyJunior.us@East","url":"http://212.5.144.156/disneyjr/index.m3u8","flags":"Geo-blocked"}
 {"id":"DisneyJunior.us@East","url":"http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8"}
@@ -3994,6 +3987,11 @@
 {"id":"ESPN4.br@SD","url":"http://181.78.197.59:8000/play/a07n/index.m3u8"}
 {"id":"ESPN4LatinAmerica.us@South","url":"http://38.250.174.39:8199/play/a03i/index.m3u8"}
 {"id":"ESPN6LatinAmerica.us@SD","url":"http://38.250.174.39:8199/play/a01a/index.m3u8"}
+{"id":"ESPN7LatinAmerica.us@SD","url":"http://190.234.242.218:9000/play/a0go/index.m3u8"}
+{"id":"ESPN7LatinAmerica.us@SD","url":"http://190.60.32.178:8178/play/a0hs/index.m3u8"}
+{"id":"ESPN7LatinAmerica.us@SD","url":"http://190.60.37.115:8001/play/a0l7/index.m3u8"}
+{"id":"ESPN7LatinAmerica.us@SD","url":"http://190.60.48.151:8010/play/a079/index.m3u8"}
+{"id":"ESPN7LatinAmerica.us@SD","url":"http://45.5.59.237:8000/play/a0a9/index.m3u8"}
 {"id":"ESPN8TheOcho.us@ESPN8TheOchoHD","url":"https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8"}
 {"id":"ESPNDeportes.us@SD","url":"http://168.228.194.242:48002/play/a0of/index.m3u8"}
 {"id":"ESPNLatinAmerica.us@Colombia","url":"http://181.78.211.244:8005/play/a08q/index.m3u8","feed_name":"Colombia"}
@@ -4416,7 +4414,6 @@
 {"id":"FILMBOXPlusHits.pl@Romania","url":"https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8","feed_name":"Romania"}
 {"id":"FILMBOXPlusLoveCrime.pl@Romania","url":"https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8","feed_name":"Romania"}
 {"id":"FILMBOXPlusOne.pl@Magyar","url":"http://88.212.7.14/live/filmbox_hungary/index.m3u8","feed_name":"Magyar"}
-{"id":"FILMBOXPlusOne.pl@Nederland","url":"http://46.149.191.219:9100/play/a015","feed_name":"Nederland"}
 {"id":"FILMBOXPlusOne.pl@UkraineBaltics","url":"https://s70378.cdn.ngenix.net/filmbox/index.m3u8","feed_name":"Ukraine & Baltics","flags":"Geo-blocked"}
 {"id":"FINTECHTV.us@HD","url":"https://ftv247iovescdn1.fintech.tv/hls/main.m3u8"}
 {"id":"FIXTV.hu@SD","url":"https://fixhd.tv:8082/fix/1080i/playlist.m3u8","flags":"Not 24/7"}
@@ -5137,6 +5134,7 @@
 {"id":"HANDICAPTV.fr@SD","url":"https://srv.webtvmanager.fr:3697/stream/play.m3u8"}
 {"id":"HBCUGOSports.us@SD","url":"https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8"}
 {"id":"HBO.cz@SD","url":"http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8"}
+{"id":"HBO.us@East","url":"http://tvsen7.aynascope.net/hbo/index.m3u8"}
 {"id":"HBO2.cz@SD","url":"http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8"}
 {"id":"HBO2.pl@SD","url":"http://185.227.34.179:8080/hbo-2-hd/index.m3u8"}
 {"id":"HBO2LatinAmerica.us@HD","url":"http://15.204.246.24:8080/HBO2HD/index.m3u8","feed_name":"HD","flags":"Geo-blocked"}
@@ -5262,6 +5260,7 @@
 {"id":"HappyDays.us@SD","url":"https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8"}
 {"id":"HappyKids.us@SD","url":"https://dil9xdvretp0f.cloudfront.net/index.m3u8"}
 {"id":"HappyKids.us@SD","url":"https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8"}
+{"id":"HappyRadioTV.ua@HD","url":"https://tv.happyradio.fm/live/index.m3u8"}
 {"id":"HappyRadioTV.ua@HD","url":"https://tv.mediacp.eu:8081/happyradio/index.m3u8"}
 {"id":"HarKhabar.in@SD","url":"https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8"}
 {"id":"HarbinComprehensiveNewsChannel.cn@SD","url":"http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8"}
@@ -5416,7 +5415,6 @@
 {"id":"HollywoodUkraine.ua@SD","url":"http://dtv.vol.net.ua/Hollywood-HD/index.m3u8"}
 {"id":"HolvoetTV.cl@SD","url":"https://unlimited1-us.dps.live/holvoettv/holvoettv.smil/playlist.m3u8","flags":"Not 24/7"}
 {"id":"HolyQuranRadio.sa@SD","url":"https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"}
-{"id":"HolyQuranRadio.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/13.m3u8"}
 {"id":"HolyQuranRadioNablus.ps@SD","url":"http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8"}
 {"id":"Home4K.ru@SD","url":"http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8"}
 {"id":"HomeMadeNation.us@SD","url":"https://3cfa9d89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGl2ZWx5UGxhY2VfSExT/playlist.m3u8"}
@@ -5877,7 +5875,6 @@
 {"id":"JayaTV.lk@SD","url":"https://live.jayatv.lk/hls/stream.m3u8"}
 {"id":"JazzTV.mk@SD","url":"https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8","flags":"Not 24/7"}
 {"id":"JeddahRadio.sa@SD","url":"https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8"}
-{"id":"JeddahRadio.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/15.m3u8"}
 {"id":"Jednotka.sk@SD","url":"http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8"}
 {"id":"JeevanTV.in@SD","url":"https://cdn.pishow.tv/ott/live/1467/master.m3u8"}
 {"id":"JeevanTV.in@SD","url":"https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8"}
@@ -6064,10 +6061,6 @@
 {"id":"KRCTV.ug@SD","url":"https://channels.ad-ug.com/live/ch03/index.m3u8"}
 {"id":"KRGVTV52.us@HD","url":"https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-somos.smil/playlist.m3u8","flags":"Geo-blocked"}
 {"id":"KRT.tr@SD","url":"https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8"}
-{"id":"KSASports1.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/9.m3u8"}
-{"id":"KSASports2.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/10.m3u8"}
-{"id":"KSASports3.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/16.m3u8"}
-{"id":"KSASports4.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/17.m3u8"}
 {"id":"KSCE381.us@HD","url":"https://2-fss-2.streamhoster.com/pl_138/200226-1359204-1/playlist.m3u8"}
 {"id":"KSCE383.us@HD","url":"https://2-fss-1.streamhoster.com/pl_122/200226-1427780-1/playlist.m3u8"}
 {"id":"KSTVUganda.ug@SD","url":"https://live.esteem.africa/kstv/hls/0/stream.m3u8"}
@@ -6330,7 +6323,6 @@
 {"id":"KurajTV.ru@SD","url":"https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8"}
 {"id":"KurdChannel.iq@SD","url":"https://kurdchhls.wns.live/hls/stream.m3u8"}
 {"id":"Kurdistan24.iq@SD","url":"https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8"}
-{"id":"KurdistanTV.iq@SD","url":"https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8","flags":"Not 24/7"}
 {"id":"Kurdsat.iq@SD","url":"http://185.9.2.18/chid_1/index.m3u8"}
 {"id":"Kurdsat.iq@SD","url":"https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8"}
 {"id":"KurdsatNews.iq@SD","url":"https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8"}
@@ -7059,6 +7051,7 @@
 {"id":"MarjaeyatTVPersian.iq@SD","url":"https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8","flags":"Not 24/7"}
 {"id":"MarkaTV.do@HD","url":"https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8","flags":"Not 24/7"}
 {"id":"MarkizaPlus1.sk@SD","url":"http://88.212.7.14/live/test_mpjedna_hevc/playlist.m3u8"}
+{"id":"MarlaVision.do@SD","url":"https://soportedvb.click:3877/live/merlavisionlive.m3u8"}
 {"id":"MarosvasarhelyiRadioRomania.ro@SD","url":"https://stream3.srr.ro/live/radio-muresm/playlist.m3u8"}
 {"id":"MarqueeSportsNetwork.us@SD","url":"https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8"}
 {"id":"MarriedwithChildren.us@UK","url":"https://jmp2.uk/plu-66bb3212fe11e5000883ea6b.m3u8"}
@@ -7458,7 +7451,6 @@
 {"id":"Musavision.do@SD","url":"https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8"}
 {"id":"MuscelTV.ro@SD","url":"https://cdn.streamnet.pro/musceltv/live/playlist.m3u8"}
 {"id":"Music.kg@SD","url":"https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8","flags":"Not 24/7"}
-{"id":"MusicBox.vn@SD","url":"http://antm.dynu.net:14285/rtp/232.84.3.144:9588","feed_name":"SD"}
 {"id":"MusicBoxClassic.cz@SD","url":"http://88.212.15.50/live/mb_classic/index.m3u8"}
 {"id":"MusicBoxDance.cz@SD","url":"http://88.212.15.50/live/mb_dance/index.m3u8"}
 {"id":"MusicBoxHits.cz@SD","url":"http://88.212.15.50/live/mb_hits/index.m3u8"}
@@ -8054,6 +8046,7 @@
 {"id":"NickJr.bg@SD","url":"http://212.70.131.37:8000/play/a01t"}
 {"id":"NickJr.hr@SD","url":"http://176.61.157.250/NickJr/index.m3u8"}
 {"id":"NickJr.hr@SD","url":"http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8"}
+{"id":"NickJr.il@SD","url":"http://bethoven.af-stream.com:8080/s/jus4m2r6/nick-jr-il/video.m3u8"}
 {"id":"NickJr.it@SD","url":"http://102.129.186.182:81/nick/index.m3u8"}
 {"id":"NickJr.it@SD","url":"https://streamer-jv9.pages.dev/italy/nickjr.m3u"}
 {"id":"NickJr.ro@SD","url":"http://91.235.165.117:8001/play/a038/index.m3u8"}
@@ -8073,6 +8066,7 @@
 {"id":"Nickelodeon.de@SD","url":"https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php"}
 {"id":"Nickelodeon.fr@SD","url":"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8"}
 {"id":"Nickelodeon.hr@SD","url":"http://5.175.174.49:1234/stream/maxtvhr/nickelodeonhr/master.m3u8"}
+{"id":"Nickelodeon.il@SD","url":"http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8"}
 {"id":"Nickelodeon.ro@SD","url":"http://91.235.165.117:8001/play/a05z/index.m3u8"}
 {"id":"Nickelodeon.uk@SD","url":"http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8"}
 {"id":"Nickelodeon.us@East","url":"http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8","flags":"Not 24/7"}
@@ -8101,7 +8095,6 @@
 {"id":"NicktoonsArabia.ae@SD","url":"http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8"}
 {"id":"NicoyaTV.cr@SD","url":"https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8","flags":"Not 24/7"}
 {"id":"NidaeAlIslamRadio.sa@SD","url":"https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8"}
-{"id":"NidaeAlIslamRadio.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/14.m3u8"}
 {"id":"NiederbayernTV.de@SD","url":"https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8"}
 {"id":"NiederbayernTVDeggendorfStraubing.de@SD","url":"https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8"}
 {"id":"NiederbayernTVLandshut.de@SD","url":"https://isar-tv.iptv-playoutcenter.de/isar-tv/isar-tv.stream_1/playlist.m3u8","flags":"Not 24/7"}
@@ -9393,7 +9386,6 @@
 {"id":"PuthiyaThalaimuraiExpress.in@SD","url":"https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8"}
 {"id":"PuthuyugamTV.in@SD","url":"https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8"}
 {"id":"PutoTVClassicTVCrimeDrama.us@CA","url":"https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8"}
-{"id":"QBC.qa@HD","url":"https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8"}
 {"id":"QBC.qa@HD","url":"https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8"}
 {"id":"QMusic.be@SD","url":"https://live-video.dpgmedia.net/e087512ad0c32643/out/v1/82d59bbe343b4d0896f829c59da82dc0/index.m3u8"}
 {"id":"QPVN.vn@HD","url":"https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8","feed_name":"HD"}
@@ -9420,13 +9412,10 @@
 {"id":"QVCStyle.uk@SD","url":"https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8"}
 {"id":"QVCZwei.de@SD","url":"https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8"}
 {"id":"QatarTVTheHolyQuran.qa@HD","url":"https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8"}
-{"id":"QatarTelevision.qa@SD","url":"https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8"}
 {"id":"QatarTelevision.qa@SD","url":"https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8"}
-{"id":"QatarTelevision.qa@SD","url":"https://streamer1.qna.org.qa/148133273_live/148133273_63.sdp/playlist.m3u8"}
 {"id":"QatarTelevision2.qa@SD","url":"https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8"}
 {"id":"QatarTelevision2.qa@SD","url":"https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8"}
 {"id":"QatarTelevision2.qa@SD","url":"https://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8"}
-{"id":"QatarTelevision2.qa@SD","url":"https://streamer1.qna.org.qa/148133344_live/148133344_63.sdp/playlist.m3u8"}
 {"id":"QausainTV.ng@SD","url":"https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8"}
 {"id":"QazSport.kz@SD","url":"https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8","flags":"Geo-blocked"}
 {"id":"Qazaqstan.kz@HD","url":"https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8","feed_name":"HD","flags":"Not 24/7"}
@@ -10059,6 +10048,7 @@
 {"id":"RedLine.ru@SD","url":"http://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8"}
 {"id":"RedPlus.co@SD","url":"https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8"}
 {"id":"RedRubi.bo@SD","url":"https://59d39900ebfb8.streamlock.net/asiesmipueblo/asiesmipueblo/playlist.m3u8"}
+{"id":"RedSocialCodiTV.do@SD","url":"https://stream.procalive.com/red-social-codi/index.m3u8"}
 {"id":"RedTVEVentanas.ec@SD","url":"https://s2.tvdatta.com:3825/live/redtvelive.m3u8"}
 {"id":"RedTVLebanon.lb@HD","url":"https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8"}
 {"id":"RedTVShop.bo@SD","url":"https://master.tucableip.com/redtvshop/index.m3u8"}
@@ -10568,7 +10558,6 @@
 {"id":"SAT1Gold.de@HD","url":"https://s5.hopslan.com/SAT1GOLD0/index.m3u8","feed_name":"HD"}
 {"id":"SAT1Gold.de@SD","url":"https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8"}
 {"id":"SBBTV.th@SD","url":"https://cdn-th-vip2.livestreaming.in.th/watsanghathan/watsanghathan/playlist.m3u8"}
-{"id":"SBC.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/1.m3u8"}
 {"id":"SBC.sa@SD","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8"}
 {"id":"SBCTV.so@SD","url":"http://cdn.mediavisionuae.com:1935/live/sbctv.stream/playlist.m3u8","flags":"Not 24/7"}
 {"id":"SBNTV.us@SD","url":"https://watch.sardius.media/channels/Ea867F3e1F56B06/site_c5402f016A/live.m3u8"}
@@ -10856,7 +10845,6 @@
 {"id":"SaudiThaqafiyaTV.sa@SD","url":"https://live-thaqafeyah.asharq.com/asharq.m3u8"}
 {"id":"SaudiThaqafiyaTV.sa@SD","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8"}
 {"id":"SaudiaRadio.sa@SD","url":"https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8"}
-{"id":"SaudiaRadio.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/11.m3u8"}
 {"id":"SavaneTV.bf@SD","url":"https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8"}
 {"id":"Savoirmedia.ca@CFTUDT","url":"https://hls.savoir.media/live/stream.m3u8","feed_name":"CFTU-DT"}
 {"id":"SavriMaranan.il@SD","url":"https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8"}
@@ -10917,6 +10905,7 @@
 {"id":"SertaoTV.br@SD","url":"http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8"}
 {"id":"ServusTV.at@SD","url":"https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8","flags":"Geo-blocked"}
 {"id":"SesTV.az@SD","url":"http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8","flags":"Geo-blocked"}
+{"id":"SetantaSports1.ru@SD","url":"http://45.195.139.56:8000/playlist.m3u8"}
 {"id":"SetantaSports3.ge@SD","url":"http://85.117.61.84/setanta3/index.m3u8"}
 {"id":"SetantaSportsPlusGeorgia.ge@SD","url":"http://85.117.61.84/setanta2/index.m3u8"}
 {"id":"SetarehTV.uk@SD","url":"https://setarehhls.wns.live/hls/stream.m3u8"}
@@ -12059,6 +12048,7 @@
 {"id":"TVCuruca.br@SD","url":"https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8"}
 {"id":"TVDK.sk@SD","url":"http://80.94.54.11:1935/live/dolnykubin1/playlist.m3u8","flags":"Not 24/7"}
 {"id":"TVDK.sk@SD","url":"https://5ca49f2417d90.streamlock.net/live/dolnykubin1/playlist.m3u8","flags":"Not 24/7"}
+{"id":"TVDaja.do@SD","url":"https://stream1.28tv.online/DajaTVCanal48/index.m3u8"}
 {"id":"TVDen.tr@SD","url":"http://canli.tvden.com.tr/hls/live.m3u8","flags":"Not 24/7"}
 {"id":"TVDerana.lk@SD","url":"https://str001.peotv.lk/ndrm/live/derana/master.m3u8","flags":"Geo-blocked"}
 {"id":"TVDestak.br@SD","url":"http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8"}
@@ -12585,6 +12575,7 @@
 {"id":"TebeoTV.fr@SD","url":"https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8"}
 {"id":"TechStorm.sg@SD","url":"https://cdn-telkomsel-01.akamaized.net/Content/HLS/Live/channel(abe4ead2-1a88-4330-9f41-382fcf94bba2)/index.m3u8","flags":"Geo-blocked"}
 {"id":"TeenMom.us@SD","url":"https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8"}
+{"id":"TeenNick.il@SD","url":"http://bethoven.af-stream.com:8080/s/jus4m2r6/teennick-il/video.m3u8"}
 {"id":"TeenageMutantNinjaTurtles.de@IT","url":"https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8"}
 {"id":"TegarTVLampung.id@SD","url":"http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8"}
 {"id":"TehranTV.ir@SD","url":"https://ncdn.telewebion.ir/tehran/live/playlist.m3u8"}
@@ -13053,7 +13044,6 @@
 {"id":"ThemaTelevision.cl@SD","url":"https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8","flags":"Not 24/7"}
 {"id":"ThemaTelevision.cl@SD","url":"https://unlimited6-cl.dps.live/thema/thema.smil/playlist.m3u8","flags":"Not 24/7"}
 {"id":"ThendralTV.in@SD","url":"https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8"}
-{"id":"ThikrayatTV.sa@SD","url":"https://m3u8-byte.alwaysdata.net/live/3.m3u8"}
 {"id":"ThikrayatTV.sa@SD","url":"https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8","flags":"Geo-blocked"}
 {"id":"ThisOldHouse.us@SD","url":"https://amg00339-thisoldhouseven-tohvizio-vizious-7lt08.amagi.tv/playlist/amg00339-thisoldhouseven-tohvizio-vizious/playlist.m3u8","flags":"Geo-blocked"}
 {"id":"ThisOldHouse.us@SD","url":"https://jmp2.uk/plu-5d51e791b7dba3b2ae990ab2.m3u8"}
@@ -14137,6 +14127,7 @@
 {"id":"ZaTV.ru@SD","url":"https://streaming.televizor-24-tochka.ru/live/25.m3u8"}
 {"id":"ZabbChannel.th@SD","url":"https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8"}
 {"id":"ZagorodnayaZhizn.ru@SD","url":"http://185.57.68.33/40/index.m3u8"}
+{"id":"Zagros24.iq@SD","url":"https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8"}
 {"id":"ZagrosTV.iq@SD","url":"https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8","flags":"Not 24/7"}
 {"id":"ZagrosTV.iq@SD","url":"https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8"}
 {"id":"ZagrosTV.ir@SD","url":"https://ncdn.telewebion.ir/zagros/live/playlist.m3u8"}

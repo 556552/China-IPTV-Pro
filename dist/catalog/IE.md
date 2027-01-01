@@ -44,6 +44,7 @@
 | 国外频道 · 爱尔兰 | — | Premier Sports 2 Asia | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Premier Sports 3 Asia | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | Quest Red | iptv-org | 线路待核 |
+| 国外频道 · 爱尔兰 | — | RTE ISL | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | RTE News | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | RTE One | iptv-org | 线路待核 |
 | 国外频道 · 爱尔兰 | — | RTE2 | iptv-org | 线路待核 |

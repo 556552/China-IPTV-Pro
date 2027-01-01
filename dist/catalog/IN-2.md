@@ -277,8 +277,8 @@
 | 国外频道 · 印度 | — | Manorama News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Manoranjan Grand | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Manoranjan Movies | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Manoranjan Prime | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Manoranjan TV | iptv-org | 60 秒解码 |
+| 国外频道 · 印度 | — | Manoranjan Prime | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Manoranjan TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mantavya News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mantra TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Marathi Talkies | iptv-org | 线路待核 |

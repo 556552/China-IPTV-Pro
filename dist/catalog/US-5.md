@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | KJNK-LD 25.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KJNK-LD 25.5 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KJNP-TV 4.1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | KJTV-CD 32.1 | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | MSG Plus 2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MSG Western New York | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MSNBC International | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | MST3K | iptv-org | 线路待核 |

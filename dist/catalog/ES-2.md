@@ -38,7 +38,7 @@
 | 国外频道 · 西班牙 | — | TPA7 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TPA8 | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TPA9 HD | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | TV Almassora | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | TV Almassora | iptv-org | 60 秒解码 |
 | 国外频道 · 西班牙 | — | TV BRICS Spanish | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV Benavente | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | TV Bergueda | iptv-org | 线路待核 |
@@ -98,7 +98,7 @@
 | 国外频道 · 西班牙 | — | Telecija | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Telecinco | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Teledeporte | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Teleganes | iptv-org | 300 秒解码 |
+| 国外频道 · 西班牙 | — | Teleganes | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Telemadrid | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Telemadrid INT | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Telemino | iptv-org | 线路待核 |

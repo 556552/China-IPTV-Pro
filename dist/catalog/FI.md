@@ -10,7 +10,7 @@
 | 国外频道 · 芬兰 | — | Fox | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | Frii | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | Hero | iptv-org | 线路待核 |
-| 国外频道 · 芬兰 | — | Himlen TV7 | iptv-org | 线路待核 |
+| 国外频道 · 芬兰 | — | Himlen TV7 | iptv-org | 300 秒解码 |
 | 国外频道 · 芬兰 | — | Hope Channel Finland | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | INEZ | iptv-org | 线路待核 |
 | 国外频道 · 芬兰 | — | IRR-TV | iptv-org | 线路待核 |

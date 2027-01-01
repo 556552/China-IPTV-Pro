@@ -6,6 +6,7 @@
 
 | 层级与地区 | 播出机构 | 频道或机构（常用名） | 登记来源 | 线路状态 |
 | --- | --- | --- | --- | --- |
+| 国外频道 · 美国 | — | MST3K | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MSTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MTC | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | MTN Special Events | iptv-org | 线路待核 |
@@ -463,7 +464,7 @@
 | 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |
@@ -505,4 +506,3 @@
 | 国外频道 · 美国 | — | News 8 Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News Channel Nebraska | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | News of the World | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | News12 Bronx | iptv-org | 线路待核 |

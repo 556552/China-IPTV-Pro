@@ -66,7 +66,7 @@
 | 国外频道 · 西班牙 | — | Aragon TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Aragon TV Internacional | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | AstroShow | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 短时快检 |
+| 国外频道 · 西班牙 | — | Atlantico Television | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atrescine | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Atreseries Internacional | iptv-org | 线路待核 |

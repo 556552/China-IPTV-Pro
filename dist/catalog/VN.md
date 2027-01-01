@@ -30,8 +30,6 @@
 | 国外频道 · 越南 | — | Binh Dinh TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Binh Thuan TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Binh Thuan TV 6 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | Box Hits | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | Box Movie 1 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Ca Mau TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Can Tho TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Can Tho TV 2 | iptv-org | 线路待核 |
@@ -72,9 +70,7 @@
 | 国外频道 · 越南 | — | Hai Phong TV 3 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | HanoiTV1 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | HanoiTV2 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | Happy Kids | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | HiTV | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | Hollywood Classic | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Houng Fa TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Hung Yen TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Info TV | iptv-org | 线路待核 |
@@ -88,7 +84,6 @@
 | 国外频道 · 越南 | — | Lao Cai TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Lao SV TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Mien Tay TV | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | Music Box | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Nam Dinh TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Nghe An TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Ninh Binh TV | iptv-org | 线路待核 |
@@ -137,7 +132,7 @@
 | 国外频道 · 越南 | — | SCTV17 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV18 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV19 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | SCTV2 | iptv-org | 300 秒解码 |
+| 国外频道 · 越南 | — | SCTV2 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV20 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV21 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | SCTV22 | iptv-org | 线路待核 |
@@ -190,7 +185,6 @@
 | 国外频道 · 越南 | — | Vinh Long TV 1 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Vinh Long TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Vinh Long TV 3 | iptv-org | 线路待核 |
-| 国外频道 · 越南 | — | Vinh Long TV 4 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Vinh Long TV 5 | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Vinh Phuc TV | iptv-org | 线路待核 |
 | 国外频道 · 越南 | — | Yen Bai TV | iptv-org | 线路待核 |

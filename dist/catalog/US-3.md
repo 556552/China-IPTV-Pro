@@ -167,20 +167,20 @@
 | 国外频道 · 美国 | — | Doraemon | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dossiers FBI | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Douglas County TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Dove Channel | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Dove Channel | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Dover TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dr Oz | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | DraftKings Network | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | DraftKings Network | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | Drama Life | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | DreamInTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | DreamWorks Channel Asia | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | DreamWorks Channel Latin America | iptv-org | 60 秒解码 |
+| 国外频道 · 美国 | — | DreamWorks Channel Latin America | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | DreamWorks Channel Middle East | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dreamforce Btl | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Drink TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | DroneTV | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Dry Bar Comedy+ | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Duck Dynasty | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Dry Bar Comedy+ | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Duck Dynasty | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Duck Hunting TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dungeon TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dungeons &amp; Dragons Adventures | iptv-org | 线路待核 |
@@ -304,7 +304,7 @@
 | 国外频道 · 美国 | — | FATV Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FATV Government Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FATV Public Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FBI Files | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FBI Files | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | FC Public Media | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FCPS Television | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FCS-TV | iptv-org | 线路待核 |
@@ -318,13 +318,13 @@
 | 国外频道 · 美国 | — | FGO | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FGTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FGTV-5 | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FINTECH.TV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FINTECH.TV | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | FLTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FLTV Web Channel 1 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FM | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FMH Kids | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FMH Movies | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FNX | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FNX | iptv-org | 60 秒解码 |
 | 国外频道 · 美国 | — | FOX 10 Local Phoenix | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FOX 11 Local Los Angeles | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FOX 13 Local Seattle | iptv-org | 线路待核 |
@@ -346,7 +346,7 @@
 | 国外频道 · 美国 | — | FOX23 Tulsa Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FPTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FTF | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FTF Sports | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FTF Sports | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | FTTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FVTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FX | iptv-org | 线路待核 |
@@ -354,7 +354,7 @@
 | 国外频道 · 美国 | — | FX Movie Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FXX | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FYI | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FailArmy | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | FailArmy | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | FairTV Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FairTV Government | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fairfax County Government Channel 16 | iptv-org | 线路待核 |

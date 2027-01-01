@@ -157,7 +157,7 @@
 | 国外频道 · 巴基斯坦 | — | PTV Sports | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | PTV World | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Paigham Television | iptv-org | 线路待核 |
-| 国外频道 · 巴基斯坦 | — | Paighan TV | iptv-org | 300 秒解码 |
+| 国外频道 · 巴基斯坦 | — | Paighan TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Pakistan TV | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Pashto 1 | iptv-org | 线路待核 |
 | 国外频道 · 巴基斯坦 | — | Play Entertainment | iptv-org | 线路待核 |

@@ -66,7 +66,7 @@
 | 国外频道 · 斯里兰卡 | — | Pragna TV | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | Rangiri Sri Lanka TV | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | Ridee TV | iptv-org | 线路待核 |
-| 国外频道 · 斯里兰卡 | — | Rupavahini | iptv-org | 线路待核 |
+| 国外频道 · 斯里兰卡 | — | Rupavahini | iptv-org | 300 秒解码 |
 | 国外频道 · 斯里兰卡 | — | SBC TV | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | Santhora TV | iptv-org | 线路待核 |
 | 国外频道 · 斯里兰卡 | — | Sathi TV | iptv-org | 线路待核 |

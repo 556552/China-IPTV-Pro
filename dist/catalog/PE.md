@@ -23,7 +23,7 @@
 | 国外频道 · 秘鲁 | — | America Internacional | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | America Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Anas Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Andes Television | iptv-org | 短时快检 |
+| 国外频道 · 秘鲁 | — | Andes Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Andina RTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Angienet TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Antares Television | iptv-org | 线路待核 |
@@ -182,7 +182,7 @@
 | 国外频道 · 秘鲁 | — | LR+ | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | La 5ta | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | La Abeja | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | La Fabulosa TV | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | La Fabulosa TV | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | La Islilla TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | La Luz TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | La Primera TV | iptv-org | 线路待核 |
@@ -327,7 +327,7 @@
 | 国外频道 · 秘鲁 | — | Somos Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | SoriTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Sqala TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Studio Pasco TV | iptv-org | 300 秒解码 |
+| 国外频道 · 秘鲁 | — | Studio Pasco TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Sullana TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Sumac TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Super Canal | iptv-org | 线路待核 |

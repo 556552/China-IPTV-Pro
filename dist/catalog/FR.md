@@ -22,9 +22,9 @@
 | 国外频道 · 法国 | — | ADN TV+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | AFP TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | ASTV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Action | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Action | iptv-org | 300 秒解码 |
 | 国外频道 · 法国 | — | Adult Swim | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Africa 24 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | Africa 24 | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | Africa 24 English | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africa 24 Sport | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africa Sports TV | iptv-org | 线路待核 |
@@ -190,7 +190,7 @@
 | 国外频道 · 法国 | — | Equidia Pro 2 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Ere TV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euromed TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Euronews English | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | Euronews English | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews French | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews German | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Euronews Greek | iptv-org | 线路待核 |
