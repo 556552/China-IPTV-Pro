@@ -235,13 +235,13 @@
 | 国外频道 · 秘鲁 | — | Nuestra TV Lima | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | OK TeVe | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | OK Television | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | ONDA DIGITAL | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | ONDA DIGITAL | iptv-org | 300 秒解码 |
 | 国外频道 · 秘鲁 | — | Oasis RTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Omega TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Onda TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Oriental TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Ovacion TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Ozono TV | iptv-org | 60 秒解码 |
+| 国外频道 · 秘鲁 | — | Ozono TV | iptv-org | 短时快检 |
 | 国外频道 · 秘鲁 | — | PBO | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Panamericana TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Panc TV Peru | iptv-org | 线路待核 |
@@ -261,7 +261,7 @@
 | 国外频道 · 秘鲁 | — | PymeTV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | QT Television | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Qollasuyo TV | iptv-org | 线路待核 |
-| 国外频道 · 秘鲁 | — | Qosqo Times | iptv-org | 线路待核 |
+| 国外频道 · 秘鲁 | — | Qosqo Times | iptv-org | 短时快检 |
 | 国外频道 · 秘鲁 | — | Quassar TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Quatro TV | iptv-org | 线路待核 |
 | 国外频道 · 秘鲁 | — | Quillavision | iptv-org | 线路待核 |

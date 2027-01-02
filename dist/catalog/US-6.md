@@ -171,12 +171,12 @@
 | 国外频道 · 美国 | — | Mixible | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Mobcrush | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Moconomy Economy &amp; Finance Infotainment | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Mohabat TV | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Mohabat TV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Monarch Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Monroe Community Media Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Monroe Community Media Public Access Channel | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | Monroe County TV | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | Monster Jam | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | Monroe County TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | Monster Jam | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | Monster Movies | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Montana PBS | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Montgomery Channel | iptv-org | 线路待核 |
@@ -461,13 +461,13 @@
 | 国外频道 · 美国 | — | NNTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NNTV2 | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NOST | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NRBTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NRBTV | iptv-org | 短时快检 |
 | 国外频道 · 美国 | — | NRTV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 60 秒解码 |
-| 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV China | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | NTD TV English | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | NTD TV | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | NTD TV Asia-Pacific | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | NTD TV Canada | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | NTD TV China | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | NTD TV English | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | NTD TV Europe | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | NTV-America | iptv-org | 线路待核 |

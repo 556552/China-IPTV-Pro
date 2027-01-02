@@ -54,8 +54,8 @@
 | 国外频道 · 菲律宾 | — | Horse Racing | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | I Heart Movies | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | IBC 13 | iptv-org | 线路待核 |
-| 国外频道 · 菲律宾 | — | INC Radio | iptv-org | 线路待核 |
-| 国外频道 · 菲律宾 | — | INC TV | iptv-org | 线路待核 |
+| 国外频道 · 菲律宾 | — | INC Radio | iptv-org | 300 秒解码 |
+| 国外频道 · 菲律宾 | — | INC TV | iptv-org | 短时快检 |
 | 国外频道 · 菲律宾 | — | Jam 88.3 | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Jeepney TV | iptv-org | 线路待核 |
 | 国外频道 · 菲律宾 | — | Jelexie Radio | iptv-org | 线路待核 |

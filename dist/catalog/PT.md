@@ -81,7 +81,7 @@
 | 国外频道 · 葡萄牙 | — | RTP Africa | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | RTP Madeira | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | RTP Memoria | iptv-org | 线路待核 |
-| 国外频道 · 葡萄牙 | — | RTP Mundo | iptv-org | 线路待核 |
+| 国外频道 · 葡萄牙 | — | RTP Mundo | iptv-org | 短时快检 |
 | 国外频道 · 葡萄牙 | — | RTP Noticias | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | RTPm America | iptv-org | 线路待核 |
 | 国外频道 · 葡萄牙 | — | RTPm Asia | iptv-org | 线路待核 |

@@ -35,7 +35,7 @@
 | 国外频道 · 黎巴嫩 | — | Nour El Shabeb | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Nour Kids | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | Nour Mariam | iptv-org | 线路待核 |
-| 国外频道 · 黎巴嫩 | — | Noursat | iptv-org | 线路待核 |
+| 国外频道 · 黎巴嫩 | — | Noursat | iptv-org | 短时快检 |
 | 国外频道 · 黎巴嫩 | — | Noursat English | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | OTV | iptv-org | 线路待核 |
 | 国外频道 · 黎巴嫩 | — | One TV | iptv-org | 线路待核 |

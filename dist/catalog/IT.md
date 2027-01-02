@@ -149,7 +149,7 @@
 | 国外频道 · 意大利 | — | History | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | History Lab | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | HopeMedia Italia | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | Horse TV | iptv-org | 60 秒解码 |
+| 国外频道 · 意大利 | — | Horse TV | iptv-org | 短时快检 |
 | 国外频道 · 意大利 | — | Icaro TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Il13 | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Info Media News | iptv-org | 线路待核 |
@@ -259,7 +259,7 @@
 | 国外频道 · 意大利 | — | Quarto Canale Flegreo | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | R101 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RDS Relax | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | RDS Social TV | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | RDS Social TV | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | RMK TV Sciacca | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTC Quarta Rete | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTC Telecalabria | iptv-org | 线路待核 |
@@ -276,7 +276,7 @@
 | 国外频道 · 意大利 | — | RTTR Trento | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTV Ilirida | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | RTV Ilirida Music | iptv-org | 线路待核 |
-| 国外频道 · 意大利 | — | RTV38 | iptv-org | 线路待核 |
+| 国外频道 · 意大利 | — | RTV38 | iptv-org | 60 秒解码 |
 | 国外频道 · 意大利 | — | Radio 105 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio 51 TV | iptv-org | 线路待核 |
 | 国外频道 · 意大利 | — | Radio Adige TV | iptv-org | 线路待核 |

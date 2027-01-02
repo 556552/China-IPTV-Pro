@@ -115,7 +115,7 @@
 | 国外频道 · 希腊 | — | Keedoo | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Kontra Channel | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Kos TV | iptv-org | 线路待核 |
-| 国外频道 · 希腊 | — | Kriti TV | iptv-org | 线路待核 |
+| 国外频道 · 希腊 | — | Kriti TV | iptv-org | 短时快检 |
 | 国外频道 · 希腊 | — | Kriti1 | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Lepanto TV | iptv-org | 线路待核 |
 | 国外频道 · 希腊 | — | Live TV | iptv-org | 线路待核 |

@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- |
 | 国外频道 · 印度 | — | Guarantee News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Gujarat First | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Gulistan News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Gulistan News | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | Gurbani TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Gurkibani | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Gyan Da Sagar | iptv-org | 线路待核 |
@@ -26,7 +26,7 @@
 | 国外频道 · 印度 | — | H-Mart 7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | H-Mart 8 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | H-Mart 9 | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | HMTV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | HMTV | iptv-org | 60 秒解码 |
 | 国外频道 · 印度 | — | HNN 24x7 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | HSTV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Har Khabar | iptv-org | 线路待核 |
@@ -306,8 +306,8 @@
 | 国外频道 · 印度 | — | Merchant Records | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mercy TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Metro TV | iptv-org | 短时快检 |
-| 国外频道 · 印度 | — | Mh 1 Music | iptv-org | 60 秒解码 |
-| 国外频道 · 印度 | — | Mh 1 News | iptv-org | 300 秒解码、60 秒解码、短时快检 |
+| 国外频道 · 印度 | — | Mh 1 Music | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Mh 1 News | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Mh 1 Prime | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mirror Media | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Mirror Now | iptv-org | 线路待核 |
@@ -362,24 +362,24 @@
 | 国外频道 · 印度 | — | Nakshatra Digital TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nambikkai TV | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Namdhari TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Namma Bangalore | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Namma Bangalore | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Namma TV | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nanaksar Live | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nandighosha TV | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Nanaksar Live | iptv-org | 短时快检 |
+| 国外频道 · 印度 | — | Nandighosha TV | iptv-org | 短时快检 |
 | 国外频道 · 印度 | — | Narikaa | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation 27 | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation First | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation Khabar | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation Mirror | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation NE | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nation News | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Nation News | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Nation Update | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Nation World News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National Geographic Wild | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National News Sattaxpress | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | National TV India | iptv-org | 线路待核 |
-| 国外频道 · 印度 | — | Nattuvartha | iptv-org | 线路待核 |
+| 国外频道 · 印度 | — | Nattuvartha | iptv-org | 300 秒解码 |
 | 国外频道 · 印度 | — | Navsarjan Sanskruti News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Naxatra News | iptv-org | 线路待核 |
 | 国外频道 · 印度 | — | Naxatra News Hindi | iptv-org | 线路待核 |

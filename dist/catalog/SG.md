@@ -12,7 +12,7 @@
 | 国外频道 · 新加坡 | — | Astro Sensasi | iptv-org | 线路待核 |
 | 国外频道 · 新加坡 | — | CNA | iptv-org | 线路待核 |
 | 国外频道 · 新加坡 | — | CNA International | iptv-org | 线路待核 |
-| 国外频道 · 新加坡 | — | CNA Originals | iptv-org | 300 秒解码 |
+| 国外频道 · 新加坡 | — | CNA Originals | iptv-org | 线路待核 |
 | 国外频道 · 新加坡 | — | CNBC Asia | iptv-org | 线路待核 |
 | 国外频道 · 新加坡 | — | Cartoon Network Asia | iptv-org | 线路待核 |
 | 国外频道 · 新加坡 | — | Cartoonito Asia | iptv-org | 线路待核 |

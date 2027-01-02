@@ -37,7 +37,7 @@
 | 国外频道 · 罗马尼亚 | — | Banat TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Beauty ON | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Bihor TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Bollywood Classic | iptv-org | 60 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Bollywood Classic | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | Bollywood Film | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Bollywood HD | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Bollywood TV | iptv-org | 线路待核 |
@@ -81,7 +81,7 @@
 | 国外频道 · 罗马尼亚 | — | EMI TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Erdely TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Etno TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Euronews Romania | iptv-org | 300 秒解码 |
+| 国外频道 · 罗马尼亚 | — | Euronews Romania | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Exclusiv DIGI TV 1 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Exclusiv DIGI TV 2 | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Exclusiv DIGI TV 3 | iptv-org | 线路待核 |
@@ -135,7 +135,7 @@
 | 国外频道 · 罗马尼亚 | — | Maria TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Marosvasarhelyi Radio Romania | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | MediCOOL TV | iptv-org | 线路待核 |
-| 国外频道 · 罗马尼亚 | — | Medika TV | iptv-org | 线路待核 |
+| 国外频道 · 罗马尼亚 | — | Medika TV | iptv-org | 300 秒解码 |
 | 国外频道 · 罗马尼亚 | — | MeteoTV.TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Metropola TV | iptv-org | 线路待核 |
 | 国外频道 · 罗马尼亚 | — | Minimax | iptv-org | 线路待核 |

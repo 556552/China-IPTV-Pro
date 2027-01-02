@@ -14,7 +14,7 @@
 | 国外频道 · 科特迪瓦 | — | Aya TV | iptv-org | 线路待核 |
 | 国外频道 · 科特迪瓦 | — | BATIR-TV | iptv-org | 线路待核 |
 | 国外频道 · 科特迪瓦 | — | BRVM TV | iptv-org | 线路待核 |
-| 国外频道 · 科特迪瓦 | — | Benie TV | iptv-org | 线路待核 |
+| 国外频道 · 科特迪瓦 | — | Benie TV | iptv-org | 300 秒解码 |
 | 国外频道 · 科特迪瓦 | — | BlackStream TV | iptv-org | 线路待核 |
 | 国外频道 · 科特迪瓦 | — | Business 24 Africa | iptv-org | 线路待核 |
 | 国外频道 · 科特迪瓦 | — | Canal Nouvelle Generation | iptv-org | 线路待核 |

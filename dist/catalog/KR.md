@@ -30,7 +30,7 @@
 | 国外频道 · 韩国 | — | CGNTV South Korea | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | CH.WIDE | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | CHING | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | CJ OnStyle | iptv-org | 60 秒解码 |
+| 国外频道 · 韩国 | — | CJ OnStyle | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | CJ OnStyle+ | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | CPBC TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | CTS TV | iptv-org | 线路待核 |
@@ -184,7 +184,7 @@
 | 国外频道 · 韩国 | — | Kuki TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Life Sports TV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | Living TV | iptv-org | 线路待核 |
-| 国外频道 · 韩国 | — | Lotte Home Shopping | iptv-org | 线路待核 |
+| 国外频道 · 韩国 | — | Lotte Home Shopping | iptv-org | 60 秒解码 |
 | 国外频道 · 韩国 | — | Lotte OneTV | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | MBC Drama | iptv-org | 线路待核 |
 | 国外频道 · 韩国 | — | MBC Every1 | iptv-org | 线路待核 |

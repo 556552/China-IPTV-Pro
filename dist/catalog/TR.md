@@ -159,7 +159,7 @@
 | 国外频道 · 土耳其 | — | Go2Travel | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Gonca TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Gozde TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Grand Cinema | iptv-org | 300 秒解码 |
+| 国外频道 · 土耳其 | — | Grand Cinema | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Guney TV Tarsus | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Guneydogu TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | HRT Akdeniz TV | iptv-org | 线路待核 |
@@ -233,7 +233,7 @@
 | 国外频道 · 土耳其 | — | Medya Haber | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | MedyaEvim TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Mekameleen TV | iptv-org | 线路待核 |
-| 国外频道 · 土耳其 | — | Meltem TV | iptv-org | 线路待核 |
+| 国外频道 · 土耳其 | — | Meltem TV | iptv-org | 60 秒解码 |
 | 国外频道 · 土耳其 | — | Mercan TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Meteoroloji TV | iptv-org | 线路待核 |
 | 国外频道 · 土耳其 | — | Milyon TV | iptv-org | 线路待核 |

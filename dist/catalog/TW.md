@@ -127,7 +127,7 @@
 | 港澳台 · 台湾 | — | TLC | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TTV Finance | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | TTV News | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | TTV News | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TTV Variety | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TVBS | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | TVBS Entertainment Channel | iptv-org | 线路待核 |
@@ -147,7 +147,7 @@
 | 港澳台 · 台湾 | — | Videoland Movie | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Videoland ONTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Videoland Sports | iptv-org | 线路待核 |
-| 港澳台 · 台湾 | — | WXTV | iptv-org | 60 秒解码 |
+| 港澳台 · 台湾 | — | WXTV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Wei Xin TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | Wolves Valley TV | iptv-org | 线路待核 |
 | 港澳台 · 台湾 | — | World TV | iptv-org | 线路待核 |

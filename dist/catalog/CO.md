@@ -128,7 +128,7 @@
 | 国外频道 · 哥伦比亚 | — | Canal INFO TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Institucional | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal JMTV | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Canal Mas Television | iptv-org | 300 秒解码 |
+| 国外频道 · 哥伦比亚 | — | Canal Mas Television | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Metropolitano | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Monteria | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Canal Mundo Vision | iptv-org | 线路待核 |
@@ -322,7 +322,7 @@
 | 国外频道 · 哥伦比亚 | — | Nosotros TV | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Noticias Caracol En Vivo | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Noticias RCN | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | Noticiero 90 Minutos | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | Noticiero 90 Minutos | iptv-org | 300 秒解码 |
 | 国外频道 · 哥伦比亚 | — | Notivision | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Novelas Caracol | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Nuestra Tele Internacional | iptv-org | 线路待核 |
@@ -445,7 +445,7 @@
 | 国外频道 · 哥伦比亚 | — | Tele Tatama | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | Tele Vid | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TeleAmalfi | iptv-org | 线路待核 |
-| 国外频道 · 哥伦比亚 | — | TeleAndes | iptv-org | 线路待核 |
+| 国外频道 · 哥伦比亚 | — | TeleAndes | iptv-org | 60 秒解码 |
 | 国外频道 · 哥伦比亚 | — | TeleCesar | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TeleCimitarra | iptv-org | 线路待核 |
 | 国外频道 · 哥伦比亚 | — | TeleCucuta | iptv-org | 线路待核 |

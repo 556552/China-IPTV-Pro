@@ -92,9 +92,6 @@
 | 国外频道 · 以色列 | — | Knesset Channel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Logi | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Luli | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | MTV 00s Israel | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | MTV Hits Israel | iptv-org | 线路待核 |
-| 国外频道 · 以色列 | — | MTV Music Israel | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Makan 33 | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Music Box Muzon | iptv-org | 线路待核 |
 | 国外频道 · 以色列 | — | Music IL | iptv-org | 线路待核 |

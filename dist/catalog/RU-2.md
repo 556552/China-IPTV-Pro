@@ -43,7 +43,7 @@
 | 国外频道 · 俄罗斯 | — | Osetiya-Iryston | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Ostrosyuzhetnoye | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Otchizna | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Otkritiy mir. Zdorove | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | Otkritiy mir. Zdorove | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Patriot | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Peretz International | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Perviy Krymskiy | iptv-org | 线路待核 |
@@ -113,8 +113,8 @@
 | 国外频道 · 俄罗斯 | — | Romantichnyy serial | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rossiya 1 Vainah | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Rus | iptv-org | 线路待核 |
-| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 300 秒解码、60 秒解码 |
-| 国外频道 · 俄罗斯 | — | Russia-24 | iptv-org | 线路待核 |
+| 国外频道 · 俄罗斯 | — | Russia-1 | iptv-org | 短时快检 |
+| 国外频道 · 俄罗斯 | — | Russia-24 | iptv-org | 300 秒解码、60 秒解码、短时快检 |
 | 国外频道 · 俄罗斯 | — | Russia-K | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russian Extreme | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Russian Extreme Retro | iptv-org | 线路待核 |

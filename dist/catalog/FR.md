@@ -24,7 +24,7 @@
 | 国外频道 · 法国 | — | ASTV | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Action | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Adult Swim | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Africa 24 | iptv-org | 短时快检 |
+| 国外频道 · 法国 | — | Africa 24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africa 24 English | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africa 24 Sport | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Africa Sports TV | iptv-org | 线路待核 |
@@ -246,7 +246,7 @@
 | 国外频道 · 法国 | — | Foot+ | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Foot+ 24/24 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 2 | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | France 24 | iptv-org | 线路待核 |
+| 国外频道 · 法国 | — | France 24 | iptv-org | 60 秒解码 |
 | 国外频道 · 法国 | — | France 3 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 4 | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | France 5 | iptv-org | 线路待核 |
@@ -263,7 +263,7 @@
 | 国外频道 · 法国 | — | Gong | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gong Max | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Grand Geneve TV | iptv-org | 线路待核 |
-| 国外频道 · 法国 | — | Gulli | iptv-org | 300 秒解码 |
+| 国外频道 · 法国 | — | Gulli | iptv-org | 短时快检 |
 | 国外频道 · 法国 | — | Gulli Africa | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | Gulli Bil Arabi | iptv-org | 线路待核 |
 | 国外频道 · 法国 | — | HANDICAP TV | iptv-org | 线路待核 |

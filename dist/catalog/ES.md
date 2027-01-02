@@ -404,7 +404,7 @@
 | 国外频道 · 西班牙 | — | Mataro Televisio | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Medi TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Mega | iptv-org | 线路待核 |
-| 国外频道 · 西班牙 | — | Mijas 3.40TV | iptv-org | 线路待核 |
+| 国外频道 · 西班牙 | — | Mijas 3.40TV | iptv-org | 300 秒解码 |
 | 国外频道 · 西班牙 | — | Mirame TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Molahits TV | iptv-org | 线路待核 |
 | 国外频道 · 西班牙 | — | Movistar Plus+ | iptv-org | 线路待核 |

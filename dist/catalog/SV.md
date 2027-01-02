@@ -58,7 +58,7 @@
 | 国外频道 · 萨尔瓦多 | — | Morazan TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Orbita FM | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | Orbita TV | iptv-org | 线路待核 |
-| 国外频道 · 萨尔瓦多 | — | Quantum | iptv-org | 线路待核 |
+| 国外频道 · 萨尔瓦多 | — | Quantum | iptv-org | 60 秒解码 |
 | 国外频道 · 萨尔瓦多 | — | RD Click TV | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | RTV Canal 57 | iptv-org | 线路待核 |
 | 国外频道 · 萨尔瓦多 | — | RTV Catolica | iptv-org | 线路待核 |

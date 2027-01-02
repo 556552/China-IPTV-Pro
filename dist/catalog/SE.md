@@ -11,7 +11,7 @@
 | 国外频道 · 瑞典 | — | Aftonbladet TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Are You The One? | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Aryen TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Auction Hunters | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Avatar | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Awkward | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Axess TV | iptv-org | 线路待核 |
@@ -64,7 +64,7 @@
 | 国外频道 · 瑞典 | — | Expressen TV | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | FBoy Island | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | FCK Lovinderne | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Familien fra Bryggen | iptv-org | 短时快检 |
+| 国外频道 · 瑞典 | — | Familien fra Bryggen | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | For laekker til love | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Forsidefruer | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Frasier: Nilesin parhaat | iptv-org | 线路待核 |
@@ -79,9 +79,9 @@
 | 国外频道 · 瑞典 | — | Hogspanning | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | House of Lies | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Investigation Discovery | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Jersey Shore Family Vacation | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Jersey Shore Family Vacation | iptv-org | 300 秒解码 |
 | 国外频道 · 瑞典 | — | Jonkopings Lokal-TV | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Judge Judy | iptv-org | 线路待核 |
+| 国外频道 · 瑞典 | — | Judge Judy | iptv-org | 60 秒解码 |
 | 国外频道 · 瑞典 | — | Kanal 10 | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kanal 10 Asia | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Kanal 11 | iptv-org | 线路待核 |
@@ -144,7 +144,7 @@
 | 国外频道 · 瑞典 | — | Pluto TV Alien Invasion | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Britit | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Brittisk Crime &amp; Drama | iptv-org | 线路待核 |
-| 国外频道 · 瑞典 | — | Pluto TV Bud &amp; Terence | iptv-org | 300 秒解码 |
+| 国外频道 · 瑞典 | — | Pluto TV Bud &amp; Terence | iptv-org | 短时快检 |
 | 国外频道 · 瑞典 | — | Pluto TV Buskis | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Danske klassikere | iptv-org | 线路待核 |
 | 国外频道 · 瑞典 | — | Pluto TV Dokkarit | iptv-org | 线路待核 |

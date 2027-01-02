@@ -16,7 +16,7 @@
 | 国外频道 · 墨西哥 | — | AMX Noticias | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Acatlan TV Canal 23 | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Acustik TV | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | Alcance TV | iptv-org | 短时快检 |
+| 国外频道 · 墨西哥 | — | Alcance TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Allende TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Anesma TV | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | Animal Planet | iptv-org | 线路待核 |
@@ -361,8 +361,8 @@
 | 国外频道 · 墨西哥 | — | TV Libertad | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Lobo | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Mar La Paz | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | TV Mar Los Cabos | iptv-org | 线路待核 |
-| 国外频道 · 墨西哥 | — | TV Mar Puerto Vallarta | iptv-org | 线路待核 |
+| 国外频道 · 墨西哥 | — | TV Mar Los Cabos | iptv-org | 60 秒解码 |
+| 国外频道 · 墨西哥 | — | TV Mar Puerto Vallarta | iptv-org | 60 秒解码 |
 | 国外频道 · 墨西哥 | — | TV Mexiquense | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Migrante | iptv-org | 线路待核 |
 | 国外频道 · 墨西哥 | — | TV Monarca | iptv-org | 线路待核 |

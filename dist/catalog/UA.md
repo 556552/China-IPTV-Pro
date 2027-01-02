@@ -99,7 +99,7 @@
 | 国外频道 · 乌克兰 | — | Inter | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Inter+ | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | Islandia | iptv-org | 线路待核 |
-| 国外频道 · 乌克兰 | — | Izmail TV | iptv-org | 300 秒解码 |
+| 国外频道 · 乌克兰 | — | Izmail TV | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | K1 | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | K2 | iptv-org | 线路待核 |
 | 国外频道 · 乌克兰 | — | KS TV \| Above the clouds. Relax | iptv-org | 线路待核 |

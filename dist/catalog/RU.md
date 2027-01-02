@@ -413,7 +413,7 @@
 | 国外频道 · 俄罗斯 | — | MY | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Magas | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Magnat | iptv-org | 300 秒解码 |
-| 国外频道 · 俄罗斯 | — | Maidan | iptv-org | 300 秒解码 |
+| 国外频道 · 俄罗斯 | — | Maidan | iptv-org | 60 秒解码 |
 | 国外频道 · 俄罗斯 | — | Malder Megahit | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mama | iptv-org | 线路待核 |
 | 国外频道 · 俄罗斯 | — | Mamont | iptv-org | 线路待核 |

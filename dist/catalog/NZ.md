@@ -13,7 +13,7 @@
 | 国外频道 · 新西兰 | — | Country TV | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | Discovery Channel | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | Face TV | iptv-org | 线路待核 |
-| 国外频道 · 新西兰 | — | Firstlight | iptv-org | 300 秒解码 |
+| 国外频道 · 新西兰 | — | Firstlight | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | Global Kingdom TV Channel | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | HGTV | iptv-org | 线路待核 |
 | 国外频道 · 新西兰 | — | Hope Channel New Zealand | iptv-org | 线路待核 |

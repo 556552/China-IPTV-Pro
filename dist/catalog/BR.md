@@ -23,7 +23,7 @@
 | 国外频道 · 巴西 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Anime TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Animestation | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Araruna TV | iptv-org | 短时快检 |
+| 国外频道 · 巴西 | — | Araruna TV | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Aratu On | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Arte 1 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Ascame TV | iptv-org | 线路待核 |
@@ -312,7 +312,7 @@
 | 国外频道 · 巴西 | — | RPC TV Ponta Grossa | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Racer Brasil | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Receitas Fast | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | Record | iptv-org | 300 秒解码 |
+| 国外频道 · 巴西 | — | Record | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Record Interior RJ | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Record News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Record RS | iptv-org | 线路待核 |
@@ -384,7 +384,7 @@
 | 国外频道 · 巴西 | — | Rede Vida Educacao | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Vida Educacao 2 | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Rede Web TV | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | RedeTV! Parana | iptv-org | 60 秒解码 |
+| 国外频道 · 巴西 | — | RedeTV! Parana | iptv-org | 短时快检 |
 | 国外频道 · 巴西 | — | RedeTV! Tocantins | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Residencia Saude | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | Retro Cartoon | iptv-org | 线路待核 |
@@ -394,7 +394,7 @@
 | 国外频道 · 巴西 | — | SBT Internacional America | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Kids | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT MS | iptv-org | 线路待核 |
-| 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 线路待核 |
+| 国外频道 · 巴西 | — | SBT Nacional | iptv-org | 300 秒解码 |
 | 国外频道 · 巴西 | — | SBT News | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Nova Mutum | iptv-org | 线路待核 |
 | 国外频道 · 巴西 | — | SBT Para | iptv-org | 线路待核 |

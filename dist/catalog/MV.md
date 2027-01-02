@@ -14,7 +14,7 @@
 | 国外频道 · 马尔代夫 | — | ICE Sports | iptv-org | 线路待核 |
 | 国外频道 · 马尔代夫 | — | ICE TV | iptv-org | 线路待核 |
 | 国外频道 · 马尔代夫 | — | ICE Xtra | iptv-org | 线路待核 |
-| 国外频道 · 马尔代夫 | — | MMTV | iptv-org | 300 秒解码 |
+| 国外频道 · 马尔代夫 | — | MMTV | iptv-org | 线路待核 |
 | 国外频道 · 马尔代夫 | — | Maldives TV | iptv-org | 线路待核 |
 | 国外频道 · 马尔代夫 | — | Mendhuru TV | iptv-org | 线路待核 |
 | 国外频道 · 马尔代夫 | — | Munnaaru | iptv-org | 线路待核 |

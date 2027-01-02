@@ -32,7 +32,7 @@
 | 国外频道 · 洪都拉斯 | — | Canal 5 El Lider | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Canal 51 | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Canal 6 | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | Canal 7 Talanga Vision | iptv-org | 300 秒解码 |
+| 国外频道 · 洪都拉斯 | — | Canal 7 Talanga Vision | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Canal 8 | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Canal Uno Choluteca | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Caribe TV Roatan | iptv-org | 线路待核 |
@@ -71,7 +71,7 @@
 | 国外频道 · 洪都拉斯 | — | LTV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | La 98.1 TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | La Nueva Vision HD | iptv-org | 线路待核 |
-| 国外频道 · 洪都拉斯 | — | La Top 102.9 | iptv-org | 线路待核 |
+| 国外频道 · 洪都拉斯 | — | La Top 102.9 | iptv-org | 300 秒解码 |
 | 国外频道 · 洪都拉斯 | — | La Top 107.7 | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Lenca TV | iptv-org | 线路待核 |
 | 国外频道 · 洪都拉斯 | — | Liber Vision TV | iptv-org | 线路待核 |

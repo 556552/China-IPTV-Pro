@@ -178,9 +178,9 @@
 | 国外频道 · 美国 | — | DreamWorks Channel Middle East | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dreamforce Btl | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Drink TV | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | DroneTV | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Dry Bar Comedy+ | iptv-org | 短时快检 |
-| 国外频道 · 美国 | — | Duck Dynasty | iptv-org | 短时快检 |
+| 国外频道 · 美国 | — | DroneTV | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Dry Bar Comedy+ | iptv-org | 线路待核 |
+| 国外频道 · 美国 | — | Duck Dynasty | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Duck Hunting TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dungeon TV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Dungeons &amp; Dragons Adventures | iptv-org | 线路待核 |
@@ -346,7 +346,7 @@
 | 国外频道 · 美国 | — | FOX23 Tulsa Now | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FPTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FTF | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FTF Sports | iptv-org | 300 秒解码 |
+| 国外频道 · 美国 | — | FTF Sports | iptv-org | 300 秒解码、60 秒解码 |
 | 国外频道 · 美国 | — | FTTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FVTV | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FX | iptv-org | 线路待核 |
@@ -354,7 +354,7 @@
 | 国外频道 · 美国 | — | FX Movie Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FXX | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FYI | iptv-org | 线路待核 |
-| 国外频道 · 美国 | — | FailArmy | iptv-org | 300 秒解码、60 秒解码 |
+| 国外频道 · 美国 | — | FailArmy | iptv-org | 300 秒解码 |
 | 国外频道 · 美国 | — | FairTV Education Channel | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | FairTV Government | iptv-org | 线路待核 |
 | 国外频道 · 美国 | — | Fairfax County Government Channel 16 | iptv-org | 线路待核 |

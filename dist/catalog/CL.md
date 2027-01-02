@@ -15,7 +15,7 @@
 | 国外频道 · 智利 | — | 15.1 BPB | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 24 Horas | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | 38TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | ADA TV | iptv-org | 短时快检 |
+| 国外频道 · 智利 | — | ADA TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | ADN TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AE Radio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | AM Canal | iptv-org | 线路待核 |
@@ -290,7 +290,7 @@
 | 国外频道 · 智利 | — | Preludio TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Primicia TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Primicia Vida | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Primitivos TV | iptv-org | 线路待核 |
+| 国外频道 · 智利 | — | Primitivos TV | iptv-org | 短时快检 |
 | 国外频道 · 智利 | — | Providencia Television | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Provincial TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Pucon TV | iptv-org | 线路待核 |
@@ -311,7 +311,7 @@
 | 国外频道 · 智利 | — | Radio America TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Ancoa TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Armonia TV | iptv-org | 线路待核 |
-| 国外频道 · 智利 | — | Radio Bohemia TV | iptv-org | 60 秒解码 |
+| 国外频道 · 智利 | — | Radio Bohemia TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Camila TV | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Chiloe | iptv-org | 线路待核 |
 | 国外频道 · 智利 | — | Radio Contemporanea Coihueco | iptv-org | 线路待核 |

@@ -135,7 +135,7 @@
 | 国外频道 · 玻利维亚 | — | RED 24 HD | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | RIO TV Red Amazonica | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | RTL Canal 57 | iptv-org | 线路待核 |
-| 国外频道 · 玻利维亚 | — | RTP | iptv-org | 线路待核 |
+| 国外频道 · 玻利维亚 | — | RTP | iptv-org | 300 秒解码 |
 | 国外频道 · 玻利维亚 | — | RTV Norte | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | RTVU | iptv-org | 线路待核 |
 | 国外频道 · 玻利维亚 | — | Radio Acer | iptv-org | 线路待核 |

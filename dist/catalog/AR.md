@@ -101,7 +101,7 @@
 | 国外频道 · 阿根廷 | — | Canal 2 de Ushuaia | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 20 Ceres | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 20 Villa Maria | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 21 TV | iptv-org | 300 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal 21 TV | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 22 | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 26 | iptv-org | 短时快检 |
 | 国外频道 · 阿根廷 | — | Canal 29 Ensenada | iptv-org | 线路待核 |
@@ -176,7 +176,7 @@
 | 国外频道 · 阿根廷 | — | Canal 79 Mar del Plata | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 79 Puan | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 79 San Juan | iptv-org | 线路待核 |
-| 国外频道 · 阿根廷 | — | Canal 79 Santa Clara del Mar | iptv-org | 60 秒解码 |
+| 国外频道 · 阿根廷 | — | Canal 79 Santa Clara del Mar | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 79 Villa Maza | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 8 Catamarca | iptv-org | 线路待核 |
 | 国外频道 · 阿根廷 | — | Canal 8 Mar del Plata | iptv-org | 线路待核 |

@@ -27,7 +27,7 @@
 | 国外频道 · 德国 | — | Alarm fur Cobra 11 / Balko | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Alex Berlin | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Alle hassen Chris | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Allgau TV | iptv-org | 短时快检 |
+| 国外频道 · 德国 | — | Allgau TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Altenburg TV | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Animal Planet | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Anixe + | iptv-org | 线路待核 |
@@ -288,7 +288,7 @@
 | 国外频道 · 德国 | — | OK:TV Mainz | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | OTVA | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Oberlausitz TV | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Oberpfalz TV | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Oberpfalz TV | iptv-org | 300 秒解码 |
 | 国外频道 · 德国 | — | Oder-Spree-Fernsehen | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Oeins | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Offener Kanal Wernigerode | iptv-org | 线路待核 |
@@ -340,8 +340,8 @@
 | 国外频道 · 德国 | — | Pluto TV Comedy Therapie | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Conspiracy | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Crime | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Cucina | iptv-org | 短时快检 |
-| 国外频道 · 德国 | — | Pluto TV Cuisine | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Cucina | iptv-org | 300 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Cuisine | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Cult Films | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Dating | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Deutsche Comedy | iptv-org | 线路待核 |
@@ -362,7 +362,7 @@
 | 国外频道 · 德国 | — | Pluto TV Film Romantici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Storici | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Film Thriller | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 线路待核 |
+| 国外频道 · 德国 | — | Pluto TV Food | iptv-org | 短时快检 |
 | 国外频道 · 德国 | — | Pluto TV Footanim' | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Forever Kids | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Fran: Beste Mama-Momente | iptv-org | 线路待核 |
@@ -374,7 +374,7 @@
 | 国外频道 · 德国 | — | Pluto TV Histoire | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Historia | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Historische Serien | iptv-org | 线路待核 |
-| 国外频道 · 德国 | — | Pluto TV Horror-Serien | iptv-org | 60 秒解码 |
+| 国外频道 · 德国 | — | Pluto TV Horror-Serien | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Impacto | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Inside | iptv-org | 线路待核 |
 | 国外频道 · 德国 | — | Pluto TV Invasion Alien | iptv-org | 线路待核 |

@@ -73,7 +73,7 @@
 | 国外频道 · 委内瑞拉 | — | IVC Internacional | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Imparcial TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Inter TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Isla TV | iptv-org | 短时快检 |
+| 国外频道 · 委内瑞拉 | — | Isla TV | iptv-org | 60 秒解码 |
 | 国外频道 · 委内瑞拉 | — | Italianissimo | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Kaina TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Kairos TV | iptv-org | 线路待核 |
@@ -92,7 +92,7 @@
 | 国外频道 · 委内瑞拉 | — | MagicaTVKids | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | ManamoTV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Margarita TV | iptv-org | 线路待核 |
-| 国外频道 · 委内瑞拉 | — | Mas Network Television | iptv-org | 300 秒解码 |
+| 国外频道 · 委内瑞拉 | — | Mas Network Television | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Mas Talk | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Maxima TV | iptv-org | 线路待核 |
 | 国外频道 · 委内瑞拉 | — | Meridiano TV | iptv-org | 线路待核 |

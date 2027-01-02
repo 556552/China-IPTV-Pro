@@ -234,7 +234,7 @@
 | 国外频道 · 加拿大 | — | Halla Bol! Kids TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hamdard TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hard Knocks | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | HauntTV | iptv-org | 短时快检 |
+| 国外频道 · 加拿大 | — | HauntTV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Hay River TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Historia | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | History | iptv-org | 线路待核 |
@@ -296,7 +296,7 @@
 | 国外频道 · 加拿大 | — | Miracle Channel | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Momo Kids | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Montreal Greek TV | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | Movie Music by Stingray | iptv-org | 300 秒解码 |
+| 国外频道 · 加拿大 | — | Movie Music by Stingray | iptv-org | 短时快检 |
 | 国外频道 · 加拿大 | — | MovieTime | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Much | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | NACTV | iptv-org | 线路待核 |
@@ -321,7 +321,7 @@
 | 国外频道 · 加拿大 | — | Nandan TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | National Geographic Wild | iptv-org | 线路待核 |
-| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 线路待核 |
+| 国外频道 · 加拿大 | — | NatureTime | iptv-org | 短时快检 |
 | 国外频道 · 加拿大 | — | Natyf TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | Neepawa Access TV | iptv-org | 线路待核 |
 | 国外频道 · 加拿大 | — | News 99 | iptv-org | 线路待核 |
